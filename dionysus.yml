@@ -1,0 +1,62 @@
+# This is the main configuration file for Dionysus.
+# As you can see, there's tons to configure. Some options may impact gameplay, so use
+# with caution, and make sure you know what each option does before configuring.
+
+verbose: false
+config-version: 1
+fair-natural-spawns: true
+tickless-block-placement: true
+chunk-overload-dupe:
+  allow: false
+  log: false
+improve-merge-checks: true
+no-chunks-past-world-border: false
+light-updates-max-ms-per-tick: 3
+ai-limit:
+  bypass:
+    custom-name: true
+    tamable: true
+    spawner: true
+  monster:
+    tps: 10.0
+    player-count: 90
+  animal:
+    tps: 6.0
+    player-count: 120
+tile-entity:
+  data-limit: 750
+  split-limit: 15000
+settings:
+  server-mod-name: ElementCraft
+compression-level: -1
+alternative-bed-mechanics: true
+max-processed-nbt-size: 80000
+map-decoration-limit: 10
+optimize-armourstands: true
+redact-player-data: false
+compression:
+  zstd-compression: false
+  chunk-compression-level: -1
+  linear-region-files: false
+books:
+  max-processed-nbt-size: 8000
+  enabled: true
+use-alternate-keepalive: false
+sentry-dsn: ''
+enable-suffocation-optimization: true
+# Optimizes projectile settings
+projectile:
+  max-loads-per-tick: 10
+  max-loads-per-projectile: 5
+async-world-tick: false
+entity_timeouts:
+  SNOWBALL: 200
+  EGG: 200
+  LLAMA_SPIT: 40
+  FIREBALL: 100
+  DRAGON_FIREBALL: 100
+nbt-compare-method: EQUAL
+alternate-current-redstone: true
+disable-duplicate-log: true
+disable-mojang-server-communication-in-offline-mode: true
+fix-donkey-dupe: true

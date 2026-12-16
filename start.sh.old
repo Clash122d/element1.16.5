@@ -1,0 +1,8 @@
+#!/bin/bash
+
+while [ true ]; do
+    java -Xms3G -Xmx12G -XX:+UseZGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/home/surv5_user -XX:+AlwaysPreTouch -XX:ReservedCodeCacheSize=256M -XX:MaxTenuringThreshold=3 -XX:+UseNUMA -XX:+UseTransparentHugePages -Dfile.encoding=UTF-8 --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.lang.invoke=ALL-UNNAMED --add-opens java.base/java.time=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.util.concurrent=ALL-UNNAMED --add-opens java.base/java.util.regex=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED --add-opens java.base/jdk.internal.reflect=ALL-UNNAMED -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=25578 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false -Dcom.sun.management.jmxremote.access.file=/home/surv5_user/jmxremote.access -Dcom.sun.management.jmxremote.password.file=/home/surv5_user/jmxremote.password -Dcom.sun.management.jmxremote.password.toHashes=false -Djava.rmi.server.hostname="185.207.214.189" -DPaper.IgnoreJavaVersion=true -jar server.jar
+
+    echo Server restarting...
+    echo Press CTRL + C to stop.
+done

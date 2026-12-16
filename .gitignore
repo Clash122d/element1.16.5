@@ -1,0 +1,33 @@
+# Decompiled / build artifacts
+_decomp/
+
+# IDE
+.idea/
+*.iml
+
+# Server jars / binaries
+*.jar
+
+# Plugins (large, contains binaries and runtime data)
+/plugins/
+
+# Server runtime / worlds / caches
+logs/
+cache/
+libraries/
+versions/
+world/
+world_nether/
+world_the_end/
+crash-reports/
+.console_history
+usercache.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+status.json
+
+# OS / misc
+.DS_Store
+Thumbs.db
