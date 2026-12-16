@@ -1,0 +1,12 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.http.io;
+
+public interface HttpTransportMetrics
+{
+    long getBytesTransferred();
+    
+    void reset();
+}

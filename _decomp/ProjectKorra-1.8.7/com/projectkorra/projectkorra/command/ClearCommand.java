@@ -1,0 +1,81 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.projectkorra.projectkorra.command;
+
+import java.util.Arrays;
+import java.util.ArrayList;
+import com.projectkorra.projectkorra.BendingPlayer;
+import com.projectkorra.projectkorra.GeneralMethods;
+import org.bukkit.ChatColor;
+import com.projectkorra.projectkorra.ability.util.MultiAbilityManager;
+import org.bukkit.entity.Player;
+import java.util.List;
+import org.bukkit.command.CommandSender;
+import com.projectkorra.projectkorra.configuration.ConfigManager;
+
+public class ClearCommand extends PKCommand
+{
+    private final String cantEditBinds;
+    private final String cleared;
+    private final String wrongNumber;
+    private final String clearedSlot;
+    private final String alreadyEmpty;
+    
+    public ClearCommand() {
+        super("clear", "/bending clear [Slot]", ConfigManager.languageConfig.get().getString("Commands.Clear.Description"), new String[] { "clear", "cl", "c" });
+        this.cantEditBinds = ConfigManager.languageConfig.get().getString("Commands.Clear.CantEditBinds");
+        this.cleared = ConfigManager.languageConfig.get().getString("Commands.Clear.Cleared");
+        this.wrongNumber = ConfigManager.languageConfig.get().getString("Commands.Clear.WrongNumber");
+        this.clearedSlot = ConfigManager.languageConfig.get().getString("Commands.Clear.ClearedSlot");
+        this.alreadyEmpty = ConfigManager.languageConfig.get().getString("Commands.Clear.AlreadyEmpty");
+    }
+    
+    @Override
+    public void execute(final CommandSender sender, final List<String> args) {
+        if (!this.hasPermission(sender) || !this.correctLength(sender, args.size(), 0, 1) || !this.isPlayer(sender)) {
+            return;
+        }
+        if (MultiAbilityManager.hasMultiAbilityBound((Player)sender)) {
+            GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.RED) + this.cantEditBinds);
+            return;
+        }
+        BendingPlayer bPlayer = BendingPlayer.getBendingPlayer(sender.getName());
+        if (bPlayer == null) {
+            GeneralMethods.createBendingPlayer((Player)sender, sender.getName());
+            bPlayer = BendingPlayer.getBendingPlayer(sender.getName());
+        }
+        if (args.isEmpty()) {
+            bPlayer.clearAbilities();
+            GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.YELLOW) + this.cleared);
+        }
+        else if (args.size() == 1) {
+            try {
+                final int slot = Integer.parseInt(args.get(0));
+                if (slot < 1 || slot > 9) {
+                    GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.RED) + this.wrongNumber);
+                }
+                if (bPlayer.getActualAbilities().get(slot) != null) {
+                    bPlayer.getActualAbilities().remove(slot);
+                    GeneralMethods.saveAbility(bPlayer, slot, null);
+                    GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.YELLOW) + this.clearedSlot.replace("{slot}", String.valueOf(slot)));
+                }
+                else {
+                    GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.YELLOW) + this.alreadyEmpty);
+                }
+            }
+            catch (final NumberFormatException e) {
+                GeneralMethods.sendBrandingMessage(sender, String.valueOf(ChatColor.RED) + this.wrongNumber);
+            }
+        }
+    }
+    
+    @Override
+    protected List<String> getTabCompletion(final CommandSender sender, final List<String> args) {
+        if (args.size() >= 1 || !sender.hasPermission("bending.command.clear")) {
+            return new ArrayList<String>();
+        }
+        return Arrays.asList("123456789".split(""));
+    }
+}

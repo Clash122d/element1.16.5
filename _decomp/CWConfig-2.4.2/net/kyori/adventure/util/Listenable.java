@@ -1,0 +1,33 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.kyori.adventure.util;
+
+import java.util.Iterator;
+import java.util.function.Consumer;
+import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.List;
+
+public abstract class Listenable<L>
+{
+    private final List<L> listeners;
+    
+    public Listenable() {
+        this.listeners = new CopyOnWriteArrayList<L>();
+    }
+    
+    protected final void forEachListener(final Consumer<L> consumer) {
+        for (final L listener : this.listeners) {
+            consumer.accept(listener);
+        }
+    }
+    
+    protected final void addListener0(final L listener) {
+        this.listeners.add(listener);
+    }
+    
+    protected final void removeListener0(final L listener) {
+        this.listeners.remove(listener);
+    }
+}

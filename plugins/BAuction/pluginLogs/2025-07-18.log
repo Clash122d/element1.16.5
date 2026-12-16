@@ -1,0 +1,265 @@
+[05:01:41] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[05:02:11] [Server thread/INFO]: Enabling BAuction v${project.version}
+[05:02:11] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[05:02:11] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[05:02:11] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load db cfg
+[05:02:11] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load cfg
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load lang
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load logger
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load event manager
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load time util
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load econ
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load black list
+[05:02:11] [Server thread/INFO]: [DEBUG] enable load db
+[05:02:11] [Server thread/INFO]: [DEBUG] enable check version
+[05:02:11] [Server thread/INFO]: [DEBUG] enable init commands
+[05:02:12] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 89 предметов за 295 мс.
+[08:47:15] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[08:48:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=123221312} use command ah 
+[08:49:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[09:04:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah sell 200
+[09:44:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=djdjdjdjdj} use command ah 
+[09:48:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Asmentos} use command ah sell 10000000
+[09:54:25] [Craft Scheduler Thread - 11 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('923c3980-9bf9-3a6d-a749-8502d1f5aca1', 'MAKCUM086', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '923c3980-9bf9-3a6d-a749-8502d1f5aca1' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[10:03:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=djdjdjdjdj} use command ah 
+[10:15:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[10:32:15] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[11:11:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Leran} use command ah 
+[11:28:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:28:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:28:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:28:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:28:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:29:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:29:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:29:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:29:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ryomen_} use command ah sell 10000000
+[11:31:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Leran} use command ah 
+[11:46:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=VIP1337} use command ah 
+[11:47:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=VIP1337} use command ah sell 1500
+[12:36:09] [Craft Scheduler Thread - 101 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('42202838-f8e5-3040-b9eb-3bcd2d21b2b6', 'ardeg2', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '42202838-f8e5-3040-b9eb-3bcd2d21b2b6' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[12:39:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Coloceis230} use command ah 
+[12:41:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=abogdanus228} use command ah 
+[12:44:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:44:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:44:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:44:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:44:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:44:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:16] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[12:45:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fyunbhf} use command ah sell 99999
+[13:32:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[14:44:25] [Craft Scheduler Thread - 60 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('99189e2e-292e-347c-9f3d-a3215b6f2d31', 'mihaboy', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '99189e2e-292e-347c-9f3d-a3215b6f2d31' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[15:33:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Timurfazik} use command ah 
+[15:33:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Timurfazik} use command ah 
+[15:45:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Timurfazik} use command ah 
+[15:46:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Timurfazik} use command ah 
+[15:47:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Timurfazik} use command ah 
+[16:08:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dmytro0995} use command ah 
+[16:26:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Mikses_BL} use command ah 
+[16:35:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dmytro0995} use command ah 
+[17:13:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[17:14:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[17:15:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah sell 10000
+[17:24:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[17:26:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah sell 1000
+[17:26:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[17:32:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=gsgvrwegc} use command ah 
+[17:32:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=gsgvrwegc} use command ah 
+[18:01:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dunchik314} use command ah sell 500
+[18:01:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dunchik314} use command ah sell 500
+[18:02:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dunchik314} use command ah 
+[18:03:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=dunchik314} use command ah 
+[18:15:31] [Craft Scheduler Thread - 81 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('105f8392-d2fe-3221-8f9b-ea49d69a6563', 'AUASRUYW', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '105f8392-d2fe-3221-8f9b-ea49d69a6563' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[18:55:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[19:21:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Fogibotik} use command ah 
+[19:22:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Fogibotik} use command ah sell 1000
+[19:22:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Fogibotik} use command ah 
+[19:22:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Fogibotik} use command ah sell 1000
+[19:22:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Fogibotik} use command ah 
+[19:24:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Belka11637} use command ah 
+[20:01:52] [Craft Scheduler Thread - 2 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('99b33c9e-30b4-3032-86bf-c7ff4bc15b5a', 'Iura123', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '99b33c9e-30b4-3032-86bf-c7ff4bc15b5a' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[21:18:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_usdtim} use command ah 
+[22:04:26] [Craft Scheduler Thread - 52 - BAuction/SEVERE]: INSERT INTO users (uuid, name, deal_count, deal_sum) VALUES ('57f1b1fb-3c23-3034-9890-4aedce9f69f4', 'wojenkomat', 0, 0.0)
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '57f1b1fb-3c23-3034-9890-4aedce9f69f4' for key 'PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at org.by1337.bauction.db.kernel.MysqlDb$1.run(MysqlDb.java:127)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftTask.run(CraftTask.java:92)
+	at org.bukkit.craftbukkit.v1_16_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:58)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[22:09:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=suslik13325} use command ah sell 50
+[22:11:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=suslik13325} use command ah 
+[22:12:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=suslik13325} use command ah sell 5
+[22:51:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 1000000
+[22:51:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 1000000
+[22:51:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 1000000
+[22:51:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 1000000
+[22:51:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:51:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:51:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:51:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[22:52:35] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 10000006
+[23:16:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:44] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:16:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:17:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 1000000
+[23:26:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:44] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:26:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[23:27:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[00:03:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=vvvvggggzzzzwwww} use command ah sell 10000
+[00:04:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=vvvvggggzzzzwwww} use command ah sell 20000
+[00:52:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah 
+[00:55:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[05:01:13] [Server thread/INFO]: Disabling BAuction v${project.version}
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable logger
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable db
+[05:01:13] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

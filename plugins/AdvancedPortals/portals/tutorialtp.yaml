@@ -1,0 +1,17 @@
+args:
+  name:
+  - tutorialtp
+  triggerblock:
+  - NETHER_PORTAL
+  command:
+  - tutorialleave
+maxLoc:
+  posX: -72
+  posY: 55
+  posZ: -33
+  worldName: tutorial_world
+minLoc:
+  posX: -76
+  posY: 50
+  posZ: -33
+  worldName: tutorial_world

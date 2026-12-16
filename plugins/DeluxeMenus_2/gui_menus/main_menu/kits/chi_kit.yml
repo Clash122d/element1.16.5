@@ -1,0 +1,213 @@
+menu_title: '&7&lПРЕДПРОСМОТР НАБОРА &b&lЦИБЛОКЕР'
+size: 53
+items:
+  "arm_helmet":
+    material: CHAINMAIL_HELMET
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "arm_chestplase":
+    material: CHAINMAIL_CHESTPLATE
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "arm_leggins":
+    material: CHAINMAIL_LEGGINGS
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "arm_boots":
+    material: CHAINMAIL_BOOTS
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "shield":
+    material: shield
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+    lore:
+        - "&fВ каждом наборе находится уникальный "
+        - "&fщит с секретным рисунком на нём."
+  "money":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgwOWQyZTY5NjEwZjFlNmI3NWZlMGQ0NTk4ZTQ0MWU1NjAzMjVkMmQ1MmQ5N2NmNjY4NTljNDRmYTNkOGE3OSJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&6&l50⛀"
+    lore:
+        - "&fЭто монеты. Они выдаются "
+        - "&fавтоматически когда вы забираете набор. "
+  "STONE_SWORD":
+    material: STONE_SWORD
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "STONE_SHOVEL":
+    material: STONE_SHOVEL
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "STONE_PICKAXE":
+    material: STONE_PICKAXE
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+    enchantments:
+        - DIG_SPEED;2
+  "STONE_AXE":
+    material: STONE_AXE
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "STONE_HOE":
+    material: STONE_HOE
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &b&lЦИБЛОКЕР &f%player_name%"
+  "COAL":
+    material: COAL
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 24
+  "COOKED_MUTTON":
+    material: COOKED_MUTTON
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 32
+  "OAK_LOG":
+    material: OAK_LOG
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 48
+  "bucket":
+    material: WATER_BUCKET
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: false
+  "default":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmZmYxYjNjNWQ4NWZlM2NkZDU2NTY4NjliYWEwZWFkZTVlNTNhY2E5ZDU2MTQyNzY0OGNjNzJmNWUyNWE5In19fQ==
+    slot: 48
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ НАБОР"
+    lore:
+        - "&7▪ &fДоступен только &b&n[Циблокер]&f. "
+        - "&7▪ &fЗадержка: &71 день 12 часов&f."
+        - " "
+        - "&7▶ &7Кликните, для получения кита. "
+    left_click_commands:
+      - '[player] kit chi'
+      - '[close]'
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZjZTY2Nzg5Yjc3YjI2MWU2NjliMjM5ZmNkNGE2Mjk2OTY1NTg1YWQwMTkzM2Y4MzBkZTdhOTNkZTQzNzRjZSJ9fX0=
+    slot: 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&d&lКУПИТЬ ЗА ЭЛЕМЕНТЫ"
+    lore:
+        - " "
+        - "&fПосле покупки, Вы сразу же"
+        - "&fполучаете полный кит без задержки."
+        - " "
+        - "&d◈ &fЦена: &d39 ❖"
+        - "&6◉ &fДоступен к покупке: &6Всем"
+        - " "
+        - "&7▶ &7Кликните, для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 39'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: javascript
+          expression: '%player_empty_slots% >= 1'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c15&f свободных слотов.'
+    left_click_commands:
+      - '[message] &b&l► &fКит &aуспешно&f куплен! '
+      - '[console] points take %player_name% 39'
+      - '[console] kit chi %player_name%'
+      - '[console] ep add %player_name% Кит_Циблокер'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 36
+        - 46
+        - 47
+        - 52
+        - 53
+        - 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 18
+        - 27
+        - 37
+        - 47
+        - 51
+        - 43
+        - 35
+        - 26
+        - 49
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'

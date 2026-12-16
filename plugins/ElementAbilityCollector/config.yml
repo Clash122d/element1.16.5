@@ -1,0 +1,262 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_collector
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+on-exit-commands:
+- dm open menu %name%
+ability-format: <gray>№%id% <dark_gray>–<gray> %ability%
+main-page:
+  title: <white><bold>▸ <white><bold><underlined>СБОРКИ СПОСОБНОСТЕЙ
+  slots:
+    fill-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGExOTQzNmY2MTUxYTdiNjZkNjVlZDc2MjRhZGQ0MzI1Y2ZiYmMyZWVlODE1ZmNmNzZmNGMyOWRkZjA4Zjc1YiJ9fX0=
+      amount: 1
+      display-name: '<gold><i>Занятая сборка #%id%'
+      lore:
+      - <gray>Название:<white> %name%
+      - <gray>Описание:<white> %description%
+      - ''
+      - '<dark_gray>Слоты способностей: '
+      - '%ability-1%'
+      - '%ability-2%'
+      - '%ability-3%'
+      - '%ability-4%'
+      - '%ability-5%'
+      - '%ability-6%'
+      - '%ability-7%'
+      - '%ability-8%'
+      - '%ability-9%'
+      - ''
+      - <gray>↪ Кликните, чтобы применить сборку <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    empty-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I0YzJhZmQ1NDRkMGE2MTM5ZTZhZThlZjhmMGJmYzA5YTlmZDgzN2QwY2FkNGY1Y2QwZmU3ZjYwN2I3ZDFhMCJ9fX0=
+      amount: 1
+      display-name: '<green><i>Свободная сборка #%id%'
+      lore:
+      - ''
+      - <gray>↪ Кликните, чтобы создать сборку <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    locked-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzEwNTkxZTY5MDllNmEyODFiMzcxODM2ZTQ2MmQ2N2EyYzc4ZmEwOTUyZTkxMGYzMmI0MWEyNmM0OGMxNzU3YyJ9fX0=
+      amount: 1
+      display-name: '<red><i>Заблокированная сборка #%id%'
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+  edit:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTdlZDY2ZjVhNzAyMDlkODIxMTY3ZDE1NmZkYmMwY2EzYmYxMWFkNTRlZDVkODZlNzVjMjY1ZjdlNTAyOWVjMSJ9fX0=
+    amount: 1
+    display-name: <aqua><bold>РЕДАКТОР ОПИСАНИЙ И НАЗВАНИЙ
+    lore:
+    - ''
+    - '<aqua>▪ <white>Позволит отредактировать '
+    - '<aqua>▪ <white>название и описание сборок. '
+    - ''
+    - <gray>▶ Кликните, чтобы открыть.
+    flags: []
+    enchantments: {}
+    durability: 0
+  delete:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwZmQxMDE5OWU4ZTRmY2RhYmNhZTRmODVjODU5MTgxMjdhN2M1NTUzYWQyMzVmMDFjNTZkMThiYjk0NzBkMyJ9fX0=
+    amount: 1
+    display-name: <aqua><bold>УДАЛЕНИЕ СБОРОК
+    lore:
+    - ''
+    - '<aqua>▪ <white>Позволит быстро удалить '
+    - '<aqua>▪ <white>Ваши созданные сборки. '
+    - ''
+    - <gray>▶ Кликните, чтобы открыть.
+    flags: []
+    enchantments: {}
+    durability: 0
+  custom:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjZiMjg0ZTc3YTVlMDMyMzRmMDQ4NWM5NTU5NDI4NTAyYzlmZDM4MzUzNDEzYzlhMDI3YTJjYmY3YzhjMiJ9fX0=
+    amount: 1
+    display-name: <aqua><bold>ЧТО ЭТО ЗА МЕНЮ?
+    lore:
+    - ''
+    - <white>В этом меню, Вы можете <yellow>сохранить <white>свои текущие
+    - <white>привязанные <yellow>способности<white> в специальную "сборку".
+    - ''
+    - <white>Когда Вам понадобятся эти способности,
+    - <white>просто <yellow>кликните<white> на эту "сборку" - и все
+    - <white>способности <yellow>сразу<white> привяжутся!
+    - ''
+    flags: []
+    enchantments: {}
+    durability: 0
+  exit:
+    material: GRAY_STAINED_GLASS_PANE
+    amount: 1
+    display-name: <red>⋘ Вернуться в Главное Меню
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 7
+edit-page:
+  title: <white><bold>▸ <white><bold><underlined>РЕДАКТОР ОПИСАНИЙ И НАЗВАНИЙ
+  slots:
+    fill-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGExOTQzNmY2MTUxYTdiNjZkNjVlZDc2MjRhZGQ0MzI1Y2ZiYmMyZWVlODE1ZmNmNzZmNGMyOWRkZjA4Zjc1YiJ9fX0=
+      amount: 1
+      display-name: '<gold><i>Занятая сборка #%id%'
+      lore:
+      - <white> Для изменения <white><bold>Названия<reset><white> нажмите <green><bold>ЛКМ
+        <white>
+      - <white> Для изменения <white><bold>Описания<reset><white> нажмите <yellow><bold>ПКМ
+        <white>
+      - ''
+      - <gray>Название:<white> %name%
+      - <gray>Описание:<white> %description%
+      - ''
+      - '<dark_gray>Слоты способностей: '
+      - '%ability-1%'
+      - '%ability-2%'
+      - '%ability-3%'
+      - '%ability-4%'
+      - '%ability-5%'
+      - '%ability-6%'
+      - '%ability-7%'
+      - '%ability-8%'
+      - '%ability-9%'
+      flags: []
+      enchantments: {}
+      durability: 0
+    empty-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I0YzJhZmQ1NDRkMGE2MTM5ZTZhZThlZjhmMGJmYzA5YTlmZDgzN2QwY2FkNGY1Y2QwZmU3ZjYwN2I3ZDFhMCJ9fX0=
+      amount: 1
+      display-name: '<green><i>Свободная сборка #%id%'
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+    locked-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzEwNTkxZTY5MDllNmEyODFiMzcxODM2ZTQ2MmQ2N2EyYzc4ZmEwOTUyZTkxMGYzMmI0MWEyNmM0OGMxNzU3YyJ9fX0=
+      amount: 1
+      display-name: '<red><i>Заблокированная сборка #%id%'
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+  back:
+    material: GRAY_STAINED_GLASS_PANE
+    amount: 1
+    display-name: <red>⋘ Вернуться в меню Сборок Способностей
+    flags: []
+    enchantments: {}
+    durability: 7
+    lore: []
+delete-page:
+  title: <white><bold>▸ <white><bold><underlined>УДАЛЕНИЕ СБОРОК
+  slots:
+    fill-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGExOTQzNmY2MTUxYTdiNjZkNjVlZDc2MjRhZGQ0MzI1Y2ZiYmMyZWVlODE1ZmNmNzZmNGMyOWRkZjA4Zjc1YiJ9fX0=
+      amount: 1
+      display-name: '<gold><i>Занятая сборка #%id%'
+      lore:
+      - <gray>Название:<white> %name%
+      - <gray>Описание:<white> %description%
+      - ''
+      - '<dark_gray>Слоты способностей: '
+      - '%ability-1%'
+      - '%ability-2%'
+      - '%ability-3%'
+      - '%ability-4%'
+      - '%ability-5%'
+      - '%ability-6%'
+      - '%ability-7%'
+      - '%ability-8%'
+      - '%ability-9%'
+      - ''
+      - <red>▶ Кликните, чтобы удалить сборку <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    empty-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I0YzJhZmQ1NDRkMGE2MTM5ZTZhZThlZjhmMGJmYzA5YTlmZDgzN2QwY2FkNGY1Y2QwZmU3ZjYwN2I3ZDFhMCJ9fX0=
+      amount: 1
+      display-name: '<green><i>Свободная сборка #%id%'
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+    locked-slot:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzEwNTkxZTY5MDllNmEyODFiMzcxODM2ZTQ2MmQ2N2EyYzc4ZmEwOTUyZTkxMGYzMmI0MWEyNmM0OGMxNzU3YyJ9fX0=
+      amount: 1
+      display-name: '<red><i>Заблокированная сборка #%id%'
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+  back:
+    material: GRAY_STAINED_GLASS_PANE
+    amount: 1
+    display-name: <red>⋘ Вернуться в меню Сборок Способностей
+    flags: []
+    enchantments: {}
+    durability: 7
+    lore: []
+anvil-page:
+  title: '&6Введите текст для переименования'
+  left:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGExOTQzNmY2MTUxYTdiNjZkNjVlZDc2MjRhZGQ0MzI1Y2ZiYmMyZWVlODE1ZmNmNzZmNGMyOWRkZjA4Zjc1YiJ9fX0=
+    amount: 1
+    lore:
+    - <green>▶ Кликните, чтобы подтвердить редактирование. <white>
+    flags: []
+    enchantments: {}
+    durability: 0
+messages:
+  do-not-have-permissions: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> К сожалению,
+    вам <red>недоступна<white> эта команда.
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  slot-permissions: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> К сожалению, вам <red>недоступна<white>
+    сборка <yellow>#%id%<white>.
+  slot-saved: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Сборка <yellow>#%id% <green>успешно<white>
+    создана и сохранена.
+  slot-loaded: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Сборка <yellow>#%id% <green>успешно<white>
+    применена.
+  slot-empty: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Сборка <yellow>#%id%<white>
+    пустая.
+  slot-name-change-permissions: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> К сожалению,
+    вы <red>не можете<white> изменить Название. Это доступно с привилегии <gold><underlined>[Маг
+    Лавы]<reset><white>.
+  slot-description-change-permissions: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white>
+    К сожалению, вы <red>не можете<white> изменить Описание. Это доступно с привилегии
+    <gold><underlined>[Маг Лавы]<reset><white>.
+  slot-name-changed: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Название сборки <yellow>#%id%
+    <green>успешно <white>изменено на '%name%'.
+  slot-description-changed: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Описание сборки
+    <yellow>#%id% <green>успешно <white>изменено на '%description%'.
+  slot-deleted: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Сборка <yellow>#%id% <white>была
+    <green>успешно<white> удалена.
+  multi-ability-used: <aqua>[<bold>СБОРКИ<reset><aqua>] ►<white> Привязка сборки <red>невозможна<white>
+    при использовании мульти-способности.
+default-name: 'Сборка #%id%'
+default-description: 'Описание сборки #%id%'
+empty-ability: Пусто

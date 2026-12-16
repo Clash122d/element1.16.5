@@ -1,0 +1,78 @@
+Energy:
+  EnergyBlast:
+    Cooldown: 1000
+    Damage: 1.3
+    Range: 25.0
+    HitboxRadius: 1.4
+    Speed: 2.0
+    Shots: 3
+  EnergyDash:
+    Speed: 3.0
+    Cooldown: 10000
+    NoDamageSeconds: 3
+  EnergyRage:
+    Cooldown: 14000
+    Damage: 4.0
+    Range: 30.0
+    HitboxRadius: 3
+    Speed: 1.0
+    Heads: 3
+    ExplosionRadius: 6
+    RevertTime: 2500
+  EnergyHole:
+    Cooldown: 30000
+    Radius: 10
+    Power: 0.2
+    Damage: 8
+  PowerVines:
+    Cooldown: 8000
+    VinesCount: 6
+    VinesRadius: 0.34
+    ActionTime: 6000
+    VineHeight: 6
+    SpawnRadius: 6
+    DamagePerSecond: 1
+  PowerfulSplash:
+    Cooldown: 10000
+    Range: 15
+    DamageRadius: 2
+    Damage: 3.5
+    PointsInterval: 0.3
+    LineLength: 3
+    PrepareTime: 2000
+    ActionTime: 3000
+  EnergySphere:
+    Damage: 6
+    Cooldown: 120000
+    SphereRadius: 3
+    RingsDensityRatio: 0.08
+    DensityRatio: 0.08
+    ActionTime: 10000
+    DamageInterval: 1000
+  EnergyState:
+    Cooldown: 80000
+    PrepareTime: 3000
+    ActionTime: 7000
+    NoMagicTime: 10000
+    ParticleDistance: 0.3
+    SneakParticleDistanceDifference: 0.3
+    EyesDistanceFromCenter: 0.15
+  EnergyTp:
+    Cooldown: 8000
+    TeleportationRadius: 16
+    Damage: 4
+    DamageRadius: 16
+    ParticlesForTick: 20
+    ActionTime: 5000
+  EnergyFists:
+    Cooldown: 30000
+    ChargeTime: 2000
+    Duration: 7000
+    EffectDuration: 120
+    Damage: 2
+  Escape:
+    Cooldown: 590000
+    Duration: 10000
+Chat:
+  Colors:
+    Energy: DARK_PURPLE

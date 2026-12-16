@@ -1,0 +1,24 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.yic.xc_libs.redis.jedis.args;
+
+import me.yic.xc_libs.redis.jedis.util.SafeEncoder;
+
+public enum ClusterResetType implements Rawable
+{
+    SOFT, 
+    HARD;
+    
+    private final byte[] raw;
+    
+    private ClusterResetType() {
+        this.raw = SafeEncoder.encode(this.name());
+    }
+    
+    @Override
+    public byte[] getRaw() {
+        return this.raw;
+    }
+}

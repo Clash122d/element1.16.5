@@ -1,0 +1,164 @@
+Messages:
+  prefix: '&b▶ &f'
+  noPermissions: '&fУ Вас &cнедостаточно &fправ'
+  commandCreateError: '&fИспользуйте: &b/kit create &7(название)'
+  commandDeleteError: '&fИспользуйте: &7/kit delete &7(название)'
+  commandClaimError: '&fИспользуйте: &7/kit claim &7(набор)'
+  commandGiveError: '&fИспользуйте: &7/kit give &7(набор) &7(игрок)'
+  commandEditError: '&fИспользуйте: &7/kit edit &7(набор)'
+  commandPreviewError: '&fИспользуйте: &7/kit preview &7(набор)'
+  commandOpenError: '&fИспользуйте: &7/kit open &7(игрок) &7(страница)'
+  kitAlreadyExists: '&cThe kit &7%name% &calready exists on the config.'
+  kitDoesNotExists: '&cThe kit &7%name% &cdoesn''t exists.'
+  inventoryEmpty: '&cYou need at least 1 item on your inventory to create a kit.'
+  kitCreated: '&aKit &7%name% &acreated correctly.'
+  kitRemoved: '&aKit &7%name% &aremoved correctly.'
+  kitReceived: '&fВы &aполучили &fсвой набор'
+  configReload: '&aКонфиг перезагружен'
+  seconds: сек.
+  minutes: мин.
+  hours: ч.
+  days: дн.
+  cooldownPlaceholderReady: '&aГотово!'
+  cooldownError: '&fПодождите &6%time%&f, чтобы &aвзять &fкит повторно'
+  kitNoPermissions: '&fУ Вас &cнедостаточно &fправ, чтобы взять &eнабор'
+  kitInCooldownLore:
+  - '&7'
+  - '&fПодождите &b%time%&f'
+  - '&fЧтобы &aвзять &fкит повторно'
+  commandList: '&b&lKit List'
+  commandListKit: '&b%number% &8» &a%kit%'
+  commandListKitNoPermissions: '&b%number% &8» &c%kit% &7(No Permissions)'
+  commandListKitInCooldown: '&b%number% &8» &c%kit% &7(Cooldown: &8%time%&7)'
+  commandListKitOneTime: '&b%number% &8» &c%kit% &7(Already claimed&7)'
+  noSpaceError: '&fУ вас &cнет свободного &fместа в инвентаре'
+  materialNameError: '&cThere is an error on your config. Material: &7&l%material%
+    &cis not valid for your Minecraft version.'
+  oneTimeError: '&fВы &cне можете &fвзять набор.'
+  kitOneTimeLore:
+  - '&cYou can''t claim this kit again.'
+  previewInventoryName: '&f&l▸ &f&l&nПРОСМОТР НАБОРА'
+  backItemName: '&c⋘ Вернуться в Наборы'
+  playerNotOnline: '&cPlayer &7%player% &cis not online.'
+  kitGive: '&aKit &7%kit% &agiven to &e%player%&a!'
+  noMoneyError: '&cYou don''t have enough money to claim this kit. &8(&a$&c%current_money%&7/&a$&c%required_money%&8)'
+  moneyInventoryName: '&9Buy Kit Confirmation'
+  moneyInventoryYes: '&a&lДА'
+  moneyInventoryNo: '&c&lНЕТ'
+  moneyInventoryConfirmationName: '&bAre you sure?'
+  moneyInventoryConfirmationLore:
+  - '&7This will cost you: &a$%price%'
+  kitInventoryOpen: '&aOpening Kits inventory for &e%player%&a.'
+  errorPage: '&cWrite a valid page.'
+  commandResetError: '&cYou need to use: &7/kit reset <kit> <player>'
+  kitResetCorrect: '&aKit &7%kit% &areset for &7%player%&a!'
+  kitResetFail: '&cNot possible to reset kit &7%kit% &cfor &7%player%&c!'
+  noPreviewError: '&cThere is nothing to preview for this kit.'
+  cantPreviewError: '&cYou can''t preview this kit.'
+Config:
+  inventorySize: 54
+  previewInventorySize: 54
+  preview_inventory_back_item_slot: 45
+  kit_preview: true
+  kit_preview_back_item: false
+  hide_kits_with_permissions: false
+  close_inventory_on_claim: false
+  drop_items_if_full_inventory: false
+  commands_before_items: false
+  preview_inventory_requires_permission: false
+  claim_kit_short_command: true
+  kit_error_sound: BLOCK_NOTE_BLOCK_PLING;10;0.1
+  kit_claim_sound: ENTITY_PLAYER_LEVELUP;10;1.5
+  kit_page_sound: BLOCK_LAVA_POP;10;1
+  update_notify: true
+  player_data_save_time: 300
+  nbt_alternative_data_save: false
+  inventory_pages_names:
+    '1': '&f&l▸ &f&l&nНАБОРЫ'
+    '2': '&bVIP Kits'
+  mysql_database:
+    enabled: true
+    host: 185.207.214.148
+    port: 3306
+    username: kmtArbYF
+    password: gIYlR2p4JJ9w43RF
+    database: basa_playerkits
+  Inventory:
+    '0':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '1':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '2':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '3':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '4':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '5':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '6':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '7':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '8':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '17':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '26':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '35':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '44':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '9':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '18':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '27':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '36':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '45':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '46':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '48':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '49':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '50':
+      id: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    '51':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '52':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '53':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '
+    '47':
+      id: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: ' '

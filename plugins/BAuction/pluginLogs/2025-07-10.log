@@ -1,0 +1,29 @@
+[23:40:58] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[23:41:16] [Server thread/INFO]: Enabling BAuction v1.3.3
+[23:41:16] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[23:41:16] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load db cfg
+[23:41:16] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load cfg
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load lang
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load logger
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load event manager
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load time util
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load econ
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load black list
+[23:41:16] [Server thread/INFO]: [DEBUG] enable load db
+[23:41:16] [Server thread/INFO]: [DEBUG] enable check version
+[23:41:16] [Server thread/INFO]: [DEBUG] enable init commands
+[23:41:16] [bauc File Db loader/INFO]: &e▶ &fУспешно загружено 0 предметов за 8 мс.
+[00:02:42] [Server thread/INFO]: Disabling BAuction v1.3.3
+[00:02:42] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[00:02:42] [Server thread/INFO]: [DEBUG] disable disable logger
+[00:02:42] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[00:02:42] [Server thread/INFO]: [DEBUG] disable disable db
+[00:02:42] [Server thread/INFO]: saved 0 items, 1 users and 0 unsold items in 1 ms
+[00:02:42] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

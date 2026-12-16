@@ -1,0 +1,65 @@
+template:
+  title: <white><bold>⚡ ВЫДАЧА ПРИВИЛЕГИИ
+  structure:
+  - W B . . . . . B W
+  - B . . . . . . . B
+  - . . 1 . . . 2 . .
+  - B . . . . . . . B
+  - W B . . L . . B W
+  custom-items:
+    W:
+      material: WHITE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: ''
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+    B:
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: ''
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 3
+  item-templates:
+    L:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: '<white>Выданные привилегии:'
+      lore: []
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjZiMjg0ZTc3YTVlMDMyMzRmMDQ4NWM5NTU5NDI4NTAyYzlmZDM4MzUzNDEzYzlhMDI3YTJjYmY3YzhjMiJ9fX0=
+  describing-item-templates: {}
+list-format: <gray><index>.</gray> <target> - <group> (<time_left>)
+donates:
+  '1':
+    icon:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <blue><u>[Вождь Воды]
+      lore:
+      - '<white>▶ Кликните, чтобы выдать эту привилегию. '
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+    group: water
+    group-name: <blue><u>[Вождь Воды]
+    duration: 30 д
+    elements: []
+  '2':
+    icon:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <aqua><u>[Циблокер]
+      lore:
+      - '<white>▶ Кликните, чтобы выдать эту привилегию. '
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+    group: chi
+    group-name: <aqua><u>[Циблокер]
+    duration: 30 д
+    elements: []

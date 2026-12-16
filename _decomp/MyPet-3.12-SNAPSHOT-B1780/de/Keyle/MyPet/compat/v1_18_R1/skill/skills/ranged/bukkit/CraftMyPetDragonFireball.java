@@ -1,0 +1,49 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package de.Keyle.MyPet.compat.v1_18_R1.skill.skills.ranged.bukkit;
+
+import org.jetbrains.annotations.NotNull;
+import org.bukkit.entity.SpawnCategory;
+import de.Keyle.MyPet.api.entity.MyPetMinecraftEntity;
+import de.Keyle.MyPet.api.entity.MyPetBukkitEntity;
+import de.Keyle.MyPet.api.entity.skill.ranged.EntityMyPetProjectile;
+import net.minecraft.world.entity.projectile.EntityDragonFireball;
+import org.bukkit.craftbukkit.v1_18_R1.CraftServer;
+import de.Keyle.MyPet.api.util.Compat;
+import de.Keyle.MyPet.api.entity.skill.ranged.CraftMyPetProjectile;
+import org.bukkit.craftbukkit.v1_18_R1.entity.CraftDragonFireball;
+
+@Compat("v1_18_R1")
+public class CraftMyPetDragonFireball extends CraftDragonFireball implements CraftMyPetProjectile
+{
+    public CraftMyPetDragonFireball(final CraftServer server, final EntityDragonFireball entity) {
+        super(server, entity);
+    }
+    
+    public EntityMyPetProjectile getMyPetProjectile() {
+        return (EntityMyPetProjectile)this.getHandle();
+    }
+    
+    public MyPetBukkitEntity getShootingMyPet() {
+        final MyPetMinecraftEntity shooter = this.getMyPetProjectile().getShooter();
+        return (shooter != null) ? shooter.getBukkitEntity() : null;
+    }
+    
+    public boolean isInWater() {
+        return this.getHandle().aQ();
+    }
+    
+    public boolean isPersistent() {
+        return false;
+    }
+    
+    public void setPersistent(final boolean b) {
+    }
+    
+    @NotNull
+    public SpawnCategory getSpawnCategory() {
+        return SpawnCategory.MISC;
+    }
+}

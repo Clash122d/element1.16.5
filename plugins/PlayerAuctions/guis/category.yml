@@ -1,0 +1,690 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+category:
+  # Should you enable a category gui meaning items will have to sort into a category?
+  enabled: true
+  # What is the name of the gui?
+  name: "category"
+  # If you don't want the category menu to be disabled entirely, but you don't want it to open up on prompt
+  # then you can select the default category it'll open up or set it to main if you want the main menu.
+  prompt-category: "Всё подряд"
+  # The title of the gui (Can use color codes)
+  title: "&7Аукцион - категорий"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 54
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+
+  items:
+    1:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      amount: 1
+      glowing: false
+    2:
+      name: " "
+      material: "YELLOW_STAINED_GLASS_PANE"
+      data: 4
+      amount: 1
+    # What are the items that are placed into the GUI to make it more pretty?
+      # This is the name of the item.
+      # This is the item material.
+      # This is the data item
+      # You can add lores!
+      # example of what you can do:
+      # lore:
+      #   - "&bThis is a pane."
+      # What is the stack amount?
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # commands:
+      #   - "[server] msg %player% you clicked this item!"
+      # These only work if the skull is a SKULL_ITEM and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZmOGFmYjI3YmFmYzc3YzJiODI1OTljMmY3YjhmMWY2ODMxMGU2YWE5MDRmMDUxYjA3YWIxYzJiNmIifX19 - Skull texture
+      #owner: Glass - Skull owner
+
+  category-items:
+    Всё подряд:
+      name: "§x§d§f§f§b§0§0Всё подряд §x§9§8§9§8§9§8(Рекомендуем!)"
+      material: "BOOK"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7аукционы, находящихся на продаже."
+      - " "
+      slot: 22
+      amount: 1
+      glowing: false
+    Драгоценности:
+      name: "Драгоценности"
+      material: "DIAMOND_PICKAXE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7инструменты, находящихся на продаже."
+      - " "
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      slot: 30
+      amount: 1
+      items:
+      - "IRON_INGOT"
+      - "GOLD_INGOT"
+      - "COAL"
+      - "DIAMOND"
+      - "REDSTONE"
+      - "IRON_NUGGET"
+      - "GHAST_TEAR"
+      - "GOLD_NUGGET"
+      - "EMERALD"
+      - "GOLD_ORE"
+      - "IRON_ORE"
+      - "COAL_ORE"
+      - "LAPIS_ORE"
+      - "LAPIS_BLOCK"
+      - "GOLD_BLOCK"
+      - "IRON_BLOCK"
+      - "DIAMOND_ORE"
+      - "DIAMOND_BLOCK"
+      - "REDSTONE_ORE"
+      - "GLOWING_REDSTONE_ORE"
+      - "EMERALD_ORE"
+      - "QUARTZ_ORE"
+      - "EMERALD_BLOCK"
+      - "REDSTONE_BLOCK"
+      - "QUARTZ_BLOCK"
+      - "COAL_BLOCK"
+      - "ELYTRA"
+      - "END_CRYSTAL"
+      - "NETHER_STAR"
+      - "MONSTER_EGG"
+      - "SHULKER_SHELL"
+      - "WHITE_SHULKER_BOX"
+      - "ORANGE_SHULKER_BOX"
+      - "MAGENTA_SHULKER_BOX"
+      - "LIGHT_BLUE_SHULKER_BOX"
+      - "YELLOW_SHULKER_BOX"
+      - "LIME_SHULKER_BOX"
+      - "PINK_SHULKER_BOX"
+      - "GRAY_SHULKER_BOX"
+      - "SILVER_SHULKER_BOX"
+      - "CYAN_SHULKER_BOX"
+      - "PURPLE_SHULKER_BOX"
+      - "BLUE_SHULKER_BOX"
+      - "BROWN_SHULKER_BOX"
+      - "GREEN_SHULKER_BOX"
+      - "RED_SHULKER_BOX"
+      - "BLACK_SHULKER_BOX"
+      - "ENDER_PORTAL"
+      - "ENDER_PORTAL_FRAME"
+      - "DRAGON_EGG"
+      - "MONSTER_EGGS"
+      - "GLOWSTONE_DUST"
+      - "QUARTZ"
+      - "MOB_SPAWNER"
+      - "GLOWSTONE"
+      - "TOTEM"
+      - "TOTEM_OF_UNDYING"
+    Предметы:
+      name: "Предметы"
+      material: "DIAMOND_PICKAXE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7инструменты, находящихся на продаже."
+      - " "
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      slot: 30
+      amount: 1
+      items:
+      - "FLINT_AND_STEEL"
+      - "STICK"
+      - "BOWL"
+      - "STRING"
+      - "FEATHER"
+      - "SULPHUR"
+      - "SEEDS"
+      - "WHEAT"
+      - "FLINT"
+      - "PAINTING"
+      - "SIGN"
+      - "WOOD_DOOR"
+      - "BUCKET"
+      - "WATER_BUCKET"
+      - "LAVA_BUCKET"
+      - "MINECART"
+      - "SADDLE"
+      - "IRON_DOOR"
+      - "SNOW_BALL"
+      - "BOAT"
+      - "LEATHER"
+      - "MILK_BUCKET"
+      - "SKULL"
+      - "CLAY_BRICK"
+      - "CLAY_BALL"
+      - "SUGAR_CANE"
+      - "PAPER"
+      - "SLIME_BALL"
+      - "STORAGE_MINECART"
+      - "POWERED_MINECART"
+      - "EGG"
+      - "COMPASS"
+      - "WATCH"
+      - "INK_SACK"
+      - "BONE"
+      - "SUGAR"
+      - "CAKE"
+      - "BED"
+      - "DIODE"
+      - "MAP"
+      - "PUMPKIN_SEEDS"
+      - "MELON_SEEDS"
+      - "ENDER_PEARL"
+      - "BLAZE_ROD"
+      - "NETHER_STALK"
+      - "GLASS_BOTTLE"
+      - "FERMENTED_SPIDER_EYE"
+      - "BLAZE_POWDER"
+      - "MAGMA_CREAM"
+      - "BREWING_STAND_ITEM"
+      - "CAULDRON_ITEM"
+      - "EYE_OF_ENDER"
+      - "SPECKLED_MELON"
+      - "EXP_BOTTLE"
+      - "FIREBALL"
+      - "ITEM_FRAME"
+      - "FLOWER_POT_ITEM"
+      - "EMPTY_MAP"
+      - "SKULL_ITEM"
+      - "CARROT_STICK"
+      - "FIREWORK"
+      - "FIREWORK_CHARGE"
+      - "REDSTONE_COMPARATOR"
+      - "NETHER_BRICK_ITEM"
+      - "EXPLOSIVE_MINECART"
+      - "HOPPER_MINECART"
+      - "PRISMARINE_SHARD"
+      - "PRISMARINE_CRYSTALS"
+      - "RABBIT_FOOT"
+      - "RABBIT_HIDE"
+      - "ARMOR_STAND"
+      - "LEASH"
+      - "NAME_TAG"
+      - "COMMAND_MINECART"
+      - "BANNER"
+      - "SPRUCE_DOOR_ITEM"
+      - "BIRCH_DOOR_ITEM"
+      - "JUNGLE_DOOR_ITEM"
+      - "ACACIA_DOOR_ITEM"
+      - "DARK_OAK_DOOR_ITEM"
+      - "CHORUS_FRUIT_POPPED"
+      - "BEETROOT_SEEDS"
+      - "DRAGONS_BREATH"
+      - "BOAT_SPRUCE"
+      - "BOAT_BIRCH"
+      - "BOAT_JUNGLE"
+      - "BOAT_ACACIA"
+      - "BOAT_DARK_OAK"
+      - "KNOWLEDGE_BOOK"
+      - "GOLD_RECORD"
+      - "GREEN_RECORD"
+      - "RECORD_3"
+      - "RECORD_4"
+      - "RECORD_5"
+      - "RECORD_6"
+      - "RECORD_7"
+      - "RECORD_8"
+      - "RECORD_9"
+      - "RECORD_10"
+      - "RECORD_11"
+      - "RECORD_12"
+      - "SAPLING"
+      - "TORCH"
+      - "CROPS"
+    Блоки:
+      name: "Блоки"
+      material: "DIAMOND_PICKAXE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7инструменты, находящихся на продаже."
+      - " "
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      slot: 30
+      amount: 1
+      items:
+      - "STONE"
+      - "GRASS"
+      - "DIRT"
+      - "COBBLESTONE"
+      - "WOOD"
+      - "BEDROCK"
+      - "WATER"
+      - "STATIONARY_WATER"
+      - "LAVA"
+      - "STATIONARY_LAVA"
+      - "SAND"
+      - "GRAVEL"
+      - "LOG"
+      - "LEAVES"
+      - "SPONGE"
+      - "GLASS"
+      - "DISPENSER"
+      - "SANDSTONE"
+      - "NOTE_BLOCK"
+      - "BED_BLOCK"
+      - "POWERED_RAIL"
+      - "DETECTOR_RAIL"
+      - "PISTON_STICKY_BASE"
+      - "WEB"
+      - "LONG_GRASS"
+      - "DEAD_BUSH"
+      - "PISTON_BASE"
+      - "PISTON_EXTENSION"
+      - "WOOL"
+      - "PISTON_MOVING_PIECE"
+      - "YELLOW_FLOWER"
+      - "RED_ROSE"
+      - "BROWN_MUSHROOM"
+      - "RED_MUSHROOM"
+      - "DOUBLE_STEP"
+      - "STEP"
+      - "BRICK"
+      - "TNT"
+      - "BOOKSHELF"
+      - "MOSSY_COBBLESTONE"
+      - "OBSIDIAN"
+      - "FIRE"
+      - "WOOD_STAIRS"
+      - "CHEST"
+      - "REDSTONE_WIRE"
+      - "WORKBENCH"
+      - "SOIL"
+      - "FURNACE"
+      - "BURNING_FURNACE"
+      - "SIGN_POST"
+      - "WOODEN_DOOR"
+      - "LADDER"
+      - "RAILS"
+      - "COBBLESTONE_STAIRS"
+      - "WALL_SIGN"
+      - "LEVER"
+      - "STONE_PLATE"
+      - "IRON_DOOR_BLOCK"
+      - "WOOD_PLATE"
+      - "REDSTONE_TORCH_OFF"
+      - "REDSTONE_TORCH_ON"
+      - "STONE_BUTTON"
+      - "SNOW"
+      - "ICE"
+      - "SNOW_BLOCK"
+      - "CACTUS"
+      - "CLAY"
+      - "SUGAR_CANE_BLOCK"
+      - "JUKEBOX"
+      - "FENCE"
+      - "PUMPKIN"
+      - "NETHERRACK"
+      - "SOUL_SAND"
+      - "PORTAL"
+      - "JACK_O_LANTERN"
+      - "CAKE_BLOCK"
+      - "DIODE_BLOCK_OFF"
+      - "DIODE_BLOCK_ON"
+      - "STAINED_GLASS"
+      - "TRAP_DOOR"
+      - "SMOOTH_BRICK"
+      - "HUGE_MUSHROOM_1"
+      - "HUGE_MUSHROOM_2"
+      - "IRON_FENCE"
+      - "THIN_GLASS"
+      - "MELON_BLOCK"
+      - "PUMPKIN_STEM"
+      - "MELON_STEM"
+      - "VINE"
+      - "FENCE_GATE"
+      - "BRICK_STAIRS"
+      - "SMOOTH_STAIRS"
+      - "MYCEL"
+      - "WATER_LILY"
+      - "NETHER_BRICK"
+      - "NETHER_FENCE"
+      - "NETHER_BRICK_STAIRS"
+      - "NETHER_WARTS"
+      - "ENCHANTMENT_TABLE"
+      - "BREWING_STAND"
+      - "CAULDRON"
+      - "ENDER_STONE"
+      - "REDSTONE_LAMP_OFF"
+      - "REDSTONE_LAMP_ON"
+      - "WOOD_DOUBLE_STEP"
+      - "WOOD_STEP"
+      - "COCOA"
+      - "SANDSTONE_STAIRS"
+      - "ENDER_CHEST"
+      - "TRIPWIRE_HOOK"
+      - "TRIPWIRE"
+      - "SPRUCE_WOOD_STAIRS"
+      - "BIRCH_WOOD_STAIRS"
+      - "JUNGLE_WOOD_STAIRS"
+      - "COMMAND"
+      - "BEACON"
+      - "COBBLE_WALL"
+      - "FLOWER_POT"
+      - "WOOD_BUTTON"
+      - "ANVIL"
+      - "TRAPPED_CHEST"
+      - "GOLD_PLATE"
+      - "IRON_PLATE"
+      - "REDSTONE_COMPARATOR_OFF"
+      - "REDSTONE_COMPARATOR_ON"
+      - "DAYLIGHT_DETECTOR"
+      - "HOPPER"
+      - "QUARTZ_STAIRS"
+      - "ACTIVATOR_RAIL"
+      - "DROPPER"
+      - "STAINED_CLAY"
+      - "STAINED_GLASS_PANE"
+      - "LEAVES_2"
+      - "LOG_2"
+      - "ACACIA_STAIRS"
+      - "DARK_OAK_STAIRS"
+      - "SLIME_BLOCK"
+      - "BARRIER"
+      - "IRON_TRAPDOOR"
+      - "PRISMARINE"
+      - "SEA_LANTERN"
+      - "HAY_BLOCK"
+      - "CARPET"
+      - "HARD_CLAY"
+      - "PACKED_ICE"
+      - "DOUBLE_PLANT"
+      - "STANDING_BANNER"
+      - "WALL_BANNER"
+      - "DAYLIGHT_DETECTOR_INVERTED"
+      - "RED_SANDSTONE"
+      - "RED_SANDSTONE_STAIRS"
+      - "DOUBLE_STONE_SLAB2"
+      - "STONE_SLAB2"
+      - "SPRUCE_FENCE_GATE"
+      - "BIRCH_FENCE_GATE"
+      - "JUNGLE_FENCE_GATE"
+      - "DARK_OAK_FENCE_GATE"
+      - "ACACIA_FENCE_GATE"
+      - "SPRUCE_FENCE"
+      - "BIRCH_FENCE"
+      - "JUNGLE_FENCE"
+      - "DARK_OAK_FENCE"
+      - "ACACIA_FENCE"
+      - "SPRUCE_DOOR"
+      - "BIRCH_DOOR"
+      - "JUNGLE_DOOR"
+      - "ACACIA_DOOR"
+      - "DARK_OAK_DOOR"
+      - "END_ROD"
+      - "CHORUS_PLANT"
+      - "CHORUS_FLOWER"
+      - "PURPUR_BLOCK"
+      - "PURPUR_PILLAR"
+      - "PURPUR_STAIRS"
+      - "PURPUR_DOUBLE_SLAB"
+      - "PURPUR_SLAB"
+      - "END_BRICKS"
+      - "BEETROOT_BLOCK"
+      - "GRASS_PATH"
+      - "END_GATEWAY"
+      - "COMMAND_REPEATING"
+      - "COMMAND_CHAIN"
+      - "FROSTED_ICE"
+      - "MAGMA"
+      - "NETHER_WART_BLOCK"
+      - "RED_NETHER_BRICK"
+      - "BONE_BLOCK"
+      - "STRUCTURE_VOID"
+      - "OBSERVER"
+      - "WHITE_GLAZED_TERRACOTTA"
+      - "ORANGE_GLAZED_TERRACOTTA"
+      - "MAGENTA_GLAZED_TERRACOTTA"
+      - "LIGHT_BLUE_GLAZED_TERRACOTTA"
+      - "YELLOW_GLAZED_TERRACOTTA"
+      - "LIME_GLAZED_TERRACOTTA"
+      - "PINK_GLAZED_TERRACOTTA"
+      - "GRAY_GLAZED_TERRACOTTA"
+      - "SILVER_GLAZED_TERRACOTTA"
+      - "CYAN_GLAZED_TERRACOTTA"
+      - "PURPLE_GLAZED_TERRACOTTA"
+      - "BLUE_GLAZED_TERRACOTTA"
+      - "BROWN_GLAZED_TERRACOTTA"
+      - "GREEN_GLAZED_TERRACOTTA"
+      - "RED_GLAZED_TERRACOTTA"
+      - "BLACK_GLAZED_TERRACOTTA"
+      - "CONCRETE"
+      - "CONCRETE_POWDER"
+      - "STRUCTURE_BLOCK"
+    Оружие:
+      name: "Оружие"
+      material: "DIAMOND_HELMET"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть всю"
+      - "&4&l▶ &7броню, находящихся на продаже."
+      - " "
+      slot: 31
+      amount: 1
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      items:
+      - "SHILED"
+      - "BOW"
+      - "IRON_SWORD"
+      - "WOOD_SWORD"
+      - "DIAMOND_SWORD"
+      - "GOLD_SWORD"
+      - "STONE_SWORD"
+      - "ARROW"
+      - "TRIPPED_ARROW"
+    Инструменты:
+      name: "Инструменты"
+      material: "DIAMOND_HELMET"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть всю"
+      - "&4&l▶ &7броню, находящихся на продаже."
+      - " "
+      slot: 31
+      amount: 1
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      items:
+      - "IRON_PICKAXE"
+      - "IRON_AXE"
+      - "IRON_SPADE"
+      - "WOOD_SPADE"
+      - "WOOD_PICKAXE"
+      - "WOOD_AXE"
+      - "STONE_PICKAXE"
+      - "STONE_SPADE"
+      - "STONE_AXE"
+      - "DIAMOND_PICKAXE"
+      - "DIAMOND_SPADE"
+      - "DIAMOND_AXE"
+      - "GOLD_SPADE"
+      - "GOLD_PICKAXE"
+      - "GOLD_AXE"
+      - "WOOD_HOE"
+      - "STONE_HOE"
+      - "IRON_HOE"
+      - "DIAMOND_HOE"
+      - "GOLD_HOE"
+      - "FISHING_ROD"
+      - "SHEARS"
+    Броня:
+      name: "Броня"
+      material: "DIAMOND_HELMET"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть всю"
+      - "&4&l▶ &7броню, находящихся на продаже."
+      - " "
+      slot: 31
+      amount: 1
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_DESTROYS"
+      items:
+      - "LEATHER_HELMET"
+      - "LEATHER_CHESTPLATE"
+      - "LEATHER_LEGGINGS"
+      - "LEATHER_BOOTS"
+      - "CHAINMAIL_HELMET"
+      - "CHAINMAIL_CHESTPLATE"
+      - "CHAINMAIL_LEGGINGS"
+      - "CHAINMAIL_BOOTS"
+      - "IRON_HELMET"
+      - "IRON_CHESTPLATE"
+      - "IRON_LEGGINGS"
+      - "IRON_BOOTS"
+      - "DIAMOND_HELMET"
+      - "DIAMOND_CHESTPLATE"
+      - "DIAMOND_LEGGINGS"
+      - "DIAMOND_BOOTS"
+      - "GOLD_HELMET"
+      - "GOLD_CHESTPLATE"
+      - "GOLD_LEGGINGS"
+      - "GOLD_BOOTS"
+      - "DIAMOND_BARDING"
+      - "GOLD_BARDING"
+      - "IRON_BARDING"
+    Еда:
+      name: "Еда"
+      material: "CAKE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть всю"
+      - "&4&l▶ &7еду, находящихся на продаже."
+      - " "
+      slot: 29
+      amount: 1
+      items:
+      - "APPLE"
+      - "MUSHROOM_SOUP"
+      - "BREAD"
+      - "PORK"
+      - "GRILLED_PORK"
+      - "GOLDEN_APPLE"
+      - "ENCHANTED_GOLDEN_APPLE"
+      - "RAW_FISH"
+      - "COOKED_FISH"
+      - "CAKE"
+      - "COOKIE"
+      - "MELON"
+      - "RAW_BEEF"
+      - "COOKED_BEEF"
+      - "RAW_CHICKEN"
+      - "COOKED_CHICKEN"
+      - "ROTTEN_FLESH"
+      - "SPIDER_EYE"
+      - "CARROT_ITEM"
+      - "POTATO_ITEM"
+      - "BAKED_POTATO"
+      - "POISONOUS_POTATO"
+      - "GOLDEN_CARROT"
+      - "PUMPKIN_PIE"
+      - "RABBIT"
+      - "COOKED_RABBIT"
+      - "RABBIT_STEW"
+      - "MUTTON"
+      - "COOKED_MUTTON"
+      - "CHORUS_FRUIT"
+      - "BEETROOT"
+      - "BEETROOT_SOUP"
+      - "CARROT"
+      - "POTATO"
+    Зелья:
+      name: "Зелья"
+      material: "POTION_OF_DAMAGE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7зельий, находящихся на продаже."
+      - " "
+      slot: 39
+      amount: 1
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_EFFECTS"
+      items:
+      - "POTION"
+      - "SPLASH_POTION"
+      - "LINGERING_POTION"
+    Книги:
+      name: "Книги"
+      material: "POTION_OF_DAMAGE"
+      data: 0
+      lore:
+      - " "
+      - "&4&l▶ &7Клик, чтобы просмотреть все"
+      - "&4&l▶ &7зельий, находящихся на продаже."
+      - " "
+      slot: 39
+      amount: 1
+      item-flags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_EFFECTS"
+      items:
+      - "ENCHANTED_BOOK"
+      - "BOOK"
+      - "BOOK_AND_QUILL"
+      - "WRITTEN_BOOK"
+    # What are the items to click on to go to a certain category?
+    # The first category that is used here will be counted as the ALL category where ALL the items are displayed. You can change the category names if you want.
+
+    # Category options (Do not put the option in the first category)
+    # FOOD - All consumable items
+    # TOOLS - All tools
+    # ARMOR - All armor
+    # BLOCKS - All blocks
+    # ITEMS - All items
+
+    # If you wish to specify data in the items list, you can do so by doing the following:
+    # items:
+    #  - APPLE#MODEL=20
+    #  - APPLE#NAME=Golden Apple
+    #  - APPLE#LORE=0=This is a golden apple.
+    #  - #MODEL=20
+
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      #commands:
+      #  - "[server] msg %player% you clicked this item!"
+      # These only work if the skull is a SKULL_ITEM and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzIzZDFjNDVmNDlkZTllOGE4YTEzZDViOWMyYTU4ZDYxZjcyNTljZDQ2OGYzM2M0NzI0Njg2Y2FlODlhOTMifX19 - Skull texture
+      #owner: All - Skull owner
+      # You may also use "includes-bidding-only" to only show items that are only bidding or "includes-buy-only" to only show items that are only buy now.
+      # If you want to show both bidding and buy now items, then make sure to not include this option.
+      #includes-bidding-only: true

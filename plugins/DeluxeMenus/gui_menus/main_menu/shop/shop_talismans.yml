@@ -1,0 +1,625 @@
+menu_title: '&f&l▸ &f&l&nСФЕРЫ И ТАЛИСМАНЫ'
+size: 53
+items:
+  "totem1":
+    material: totem_of_undying
+    slot: 11
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#B30000&lТ&#B91100&lа&#BF2201&lл&#C53301&lи&#CA4502&lс&#D05602&lм&#D66702&lа&#DC7803&lн &#E28903&lВ&#E89A03&lл&#EDAC04&lа&#F3BD04&lс&#F9CE05&lт&#FFDF05&lи &#FFB802&k&lA"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - " &9+40% Магический урон"
+        - " &9+2 Твердость брони"
+        - " &9+4 Максимальное здоровье"
+        - " &9+2 Броня"
+        - " &9+3 Урон"
+        - " "
+        - "&d◈ &fЦена: &d1799 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 1799'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 1799'
+      - '[console] esg give totem totem_vlasti %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Власти'
+  "totem2":
+    material: totem_of_undying
+    slot: 12
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Света &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +30% Магический урон"
+        - "&9 +2 Максимальное здоровье"
+        - "&9 +2 Броня"
+        - "&9 +2 Урон"
+        - " "
+        - "&d◈ &fЦена: &d999 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 999'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 999'
+      - '[console] esg give totem totem_light %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Света'
+  "totem3":
+    material: totem_of_undying
+    slot: 13
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Тьмы &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +70% Магический урон"
+        - "&9 +5 Урон"
+        - "&c -4 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d999 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 999'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 999'
+      - '[console] esg give totem totem_dark %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Тьмы'
+  "totem4":
+    material: totem_of_undying
+    slot: 14
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Зуко &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +15% Скорость"
+        - "&9 +40% Магический урон"
+        - "&9 +3 Урон"
+        - "&c -4 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d849 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 849'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 849'
+      - '[console] esg give totem totem_zyko %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Зуко'
+  "totem5":
+    material: totem_of_undying
+    slot: 15
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Ярости &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +80% Магический урон"
+        - "&9 +6 Урон"
+        - "&c -2 Твердость брони"
+        - "&c -4 Максимальное здоровье"
+        - "&c -2 Броня"
+        - " "
+        - "&d◈ &fЦена: &d849 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 849'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 849'
+      - '[console] esg give totem totem_rage %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Ярости'
+  "totem6":
+    material: totem_of_undying
+    slot: 21
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Айро &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +10% Скорость атаки"
+        - "&9 +25% Скорость КД магии"
+        - "&9 +6 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d849 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 849'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 849'
+      - '[console] esg give totem totem_airo %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Айро'
+  "totem7":
+    material: totem_of_undying
+    slot: 23
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Талисман Юи &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +2 Максимальное здоровье"
+        - "&9 +2 Броня"
+        - "&c -2 Твердость брони"
+        - " "
+        - "&d◈ &fЦена: &d849 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 849'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 849'
+      - '[console] esg give totem totem_ui %player_name% 1'
+      - '[console] ep add %player_name% Тотем_Юи'
+  "sphere1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDZlMGEzY2M2NjU3ZDQyMDU4MThmZmVmNWNjN2I3ZTM2YzM4MWQ0MjY5YjY5MDEwYzcyOTdhNmZhNjhkODNkNyJ9fX0=
+    slot: 29
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Озая &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +10% Скорость"
+        - "&9 +25% Урон"
+        - "&9 +40% Магический урон"
+        - "&c -10% Броня"
+        - " "
+        - "&d◈ &fЦена: &d899 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] esg give totem sphere_ozai %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Озая'
+  "sphere2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlNWFkOTQ0NWZkN2RhNmU5YzNmN2UyZTE5YWVkNGFiYjI3NmE3YTUyNzNlYmQ5ZjdlMjY5ZmViYzEzOTFjZCJ9fX0=
+    slot: 30
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Катары &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +15% Скорость"
+        - "&9 +40% Магический урон"
+        - "&9 +2 Броня"
+        - "&9 +3 Урон"
+        - "&c -4 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d899 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] esg give totem sphere_katar %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Катары'
+  "sphere3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I0OWIzNjQyNTM2ZjJmMDBhMjVhMDc0ZTFiZjhjNDA0MTYyZjdmYTVmNTQ5NjBiYmVkZGFiNDdjYjgxZDRmMyJ9fX0=
+    slot: 41
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Сердце Аватара &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +100% Магический урон"
+        - "&9 +50% Скорость КД магии"
+        - "&c -3 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d899 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] esg give totem sphere_avatar %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Аватара'
+  "sphere4":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE5MDIxZWEyYzM1OGI4N2FhNzYyMmVmMTU0YzVlNmQ1ZTJkNmRkMzk0YzAzYTVjMDgwYzdhYzgzYzhmMWZkOSJ9fX0=
+    slot: 32
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Дракона &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +50% Магический урон"
+        - "&9 +4 Урон"
+        - "&c -10% Скорость"
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - '[console] esg give totem sphere_dragon %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Дракона'
+  "sphere5":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    slot: 33
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Амона &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +15% Скорость атаки"
+        - "&9 +20% Скорость КД магии"
+        - "&9 +30% Магический урон"
+        - "&9 +3 Урон"
+        - "&c -2 Максимальное здоровье"
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - '[console] esg give totem sphere_amon %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Амона'
+  "sphere6":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg0MzgwYWQ0ZGMzODhmNTYxMjU0Yzg0MDlmYTcwNGQ0NDc0N2ViNmU1ZmVhY2JhMzQzZTdjMjQzY2ZhYzZhMSJ9fX0=
+    slot: 39
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Тоф &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +4 Максимальное здоровье"
+        - "&9 +3 Урон"
+        - "&c -15% Скорость атаки"
+        - "&c -35% К скорости КД магии"
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - '[console] esg give totem sphere_tof %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Тоф'
+  "sphere7":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE0ZDg4YjIyMWQ5MzcwNDBjYmUyOTRlOWY2MjEwMjMxOTMxZjE3ODBlNTUyMWExYjQ2YzE2ZWVmOTk2Y2VkIn19fQ==
+    slot: 31
+    priority: 1
+    amount: 1
+    enchantments:
+      - LUCK;1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6[&e&l※&6] &6Сфера Омашу &6[&e&l※&6]"
+    lore:
+        - "&8Когда во второй руке: "
+        - " "
+        - "&9 +3 Твердость брони"
+        - "&9 +2 Броня"
+        - "&c -15% Скорость"
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - '[console] esg give totem sphere_omashi %player_name% 1'
+      - '[console] ep add %player_name% Сфера_Омашу'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+        - 27
+        - 35
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

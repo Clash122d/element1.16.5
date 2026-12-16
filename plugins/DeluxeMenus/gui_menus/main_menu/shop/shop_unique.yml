@@ -1,0 +1,371 @@
+menu_title: '&f&l▸ &f&l&nУНИКАЛЬНОЕ'
+size: 53
+items:
+  "dpsmaneken":
+    material: ARMOR_STAND
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lТренировочный манекен"
+    lore:
+        - " "
+        - "&fКликайте ПКМ, чтобы &aразместить&f манекен."
+        - "&fКликайте мотыгой по манекену, чтобы &cубрать&f его. "
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] elementdummy give %player_name%'
+      - '[console] ep add %player_name% ДпсМанекен'
+  "blaze_rod1":
+    material: blaze_powder
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСпешка III"
+    lore:
+        - " "
+        - "&fВам выдаётся Эффект"
+        - "&fСпешки III на &627&f минут "
+        - " "
+        - "&d◈ &fЦена: &d119 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 119'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fЭффект &aуспешно&f куплен и наложен на всех игроков! '
+      - '[console] points take %player_name% 119'
+      - '[console] effect give %player_name% minecraft:haste 1600 2 true'
+      - '[console] ep add %player_name% Обычная_спешка_3'
+  "blaze_rod2":
+    material: blaze_powder
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСпешка III"
+    lore:
+        - " "
+        - "&fВы выдаёте &6ВСЕМУ&f серверу"
+        - "&fЭффект Спешки III на &610&f минут. "
+        - "&a&oТакже о покупке эффекта пишется глобальное "
+        - "&a&oобъявление на весь сервер с вашим ником! "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fЭффект &aуспешно&f куплен и наложен на всех игроков! '
+      - '[console] points take %player_name% 349'
+      - '[console] effect give @a minecraft:haste 600 2 true'
+      - '[console] ep add %player_name% Объявление_спешка_3'
+      - '[broadcast] &f'
+      - '[broadcast] &f  Игрок &e%player_name%&f купил эффект &6Спешка III&f '
+      - '[broadcast] &f  всему серверу! Покупка была в - &b/shop&f'
+      - '[broadcast] &f'
+  "exp_bottle1":
+    material: experience_bottle
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lЭлементарный Пузырёк"
+    lore:
+        - " "
+        - "&fПри использовании даёт сразу &65&f уровней"
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] esg give exp_bottle %player_name% 5'
+      - '[console] ep add %player_name% Элементарный_Пузырёк'
+  "exp_bottle2":
+    material: experience_bottle
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&d&lДуховной Насыщенности Пузырёк"
+    lore:
+        - " "
+        - "&fПри использовании даёт сразу &615&f уровней"
+        - " "
+        - "&d◈ &fЦена: &d209 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 209'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 209'
+      - '[console] esg give exp_bottle %player_name% 15'
+      - '[console] ep add %player_name% Духовной_Насыщенности_Пузырёк'
+  "exp_bottle3":
+    material: experience_bottle
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lСияние Стихий"
+    lore:
+        - " "
+        - "&fПри использовании даёт сразу &630&f уровней"
+        - " "
+        - "&d◈ &fЦена: &d379 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 379'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 379'
+      - '[console] esg give exp_bottle %player_name% 30'
+      - '[console] ep add %player_name% Сияние_Стихий_Пузырёк'
+  "potionstacker1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0ODJiMmFhNWVlYWUwMGFjNmQzMDkxMTI5YjU1YmIwMzcyODQzZjFlMmMwMjFmNzUxMjU1ZDAzMDU0Y2E0MiJ9fX0=
+    slot: 38
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lCтакер зелий [1 уровень]"
+    lore:
+        - " "
+        - "&fПозволяет стакать до &64&f зелий."
+        - "&fБесконечный. Туманные стакать не получится. "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] esg give potion_stacker %player_name% 1'
+      - '[console] ep add %player_name% Стакер_зелий_1уровень'
+  "potionstacker2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ4N2UxM2VhY2Y4ZWNiMTgyNzg0ZmIyNWZkZmQxZjkzN2JmNGVmMTNiNmVjZGExZDQxNGRkOWE0NmRmNzNiZCJ9fX0=
+    slot: 40
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lCтакер зелий [2 уровень]"
+    lore:
+        - " "
+        - "&fПозволяет стакать до &68&f зелий."
+        - "&fБесконечный. Туманные стакать не получится. "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] esg give potion_stacker %player_name% 2'
+      - '[console] ep add %player_name% Стакер_зелий_2уровень'
+  "potionstacker3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZhZTk5YzcyMjBhMDQ4Y2I3ZmNhMjNhYmUzMDE3OTU5YzVlYzNjZmJmOWUwZGY1MzY0MTgzZjVmM2Y0NzU3OCJ9fX0=
+    slot: 42
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lCтакер зелий [3 уровень]"
+    lore:
+        - " "
+        - "&fПозволяет стакать до &616&f зелий."
+        - "&fБесконечный. Туманные стакать не получится. "
+        - " "
+        - "&d◈ &fЦена: &d639 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 639'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 639'
+      - '[console] esg give potion_stacker %player_name% 3'
+      - '[console] ep add %player_name% Стакер_зелий_3уровень'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 4
+        - 49
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 3
+        - 5
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

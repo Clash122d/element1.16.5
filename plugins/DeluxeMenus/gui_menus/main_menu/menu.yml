@@ -1,0 +1,303 @@
+menu_title: '&f&l▸ ГЛАВНОЕ МЕНЮ'
+open_command: menu
+size: 53
+items:
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTUwY2MxNTYzZTZlZTZhZTRmNjI5YmQ3ZjlkZTk1MGExOGM0ZmI0ZmJiNWQ4MmM3ZWI5MzA2NGMzOGU1OTI0In19fQ==
+    slot: 11
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lСТИХИИ И МАГИЯ"
+    lore:
+        - " "
+        - "&b▪ &fТут всё, что связано со стихиями. "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] elementsall'
+  "help":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ5Y2M1OGFkMjVhMWFiMTZkMzZiYjVkNmQ0OTNjOGY1ODk4YzJiZjMwMmI2NGUzMjU5MjFjNDFjMzU4NjcifX19
+    slot: 13
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lПОМОЩЬ ПО СЕРВЕРУ"
+    lore:
+        - " "
+        - "&b▪ &fЗдесь ты узнаешь про сервер,"
+        - "&b▪ &fстихии и нужные команды! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] help'
+  "free":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhjZDVlOGY3NDY3OWI2MzAzNmJiMTU0NTQ0OWQ0NThiNGMzYmJlZmQ0NTA3NDcyY2NkODY4MTFmNzA3YmQ5NiJ9fX0=
+    slot: 12
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lПОДАРКИ"
+    lore:
+    lore:
+        - " "
+        - "&b▪ &fПолучай тут ценные подарки"
+        - "&b▪ &fкоторые помогут на сервере!"
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] free_menu'
+  "Kits":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVjNmRjMmJiZjUxYzM2Y2ZjNzcxNDU4NWE2YTU2ODNlZjJiMTRkNDdkOGZmNzE0NjU0YTg5M2Y1ZGE2MjIifX19
+    slot: 14
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lКИТ-НАБОРЫ"
+    lore:
+        - " "
+        - "&b▪ &fЗдесь лежат наборы с"
+        - "&b▪ &fресурсами для каждого ранга!"
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[player] kits'
+  "gps":
+    material: COMPASS
+    slot: 31
+    priority: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lПУТЕВОДИТЕЛЬ"
+    lore:
+        - " "
+        - "&b▪ &fБыстрое перемещение по "
+        - "&b▪ &fсамым важным точкам спавна. "
+        - "&b▪ &fИсследуй сервер! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] portals'
+  "pets":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI2NmY1NGExZjJiODZmZDhmZDAxNjNhOWQyMmE5YjZiM2E0YzkzODk1Mjk3YmM3ZWU2Nzg4NzA4ZjRkOTc0NSJ9fX0=
+    slot: 24
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lПИТОМЦЫ"
+    lore:
+        - " "
+        - "&b▪ &fЗаведи верного друга "
+        - "&b▪ &fкоторый поможет тебе! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] pets'
+  "auction":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWZkMTA4MzgzZGZhNWIwMmU4NjYzNTYwOTU0MTUyMGU0ZTE1ODk1MmQ2OGMxYzhmOGYyMDBlYzdlODg2NDJkIn19fQ==
+    slot: 15
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lАУКЦИОН"
+    lore:
+        - " "
+        - "&b▪ &fРынок между игроками."
+        - "&b▪ &fПокупай ресурсы или продавай свои!"
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[player] ah'
+  "titles":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWYwYWU0NjljNzJjMWYxYTQxZDk2ZWJmNGU0ZTY3NzViNzRjZDA3ODhlNDMzMThkNDc5OWM2MTBjMWQ5Njg2MiJ9fX0=
+    slot: 23
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lТИТУЛЫ"
+    lore:
+        - " "
+        - "&b▪ &fВыделяйся среди игроков "
+        - "&b▪ &fблагодаря титулу возле ника! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[player] titles'
+  "donate":
+    material: EMERALD
+    slot: 39
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lДОНАТ"
+    lore:
+    lore:
+        - " "
+        - "&6▪ &fПолучи новые стихии, топовые "
+        - "&6▪ &fвозможности и приемущества! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] donate'
+  "shop":
+    material: TOTEM_OF_UNDYING
+    slot: 41
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lЛАВКА АВАТАРА"
+    lore:
+        - " "
+        - "&6▪ &fМагазин для элитных игроков!"
+        - "&6▪ &fТут все самые ценные предметы "
+        - "&6▪ &fсервера за &dЭлементы ❖"
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] donshop'
+      
+  "donmarket":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJkYTVmMzE5MzdiMmZmNzU1MjcxZDk3ZjAxYmU4NGQ1MmE0MDdiMzZjYTc3NDUxODU2MTYyYWM2Y2ZiYjM0ZiJ9fX0=
+    slot: 20
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lДОНАТ-БИРЖА"
+    lore:
+        - " "
+        - "&b▪ &fМесто обмена монет на"
+        - "&b▪ &fдонат между игроками! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[player] exchange'
+
+  "help_crafts":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMzNjA0NTIwOGY5YjVkZGNmOGM0NDMzZTQyNGIxY2ExN2I5NGY2Yjk2MjAyZmIxZTUyNzBlZThkNTM4ODFiMSJ9fX0=
+    slot: 21
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lНОВЫЕ КРАФТЫ"
+    lore:
+        - " "
+        - "&b▪ &fЗдесь собрана помощь по рецептам. "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] crafts'
+      
+  "help_arm":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA1Y2Q2NzIyMWZhYTRiOTFmNjg0NzE1NzM5ODc4N2YxYjAwMzY1YmEyYjRhN2E2MmVhMmY2MzI3MDQwMTQ4OSJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lНОВЫЕ ЗАЧАРОВАНИЯ"
+    lore:
+        - " "
+        - "&b▪ &fУзнай всё о новых зачарованиях! "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] help_choose'
+      
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 7
+    slots:
+        - 0
+        - 1
+        - 7
+        - 8
+        - 17
+        - 44
+        - 53
+        - 52
+        - 46
+        - 45
+        - 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "blue2":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 9
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lСЕКРЕТНЫЕ СПОСОБНОСТИ"
+    lore:
+        - " "
+        - "&b▪ &fНажми на меня, чтобы узнать"
+        - "&b▪ &fгде найти секретные способности!"
+        - " "
+    left_click_commands:
+      - '[message] '
+      - '[message] &eПервую часть силы способностей ты сможешь найти на одной'
+      - '[message] &eиз вершин спавна, нужно всего лишь пропрыгать блоки...'
+      - '[message] '
+      - '[close]'
+      
+#  "seller":
+#    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSJ9fX0=
+#    slot: 310
+#    priority: 1
+#    update: true
+#    enchantments:
+#        - fire_aspect;1
+#    hide_enchantments: true
+#    hide_attributes: true
+#    display_name: "&b&lСКУПЩИК"
+#    lore:
+#        - " "
+#        - "&b▪ &fПерсонаж, которому ты"
+#        - "&b▪ &fможешь сдавать ресурсы"
+#        - "&b▪ &fи зарабатывать монеты! "
+#        - " "
+#        - "&e▶ &eКликни, чтобы открыть. "
+#    left_click_commands:
+#      - '[player] seller'

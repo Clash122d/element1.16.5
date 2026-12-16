@@ -1,0 +1,2022 @@
+{
+  "VOID_MAGIC" : {
+    "name" : "VOID_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "BUCKET",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"strikethrough\":false,\"obfuscated\":false,\"text\":\"VOID_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"В данном наборе нет вообще ничего! \"}],\"text\":\"\"}",
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Идеален для динамичных битв на магии. \"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        }
+      },
+      "ARMOR" : { }
+    }
+  },
+  "ULTIMATE_MAGIC" : {
+    "name" : "ULTIMATE_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "DIAMOND",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"aqua\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"aqua\",\"text\":\"ULTIMATE_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Ультимативный алмазный набор – всё как Вы любите! \"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_SWORD"
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "GOLDEN_APPLE",
+            "amount" : 12
+          }
+        },
+        "33" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ENCHANTED_GOLDEN_APPLE"
+          }
+        },
+        "34" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS"
+          }
+        },
+        "5" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS"
+          }
+        },
+        "6" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE"
+          }
+        },
+        "7" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET"
+          }
+        },
+        "40" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET"
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE"
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS"
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS"
+          }
+        }
+      }
+    }
+  },
+  "LONG_MAGIC" : {
+    "name" : "LONG_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "NETHER_STAR",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"yellow\",\"text\":\"LONG_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Любите долго сражаться и изводить своего врага? \"}],\"text\":\"\"}",
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Да Вы, видно мучитель… Этот набор для Вас! \"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_SWORD",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "GOLDEN_APPLE",
+            "amount" : 24
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ENCHANTED_GOLDEN_APPLE",
+            "amount" : 3
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 2,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:regeneration"
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "5" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "6" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "7" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "8" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "9" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "10" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "22" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "23" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "24" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "31" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "32" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "33" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 6,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "40" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1,
+                "THORNS" : 1,
+                "DURABILITY" : 2
+              },
+              "repair-cost" : 7
+            }
+          }
+        }
+      }
+    }
+  },
+  "POTION_MAGIC" : {
+    "name" : "POTION_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "DRAGON_BREATH",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"light_purple\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"light_purple\",\"text\":\"POTION_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Этот набор для тех, кому для счастья нужна всего лишь пара сотен хилок!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_SWORD",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "5" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "6" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "7" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "8" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "9" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "10" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "11" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "12" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "13" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "18" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "19" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "20" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "21" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "22" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "23" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "24" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "25" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "26" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "27" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "28" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "29" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "30" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "31" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "32" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "33" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "34" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "35" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_healing"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_BOOTS"
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_HELMET"
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_HELMET"
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DURABILITY" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_BOOTS"
+          }
+        }
+      }
+    }
+  },
+  "SPY_MAGIC" : {
+    "name" : "SPY_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "ENDER_EYE",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"dark_gray\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"dark_gray\",\"text\":\"SPY_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Всё просто - это тайный шпионский набор.\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_SWORD",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DAMAGE_ALL" : 3
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "CARROT",
+            "amount" : 8
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:invisibility"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "40" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SHIELD"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "LEATHER_ARMOR",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 2
+              },
+              "repair-cost" : 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "EXPLOSIVE_MAGIC" : {
+    "name" : "EXPLOSIVE_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "END_CRYSTAL",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"light_purple\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"light_purple\",\"text\":\"EXPLOSIVE_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Это что-то взрывоопасное...\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_SWORD",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "DAMAGE_ALL" : 5
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "GOLDEN_APPLE",
+            "amount" : 16
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:strong_strength"
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "OBSIDIAN",
+            "amount" : 32
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "END_CRYSTAL",
+            "amount" : 32
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "5" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "40" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "TOTEM_OF_UNDYING"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_HELMET",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_CHESTPLATE",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_BOOTS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 4,
+                "DURABILITY" : 3
+              },
+              "repair-cost" : 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "BOW_MAGIC" : {
+    "name" : "BOW_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "BOW",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"red\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"red\",\"text\":\"BOW_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Только луки, и ничего лишнего!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "BOW",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "ARROW_INFINITE" : 1,
+                "ARROW_DAMAGE" : 1
+              },
+              "repair-cost" : 3
+            }
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_BOOTS"
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_CHESTPLATE"
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_HELMET"
+          }
+        },
+        "9" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_HELMET"
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_CHESTPLATE"
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "DIAMOND_LEGGINGS",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "UNSPECIFIC",
+              "enchants" : {
+                "PROTECTION_ENVIRONMENTAL" : 1
+              },
+              "repair-cost" : 1
+            }
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_BOOTS"
+          }
+        }
+      }
+    }
+  },
+  "CLASSIC_MAGIC" : {
+    "name" : "CLASSIC_MAGIC",
+    "displayed" : {
+      "item" : {
+        "==" : "org.bukkit.inventory.ItemStack",
+        "v" : 2586,
+        "type" : "STICK",
+        "meta" : {
+          "==" : "ItemMeta",
+          "meta-type" : "UNSPECIFIC",
+          "display-name" : "{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"Набор - \"},{\"bold\":true,\"italic\":false,\"underlined\":true,\"color\":\"gold\",\"text\":\"CLASSIC_MAGIC\"}],\"text\":\"\"}",
+          "lore" : [
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Классический набор. \"}],\"text\":\"\"}",
+            "{\"extra\":[{\"italic\":false,\"color\":\"gray\",\"text\":\"Деревянный меч, кожаная броня, страсть к битвам! \"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission" : false,
+    "arenaSpecific" : false,
+    "characteristics" : [ ],
+    "items" : {
+      "INVENTORY" : {
+        "0" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "WOODEN_SWORD"
+          }
+        },
+        "16" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "ARROW",
+            "amount" : 32
+          }
+        },
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "GOLDEN_APPLE",
+            "amount" : 3
+          }
+        },
+        "17" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "POTION",
+            "amount" : 7,
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:water"
+            }
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "SPLASH_POTION",
+            "meta" : {
+              "==" : "ItemMeta",
+              "meta-type" : "POTION",
+              "potion-type" : "minecraft:healing"
+            }
+          }
+        },
+        "36" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_BOOTS"
+          }
+        },
+        "37" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_LEGGINGS"
+          }
+        },
+        "38" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_CHESTPLATE"
+          }
+        },
+        "39" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_HELMET"
+          }
+        },
+        "14" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "EMERALD",
+            "amount" : 8
+          }
+        },
+        "15" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "IRON_INGOT",
+            "amount" : 32
+          }
+        }
+      },
+      "ARMOR" : {
+        "1" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_HELMET"
+          }
+        },
+        "2" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_CHESTPLATE"
+          }
+        },
+        "3" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_LEGGINGS"
+          }
+        },
+        "4" : {
+          "item" : {
+            "==" : "org.bukkit.inventory.ItemStack",
+            "v" : 2586,
+            "type" : "LEATHER_BOOTS"
+          }
+        }
+      }
+    }
+  }
+}

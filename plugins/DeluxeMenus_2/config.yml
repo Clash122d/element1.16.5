@@ -1,0 +1,684 @@
+# DeluxeMenus 1.14.0-Release main configuration file
+# 
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/clips-plugins/deluxemenus
+
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+debug: HIGHEST
+check_updates: true
+gui_menus:
+  b:
+    file: bending/bending_main.yml
+  bending_tutorial:
+    file: bending/bending_tutorial.yml
+  AirBlast:
+    file: bending/air_main/abilities/AirBlast.yml
+  AirBurst:
+    file: bending/air_main/abilities/AirBurst.yml
+  AirSaws:
+    file: bending/air_main/abilities/AirSaws.yml
+  Pressure:
+    file: bending/air_main/abilities/Pressure.yml
+  AirScooter:
+    file: bending/air_main/abilities/AirScooter.yml
+  AirShield:
+    file: bending/air_main/abilities/AirShield.yml
+  AirSpout:
+    file: bending/air_main/abilities/AirSpout.yml
+  AirSuction:
+    file: bending/air_main/abilities/AirSuction.yml
+  AirSwipe:
+    file: bending/air_main/abilities/AirSwipe.yml
+  Suffocate:
+    file: bending/air_main/abilities/Suffocate.yml
+  Tornado:
+    file: bending/air_main/abilities/Tornado.yml
+  sound_menu:
+    file: bending/sound_main/sound_menu.yml
+  sound_clearslot:
+    file: bending/sound_main/sound_clearslot.yml
+  NoiseBlast:
+    file: bending/sound_main/abilities/NoiseBlast.yml
+  SoundBlock:
+    file: bending/sound_main/abilities/SoundBlock.yml
+  BurstBeam:
+    file: bending/sound_main/abilities/BurstBeam.yml
+  SonicVortex:
+    file: bending/sound_main/abilities/SonicVortex.yml
+  SoundTherapy:
+    file: bending/sound_main/abilities/SoundTherapy.yml
+  HypersonicBeam:
+    file: bending/sound_main/abilities/HypersonicBeam.yml
+  DiaphragmRoar:
+    file: bending/sound_main/abilities/DiaphragmRoar.yml
+  Dissonance:
+    file: bending/sound_main/abilities/Dissonance.yml
+  SoundTrap:
+    file: bending/sound_main/abilities/SoundTrap.yml
+  AcousticImpact:
+    file: bending/sound_main/abilities/AcousticImpact.yml
+  DissonanceTrap:
+    file: bending/sound_main/abilities/DissonanceTrap.yml
+  HealingWaters:
+    file: bending/water_main/abilities/HealingWaters.yml
+  IceBlast:
+    file: bending/water_main/abilities/IceBlast.yml
+  IceSpike:
+    file: bending/water_main/abilities/IceSpike.yml
+  OctopusForm:
+    file: bending/water_main/abilities/OctopusForm.yml
+  PhaseChange:
+    file: bending/water_main/abilities/PhaseChange.yml
+  Surge:
+    file: bending/water_main/abilities/Surge.yml
+  Torrent:
+    file: bending/water_main/abilities/Torrent.yml
+  WaterArms:
+    file: bending/water_main/abilities/WaterArms.yml
+  IceSpit:
+    file: bending/water_main/abilities/IceSpit.yml
+  AquaFit:
+    file: bending/water_main/abilities/AquaFit.yml
+  WaterBubble:
+    file: bending/water_main/abilities/WaterBubble.yml
+  WaterManipulation:
+    file: bending/water_main/abilities/WaterManipulation.yml
+  WaterSpout:
+    file: bending/water_main/abilities/WaterSpout.yml
+  Catapult:
+    file: bending/earth_main/abilities/Catapult.yml
+  Collapse:
+    file: bending/earth_main/abilities/Collapse.yml
+  EarthArmor:
+    file: bending/earth_main/abilities/EarthArmor.yml
+  EarthBlast:
+    file: bending/earth_main/abilities/EarthBlast.yml
+  EarthGrab:
+    file: bending/earth_main/abilities/EarthGrab.yml
+  EarthSense:
+    file: bending/earth_main/abilities/EarthSense.yml
+  QuickSand:
+    file: bending/earth_main/abilities/QuickSand.yml
+  Miner:
+    file: bending/earth_main/abilities/Miner.yml
+  RapidGrowth:
+    file: bending/plant_main/abilities/RapidGrowth.yml
+  EarthTunnel:
+    file: bending/earth_main/abilities/EarthTunnel.yml
+  metal_menu:
+    file: bending/metal_main/metal_menu.yml
+  Extraction:
+    file: bending/metal_main/abilities/Extraction.yml
+  EarthSmash:
+    file: bending/earth_main/abilities/EarthSmash.yml
+  RaiseEarth:
+    file: bending/earth_main/abilities/RaiseEarth.yml
+  MetalClips:
+    file: bending/metal_main/abilities/MetalClips.yml
+  Shockwave:
+    file: bending/earth_main/abilities/Shockwave.yml
+  Tremorsense:
+    file: bending/earth_main/abilities/Tremorsense.yml
+  Blaze:
+    file: bending/fire_main/abilities/Blaze.yml
+  FireBlast:
+    file: bending/fire_main/abilities/FireBlast.yml
+  FireBurst:
+    file: bending/fire_main/abilities/FireBurst.yml
+  FireJet:
+    file: bending/fire_main/abilities/FireJet.yml
+  FireShield:
+    file: bending/fire_main/abilities/FireShield.yml
+  HeatControl:
+    file: bending/fire_main/abilities/HeatControl.yml
+  Illumination:
+    file: bending/fire_main/abilities/Illumination.yml
+  WallOfFire:
+    file: bending/fire_main/abilities/WallOfFire.yml
+  AirBlade:
+    file: bending/air_main/abilities/AirBlade.yml
+  AirBreath:
+    file: bending/air_main/abilities/AirBreath.yml
+  AirGlide:
+    file: bending/air_main/abilities/AirGlide.yml
+  AirPunch:
+    file: bending/air_main/abilities/AirPunch.yml
+  Meditate:
+    file: bending/air_main/abilities/Meditate.yml
+  SonicBlast:
+    file: bending/air_main/abilities/SonicBlast.yml
+  EarthKick:
+    file: bending/earth_main/abilities/EarthKick.yml
+  EarthLine:
+    file: bending/earth_main/abilities/EarthLine.yml
+  EarthPillar:
+    file: bending/earth_main/abilities/EarthPillar.yml
+  EarthShard:
+    file: bending/earth_main/abilities/EarthShard.yml
+  EarthSurf:
+    file: bending/earth_main/abilities/EarthSurf.yml
+  MudSurge:
+    file: bending/earth_main/abilities/MudSurge.yml
+  LandSlide:
+    file: bending/earth_main/abilities/LandSlide.yml
+  SandBlast:
+    file: bending/earth_main/abilities/SandBlast.yml
+  Combustion:
+    file: bending/fire_main/abilities/Combustion.yml
+  FireBall:
+    file: bending/fire_main/abilities/FireBall.yml
+  FireSpear:
+    file: bending/fire_main/abilities/FireSpear.yml
+  FireBreath:
+    file: bending/fire_main/abilities/FireBreath.yml
+  FireComet:
+    file: bending/fire_main/abilities/FireComet.yml
+  FirePunch:
+    file: bending/fire_main/abilities/FirePunch.yml
+  FireShots:
+    file: bending/fire_main/abilities/FireShots.yml
+  Drain:
+    file: bending/water_main/abilities/Drain.yml
+  FrostBreath:
+    file: bending/water_main/abilities/FrostBreath.yml
+  IceClaws:
+    file: bending/water_main/abilities/IceClaws.yml
+  IceWall:
+    file: bending/water_main/abilities/IceWall.yml
+  WakeFishing:
+    file: bending/water_main/abilities/WakeFishing.yml
+  donate:
+    file: main_menu/donate/donate.yml
+  dark_magic:
+    file: bending/darkspirit_main/darkspirit_menu.yml
+  Agility2:
+    file: bending/darkspirit_main/abilities/Agility2.yml
+  Possess2:
+    file: bending/darkspirit_main/abilities/Possess2.yml
+  Vanish2:
+    file: bending/darkspirit_main/abilities/Vanish2.yml
+  Intoxicate:
+    file: bending/darkspirit_main/abilities/Intoxicate.yml
+  Shackle:
+    file: bending/darkspirit_main/abilities/Shackle.yml
+  Strike:
+    file: bending/darkspirit_main/abilities/Strike.yml
+  BackShadow:
+    file: bending/darkspirit_main/abilities/BackShadow.yml
+  svet_magic:
+    file: bending/lightspirit_main/lightspirit_menu.yml
+  Shelter:
+    file: bending/lightspirit_main/abilities/Shelter.yml
+  Agility:
+    file: bending/lightspirit_main/abilities/Agility.yml
+  Possess:
+    file: bending/lightspirit_main/abilities/Possess.yml
+  Vanish:
+    file: bending/lightspirit_main/abilities/Vanish.yml
+  Alleviate:
+    file: bending/lightspirit_main/abilities/Alleviate.yml
+  Bloodbending:
+    file: bending/blood_main/abilities/Bloodbending.yml
+  BloodPuppet:
+    file: bending/blood_main/abilities/BloodPuppet.yml
+  blood_magic:
+    file: bending/blood_main/blood_menu.yml
+  avatar_magic:
+    file: bending/avatar_main/avatar_menu.yml
+  AvatarState:
+    file: bending/avatar_main/abilities/AvatarState.yml
+  AbilityControl:
+    file: bending/avatar_main/abilities/AbilityControl.yml
+  ElementSphere:
+    file: bending/avatar_main/abilities/ElementSphere.yml
+  SpiritBeam:
+    file: bending/avatar_main/abilities/SpiritBeam.yml
+  chi:
+    file: bending/chi_main/chi_menu.yml
+  AcrobatStance:
+    file: bending/chi_main/abilities/AcrobatStance.yml
+  HighJump:
+    file: bending/chi_main/abilities/HighJump.yml
+  Smokescreen:
+    file: bending/chi_main/abilities/Smokescreen.yml
+  WarriorStance:
+    file: bending/chi_main/abilities/WarriorStance.yml
+  Paralyze:
+    file: bending/chi_main/abilities/Paralyze.yml
+  RapidPunch:
+    file: bending/chi_main/abilities/RapidPunch.yml
+  QuickStrike:
+    file: bending/chi_main/abilities/QuickStrike.yml
+  SwiftKick:
+    file: bending/chi_main/abilities/SwiftKick.yml
+  Backstab:
+    file: bending/chi_main/abilities/Backstab.yml
+  Bola:
+    file: bending/chi_main/abilities/Bola.yml
+  DaggerThrow:
+    file: bending/chi_main/abilities/DaggerThrow.yml
+  molny_menu:
+    file: bending/lightning_main/lightning_menu.yml
+  Lighting:
+    file: bending/lightning_main/abilities/Lighting.yml
+  DragonsBolt:
+    file: bending/lightning_main/abilities/DragonsBolt.yml
+  LightingBurst:
+    file: bending/lightning_main/abilities/LightingBurst.yml
+  MetalHook:
+    file: bending/metal_main/abilities/MetalHook.yml
+  MagnetShield:
+    file: bending/metal_main/abilities/MagnetShield.yml
+  GoldDigger:
+    file: bending/metal_main/abilities/GoldDigger.yml
+  MetalFragments:
+    file: bending/metal_main/abilities/MetalFragments.yml
+  MetalShred:
+    file: bending/metal_main/abilities/MetalShred.yml
+  lava_e_menu:
+    file: bending/lava_main/lava_menu.yml
+  LavaDisc:
+    file: bending/lava_main/abilities/LavaDisc.yml
+  LavaFlow:
+    file: bending/lava_main/abilities/LavaFlow.yml
+  LavaFlux:
+    file: bending/lava_main/abilities/LavaFlux.yml
+  LavaThrow:
+    file: bending/lava_main/abilities/LavaThrow.yml
+  Fissure:
+    file: bending/lava_main/abilities/Fissure.yml
+  BloodShards:
+    file: bending/blood_main/abilities/BloodShards.yml
+  BloodRip:
+    file: bending/blood_main/abilities/BloodRip.yml
+  EarthDisc:
+    file: bending/earth_main/abilities/EarthDisc.yml
+  EarthMole:
+    file: bending/earth_main/abilities/EarthMole.yml
+  Float:
+    file: bending/lightspirit_main/abilities/Float.yml
+  Float2:
+    file: bending/darkspirit_main/abilities/Float2.yml
+  Wish:
+    file: bending/lightspirit_main/abilities/Wish.yml
+  LightBeam:
+    file: bending/lightspirit_main/abilities/LightBeam.yml
+  Enlightenment:
+    file: bending/lightspirit_main/abilities/Enlightenment.yml
+  Safeguard:
+    file: bending/lightspirit_main/abilities/Safeguard.yml
+  Corruption:
+    file: bending/darkspirit_main/abilities/Corruption.yml
+  DarkBeam:
+    file: bending/darkspirit_main/abilities/DarkBeam.yml
+  Onslaught:
+    file: bending/darkspirit_main/abilities/Onslaught.yml
+  Shadow:
+    file: bending/darkspirit_main/abilities/Shadow.yml
+  EnergyBeam:
+    file: bending/avatar_main/abilities/EnergyBeam.yml
+  GaleGust:
+    file: bending/air_main/abilities/GaleGust.yml
+  Zephyr:
+    file: bending/air_main/abilities/Zephyr.yml
+  Jab:
+    file: bending/chi_main/abilities/Jab.yml
+  NinjaStance:
+    file: bending/chi_main/abilities/NinjaStance.yml
+  Accretion:
+    file: bending/earth_main/abilities/Accretion.yml
+  Dig:
+    file: bending/earth_main/abilities/Dig.yml
+  Bulwark:
+    file: bending/earth_main/abilities/Bulwark.yml
+  Crumble:
+    file: bending/earth_main/abilities/Crumble.yml
+  Explode:
+    file: bending/fire_main/abilities/Explode.yml
+  FireDisc:
+    file: bending/fire_main/abilities/FireDisc.yml
+  ArcSpark:
+    file: bending/lightning_main/abilities/ArcSpark.yml
+  PlantArmor:
+    file: bending/plant_main/abilities/PlantArmor.yml
+  PlantBlast:
+    file: bending/plant_main/abilities/PlantBlast.yml
+  Lumberjack:
+    file: bending/plant_main/abilities/Lumberjack.yml
+  plants_menu:
+    file: bending/plant_main/plant_menu.yml
+  fslot_water:
+    file: bending/water_main/water_clearslot.yml
+  fslot_earth:
+    file: bending/earth_main/earth_clearslot.yml
+  fslot_air:
+    file: bending/air_main/air_clearslot.yml
+  fslot_fire:
+    file: bending/fire_main/fire_clearslot.yml
+  fslot_chi:
+    file: bending/chi_main/chi_clearslot.yml
+  fslot_lord:
+    file: bending/lordfire_main/lordfire_clearslot.yml
+  fslot_blood:
+    file: bending/blood_main/blood_clearslot.yml
+  fslot_avatar:
+    file: bending/avatar_main/avatar_clearslot.yml
+  fslot_svet:
+    file: bending/lightspirit_main/lightspirit_clearslot.yml
+  fslot_dark:
+    file: bending/darkspirit_main/darkspirit_clearslot.yml
+  fslot_lava:
+    file: bending/lava_main/lava_clearslot.yml
+  fslot_plants:
+    file: bending/plant_main/plant_clearslot.yml
+  fslot_metal:
+    file: bending/metal_main/metal_clearslot.yml
+  fslot_molny:
+    file: bending/lightning_main/lightning_clearslot.yml
+  lord_fire:
+    file: bending/lordfire_main/lordfire_menu.yml
+  menu:
+    file: main_menu/menu.yml
+  portals:
+    file: main_menu/teleport/teleports.yml
+  guiclans:
+    file: main_menu/guiclans.yml
+  choose_menu:
+    file: bending/choose_main/choose_menu.yml
+  choose_tutorial:
+    file: bending/choose_main/choose_tutorial.yml
+  help:
+    file: main_menu/help.yml
+  Earthquake:
+    file: bending/earth_main/abilities/Earthquake.yml
+  MagmaSlap:
+    file: bending/lava_main/abilities/MagmaSlap.yml
+  AirCocoon:
+    file: bending/air_main/abilities/AirCocoon.yml
+  FireSpray:
+    file: bending/lordfire_main/abilities/FireSpray.yml
+  FireJab:
+    file: bending/lordfire_main/abilities/FireJab.yml
+  FireDrive:
+    file: bending/lordfire_main/abilities/FireDrive.yml
+  FireBlade:
+    file: bending/lordfire_main/abilities/FireBlade.yml
+  BoomBurst:
+    file: bending/lordfire_main/abilities/BoomBurst.yml
+  DragonsJet:
+    file: bending/lordfire_main/abilities/DragonsJet.yml
+  pets:
+    file: main_menu/pets.yml
+  thank_pruch_gift:
+    file: main_menu/thank_pruch_gift.yml
+  thank_pruch_none:
+    file: main_menu/thank_pruch_none.yml
+  thank_for_bug:
+    file: main_menu/thank_for_bug.yml
+  Flatulate:
+    file: bending/air_main/abilities/Flatulate.yml
+  AirLift:
+    file: bending/air_main/abilities/AirLift.yml
+  Mirage:
+    file: bending/air_main/abilities/Mirage.yml
+  BloodLet:
+    file: bending/blood_main/abilities/BloodLet.yml
+  ChestPalm:
+    file: bending/chi_main/abilities/ChestPalm.yml
+  PressurePoint:
+    file: bending/chi_main/abilities/PressurePoint.yml
+  SideStep:
+    file: bending/chi_main/abilities/SideStep.yml
+  CrystalPrison:
+    file: bending/earth_main/abilities/CrystalPrison.yml
+  DustDevils:
+    file: bending/earth_main/abilities/DustDevils.yml
+  DragonFire:
+    file: bending/fire_main/abilities/DragonFire.yml
+  DragonsBreath:
+    file: bending/fire_main/abilities/DragonsBreath.yml
+  DragonsComet:
+    file: bending/fire_main/abilities/DragonsComet.yml
+  DragonsScales:
+    file: bending/fire_main/abilities/DragonsScales.yml
+  FireVortex:
+    file: bending/fire_main/abilities/FireVortex.yml
+  HydroTherapy:
+    file: bending/water_main/abilities/HydroTherapy.yml
+  FrostCuffs:
+    file: bending/water_main/abilities/FrostCuffs.yml
+  FrostTrap:
+    file: bending/water_main/abilities/FrostTrap.yml
+  Redirect:
+    file: bending/lightning_main/abilities/Redirect.yml
+  MetalWhip:
+    file: bending/metal_main/abilities/MetalWhip.yml
+  MetalShots:
+    file: bending/metal_main/abilities/MetalShots.yml
+  yt:
+    file: unused/yt.yml
+  Bulldoze:
+    file: bending/earth_main/abilities/Bulldoze.yml
+  SandSurge:
+    file: bending/earth_main/abilities/SandSurge.yml
+  RockWrecker:
+    file: bending/lava_main/abilities/RockWrecker.yml
+  MetalStrips:
+    file: bending/metal_main/abilities/MetalStrips.yml
+  IgneousShift:
+    file: bending/lava_main/abilities/IgneousShift.yml
+  Erupt:
+    file: bending/lava_main/abilities/Erupt.yml
+  LavaTendril:
+    file: bending/lava_main/abilities/LavaTendril.yml
+  LavaStream:
+    file: bending/lava_main/abilities/LavaStream.yml
+  LavaLine:
+    file: bending/lava_main/abilities/LavaLine.yml
+  ColorScreen:
+    file: bending/chi_main/abilities/ColorScreen.yml
+  ColorSwipe:
+    file: bending/air_main/abilities/ColorSwipe.yml
+  DragonSpin:
+    file: bending/fire_main/abilities/DragonSpin.yml
+  ColorSlap:
+    file: bending/earth_main/abilities/ColorSlap.yml
+  Orb:
+    file: bending/lightspirit_main/abilities/Orb.yml
+  donats:
+    file: main_menu/donate/donats.yml
+  energy_magic:
+    file: bending/energy_main/energy_menu.yml
+  fslot_energy:
+    file: bending/energy_main/energy_clearslot.yml
+  EnergyBlast:
+    file: bending/energy_main/abilities/EnergyBlast.yml
+  EnergyDash:
+    file: bending/energy_main/abilities/EnergyDash.yml
+  EnergyRage:
+    file: bending/energy_main/abilities/EnergyRage.yml
+  EnergyHole:
+    file: bending/energy_main/abilities/EnergyHole.yml
+  EnergyFists:
+    file: bending/energy_main/abilities/EnergyFists.yml
+  PowerVines:
+    file: bending/energy_main/abilities/PowerVines.yml
+  Escape:
+    file: bending/energy_main/abilities/Escape.yml
+  PowerfulSplash:
+    file: bending/energy_main/abilities/PowerfulSplash.yml
+  EnergySphere:
+    file: bending/energy_main/abilities/EnergySphere.yml
+  EnergyState:
+    file: bending/energy_main/abilities/EnergyState.yml
+  EnergyTp:
+    file: bending/energy_main/abilities/EnergyTp.yml
+  dopcommands:
+    file: unused/dopcommands.yml
+  dopcases:
+    file: unused/dopcases.yml
+  kits:
+    file: main_menu/kits/kits.yml
+  defk:
+    file: main_menu/kits/default_kit.yml
+  watk:
+    file: main_menu/kits/water_kit.yml
+  chik:
+    file: main_menu/kits/chi_kit.yml
+  eartk:
+    file: main_menu/kits/earth_kit.yml
+  airk:
+    file: main_menu/kits/air_kit.yml
+  lavk:
+    file: main_menu/kits/lava_kit.yml
+  firk:
+    file: main_menu/kits/fire_kit.yml
+  blok:
+    file: main_menu/kits/blood_kit.yml
+  avak:
+    file: main_menu/kits/avatar_kit.yml
+  sduk:
+    file: main_menu/kits/lightspirit_kit.yml
+  dduk:
+    file: main_menu/kits/darkspirit_kit.yml
+  grek:
+    file: main_menu/kits/great_kit.yml
+  theruler_kit:
+    file: main_menu/kits/theruler_kit.yml
+  choose_water_confirm:
+    file: bending/choose_main/water_confirm.yml
+  choose_earth_confirm:
+    file: bending/choose_main/earth_confirm.yml
+  choose_air_confirm:
+    file: bending/choose_main/air_confirm.yml
+  choose_fire_confirm:
+    file: bending/choose_main/fire_confirm.yml
+  water_prev_menu:
+    file: bending/choose_main/water_preview.yml
+  earth_prev_menu:
+    file: bending/choose_main/earth_preview.yml
+  air_prev_menu:
+    file: bending/choose_main/air_preview.yml
+  fire_prev_menu:
+    file: bending/choose_main/fire_preview.yml
+  shop:
+    file: main_menu/shop/shop.yml
+  elements:
+    file: main_menu/donate/elements.yml
+  exchanger:
+    file: unused/exchanger.yml
+  weapons_sword:
+    file: main_menu/shop/weapons_sword.yml
+  weapons_bow:
+    file: main_menu/shop/weapons_bow.yml
+  weapons_axe:
+    file: main_menu/shop/weapons_axe.yml
+  weapons_pickaxe:
+    file: main_menu/shop/weapons_pickaxe.yml
+  weapons_spade:
+    file: main_menu/shop/weapons_spade.yml
+  shop_armour:
+    file: main_menu/shop/shop_armour.yml
+  shop_books_arm:
+    file: main_menu/shop/shop_books_arm.yml
+  shop_books_wep:
+    file: main_menu/shop/shop_books_wep.yml
+  shop_books_tools:
+    file: main_menu/shop/shop_books_tools.yml
+  shop_resources:
+    file: main_menu/shop/shop_resources.yml
+  shop_spawners:
+    file: main_menu/shop/shop_spawners.yml
+  shop_unique:
+    file: main_menu/shop/shop_unique.yml
+  shop_scrolls:
+    file: main_menu/shop/shop_scrolls.yml
+  shop_talismans:
+    file: main_menu/shop/shop_talismans.yml
+  rtp:
+    file: main_menu/teleport/rtp.yml
+  Discharge:
+    file: bending/lightning_main/abilities/Discharge.yml
+  halloween2024:
+    file: main_menu/halloween2024.yml
+  newyear_menu:
+    file: bending/newyear_main/newyear_menu.yml
+  newyear_clearslot:
+    file: bending/newyear_main/newyear_clearslot.yml
+  CandyDash:
+    file: bending/newyear_main/abilities/CandyDash.yml
+  CookieDisc:
+    file: bending/newyear_main/abilities/CookieDisc.yml
+  SantasHelpers:
+    file: bending/newyear_main/abilities/SantasHelpers.yml
+  CandyCannon:
+    file: bending/newyear_main/abilities/CandyCannon.yml
+  ArcticArmor:
+    file: bending/newyear_main/abilities/ArcticArmor.yml
+  BlackIce:
+    file: bending/newyear_main/abilities/BlackIce.yml
+  FrostBlast:
+    file: bending/newyear_main/abilities/FrostBlast.yml
+  SnowGlobe:
+    file: bending/newyear_main/abilities/SnowGlobe.yml
+  SnowBall:
+    file: bending/newyear_main/abilities/SnowBall.yml
+  adv_menu:
+    file: bending/adv_abilites/adv_menu.yml
+  adv_clearslot:
+    file: bending/adv_abilites/adv_clearslot.yml
+  SurgeAdm:
+    file: bending/adv_abilites/abilities/SurgeAdm.yml
+  AirShieldAdm:
+    file: bending/adv_abilites/abilities/AirShieldAdm.yml
+  CombustionAdm:
+    file: bending/adv_abilites/abilities/CombustionAdm.yml
+  CrystalPrisonAdm:
+    file: bending/adv_abilites/abilities/CrystalPrisonAdm.yml
+  EarthTunnelAdm:
+    file: bending/adv_abilites/abilities/EarthTunnelAdm.yml
+  ExplosiveGrowthAdm:
+    file: bending/adv_abilites/abilities/ExplosiveGrowthAdm.yml
+  FireShotsAdm:
+    file: bending/adv_abilites/abilities/FireShotsAdm.yml
+  FireVortexAdm:
+    file: bending/adv_abilites/abilities/FireVortexAdm.yml
+  FrostBreathAdm:
+    file: bending/adv_abilites/abilities/FrostBreathAdm.yml
+  GaleGustAdm:
+    file: bending/adv_abilites/abilities/GaleGustAdm.yml
+  LavaFlowAdm:
+    file: bending/adv_abilites/abilities/LavaFlowAdm.yml
+  OctopusFormAdm:
+    file: bending/adv_abilites/abilities/OctopusFormAdm.yml
+  PhaseChangeAdm:
+    file: bending/adv_abilites/abilities/PhaseChangeAdm.yml
+  TornadoAdm:
+    file: bending/adv_abilites/abilities/TornadoAdm.yml
+  Ravager:
+    file: bending/adv_abilites/abilities/Ravager.yml
+  WaterSpoutAdm:
+    file: bending/adv_abilites/abilities/WaterSpoutAdm.yml
+  snow_menu:
+    file: bending/snow_main/snow_menu.yml
+  snow_clearslot:
+    file: bending/snow_main/snow_clearslot.yml
+  SnowApple:
+    file: bending/snow_main/abilities/SnowApple.yml
+  SnowArmor:
+    file: bending/snow_main/abilities/SnowArmor.yml
+  SnowArmy:
+    file: bending/snow_main/abilities/SnowArmy.yml
+  SnowGift:
+    file: bending/snow_main/abilities/SnowGift.yml
+  SnowMinigun:
+    file: bending/snow_main/abilities/SnowMinigun.yml
+  SnowRailgun:
+    file: bending/snow_main/abilities/SnowRailgun.yml
+  SnowRocket:
+    file: bending/snow_main/abilities/SnowRocket.yml
+  SnowShotgun:
+    file: bending/snow_main/abilities/SnowShotgun.yml
+  SnowStorm:
+    file: bending/snow_main/abilities/SnowStorm.yml

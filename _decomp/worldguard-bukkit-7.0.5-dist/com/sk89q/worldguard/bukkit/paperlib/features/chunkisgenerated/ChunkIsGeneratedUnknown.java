@@ -1,0 +1,15 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.sk89q.worldguard.bukkit.paperlib.features.chunkisgenerated;
+
+import org.bukkit.World;
+
+public class ChunkIsGeneratedUnknown implements ChunkIsGenerated
+{
+    @Override
+    public boolean isChunkGenerated(final World world, final int x, final int z) {
+        return true;
+    }
+}

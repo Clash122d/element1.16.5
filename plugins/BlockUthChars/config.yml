@@ -1,0 +1,6 @@
+message: '&cВы ввели слишком длинное значение либо запрещённые символы!'
+alphabet: 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890_'
+maxArgumentLength: 32
+commands:
+  - '/b who'
+  - '/b copy'

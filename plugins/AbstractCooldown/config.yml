@@ -1,0 +1,151 @@
+# =========================================
+#           Abstract Cooldown
+#
+# Связаться с автором - AbstractCoder.ru
+# =========================================
+
+# Использовать ли Vault? У вас должен быть установлен плагин Vault.
+# Это необходимо для настройки разного кулдауна для разных донат-групп.
+# Если Вам это не нужно, то можете отключить
+useVault: true
+
+# Настройка приоритетов донат-групп по убыванию (сначала более важные группы).
+# Это позволит Вам не дублировать одинаковое время для последующих групп,
+# так как плагин будет учитывать прироритет.
+# Например, для команды ban не указана задержка для группы admin,
+# так что у группы admin задержка будет такая же, как и для ultra.
+#
+# Если вы не используйте Vault, то можете смело удалить эту секцию
+groupPriorities:
+
+# Команды для которых действует кулдаун
+commands:
+
+  # Команда или любой из его алиасов.
+  feed:
+    checkAliases: true
+    permission: 'Essentials.feed'
+    customMessage: '&cТак часто нельзя восполнять голод, подождите ещё &4{time}.'
+    defaultTime: 1m
+    
+  'repair':
+    checkAliases: true
+    permission: 'essentials.repair'
+    customMessage: '&cТак часто нельзя чинить вещь, подождите ещё &4{time}.'
+    defaultTime: 30m
+   
+  'repair all':
+    checkAliases: true
+    permission: 'essentials.repair.all'
+    customMessage: '&cТак часто нельзя чинить вещи, подождите ещё &4{time}.'
+    defaultTime: 60m
+   
+  skull:
+    checkAliases: true
+    permission: 'essentials.skull'
+    customMessage: '&cТак часто нельзя получать головы, подождите ещё &4{time}.'
+    defaultTime: 25s
+   
+    
+  bca:
+    checkAliases: true
+    permission: 'bca.broadcast'
+    customMessage: '&cТак часто нельзя отправлять объявление, подождите ещё &4{time}.'
+    defaultTime: 10m
+    
+  msg:
+    checkAliases: true
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем отправить сообщение.'
+    defaultTime: 5s
+    groupsTime:
+      theruler: 0s
+    
+  'ah cancel':
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c'
+    defaultTime: 2s
+
+  'clan transfer':
+    checkAliases: true
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду!'
+    defaultTime: 5s
+    
+  '/wand':
+    permission: 'worldguard.region.wand'
+    customMessage: '&cТак часто нельзя получать топорик, подождите ещё &4{time}.'
+    defaultTime: 30s
+    
+  suicide:
+    checkAliases: true
+    permission: 'essentials.suicide'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем совершить /suicide.'
+    defaultTime: 30s
+    
+  'b who':
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 10s
+    
+  'b w':
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 10s
+    
+  'b copy':
+    permission: 'essentials.msg'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 10s
+    
+  'personal add intern':
+    permission: 'personaladd.intern'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+
+  'personal add intern':
+    permission: 'personaladd.intern'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+    
+  'personal add junmoder':
+    permission: 'personaladd.junmoder'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+
+  'personal add moder':
+    permission: 'personaladd.moder'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+   
+  'personal add senmoder':
+    permission: 'personaladd.senmoder'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+      
+  'personal add mainmoder':
+    permission: 'personaladd.mainmoder'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 1m
+    groupsTime:
+      kurator: 5s
+ 
+  'personal transfer':
+    permission: 'kurator.personaltransfer'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 5s
+    
+  'personal remove':
+    permission: 'kurator.personalremove'
+    customMessage: '&cПодождите ещё &4{time}.&c прежде чем использовать эту команду.'
+    defaultTime: 5s

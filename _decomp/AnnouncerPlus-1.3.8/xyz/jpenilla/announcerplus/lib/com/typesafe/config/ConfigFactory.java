@@ -1,0 +1,347 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package xyz.jpenilla.announcerplus.lib.com.typesafe.config;
+
+import java.util.Map;
+import java.net.MalformedURLException;
+import java.util.Optional;
+import java.io.File;
+import java.net.URL;
+import java.io.Reader;
+import xyz.jpenilla.announcerplus.lib.com.typesafe.config.impl.Parseable;
+import java.util.Properties;
+import java.util.concurrent.Callable;
+import xyz.jpenilla.announcerplus.lib.com.typesafe.config.impl.ConfigImpl;
+
+public final class ConfigFactory
+{
+    private static final String STRATEGY_PROPERTY_NAME = "config.strategy";
+    private static final String OVERRIDE_WITH_ENV_PROPERTY_NAME = "config.override_with_env_vars";
+    
+    private ConfigFactory() {
+    }
+    
+    public static Config load(final String resourceBasename) {
+        return load(resourceBasename, ConfigParseOptions.defaults(), ConfigResolveOptions.defaults());
+    }
+    
+    public static Config load(final ClassLoader loader, final String resourceBasename) {
+        return load(resourceBasename, ConfigParseOptions.defaults().setClassLoader(loader), ConfigResolveOptions.defaults());
+    }
+    
+    public static Config load(final String resourceBasename, final ConfigParseOptions parseOptions, final ConfigResolveOptions resolveOptions) {
+        final ConfigParseOptions withLoader = ensureClassLoader(parseOptions, "load");
+        final Config appConfig = parseResourcesAnySyntax(resourceBasename, withLoader);
+        return load(withLoader.getClassLoader(), appConfig, resolveOptions);
+    }
+    
+    public static Config load(final ClassLoader loader, final String resourceBasename, final ConfigParseOptions parseOptions, final ConfigResolveOptions resolveOptions) {
+        return load(resourceBasename, parseOptions.setClassLoader(loader), resolveOptions);
+    }
+    
+    private static ClassLoader checkedContextClassLoader(final String methodName) {
+        final ClassLoader loader = Thread.currentThread().getContextClassLoader();
+        if (loader == null) {
+            throw new ConfigException.BugOrBroken("Context class loader is not set for the current thread; if Thread.currentThread().getContextClassLoader() returns null, you must pass a ClassLoader explicitly to ConfigFactory." + methodName);
+        }
+        return loader;
+    }
+    
+    private static ConfigParseOptions ensureClassLoader(final ConfigParseOptions options, final String methodName) {
+        if (options.getClassLoader() == null) {
+            return options.setClassLoader(checkedContextClassLoader(methodName));
+        }
+        return options;
+    }
+    
+    public static Config load(final Config config) {
+        return load(checkedContextClassLoader("load"), config);
+    }
+    
+    public static Config load(final ClassLoader loader, final Config config) {
+        return load(loader, config, ConfigResolveOptions.defaults());
+    }
+    
+    public static Config load(final Config config, final ConfigResolveOptions resolveOptions) {
+        return load(checkedContextClassLoader("load"), config, resolveOptions);
+    }
+    
+    public static Config load(final ClassLoader loader, final Config config, final ConfigResolveOptions resolveOptions) {
+        return defaultOverrides(loader).withFallback((ConfigMergeable)config).withFallback((ConfigMergeable)ConfigImpl.defaultReferenceUnresolved(loader)).resolve(resolveOptions);
+    }
+    
+    public static Config load() {
+        final ClassLoader loader = checkedContextClassLoader("load");
+        return load(loader);
+    }
+    
+    public static Config load(final ConfigParseOptions parseOptions) {
+        return load(parseOptions, ConfigResolveOptions.defaults());
+    }
+    
+    public static Config load(final ClassLoader loader) {
+        final ConfigParseOptions withLoader = ConfigParseOptions.defaults().setClassLoader(loader);
+        return ConfigImpl.computeCachedConfig(loader, "load", new Callable<Config>() {
+            @Override
+            public Config call() {
+                return ConfigFactory.load(loader, ConfigFactory.defaultApplication(withLoader));
+            }
+        });
+    }
+    
+    public static Config load(final ClassLoader loader, final ConfigParseOptions parseOptions) {
+        return load(parseOptions.setClassLoader(loader));
+    }
+    
+    public static Config load(final ClassLoader loader, final ConfigResolveOptions resolveOptions) {
+        return load(loader, ConfigParseOptions.defaults(), resolveOptions);
+    }
+    
+    public static Config load(final ClassLoader loader, final ConfigParseOptions parseOptions, final ConfigResolveOptions resolveOptions) {
+        final ConfigParseOptions withLoader = ensureClassLoader(parseOptions, "load");
+        return load(loader, defaultApplication(withLoader), resolveOptions);
+    }
+    
+    public static Config load(final ConfigParseOptions parseOptions, final ConfigResolveOptions resolveOptions) {
+        final ConfigParseOptions withLoader = ensureClassLoader(parseOptions, "load");
+        return load(defaultApplication(withLoader), resolveOptions);
+    }
+    
+    public static Config defaultReference() {
+        return defaultReference(checkedContextClassLoader("defaultReference"));
+    }
+    
+    public static Config defaultReference(final ClassLoader loader) {
+        return ConfigImpl.defaultReference(loader);
+    }
+    
+    public static Config defaultReferenceUnresolved() {
+        return defaultReferenceUnresolved(checkedContextClassLoader("defaultReferenceUnresolved"));
+    }
+    
+    public static Config defaultReferenceUnresolved(final ClassLoader loader) {
+        return ConfigImpl.defaultReferenceUnresolved(loader);
+    }
+    
+    public static Config defaultOverrides() {
+        if (getOverrideWithEnv()) {
+            return systemEnvironmentOverrides().withFallback((ConfigMergeable)systemProperties());
+        }
+        return systemProperties();
+    }
+    
+    public static Config defaultOverrides(final ClassLoader loader) {
+        return defaultOverrides();
+    }
+    
+    public static Config defaultApplication() {
+        return defaultApplication(ConfigParseOptions.defaults());
+    }
+    
+    public static Config defaultApplication(final ClassLoader loader) {
+        return defaultApplication(ConfigParseOptions.defaults().setClassLoader(loader));
+    }
+    
+    public static Config defaultApplication(final ConfigParseOptions options) {
+        return getConfigLoadingStrategy().parseApplicationConfig(ensureClassLoader(options, "defaultApplication"));
+    }
+    
+    public static void invalidateCaches() {
+        ConfigImpl.reloadSystemPropertiesConfig();
+        ConfigImpl.reloadEnvVariablesConfig();
+        ConfigImpl.reloadEnvVariablesOverridesConfig();
+    }
+    
+    public static Config empty() {
+        return empty(null);
+    }
+    
+    public static Config empty(final String originDescription) {
+        return ConfigImpl.emptyConfig(originDescription);
+    }
+    
+    public static Config systemProperties() {
+        return ConfigImpl.systemPropertiesAsConfig();
+    }
+    
+    public static Config systemEnvironmentOverrides() {
+        return ConfigImpl.envVariablesOverridesAsConfig();
+    }
+    
+    public static Config systemEnvironment() {
+        return ConfigImpl.envVariablesAsConfig();
+    }
+    
+    public static Config parseProperties(final Properties properties, final ConfigParseOptions options) {
+        return Parseable.newProperties(properties, options).parse().toConfig();
+    }
+    
+    public static Config parseProperties(final Properties properties) {
+        return parseProperties(properties, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseReader(final Reader reader, final ConfigParseOptions options) {
+        return Parseable.newReader(reader, options).parse().toConfig();
+    }
+    
+    public static Config parseReader(final Reader reader) {
+        return parseReader(reader, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseURL(final URL url, final ConfigParseOptions options) {
+        return Parseable.newURL(url, options).parse().toConfig();
+    }
+    
+    public static Config parseURL(final URL url) {
+        return parseURL(url, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseFile(final File file, final ConfigParseOptions options) {
+        return Parseable.newFile(file, options).parse().toConfig();
+    }
+    
+    public static Config parseFile(final File file) {
+        return parseFile(file, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseFileAnySyntax(final File fileBasename, final ConfigParseOptions options) {
+        return ConfigImpl.parseFileAnySyntax(fileBasename, options).toConfig();
+    }
+    
+    public static Config parseFileAnySyntax(final File fileBasename) {
+        return parseFileAnySyntax(fileBasename, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResources(final Class<?> klass, final String resource, final ConfigParseOptions options) {
+        return Parseable.newResources(klass, resource, options).parse().toConfig();
+    }
+    
+    public static Config parseResources(final Class<?> klass, final String resource) {
+        return parseResources(klass, resource, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResourcesAnySyntax(final Class<?> klass, final String resourceBasename, final ConfigParseOptions options) {
+        return ConfigImpl.parseResourcesAnySyntax(klass, resourceBasename, options).toConfig();
+    }
+    
+    public static Config parseResourcesAnySyntax(final Class<?> klass, final String resourceBasename) {
+        return parseResourcesAnySyntax(klass, resourceBasename, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResources(final ClassLoader loader, final String resource, final ConfigParseOptions options) {
+        return parseResources(resource, options.setClassLoader(loader));
+    }
+    
+    public static Config parseResources(final ClassLoader loader, final String resource) {
+        return parseResources(loader, resource, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResourcesAnySyntax(final ClassLoader loader, final String resourceBasename, final ConfigParseOptions options) {
+        return ConfigImpl.parseResourcesAnySyntax(resourceBasename, options.setClassLoader(loader)).toConfig();
+    }
+    
+    public static Config parseResourcesAnySyntax(final ClassLoader loader, final String resourceBasename) {
+        return parseResourcesAnySyntax(loader, resourceBasename, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResources(final String resource, final ConfigParseOptions options) {
+        final ConfigParseOptions withLoader = ensureClassLoader(options, "parseResources");
+        return Parseable.newResources(resource, withLoader).parse().toConfig();
+    }
+    
+    public static Config parseResources(final String resource) {
+        return parseResources(resource, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseResourcesAnySyntax(final String resourceBasename, final ConfigParseOptions options) {
+        return ConfigImpl.parseResourcesAnySyntax(resourceBasename, options).toConfig();
+    }
+    
+    public static Config parseResourcesAnySyntax(final String resourceBasename) {
+        return parseResourcesAnySyntax(resourceBasename, ConfigParseOptions.defaults());
+    }
+    
+    public static Optional<Config> parseApplicationReplacement() {
+        return parseApplicationReplacement(ConfigParseOptions.defaults());
+    }
+    
+    public static Optional<Config> parseApplicationReplacement(final ClassLoader loader) {
+        return parseApplicationReplacement(ConfigParseOptions.defaults().setClassLoader(loader));
+    }
+    
+    public static Optional<Config> parseApplicationReplacement(final ConfigParseOptions parseOptions) {
+        final ConfigParseOptions withLoader = ensureClassLoader(parseOptions, "parseApplicationReplacement");
+        final ClassLoader loader = withLoader.getClassLoader();
+        int specified = 0;
+        String resource = System.getProperty("config.resource");
+        if (resource != null) {
+            ++specified;
+        }
+        final String file = System.getProperty("config.file");
+        if (file != null) {
+            ++specified;
+        }
+        final String url = System.getProperty("config.url");
+        if (url != null) {
+            ++specified;
+        }
+        if (specified == 0) {
+            return Optional.empty();
+        }
+        if (specified > 1) {
+            throw new ConfigException.Generic("You set more than one of config.file='" + file + "', config.url='" + url + "', config.resource='" + resource + "'; don't know which one to use!");
+        }
+        final ConfigParseOptions overrideOptions = parseOptions.setAllowMissing(false);
+        if (resource != null) {
+            if (resource.startsWith("/")) {
+                resource = resource.substring(1);
+            }
+            return Optional.of(parseResources(loader, resource, overrideOptions));
+        }
+        if (file != null) {
+            return Optional.of(parseFile(new File(file), overrideOptions));
+        }
+        try {
+            return Optional.of(parseURL(new URL(url), overrideOptions));
+        }
+        catch (final MalformedURLException e) {
+            throw new ConfigException.Generic("Bad URL in config.url system property: '" + url + "': " + e.getMessage(), e);
+        }
+    }
+    
+    public static Config parseString(final String s, final ConfigParseOptions options) {
+        return Parseable.newString(s, options).parse().toConfig();
+    }
+    
+    public static Config parseString(final String s) {
+        return parseString(s, ConfigParseOptions.defaults());
+    }
+    
+    public static Config parseMap(final Map<String, ?> values, final String originDescription) {
+        return ConfigImpl.fromPathMap(values, originDescription).toConfig();
+    }
+    
+    public static Config parseMap(final Map<String, ?> values) {
+        return parseMap(values, null);
+    }
+    
+    private static ConfigLoadingStrategy getConfigLoadingStrategy() {
+        final String className = System.getProperties().getProperty("config.strategy");
+        if (className != null) {
+            try {
+                return ConfigLoadingStrategy.class.cast(Class.forName(className).newInstance());
+            }
+            catch (final Throwable e) {
+                throw new ConfigException.BugOrBroken("Failed to load strategy: " + className, e);
+            }
+        }
+        return new DefaultConfigLoadingStrategy();
+    }
+    
+    private static Boolean getOverrideWithEnv() {
+        final String overrideWithEnv = System.getProperties().getProperty("config.override_with_env_vars");
+        return Boolean.parseBoolean(overrideWithEnv);
+    }
+}

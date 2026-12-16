@@ -1,0 +1,20 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.bouncycastle.cert;
+
+public class CertRuntimeException extends RuntimeException
+{
+    private Throwable cause;
+    
+    public CertRuntimeException(final String message, final Throwable cause) {
+        super(message);
+        this.cause = cause;
+    }
+    
+    @Override
+    public Throwable getCause() {
+        return this.cause;
+    }
+}

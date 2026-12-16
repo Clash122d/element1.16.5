@@ -1,0 +1,373 @@
+menu_title: '&c&l&nПРЕДПРОСМОТР СПОСОБНОСТЕЙ ОГНЯ'
+size: 44
+items:
+  "Explode":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lExplode &7/ &c&lВзрывок"
+    lore:
+        - "&cВызовите взрыв там, куда Вы смотрите. "
+        - "&cБольшой бум! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "Illumination":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lIllumination &7/ &c&lИллюминация"
+    lore:
+        - "&cЭта способность включает и отключает "
+        - "&cфакел под Вашими ногами. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "FireJet":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireJet &7/ &c&lОгненный Полёт "
+    lore:
+        - "&cСпособность позволит Вам выпускать огонь"
+        - "&cпозади Вас, вследствие чего, летать."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "FireBreath":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBreath &7/ &c&lОгненное Дыхание"
+    lore:
+        - "&cДыхание огнём подожжёт Ваших"
+        - "&cпротивников и нанесёт им урон. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "FireBall":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBall &7/ &c&lОгненный Шарик"
+    lore:
+        - "&cВы запускаете маленький огненный "
+        - "&cшарик, поджигающий и наносящий урон. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "FireDisc":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireDisc &7/ &c&lОгненный Диск"
+    lore:
+        - "&cБросьте вращающйся опасный огненный "
+        - "&cдиск во врага, и он получит хороший урон! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Перемещая свой взгляд Вы можете"
+        - "&f&o   направлять диск. "
+  "FireVortex":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireVortex &7/ &c&lОгненный Вихрь"
+    lore:
+        - "&cПосле активции способности, подошедшие слишком "
+        - "&cблизко к Вам враги, получат поджигающий отпор! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "WallOfFire":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lWallOfFire &7/ &c&lОгненная Стена"
+    lore:
+        - "&cСоздавая огненную стену, Вы можете её "
+        - "&cиспользовать как в атакующих целях, "
+        - "&cтак и в оборонительных. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "FireComet":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireComet &7/ &c&lОгненная Комета"
+    lore:
+        - "&cИспользуя силу кометы Созина, Вы "
+        - "&cсоздаёте огромную взрывную комету "
+        - "&cсносящую всё на своём пути. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Перемещая свой взгляд Вы "
+        - "&f&o   можете направлять комету. "
+  "Combustion":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lCombustion &7/ &c&lОгненная Ракета"
+    lore:
+        - "&cСосредотачивая свою огненную энергию, "
+        - "&cВы создаёте взрывоопасную дальнобойную "
+        - "&cогневую ракету. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Перемещая свой взгляд Вы "
+        - "&f&o   можете направлять ракету. "
+        - "&f&o   Также нажав ЛКМ во время полёта, "
+        - "&f&o   Вы взорвёте ракету.  "
+  "FireShots":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireShots &7/ &c&lПули Огня"
+    lore:
+        - "&cВы создаёте огненные пули "
+        - "&cпрямо из Ваших рук! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift, а после нажимайте ЛКМ. "
+  "DragonFire":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonFire &7/ &c&lОгонь Дракона"
+    lore:
+        - "&cПодпитывая силы драконов, Вы стреляете "
+        - "&cмаленькой, но мощной частичкой огня дракона! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления разноцветных "
+        - "&f   частиц, а после нажмите ЛКМ. "
+  "Blaze":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lBlaze &7/ &c&lПламя"
+    lore:
+        - "&cСпособность поможет Вам выпустить опасное"
+        - "&cпламя в определённом направлении или вокруг Вас!"
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Нажмите Shift. "
+  "FireShield":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireShield &7/ &c&lОгненный Щит "
+    lore:
+        - "&cЩит даст возможность блокировать "
+        - "&cлетящие на Вас снаряды или"
+        - "&cмагические способности."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift. "
+  "FireBlast":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBlast &7/ &c&lОгненный Выстрел"
+    lore:
+        - "&cВы можете стрелять обычным огнём, или создать"
+        - "&cогромный и мощный огненный выстрел."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц. "
+  "FireBurst":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBurst &7/ &c&lОгненный Взрыв"
+    lore:
+        - "&cЭто очень мощная способность стихии огня."
+        - "&cОна позволит вам создать большой взрыв, покрыв "
+        - "&cпри этом все в огонь вокруг Вас. Либо Вы можете "
+        - "&cзапустить этот взрыв в одном направлении. "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift до появления частиц, "
+        - "&f   после нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц. "
+  "HeatControl":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lHeatControl &7/ &c&lТемпературный Контроль "
+    lore:
+        - "&cАктивируя способность, Вы контролируете "
+        - "&cтемпературу и управляете ею. Так же "
+        - "&cспособность полезна для других вещей, "
+        - "&cнапример: расплавление льда или жарка еды. "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ смотря на лёд. "
+        - " "
+        - "&f2) Нажмите Shift рядом с огнём. "
+        - " "
+        - "&f3) Возьмите в руки еду и зажмите Shift. "
+  "DragonSpin":
+    material: paper
+    slot: 17
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lSECRET ABILITY"
+    lore:
+        - "&c&kdasdasdasd"
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift."
+  "FireSwirl":
+    material: map
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireSwirl &7/ &c&lОгненное Сверло &dCOMBO"
+    lore:
+        - "&cЗапускайте опасное сверло во врагов и наносите им урон! "
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Зажмите Shift) > FireShots (Нажмите ЛКМ 2 раза) "
+  "FireSpin":
+    material: map
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireSpin &7/ &c&lОгненный Спин &dCOMBO"
+    lore:
+        - "&cКомбо наносит неплохой урон и сильно отбрасывает врагов! "
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите ЛКМ 2 раза) > FireShield (Нажмите ЛКМ и сразу Shift)"
+  "Boil":
+    material: map
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lBoil &7/ &c&lКипячение Воды &dCOMBO"
+    lore:
+        - "&cПодойдя к воде Вы способны её вскипятить до очень"
+        - "&cвысокой температуры, и те, кто будут в этой воде "
+        - "&cполучат урон. "
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите Shift) > FireBlast (Зажмите Shift) > "
+        - "&fHeatControl (Нажмите ЛКМ)"
+  "JetBlast":
+    material: map
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lJetBlast &7/ &c&lДолговременный Полёт &dCOMBO"
+    lore:
+        - "&cУлучшенный FireJet, работает быстрее и дольше."
+        - " "
+        - "&7Использование:"
+        - "&fFireJet (Нажмите Shift 2 раза) > FireShield (Нажмите Shift) > "
+        - "&fFireJet (Нажмите ЛКМ)"
+  "FireKick":
+    material: map
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireKick &7/ &c&lДуга Огня &dCOMBO"
+    lore:
+        - "&cКороткая дуга огня, которая вылетает из Ваших ног! "
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите ЛКМ 2 раза) > FireBlast (Зажмите Shift) > "
+        - "&fFireBlast (Нажмите ЛКМ) "
+  "JetBlaze":
+    material: map
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lJetBlaze &7/ &c&lРеактивный Полёт &dCOMBO"
+    lore:
+        - "&cЭто комбо не только дольше позволит Вам летать, но"
+        - "&cи будет наносить поджигающий урон Врагам поблизости. "
+        - " "
+        - "&7Использование:"
+        - "&fFireJet (Нажмите Shift 2 раза) > Blaze (Нажмите Shift) > "
+        - "&fFireJet (Нажмите ЛКМ)"
+  "FireWheel":
+    material: map
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireWheel &7/ &c&lКолесо Огня &dCOMBO"
+    lore:
+        - "&cДругая, более мощная и видоизмененная версия"
+        - "&cогненного колеса. Оно движется по земле на большие "
+        - "&cрасстояния и наносит большой урон! "
+        - " "
+        - "&7Использование:"
+        - "&fFireShield (Зажмите Shift) > Дальше кликните 2 раза ПКМ"
+        - "&fна блок перед собой > Blaze (Отпустите Shift)"
+  "exit":
+    material: cyan_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в меню Выбора Стихии"
+    left_click_commands:
+      - '[openguimenu] choose_menu'

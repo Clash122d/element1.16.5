@@ -1,0 +1,35 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package org.apache.xmlgraphics.ps.dsc.events;
+
+import java.io.IOException;
+import org.apache.xmlgraphics.ps.DSCConstants;
+import org.apache.xmlgraphics.ps.PSGenerator;
+import java.awt.geom.Rectangle2D;
+
+public class DSCCommentHiResBoundingBox extends DSCCommentBoundingBox
+{
+    public DSCCommentHiResBoundingBox() {
+    }
+    
+    public DSCCommentHiResBoundingBox(final Rectangle2D bbox) {
+        super(bbox);
+    }
+    
+    @Override
+    public String getName() {
+        return "HiResBoundingBox";
+    }
+    
+    @Override
+    public void generate(final PSGenerator gen) throws IOException {
+        if (this.getBoundingBox() != null) {
+            gen.writeDSCComment(this.getName(), new Object[] { this.getBoundingBox().getX(), this.getBoundingBox().getY(), this.getBoundingBox().getX() + this.getBoundingBox().getWidth(), this.getBoundingBox().getY() + this.getBoundingBox().getHeight() });
+        }
+        else {
+            gen.writeDSCComment(this.getName(), DSCConstants.ATEND);
+        }
+    }
+}

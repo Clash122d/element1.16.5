@@ -1,0 +1,489 @@
+clan-created: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы успешно <green>создали клан<white>
+  с названием <reset>«<name>»<reset><white>.
+invite-sent: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>успешно<white> пригласили
+  игрока <yellow><target><white> в клан!
+invite-receive: |-
+  <gold><b>      ПРИГЛАШЕНИЕ В КЛАН ⚔
+  <yellow><b><st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<reset>
+  <white> Игрок <yellow><player><white> приглашает Вас в клан <reset><white>«<clan>»<reset><white>.
+  <white>
+  <white> <click:run_command:'/c accept %clan%'><green><u><hover:show_text:'<green>Вступить в клан'>(ВСТУПИТЬ)<white></click>   <gray>|   <click:run_command:'/c reject %clan%'><red><u><hover:show_text:'<red>Отклонить приглашение'>(ОТКЛОНИТЬ)<white></click>
+  <yellow><b><st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<reset>
+invite-accepted: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>приняли<white>
+  приглашение в клан <reset><white>«<clan>»<reset><white>!
+invite-rejected: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>отклонили<white>
+  приглашение в клан <reset><white>«<clan>»<reset><white>.
+bank-deposit-success: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>положили<white>
+  <gold><amount> ⛀<white> в клановый банк. Новый баланс банка: <gold><new_balance>
+  ⛃<white>.'
+bank-withdraw-success: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>сняли<white>
+  <gold><amount> ⛀<white> с кланового банка. Новый баланс банка: <gold><new_balance>
+  ⛃<white>.'
+set-home-success: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>успешно<white>
+  установили точку кланового дома!
+home-teleport-success: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Добро <green>пожаловать<white>
+  в клановый дом!
+friendly-fire-is-now-enabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> PVP в клане
+  было <green><b>ВКЛЮЧЕНО<reset><white>!
+friendly-fire-is-now-disabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> PVP в клане
+  было <red><b>ВЫКЛЮЧЕНО<reset><white>!
+new-member: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В нашем клане <green>новый<white>
+  участник — <yellow><player><white>!
+admin-operation-successful: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Операция <green>успешно<white>
+  выполнена.
+muted-sender: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>замутили<white> игрока
+  <yellow><player><white> в клановом чате.
+muted-target: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  <red>замутил<white> Вас в клановом чате.
+unmuted-sender: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>размутили<white>
+  игрока <yellow><player><white> в клановом чате.
+unmuted-target: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  <green>разамутил<white> Вас в клановом чате.
+exchange-item-sold: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>обменяли<white>
+  предмет! За это Ваш клан получил <yellow><exp> ☍<white>.
+info-invite: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Пригласить в клан – <yellow>/clan
+  invite (ник)
+info-clan-info: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Информация о кланах – <yellow>/clan
+  info (название)
+info-player: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Информация о игроках – <yellow>/clan
+  player (ник)
+factions:
+  AIR: <white><u><b>≋<reset> <bold><white>Воздух
+  EARTH: <dark_green><u><b>■<reset> <bold><green>Земля
+  FIRE: <red><u><b>▲<reset> <bold><red>Огонь
+  WATER: <blue><u><b>☯<reset> <bold><blue>Вода
+label-enabled: <bold><green>ВКЛ
+label-disabled: <bold><red>ВЫКЛ
+label-yes: <bold><green>ДА
+label-no: <bold><red>НЕТ
+roles:
+  LEADER: <aqua>[Основатель]
+  DEPUTY: <yellow>[Заместитель]
+  MODERATOR: <green>[Смотрящий]
+  WARRIOR: <red>[Боец]
+  PLAYER: <gray>[Участник]
+errors:
+  caller-in-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>уже находитесь<white>
+    в клане.
+  caller-not-in-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы должны <red>находиться<white>
+    в клане, чтобы сделать это.
+  clan-bank-limit-exceeded: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Лимит кланового
+    банка <red>не позволяет<white> положить столько монет. Возможно положить ещё:
+    <gold><free_space> ⛀<white>.'
+  invite-cooldown: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><target><white>
+    может получить следующее приглашение <red>только<white> через <yellow><duration></yellow><white>.
+  no-clan-home: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> У Вашего клана <red>нет<white>
+    точки дома.
+  no-such-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клан <reset><white>«<clan>»<reset><white>
+    <red>не существует<white>.
+  no-such-invitation: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клан <reset><white>«<clan>»<reset><white>
+    <red>не приглашал<white> Вас.
+  not-enough-clan-bank-balance: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В клановом
+    банке <red>недостаточно<white> монет. Требуется <gold><price> ⛀<white>, но там
+    только <gold><balance> ⛃<white>.
+  not-enough-vault-balance: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> У Вас <red>недостаточно<white>
+    монет. Требуется <gold><price> ⛀<white>, но у Вас <gold><balance> ⛀<white>.
+  not-enough-bank-vault-balance: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В клановом
+    банке <red>недостаточно<white> монет. Требуется <gold><price> ⛀<white>, но там
+    только <gold><balance> ⛃<white>.
+  target-in-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><target><white>
+    уже <red>находится<white> в клане.
+  target-not-in-caller-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><target><white>
+    не находится в Вашем клане.
+  vault-economy-error: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Произошла <red>ошибка<white>
+    системы экономики.
+  no-permission:
+    INVITE: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      приглашать игроков в клан.
+    CHAT_WRITE: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права пользоваться клановым чатом.
+    BANK_WITHDRAW: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права снимать монеты из кланового банка.
+    BROADCAST: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      делать клановые объявления.
+    MEMBER_MANAGEMENT: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права управлять участниками.
+    ASSIGN_DEPUTY: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права установить эту роль.
+    ASSIGN_MODERATOR: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права установить эту роль.
+    ASSIGN_WARRIOR: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права установить эту роль.
+    ASSIGN_PLAYER: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права установить эту роль.
+    HOME_SET: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      устанавливать клановый дом.
+    TOGGLE_FRIENDLY_FIRE: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права регулировать PVP в клане.
+    MUTE: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      мутить игроков в клане.
+    KICK: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      кикать игроков из клана.
+    TRANSFER_OWNERSHIP: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права передавать клан.
+    TOGGLE_PREFIX: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white>
+      права менять свой префикс.
+    RECALL: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не имеете<white> права
+      созывать всех соклановцев.
+    WAR_CONTROL: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вам нужен клановый ранг
+      «Боец» или выше для участия в Клановой Войне!
+  no-clan-feature:
+    CHAT: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановый чат<red> недоступен<white>.
+      Вам нужен <yellow>2 уровень<white> клана!
+    BROADCAST: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановое объявление<red> недоступно<white>.
+      Вам нужен <yellow>3 уровень<white> клана!
+    HOME: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановый дом<red> недоступен<white>.
+      Вам нужен <yellow>4 уровень<white> клана!
+    BANK: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановый банк<red> недоступен<white>.
+      Вам нужен <yellow>6 уровень<white> клана!
+    CHEST: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановый сундук <red>недоступен<white>.
+      Вам нужен <yellow>5 уровень<white> клана!
+    EXCHANGE: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановый обменник <red>недоступен<white>.
+      Вам нужен <yellow>9 уровень<white> клана!
+    ROLES: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Выдача ролей <red>недоступна<white>.
+      Вам нужен <yellow>7 уровень<white> клана!
+    RECALL: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Массовый телепорт <red>недоступен<white>.
+      Вам нужен <yellow>19 уровень<white> клана!
+  teleportation-aborted: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Что-то <red>помешало<white>
+    телепортации.
+  caller-is-muted: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>замучены<white>
+    в клановом чате.
+  caller-not-has-item: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> У Вас <red>нет нужного<white>
+    предмета.
+  clan-chat-cooldown: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Подождите <red><duration>.<white>
+    прежде чем снова отправить сообщение в клановый чат.
+  broadcast-cooldown: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы сможете отправить
+    объявление клану только через <red><duration><white>.
+  not-enough-clan-bank-vault-balance: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В клановом
+    банке <red>недостаточно<white> монет. Требуется <gold><price> ⛀<white>, но там
+    только <gold><balance> ⛃<white>.
+  target-already-muted: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+    уже <red>находится<white> в клановом муте.
+  target-not-muted: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+    <green>не находится<white> в клановом муте.
+  caller-is-target-himself: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не можете<white>
+    сделать это с самим собой!
+  not-enough-player-points-balance: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> У Вас
+    <red>недостаточно<white> <light_purple>Элементов ❖<white>. Требуется <light_purple><price>
+    ❖<white>, но у Вас <light_purple><balance> ❖<white>.
+  caller-clan-is-on-max-level: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан находится
+    на <green>максимальном<white> уровне.
+  target-role-is-too-high: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> У игрока <yellow><player><white>
+    слишком <red>высокая<white> роль, чтобы Вы могли сделать это.
+  clan-home-forbidden-in-this-world: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В этом
+    мире <red>невозможно<white> поставить точку кланового дома.
+  function-not-implemented: <red>Извините, эта функция временно недоступна.
+  leader-cannot-leave-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Основатель <red>не
+    может<white> покинуть клан. Распустите его, если пора с этим покончить.
+  unknown-error: <red>Произошла неизвестная ошибка. Сообщите администрации!
+  recall-cooldown: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы сможете созвать всех
+    только через <red><duration><white>.
+  caller-in-duel: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не можете<white>
+    делать это, находясь в дуэли.
+  no-recall-present: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Время на принятие запроса
+    <red>вышло<white>.
+  recall-caller-is-offline: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок, вызвавший
+    общий сбор, <red>оффлайн<white>.
+  caller-in-combat: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не можете<white>
+    cделать это, находясь в бою.
+  caller-already-used-recall: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>уже
+    отозвались<white> на этот общий сбор.
+  no-clan-with-such-id: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клан, на который
+    Вы ссылаетесь, <red>не существует<white>.
+  no-such-clan-war-query: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Предложение Войны,
+    на которое Вы ссылаетесь, <red>не существует<white>.
+  war-already-active: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Другие кланы <red>уже
+    сражаются<white> на арене! Попробуйте позже...
+  war-not-active: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> На сервере не проходит
+    Клановая Война.
+  caller-clan-already-sent-query: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан
+    <red>уже имеет<white> активное приглашение на Войну! (С кланом <yellow><name><white>)
+  clan-war-target-clan-not-have-any-online-warriors: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white>
+    Клан <yellow><name><white> не имеет <red>ни одного<white> игрока с рангом «Боец»
+    в онлайне.
+  clan-war-query-cooldown: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан сможет
+    отправить приглашение на Войну только через <yellow><duration>
+  caller-not-war-member: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Чтобы сделать это,
+    Вы должны быть участником Клановой Войны.
+  caller-is-war-member: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Чтобы сделать это,
+    Вы не должны быть участником Клановой Войны.
+  war-arena-not-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Арена для Войны <red>ещё
+    готовится<white>! Подождите чуть чуть...
+  caller-clan-war-team-is-too-small: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваша
+    команда слишком мала! В ней всего <red><current><white> участников, а нужно минимум
+    <yellow><min><white>.
+  caller-clan-not-war-member: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан <red>не
+    учавствует<white> в текущей Клановой Войне!
+  war-operation-unsupported-now: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не
+    можете<white> выполнить это действие на текущем этапе Войны.
+  caller-cannot-run-this-command-now: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы
+    <red>не можете<white> выполнить эту команду во время Войны!
+  caller-is-target-self-clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не
+    можете<white> сделать это с собственным кланом!
+  clan-war-target-clan-has-too-few-online-warriors: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white>
+    У клана <yellow><name><white> только <red><online><white> игрок/а от ранга «Боец»
+    онлайн, а нужно как минимум <gold><min><white> для начала Войны!
+  no-bukkit-permission: <red>У вас нет прав
+clan-name-input:
+  template:
+    chat-message: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Введите название для клана
+      <gray>(можно использовать цветовые коды)<white>.
+    cancel-chat-message: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <yellow>отменили<white>
+      создание клана. '
+    action-bar: <red>Можно использовать цветовые коды
+    title:
+      title: Введите название для клана
+      subtitle: <yellow>или прыгните для отмены
+      duration-fade-in: 500 мсек
+      duration-stay: 10000 дн
+      duration-fade-out: 1 сек
+  error-pattern: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы ввели <red>запрещённые<white>
+    символы.
+  error-length: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Название клана должно быть
+    <red>от 4 до 12<white> символов.
+  error-uniqueness: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> К сожалению, данное название
+    <red>уже занято<white>.
+deposit-amount-input:
+  chat-message: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Введите сумму для <green>пополнения<white>:'
+  cancel-chat-message: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>отменили<white>
+    пополнение.
+  action-bar: <green>Введите сумму для пополнения в чат
+  title:
+    title: <green>Введите сумму
+    subtitle: <yellow>или прыгните для отмены
+    duration-fade-in: 500 мсек
+    duration-stay: 10000 дн
+    duration-fade-out: 1 сек
+withdraw-amount-input:
+  chat-message: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Введите сумму для <red>снятия<white>:'
+  cancel-chat-message: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>отменили<white>
+    снятие.
+  action-bar: <red>Введите сумму для снятия в чат
+  title:
+    title: <red>Введите сумму
+    subtitle: <yellow>или прыгните для отмены
+    duration-fade-in: 500 мсек
+    duration-stay: 10000 дн
+    duration-fade-out: 1 сек
+clan-info: |-
+  <reset>    <yellow><b>Информация о клане
+  <reset><gold><b>▸ <st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<gold><b>➾
+  <reset><white>Клан: <clan_display_name>
+  <reset><white>Фракция: <clan_faction>
+  <reset><white>Основатель: <gold><clan_leader_name>
+  <reset><white>Участников: <yellow><clan_members_count> <white>уч.
+  <reset><white>Уровень клана: <green><clan_level> <white>ур.
+  <reset><white>Опыт: <yellow><clan_experience> ☍<white> <gray><i>(<white>Место в рейтинге: <gold><clan_top_experience_position><gray>)
+  <reset><white>Рейтинг: <red><clan_rating> ⚔<white> <gray><i>(<white>Место в рейтинге: <gold><clan_top_rating_position><gray>)
+  <reset><white>Дата создания: <gray><clan_creation_date>
+  <reset><gold><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+player-info: |-
+  <reset>    <yellow><b>Информация о игроке <name>
+  <reset><gold><b>▸ <st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<gold><b>➾
+  <reset><white>Клан: <clan_display_name>
+  <reset><white>Роль в клане: <role>
+  <reset><white>Дата вступления: <gray><clan_join_date>
+  <reset><white>Рейтинг: <yellow><total_rating> ⚔️
+  <reset><white>Убийств: <red><kill_count> ☠
+  <reset><white>Смертей: <dark_red><death_count> ☢
+  <reset><gold><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+player-info-not-in-clan: <red>-
+info-clan-chat: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Написать в клановый чат –
+  <yellow>/cc (сообщение)
+info-broadcast: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клановое объявление – <yellow>/clan
+  bc (сообщение)
+role-set-sender: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы установили игроку <yellow><player><white>
+  роль <role><white>.
+role-set-target: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  установил Вам роль <role><white>.
+kick-set-everyone: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><u><player><reset><white>
+  <red>кикнул<white> <yellow><target><white> из клана.
+kick-set-target: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  <red>кикнул<white> Вас из клана.
+leave-everyone: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  <red>покинул<white> клан :(
+leave-sender: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>покинули<white> клан.
+clan-member-bought-level: |-
+  <light_purple><b>      ПОКУПКА УРОВНЯ КЛАНА<reset><light_purple> ◈
+  <b><yellow><st>------------------------------------<reset>
+  <white>Участник клана <yellow><player><white> повысил нам клановый уровень!
+  <white>Теперь у нас <green><level><white> уровень клана и <yellow><new_experience> опыта ☍<white>!
+  <b><yellow><st>------------------------------------<reset>
+clan-member-bought-experience-boost: |-
+  <light_purple><b>      ПОКУПКА БУСТА ПРОКАЧКИ ☉
+  <b><yellow><st>------------------------------------<reset>
+  <white> Участник клана <yellow><player><white> купил нам <light_purple><number> Бустов Прокачки ☉<white>!
+  <white> Теперь у нас <gold><new_exp><white> получаемого пассивного <yellow>опыта ☍<white>!
+  <b><yellow><st>------------------------------------<reset>
+kick-everyone: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><u><player><reset><white>
+  <red>кикнул<white> <yellow><target><white> из клана.
+kick-target: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  <red>кикнул<white> Вас из клана.
+clan-effects-enabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Эффекты клана были
+  <green>включены<white>.
+clan-effects-disabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Эффекты клана были
+  <red>выключены<white>.
+clan-disbanded: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан был <red>удалён<white>.
+clan-renamed: '<gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы успешно <green>переименовали<white>
+  клан. Новое название: <reset>«<name>»<reset><white>.'
+admin-clan-created: <green>Вы создали клан с названием <name>.
+top-clans-by-experience:
+  page-size: 5
+  template: |-
+    <white>
+    <reset>    <gold><b>Рейтинг кланов по ОПЫТУ ☍
+    <reset><yellow><b>▸ <st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<yellow><b>➾
+    <reset><gray>№ | Фракция | Клан | ЛВЛ | Опыта | Участников
+    <reset><lines>
+    <reset><gray><u>Ваш клан:
+    <reset><caller_clan_line>
+    <reset><yellow><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    <reset><previous_page> <next_page>
+    <white>
+  line: <reset><white><index>. <faction><white>  | <display_name><reset><white>   ‣
+    <green><level> <white>лвл, <yellow><experience> ☍ <white>оп. <gold><members_count>
+    <white>уч.
+  no-caller-clan-line: <yellow>Вы не состоите в клане.
+  previous-page: <click:run_command:'/c top exp %previousPage%'><green><u><hover:show_text:'<dark_red>◂
+    <red>Перейти на предыдущую страницу'><red>(Предыдущая страница)</click>   <gray>|  <white>
+  no-previous-page: <gray>(Это первая страница)   <gray>|  <white>
+  next-page: <click:run_command:'/c top exp %nextPage%'><green><u><hover:show_text:'<green>Перейти
+    на следующую страницу <dark_green>▸'><green>(Следующая страница)</click>
+  no-next-page: <gray>(Это последняя страница)
+  factions:
+    AIR: <bold><white>Воздух
+    EARTH: <bold><green>Земля
+    FIRE: <bold><red>Огонь
+    WATER: <bold><blue>Вода
+top-clans-by-rating:
+  page-size: 5
+  template: |-
+    <white>
+    <reset>    <yellow><b>Боевой рейтинг кланов ⚔
+    <reset><red><b>▸ <st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<red><b>➾
+    <reset><gray>№ | Фракция | Клан | Рейтинг | ЛВЛ | Участников
+    <reset><lines>
+    <reset><gray><u>Ваш клан:
+    <reset><caller_clan_line>
+    <reset><red><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    <reset><previous_page> <next_page>
+    <white>
+  line: <reset><white><index>.   <faction>   | <display_name><reset><white>   ‣ <red><rating>
+    ⚔ <white>рейтинга, <yellow><level> <white>лвл, <gold><members_count> <white>уч.
+  no-caller-clan-line: <yellow>Вы не состоите в клане.
+  previous-page: <click:run_command:'/c top rating %previousPage%'><green><u><hover:show_text:'<dark_red>◂
+    <red>Перейти на предыдущую страницу'><red>(Предыдущая страница)</click>   <gray>|  <white>
+  no-previous-page: <gray>(Это первая страница)   <gray>|  <white>
+  next-page: <click:run_command:'/c top rating %nextPage%'><green><u><hover:show_text:'<green>Перейти
+    на следующую страницу <dark_green>▸'><green>(Следующая страница)</click>
+  no-next-page: <gray>(Это последняя страница)
+  factions:
+    AIR: <bold><white>Воздух
+    EARTH: <bold><green>Земля
+    FIRE: <bold><red>Огонь
+    WATER: <bold><blue>Вода
+admin-clans-created: '<green>Вы создали кланы: <names>.'
+clan-member-broke-comet: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Наш соклановец <yellow><player><white>
+  уничтожил <gold>Комету<white> и заработал для нас <yellow>100 ☍ <white>опыта!
+friendly-fire-protection: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> В вашем клане <red>отключён<yellow>
+  <white>урон по своим.
+info-transfer: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Передать клан другому игроку
+  – <yellow>/clan transfer (ник)
+transfer-send: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>передали<white>
+  клан игроку <yellow><player><white>.
+transfer-receive: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> <yellow><player><white>
+  передал вам <green>управление<white> кланом.
+recall-send: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <green>созвали<white> всех
+  соклановцев! Те, кто примет запрос в течении <yellow>15 секунд<white>, будут телепортированы.
+recall-receive: "<gray>◜\n<yellow> <player><white> созывает <red><b>всех<reset> со\
+  клановцев! \n<white> Нажмите <click:run_command:'/c recall accept %clan%'><green><u><hover:show_text:'<green>К\
+  ликните для телепортации '>(ТЕЛЕПОРТИРОВАТЬСЯ)<white></click> в течении <gold>15\
+  \ секунд<white>.\n<gray>◟"
+admin-clan-chat-spy-enabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Теперь шпион
+  <green>включён<white>.
+admin-clan-chat-spy-disabled: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Теперь шпион
+  <red>выключен<white>.
+war-query-reminder-player: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Клан <yellow><name><white>
+  вызывает Ваш клан на Войну!
+war-query-reminder-warrior: |-
+  <red><b>      ⚔ КЛАНОВАЯ ВОЙНА ⚔
+  <yellow><b><st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<reset>
+  Клан <yellow><name><white> вызывает Ваш клан на <red>Войну<white>!
+  <white>
+  <white> <click:run_command:'/cw accept %clan_id%'><green><u><hover:show_text:'<green>Начать Войну'>(ПРИНЯТЬ)<white></click>   <gray>|   <click:run_command:'/cw reject %clan_id%'><red><u><hover:show_text:'<red>Отклонить предложение'>(ОТКЛОНИТЬ)<white></click>
+  <yellow><b><st>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<reset>
+war-query-sent: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы вызвали клан <yellow><name><white>
+  на <red>Клановую Войну ⚔<white>
+war-query-rejected: |-
+  <white>
+  <red><b>      ⚔ КЛАНОВЫЕ ВОЙНЫ ⚔<reset>
+  <white>Игрок <yellow><player><white> из клана <name>
+  трусливо отказался от Войны с кланом <sender_clan>
+  <white>
+war-join-reminder: "<white><newline>Вас приглашают на <red>Клановую Войну ⚔ \n<click:run_command:'/cw\
+  \ join'><green><u><hover:show_text:'<green>Присоединиться'>Нажмите сюда, чтобы п\
+  рисоединиться!<white></click> <newline><white>"
+label-war-team-ready: <bold><green>ГОТОВА
+label-war-team-not-ready: <bold><red>НЕ ГОТОВА
+info-clan-war: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вызвать клан на Войну – <yellow>/clanwar
+  (клан)
+war-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан теперь <green><b>ГОТОВ
+war-unready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан теперь <red><b>НЕ ГОТОВ
+war-reward-given: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Так как Ваш клан <green>победил<white>
+  в Войне, весь лут принадлежит Вашему клану! <newline>Ящик с лутом выдан игроку <yellow><target><white>.
+war-reward-not-given: Так как вы победили на войне, весь оставшийся на арене лут принадлежит
+  вам. Однако, его некому отдать.
+war-win-title:
+  title: <b><green>ПОБЕДА!!!
+  subtitle: ''
+  duration-fade-in: 500 мсек
+  duration-stay: 3 сек 500 мсек
+  duration-fade-out: 1 сек
+war-lose-title:
+  title: <b><red>ПОРАЖЕНИЕ :(
+  subtitle: ''
+  duration-fade-in: 500 мсек
+  duration-stay: 3 сек 500 мсек
+  duration-fade-out: 1 сек
+war-broadcast-started: "<white>\n<red><b>      ⚔ КЛАНОВЫЕ ВОЙНЫ ⚔<reset>\n<white>К\
+  ланы <clan1> и <clan2> начали Войну! \n<white>Пишите <yellow>/clanwar spec<white>\
+  \ чтобы понаблюдать за ней.\n<white>"
+war-your-team-toggled-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан теперь
+  <green><b>ГОТОВ
+war-your-team-toggled-not-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан
+  теперь <red><b>НЕ ГОТОВ
+war-your-team-already-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан уже
+  <green><b>ГОТОВ
+war-your-team-already-not-ready: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Ваш клан
+  итак <red><b>НЕ ГОТОВ
+war-spectator-start-sender: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы начали наблюдать
+  за Клановой Войной! Напишите <yellow>/clanwar spec<white>, чтобы перестать наблюдать.
+war-spectator-start-members: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Игрок <yellow><player><white>
+  начал наблюдать за Вашей Войной!
+war-spectator-stop: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>прекратили<white>
+  наблюдение за Клановой Войной!
+war-spectator-war-ended: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Война закончилась!
+war-matchmaking-you-cannot-just-in-last-seconds: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white>
+  Вы <red>не можете<white> присоединиться к набору на Войну в последние секунды!
+war-timeout-title:
+  title: <b><gray>НИЧЬЯ
+  subtitle: ''
+  duration-fade-in: 500 мсек
+  duration-stay: 3 сек 500 мсек
+  duration-fade-out: 1 сек
+war-timeout-messages:
+  300: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>5
+    минут<white>!
+  180: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>3
+    минуты<white>!
+  60: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>60
+    секунд<white>!
+  30: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>10
+    секунд<white>!
+  5: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>5 секунд<white>!
+  4: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>4 секунды<white>!
+  3: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>3 секунды<white>!
+  2: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>2 секунды<white>!
+  1: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> До конца Войны остаётся <yellow>1 секунда<white>!
+numeric-argument-value-not-positive: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>не
+  можете<white> положить такую сумму!

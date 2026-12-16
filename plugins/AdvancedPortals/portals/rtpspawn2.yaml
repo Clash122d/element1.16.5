@@ -1,0 +1,17 @@
+args:
+  name:
+  - rtpspawn2
+  triggerblock:
+  - END_PORTAL
+  command:
+  - "^rtp def"
+maxLoc:
+  posX: -10
+  posY: 14
+  posZ: -42
+  worldName: spawn
+minLoc:
+  posX: -15
+  posY: 14
+  posZ: -47
+  worldName: spawn

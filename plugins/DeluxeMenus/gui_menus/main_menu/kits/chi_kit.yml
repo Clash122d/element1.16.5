@@ -1,0 +1,299 @@
+menu_title: '&f&lНАБОР &b&lЦИБЛОКЕР'
+size: 53
+items:
+  "helmet":
+    material: CHAINMAIL_HELMET
+    slot: 0
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+  
+  "chestplate":
+    material: CHAINMAIL_CHESTPLATE
+    slot: 1
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+  
+  "leggings":
+    material: CHAINMAIL_LEGGINGS
+    slot: 2
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+  
+  "boots":
+    material: CHAINMAIL_BOOTS
+    slot: 3
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+  
+  "sword":
+    material: IRON_SWORD
+    slot: 4
+    lore: 
+      - '&7Усиление магии II'
+    enchantments:
+      - DAMAGE_ALL;2
+  
+  "pickaxe":
+    material: IRON_PICKAXE
+    slot: 5
+    enchantments:
+      - DIG_SPEED;2
+  
+  "shovel":
+    material: IRON_SHOVEL
+    slot: 6
+    enchantments:
+      - DIG_SPEED;2
+  
+  "axe":
+    material: IRON_AXE
+    slot: 7
+    enchantments:
+      - DIG_SPEED;2
+  
+  "gapple":
+    material: GOLDEN_APPLE
+    slot: 8
+    amount: 4
+  
+  "pork":
+    material: COOKED_PORKCHOP
+    slot: 9
+    amount: 16
+  
+  "chorus":
+    material: CHORUS_FRUIT
+    slot: 10
+    amount: 16
+  
+  "pearl":
+    material: ENDER_PEARL
+    slot: 11
+    amount: 4
+  "default":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmZmYxYjNjNWQ4NWZlM2NkZDU2NTY4NjliYWEwZWFkZTVlNTNhY2E5ZDU2MTQyNzY0OGNjNzJmNWUyNWE5In19fQ==
+    slot: 48
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ НАБОР"
+    lore:
+        - "&7▪ &fДоступен только &b&n[Циблокер]&f. "
+        - "&7▪ &fЗадержка: &78 часов&f."
+        - " "
+        - "&7▶ &7Кликните, для получения кита. "
+    left_click_commands:
+      - '[player] kit chi'
+      - '[close]'
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZjZTY2Nzg5Yjc3YjI2MWU2NjliMjM5ZmNkNGE2Mjk2OTY1NTg1YWQwMTkzM2Y4MzBkZTdhOTNkZTQzNzRjZSJ9fX0=
+    slot: 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&d&lКУПИТЬ ЗА ЭЛЕМЕНТЫ"
+    lore:
+        - " "
+        - "&fТы сразу же получишь"
+        - "&fполный кит без задержки. "
+        - " "
+        - "&d◈ &fЦена: &d59 ❖"
+        - "&6◉ &fДоступен к покупке: &6Всем"
+        - " "
+        - "&7▶ &7Кликните, для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 59'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: javascript
+          expression: '%player_empty_slots% >= 1'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot2:
+          type: javascript
+          expression: '%player_empty_slots% >= 2'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot3:
+          type: javascript
+          expression: '%player_empty_slots% >= 3'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot4:
+          type: javascript
+          expression: '%player_empty_slots% >= 4'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot5:
+          type: javascript
+          expression: '%player_empty_slots% >= 5'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot6:
+          type: javascript
+          expression: '%player_empty_slots% >= 6'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot7:
+          type: javascript
+          expression: '%player_empty_slots% >= 7'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot8:
+          type: javascript
+          expression: '%player_empty_slots% >= 8'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot9:
+          type: javascript
+          expression: '%player_empty_slots% >= 9'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot10:
+          type: javascript
+          expression: '%player_empty_slots% >= 10'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot11:
+          type: javascript
+          expression: '%player_empty_slots% >= 11'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot12:
+          type: javascript
+          expression: '%player_empty_slots% >= 12'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot13:
+          type: javascript
+          expression: '%player_empty_slots% >= 13'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot14:
+          type: javascript
+          expression: '%player_empty_slots% >= 14'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot15:
+          type: javascript
+          expression: '%player_empty_slots% >= 15'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot16:
+          type: javascript
+          expression: '%player_empty_slots% >= 16'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot17:
+          type: javascript
+          expression: '%player_empty_slots% >= 17'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot18:
+          type: javascript
+          expression: '%player_empty_slots% >= 18'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot19:
+          type: javascript
+          expression: '%player_empty_slots% >= 19'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot20:
+          type: javascript
+          expression: '%player_empty_slots% >= 20'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot21:
+          type: javascript
+          expression: '%player_empty_slots% >= 21'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot22:
+          type: javascript
+          expression: '%player_empty_slots% >= 22'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot23:
+          type: javascript
+          expression: '%player_empty_slots% >= 23'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot24:
+          type: javascript
+          expression: '%player_empty_slots% >= 24'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot25:
+          type: javascript
+          expression: '%player_empty_slots% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot26:
+          type: javascript
+          expression: '%player_empty_slots% >= 26'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot27:
+          type: javascript
+          expression: '%player_empty_slots% >= 27'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot28:
+          type: javascript
+          expression: '%player_empty_slots% >= 28'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot29:
+          type: javascript
+          expression: '%player_empty_slots% >= 29'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+        empty_slot30:
+          type: javascript
+          expression: '%player_empty_slots% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c18&f свободных слотов.'
+    left_click_commands:
+      - '[message] &b&l► &fКит &aуспешно&f куплен! '
+      - '[console] points take %player_name% 59'
+      - '[console] kit give chi %player_name%'
+      - '[console] ep add %player_name% Кит_Циблокер'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 36
+        - 46
+        - 52
+        - 53
+        - 44
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 37-43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'

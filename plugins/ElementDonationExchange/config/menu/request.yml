@@ -1,0 +1,39 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Студия разработки плагинов для майнкрафт Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+money-request-title: Введи сколько монет отдашь
+money-request-title-if-incorrect: Введи число
+money-request-message-if-incorrect: "&cВведи только число монет в наковальне которое ты отдашь за донат."
+money-request-title-if-small-offer: Этого недостаточно
+money-request-message-if-small-offer: "&cТебе нужно ввести суму больше минимальной!"
+money-request-title-if-not-money: У тебя нет столько монет
+money-request-message-if-not-money: "&cУ тебя нет столько монет!"
+money-request-item: !<simple>
+  name: "<yellow>Заказать за <gold><money-offered>"
+  description:
+    - "<white>Это количество монет ты отдаешь"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+  amount: 1
+  type: GOLD_BLOCK
+  customModelData: 0
+recipient-request-title: Какому игроку?
+recipient-request-title-if-not-recipient: Такого игрока нет
+recipient-request-message-if-not-recipient: "&cТакого игрока нет!"
+recipient-request-item: !<simple>
+  name: "<yellow>Заказать для <gold><recipient>"
+  description:
+    - "<white>У этого игрока будет снято наказание."
+    - ""
+    - "<yellow>▶ Кликни, чтобы подтвердить."
+  amount: 1
+  type: ARMOR_STAND
+  customModelData: 0

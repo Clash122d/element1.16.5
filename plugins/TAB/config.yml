@@ -1,0 +1,356 @@
+# Detailed explanation of all options available at https://github.com/NEZNAMY/TAB/wiki/config.yml
+
+change-nametag-prefix-suffix: true
+change-tablist-prefix-suffix: true
+enable-header-footer: true
+header:
+- '&f '
+- ''
+- ''
+- ''
+- '%img_element_logotitle%'
+- ''
+- ''
+- '&f      &b&l⚡ &fЛучший Магический Проект &b&l⚡'
+- ' '
+- '&f          Сайт: &bEcDonate.ru &7≬ &fГруппа VK: &bvk.com/mcelement&f     '
+- '&f       Онлайн: &b%bungee_total% &7≬ &fСервер: &b&lАНАРХИЯ-2'
+- ' '
+- '&b↶ &fСписок магов онлайн &b↷'
+footer:
+- ' '
+- '&fПомощь по командам: &b&l/HELP '
+- ' '
+- '&fПинг: &b%ping% '
+- ' '
+yellow-number-in-tablist: ''
+group-sorting-priority-list:
+- founder
+- admin
+- sencurator
+- curator
+- mainmoder
+- depchmoder
+- leadmoder
+- senmoder
+- moder
+- junmoder
+- helper
+- intern
+- youtubemen
+- youtube
+- streamer
+- builder
+- theruler
+- gamedes
+- ownerfire
+- ownerearth
+- ownerair
+- ownerwater
+- great
+- ddux
+- sdux
+- avatar
+- blood
+- lfire
+- lava
+- air
+- earth
+- chi
+- water
+- fire
+- default
+Groups:
+  founder:
+    tabprefix: '&7&n[Создатель]&e '
+    tagprefix: '&7[Создатель]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  admin:
+    tabprefix: '&c&n[Администратор]&e '
+    tagprefix: '&c[Администратор]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  sencurator:
+    tabprefix: '&b&n[Cт. Куратор]&e '
+    tagprefix: '&b[Cт. Куратор]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  curator:
+    tabprefix: '&6&n[Куратор]&e '
+    tagprefix: '&6[Куратор]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  mainmoder:
+    tabprefix: '&d&n[Гл. Модератор]&e '
+    tagprefix: '&d[Гл. Модер]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  depchmoder:
+    tabprefix: '&e&n[Зам. Гл. Модера]&f '
+    tagprefix: '&e[З. Г. Модера]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  leadmoder:
+    tabprefix: '&b&n[Ведущий Модер]&f '
+    tagprefix: '&b[Ведущий Модер]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  senmoder:
+    tabprefix: '&6&n[Ст. Модератор]&f '
+    tagprefix: '&6[Ст. Модер]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  moder:
+    tabprefix: '&a&n[Модератор]&f '
+    tagprefix: '&a[Модер]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  junmoder:
+    tabprefix: '&2&n[Мл. Модератор]&a '
+    tagprefix: '&2[Мл. Модер]&a '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  helper:
+    tabprefix: '&9&n[Хелпер]&3 '
+    tagprefix: '&9[Хелпер]&3 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  intern:
+    tabprefix: '&3&n[Стажёр]&7 '
+    tagprefix: '&3[Стажёр]&7 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  theruler:
+    tabprefix: '&4&n[Властитель]&e '
+    tagprefix: '&4[Власть]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  youtubemen:
+    tabprefix: '&c&n[PR-Менеджер]&f '
+    tagprefix: '&c[Менеджер]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  streamer:
+    tabprefix: '&d&n[Стример]&f '
+    tagprefix: '&d[Стример]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  youtube:
+    tabprefix: '&c&n[Ютубер]&f '
+    tagprefix: '&c[Ютубер]&f '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  builder:
+    tabprefix: '&2&n[Билдер]&3 '
+    tagprefix: '&2[Билдер]&3 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  great:
+    tabprefix: '&c&n[Великий]&b '
+    tagprefix: '&c[Великий]&b '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  ownerfire:
+    tabprefix: '&c&l▲&f &c&n[Хозяин Огня]&4&l '
+    tagprefix: '&c[Хозяин]&4 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  ownerwater:
+    tabprefix: '&9&l☯&f &9&n[Хозяин Воды]&3&l '
+    tagprefix: '&9[Хозяин]&3 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  ownerair:
+    tabprefix: '&f&l≋&f &f&n[Хозяин Воздуха]&e&l '
+    tagprefix: '&f[Хозяин]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  ownerearth:
+    tabprefix: '&2&l■&f &2&n[Хозяин Земли]&e&l '
+    tagprefix: '&2[Хозяин]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  ddux:
+    tabprefix: '&0&n[Дух Тьмы]&8 '
+    tagprefix: '&0[Дух Тьмы]&8 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  sdux:
+    tabprefix: '&a&n[Дух Света]&e '
+    tagprefix: '&a[Дух Света]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  avatar:
+    tabprefix: '&b&n[Аватар]&6 '
+    tagprefix: '&b[Аватар]&6 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  blood:
+    tabprefix: '&4&n[Маг Крови]&c '
+    tagprefix: '&4[Маг Крови]&c '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  lfire:
+    tabprefix: '&c&n[Лорд Огня]&e '
+    tagprefix: '&c[Лорд Огня]&e '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  lava:
+    tabprefix: '&6&n[Маг Лавы]&a '
+    tagprefix: '&6[Маг Лавы]&a '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  air:
+    tabprefix: '&f&n[Сенсей Воздуха]&7 '
+    tagprefix: '&f[Сенсей]&7 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  earth:
+    tabprefix: '&2&n[Царь Земли]&a '
+    tagprefix: '&2[Царь]&a '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  chi:
+    tabprefix: '&b&n[Циблокер]&9 '
+    tagprefix: '&b[Циблокер]&9 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  water:
+    tabprefix: '&9&n[Вождь Воды]&3 '
+    tagprefix: '&9[Вождь]&3 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  fire:
+    tabprefix: '&7[Игрок]&7 '
+    tagprefix: '&7[Игрок]&7 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  default:
+    tabprefix: '&7[Игрок]&7 '
+    tagprefix: '&7[Игрок]&7 '
+    tagsuffix: ' %elementtitles_titletab%'
+    tabsuffix: ' %elementtitles_titletab%'
+  example_group:
+    header:
+    - This is an example of per-group header/footer
+    footer:
+    - applied to a group
+  _OTHER_:
+    tabprefix: '%vault-prefix%'
+    tagprefix: '%vault-prefix%'
+    tabsuffix: '%afk%'
+    tagsuffix: '%afk%'
+    customtabname: '%essentialsnick%'
+    customtagname: '%essentialsnick%'
+Users:
+  _NEZNAMY_:
+    tabprefix: '&6&lTAB Author &a'
+    tagprefix: '&6&lTAB &r&a'
+    abovename: '&bOh look, 3 lines of text !'
+    belowname: '&eThere''s only one plugin out there supporting it'
+classic-vanilla-belowname:
+  enabled: true
+  number: '%health%'
+  text: '&4❤'
+enable-collision: true
+revert-collision-rule-in-worlds:
+- revertedworld
+do-not-move-spectators: false
+allow-spectator-bypass-permission: false
+unlimited-nametag-prefix-suffix-mode:
+  enabled: false
+  modify-npc-names: false
+  use-marker-tag-for-1-8-x-clients: false
+  disable-on-boats: false
+per-world-settings:
+  world1:
+    header:
+    - an example of world with custom
+    footer:
+    - header/footer and prefix/suffix
+    Groups:
+      Owner:
+        tabprefix: '&0&l[&a&lOwner&0&l] &a'
+        tagprefix: '&2&lOwner &a'
+  world2-world3:
+    header:
+    - This is a shared header for
+    - world2 and world3
+placeholders:
+  afk-yes: ' &4*&4&lAFK&4*&r'
+  afk-no: ''
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+  remove-strings:
+  - '[]'
+  - < >
+rank-aliases:
+  Admin: '&4&lADMIN'
+  Mod: '&b&lMOD'
+  Premium: '&6&lPREMIUM'
+  Ultra: '&b&lULTRA'
+  Legend: '&a&lLEGEND'
+  Titan: '&c&lTITAN'
+  Youtuber: '&c&lYOUTUBE'
+  _OTHER_: '&7No Rank'
+disable-features-in-worlds:
+  header-footer:
+  - disabledworld
+  tablist-names:
+  - disabledworld
+  nametag:
+  - disabledworld
+  bossbar:
+  - disabledworld
+  belowname:
+  - disabledworld
+  yellow-number:
+  - disabledworld
+placeholderapi-refresh-intervals:
+  default-refresh-interval: 100
+  server:
+    '%server_uptime%': 1000
+    '%server_tps_1_colored%': 1000
+  player:
+    '%player_health%': 200
+    '%player_ping%': 1000
+    '%vault_prefix%': 1000
+  relational:
+    '%rel_factionsuuid_relation_color%': 500
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+  - ignoredworld
+  - build
+  shared-playerlist-world-groups:
+    lobby:
+    - lobby1
+    - lobby2
+    minigames:
+    - paintball
+    - bedwars
+sort-players-by-permissions: false
+fix-pet-names: false
+use-primary-group: true
+primary-group-finding-list:
+- founder
+- gmoder
+- moder
+- builder
+- great
+- ddux
+- sdux
+- avatar
+- blood
+- lfire
+- lava
+- air
+- earth
+- chi
+- water
+- fire
+- default
+assign-groups-by-permissions: false

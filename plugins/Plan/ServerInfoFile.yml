@@ -1,0 +1,5 @@
+# Changing the UUID in this file will make Plan regard your server as a completely new server
+# Tread with caution.
+Server:
+    ID: 5
+    UUID: "c1258702-78c4-4744-aa5c-95da12cd50ca"

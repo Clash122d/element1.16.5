@@ -1,0 +1,816 @@
+menu_title: '&a&l&nСТИХИЯ ЗЕМЛИ. Страница 1'
+open_command: be
+size: 44
+items:
+  "Crumble":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCrumble &7/ &a&lКрамбл"
+    lore:
+        - "&aСоздаёт песок там где Вы захотите."
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift или ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Crumble'
+  "EarthMole":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthMole &7/ &a&lЗемляной Крот"
+    lore:
+        - "&aПозволит двигаться Вам как крот под землей! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthMole'
+  "QuickSand":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lQuickSand &7/ &a&lЗыбучий Песок"
+    lore:
+        - "&aВы создаёте небольшое пространство из песка, и "
+        - "&aесли в него наступит игрок то он увязнет в нём. "
+        - " "
+        - " &a&l☄ &fДлительность: &a12.5 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a30 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] QuickSand'
+  "EarthSense ":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthSense &7/ &a&lЧувство Земли"
+    lore:
+        - "&aВы становитесь слепым, но при этом повышаете чувствительность "
+        - "&aк земле, видя всех игроков и мобов в радиусе 50 блоков, но "
+        - "&aтолько если они стоят прямо на земле. "
+        - " "
+        - " &a&l★ &fПодготовка: &a4 &fсек."
+        - " &a&l☄ &fДлительность: &a10 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a60 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift стоя на земле. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthSense '
+  "EarthSurf":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthSurf &7/ &a&lЗемляной Сёрф"
+    lore:
+        - "&aСпособность позволит Вам создать "
+        - "&aземляную волну на которой Вы "
+        - "&aможете быстро перемещаться!"
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a2-3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthSurf'
+  "Earthquake":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthquake &7/ &a&lРазброс"
+    lore:
+        - "&aИспользуя эту способность, и разбрасывая "
+        - "&aземлю, цели, которые находятся в нужном "
+        - "&aрадиусе, получают большой урон!"
+        - " "
+        - " &a&l☠ &fУрон: &a3 &fед."
+        - " &a&l⌛ &fПерезарядка: &a10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность." 
+    left_click_commands:
+      - '[openguimenu] Earthquake'
+  "Bulwark":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lBulwark &7/ &a&lЗемляной Щит"
+    lore:
+        - "&aВы поднимаете перед собой"
+        - "&aпрочный земляной щит!"
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Bulwark'
+  "EarthTunnel":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthTunnel &7/ &a&lЗемляной Тоннель"
+    lore:
+        - "&aЭта способность позволит проделать "
+        - "&aподземный тоннель. "
+        - " "
+        - " &a&l⚡ &fДальность: &a10 &fблок."
+        - " &a&l⌛ &fПерезарядка: &a0 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthTunnel'
+  "EarthPillar":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthPillar &7/ &a&lЗемляной Столб "
+    lore:
+        - "&aС помощью этой способности Вы"
+        - "&aсоздаёте земляной столб."
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на землю нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthPillar'
+  "Tremorsense":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lTremorsense &7/ &a&lСветлячок"
+    lore:
+        - "&aЭта способность включает и отключает "
+        - "&aосвещение под вашими ногами. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ под блок над собой.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Tremorsense'
+  "Dig":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lDig &7/ &a&lКопатель"
+    lore:
+        - "&aСпособность, грубо говоря, позволит плыть "
+        - "&aВам через всю землю перед Вами! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Dig'
+  "EarthKick":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthKick &7/ &a&lЗемляной Вкид"
+    lore:
+        - "&aИспользуя эту способность, Вы с легкостью "
+        - "&aможете атаковать вашего противника. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на землю нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthKick'
+  "Bulldoze":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lBulldoze &7/ &a&lБульдозер"
+    lore:
+        - "&aСпособность, которая позволит Вам быстро "
+        - "&aи просто прокладывать длинные тоннели.  "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность." 
+    left_click_commands:
+      - '[openguimenu] Bulldoze'
+  "Landslide":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lLandslide &7/ &a&lОползень"
+    lore:
+        - "&aПозволит очень высоко откинуть и подкинуть"
+        - "&aврага. Имеет высокую дальность активации. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LandSlide'
+  "DustDevils":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lDustDevils &7/ &a&lПесчаные Вихри"
+    lore:
+        - "&aПри активации этой способности, Вы "
+        - "&aсобираете всю пыль, песок, камни и гальку, "
+        - "&aкоторую потом преобразуете в вихри! "
+        - " "
+        - " &a&l☠ &fУрон: &a1 &fед."
+        - " &a&l⌛ &fПерезарядка: &a18 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность." 
+    left_click_commands:
+      - '[openguimenu] DustDevils'
+  "CrystalPrison":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCrystalPrison &7/ &a&lИзумрудная Ловушка"
+    lore:
+        - "&aБлагодаря этой способности, Вы можете"
+        - "&aактивировать на вашего противника ловушку, "
+        - "&aв которой он будет обездвижен. "
+        - " "
+        - " &a&l☄ &fДлительность: &a4 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a14 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на противника. "
+        - "&f&o  Расходует 1 изумруд при каждом применении "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] CrystalPrison'
+  "EarthLine":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthLine &7/ &a&lЗемляная Линия"
+    lore:
+        - "&aБыстрая и манёвренная атака землёй. "
+        - " "
+        - " &a&l☠ &fУрон: &a3 &fед."
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на землю,"
+        - "&f   а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthLine'
+  "Miner":
+    material: paper
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lMiner &7/ &a&lШахтёр"
+    lore:
+        - "&aС помощью этой способности можно быстро "
+        - "&aдобывать уголь, железо, лазурит и редстоун. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем нажмите ЛКМ на руду.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Miner'
+  "EarthBlast":
+    material: paper
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthBlast &7/ &a&lЗемляной Выстрел"
+    lore:
+        - "&aИспользуя эту способность, Вы можете"
+        - "&aбросить кусок земли в вашего противника."
+        - " "
+        - " &a&l☠ &fУрон: &a3 &fед."
+        - " &a&l⌛ &fПерезарядка: &a0.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на землю, затем "
+        - "&f   нажмите ЛКМ. "
+        - "&f&o   Кроме того, направлением куска земли "
+        - "&f&o   можно управлять, просто нажимая ЛКМ в "
+        - "&f&o   нужную сторону во время его полёта."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthBlast'
+  "EarthDisc":
+    material: paper
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthDisc &7/ &a&lЗемляной Диск"
+    lore:
+        - "&aВы конструируете из земли самый настоящий "
+        - "&aдиск, который движется куда Вы захотите, "
+        - "&aнанося хороший урон."
+        - " "
+        - " &a&l☠ &fУрон: &a2 &fед."
+        - " &a&l⌛ &fПерезарядка: &a3.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на землю, "
+        - "&f   а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthDisc'
+  "MudSurge":
+    material: paper
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lMudSurge &7/ &a&lГрязевой Бросок"
+    lore:
+        - "&aБлагодаря этой способности, Вы можете"
+        - "&aсоздать и далеко кинуть в Вашего врага "
+        - "&aгрязь, которая нанесёт умеренный урон "
+        - "&aи с некоторым шансом ослепит его. "
+        - " "
+        - " &a&l☠ &fУрон: &a1 &fед."
+        - " &a&l⌛ &fПерезарядка: &a6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на землю, "
+        - "&f   а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MudSurge'
+  "Accretion":
+    material: paper
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lAccretion &7/ &a&lПереполох"
+    lore:
+        - "&aВы подбрасываете куски земли в воздух и"
+        - "&aнаправляете их все в одну точку, при "
+        - "&aпопадании во врага они наносят ему урон и"
+        - "&aзамедляют его. Каждый 1 блок, который попал"
+        - "&aво врага замедляет его на 1 секунду."
+        - " "
+        - " &a&l☠ &fУрон: &a1 &fед."
+        - " &a&l⌛ &fПерезарядка: &a10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на землю, "
+        - "&f   а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Accretion'
+  "SandBlast":
+    material: paper
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lSandBlast &7/ &a&lПесочный Пулемёт"
+    lore:
+        - "&aЭта способность позволит Вам запустить на врага "
+        - "&aогромную кучу песка, нанося ему урон и ослепляя его! "
+        - " "
+        - " &a&l☠ &fУрон: &a3 &fед."
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на песок, а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SandBlast'
+  "SandSurge":
+    material: paper
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lSandSurge &7/ &a&lПесочный Всплеск"
+    lore:
+        - "&aЭта способность включает в себя 2 этапа. "
+        - "&a1 этап, при нажатии Shift, способность действует, "
+        - "&aкак барьер, который защищает от основных атак. "
+        - "&aНа 2 этапе, после нажатия ЛКМ, Вы атакуете врага, "
+        - "&aнанося ему урон и ослепляя его после атаки. "
+        - " "
+        - " &a&l☠ &fУрон: &a1.5 &fед."
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на песок, а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность." 
+    left_click_commands:
+      - '[openguimenu] SandSurge'
+  "EarthShard":
+    material: paper
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthShard &7/ &a&lЗемляной Осколок"
+    lore:
+        - "&aВы можете атаковать земляными "
+        - "&aосколками врагов. "
+        - " "
+        - " &a&l☠ &fУрон: &a1-1.5 &fед."
+        - " &a&l⌛ &fПерезарядка: &a1 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift несколько раз смотря "
+        - "&f   на землю, а затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthShard'
+  "EarthSmash":
+    material: paper
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthSmash &7/ &a&lЗемляная Глыба"
+    lore:
+        - "&aИспользуя эту способность, Вы можете не только"
+        - "&aатаковать врагов глыбой, но и летать на ней! "
+        - " "
+        - " &a&l★ &fПодготовка: &a1.5 &fсек."
+        - " &a&l☠ &fУрон: &a5 &fед."
+        - " &a&l☄ &fДлительность: &a3 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю, и отпустите"
+        - "&f   после появления частиц. "
+        - "&f&o   Вы можете смотря на глыбу нажать Shift "
+        - "&f&o   начать управлять ею, и при этом можете "
+        - "&f&o   её кинуть, нажав ЛКМ. А для того чтобы на "
+        - "&f&o   ней начать летать, зажмите Shift смотря "
+        - "&f&o   на глыбу, и просто нажмите ПКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthSmash'
+  "Catapult":
+    material: paper
+    slot: 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCatapult &7/ &a&lКатапульта"
+    lore:
+        - "&aБлагодаря этой способности, Вы"
+        - "&aможете очень высоко прыгать."
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a7 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift. "
+        - "&f&o   Чем дольше Вы держите, тем выше прыгнете. "
+        - "&f&o   Кроме того, если Вы активируете рядом с "
+        - "&f&o   мобами или игроками, то они тоже взлетят вверх. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Catapult'
+  "EarthGrab":
+    material: paper
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthGrab &7/ &a&lЗемляной Захват"
+    lore:
+        - "&aВы захватываете и обездвиживаете "
+        - "&aВашего противника. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Когда Вы захватили противника, Вы "
+        - "&f&o   можете нажать Shift и отпустить его. "
+        - "&f&o   Кроме того, Вы можете освободиться из"
+        - "&f&o   этой ловушки, нажимайте ПКМ по ней"
+        - "&f&o   когда Вас в неё захватили."
+        - " "
+        - "&f2) Зажмите Shift рядом с "
+        - "&f   выброшенными предметами. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthGrab'
+  "RaiseEarth":
+    material: paper
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lRaiseEarth &7/ &a&lВозведение Стен"
+    lore:
+        - "&aИспользуя эту способность, Вы управляете землей "
+        - "&aи можете возвести большие земляные стены! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на землю нажмите ЛКМ. "
+        - " "
+        - "&f2) Смотря на землю нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] RaiseEarth'
+  "Collapse":
+    material: paper
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCollapse &7/ &a&lКоллапс"
+    lore:
+        - "&aИспользуя эту способность, Вы управляете "
+        - "&aблоками земли опуская их, но только если"
+        - "&aпод ними есть пустое место! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ смотря на землю. "
+        - " "
+        - "&f2) Нажмите Shift смотря на землю. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Collapse'
+  "EarthArmor":
+    material: paper
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthArmor &7/ &a&lЗемляная Броня"
+    lore:
+        - "&aПри активации этой способности, Вы"
+        - "&aполучаете земляную броню, которая "
+        - "&aобеспечивает Вам защиту."
+        - " "
+        - " &a&l☄ &fДлительность: &aдо 17.5 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a7.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите Shift смотря на землю."
+        - " "
+        - "&f2) Нажмите Shift смотря на руду, далее "
+        - "&fпосле применения брони на Вас нажмите ЛКМ. "
+        - " "
+        - "&f&oДля отмены брони зажмите"
+        - "&f&oShift и нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthArmor'
+  "Shockwave":
+    material: paper
+    slot: 31
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lShockwave &7/ &a&lУдарная Волна"
+    lore:
+        - "&aИспользуя эту способность, Вы можете вызывать "
+        - "&aогромную, сносящую все на своем пути ударную волну! "
+        - " "
+        - " &a&l☠ &fУрон: &a4 &fед."
+        - " &a&l⚡ &fДальность: &a15 &fблок."
+        - " &a&l⌛ &fПерезарядка: &a6 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift и отпустите после появления частиц.  "
+        - " "
+        - "&f2) Зажмите Shift, а после появления частиц нажмите ЛКМ. "
+        - " "
+        - "&f3) Во время падения переключитесь на Shockwave. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Shockwave'
+  "ColorSlap":
+    material: paper
+    slot: 32
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lSECRET ABILITY"
+    lore:
+        - "&a&kdasdasdasd"
+        - " "
+        - " &a&l☠ &fУрон: &a5 &fед."
+        - " &a&l⌛ &fПерезарядка: &a25 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность." 
+    left_click_commands:
+      - "[openguimenu] ColorSlap"
+  "Burrow":
+    material: map
+    slot: 33
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lBurrow &7/ &a&lНорка &dCOMBO"
+    lore:
+        - "&aБлагодаря этой способности, Вы опускатесь и"
+        - "&aпрячетесь в создаваемую вами земляную норку. "
+        - "&aК тому же, когда Вы ныряете в норку, Вы тушитесь. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fCollapse (Нажмите ЛКМ по блоку) > Collapse (Зажмите Shift) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "EarthDome":
+    material: map
+    slot: 34
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthDome &7/ &a&lЗемляное Строение &dCOMBO"
+    lore:
+        - "&aЭта способность позволит Вам создать "
+        - "&aстроение из земли, которое окружит вас.  "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fRaiseEarth (Нажмите ПКМ 2 раза) > Shockwave (Нажмите ПКМ) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "Crush":
+    material: map
+    slot: 35
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCrush &7/ &a&lКраш &dCOMBO"
+    lore:
+        - "&aРазрушайте земляные препятствия, которые Вам мешают! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fShockwave (Зажмите Shift) > EarthSmash (Нажмите ЛКМ по блоку) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0=
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmEzNjU0YzlkNmQ3ZGYxZmU2ZDRlNjRjNmI0M2RiY2U4NjQyMTNhOGFkM2JlZWNmZTI0MTkxOTI3MGE2M2ZlOCJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&aОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_earth'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFmYWY2YWM2YzNkZTA5Njk2MTRmZGRhN2ZiNDdiYjgxZGI3NzU0Y2ZiNmY0ZDFjN2VjZDE0M2U1NTViMzlkYSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&aВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "
+  "str2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjUyN2ViYWU5ZjE1MzE1NGE3ZWQ0OWM4OGMwMmI1YTlhOWNhN2NiMTYxOGQ5OTE0YTNkOWRmOGNjYjNjODQifX19
+    slot: 38
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&aПЕРЕХОД НА СТРАНИЦУ 2 ›› "
+    left_click_commands:
+       - '[openguimenu] earth_menu2'

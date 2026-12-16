@@ -1,0 +1,234 @@
+rerrol-settings:
+  time-in-hours: 12
+  price: 31
+
+shop-items:
+  1:
+    name: "&9&lНовогодняя Скорость"
+    lore:
+      - "&7Эффективность VII"
+      - "&7Прочность III"
+      - "&7Починка"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 32
+    amount: 1
+    stock: 7
+    icon: DIAMOND_PICKAXE
+    command: 
+      - "give %player% diamond_pickaxe{display:{Name:'{\"text\":\"Новогодняя Скорость\",\"color\":\"blue\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:efficiency\",lvl:7},{id:\"minecraft:unbreaking\",lvl:3},{id:\"minecraft:mending\",lvl:1}]} 1"
+    shop: true
+  2:
+    name: "&6&lНовогодняя Удача"
+    lore:
+      - "&7Эффективность V"
+      - "&7Удача IV"
+      - "&7Прочность III"
+      - "&7Починка"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 32
+    amount: 1
+    stock: 7
+    icon: DIAMOND_PICKAXE
+    command: 
+      - "give %player% diamond_pickaxe{display:{Name:'{\"text\":\"Новогодняя Удача\",\"color\":\"gold\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:efficiency\",lvl:5},{id:\"minecraft:fortune\",lvl:4},{id:\"minecraft:unbreaking\",lvl:3},{id:\"minecraft:mending\",lvl:1}]} 1"
+    shop: true
+  3:
+    name: "&c&lНовогодняя Добыча"
+    lore:
+      - "&7Острота V"
+      - "&7Добыча V"
+      - "&7Прочность III"
+      - "&7Починка"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 16
+    amount: 1
+    stock: 5
+    icon: DIAMOND_SWORD
+    command: 
+      - "give %player% diamond_sword{display:{Name:'{\"text\":\"Новогодняя Добыча\",\"color\":\"red\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:sharpness\",lvl:5},{id:\"minecraft:looting\",lvl:5},{id:\"minecraft:unbreaking\",lvl:3},{id:\"minecraft:mending\",lvl:1}]} 1"
+  4:
+    name: '&bМаяк'
+    lore:
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: false
+    price: 8
+    amount: 1
+    stock: 8
+    icon: BEACON
+    command: 
+      - "give %player% beacon 1"
+    shop: true
+  5:
+    name: '&cДинамит х64'
+    lore:
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: false
+    price: 16
+    amount: 64
+    stock: 8
+    icon: TNT
+    command: 
+      - "give %player% tnt 64"
+    shop: true
+  6:
+    name: '&eЗолотое зачарованное яблоко'
+    lore:
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 4
+    amount: 1
+    stock: 16
+    icon: ENCHANTED_GOLDEN_APPLE
+    command: 
+      - "give %player% enchanted_golden_apple 1"
+    shop: true
+  7:
+    name: '&fЭксклюзивный Титул «&b&lГолубой Огонёк&f» '
+    lore:
+      - "&7Титул после покупки в /titles"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: false
+    price: 25
+    amount: 1
+    stock: 3
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiZTQxYmYyM2MzY2RmZTNkZGVkNDIyZjQ4NDQ1MzExNDgxM2UxMmY3YjZmODU1OTM1NTJhNTVjMDgwM2MifX19'
+    command: 
+      - "lp user %player% permission set moontitles.aquafire-global true"
+    shop: true
+  8:
+    name: '&fЭксклюзивный Титул «&b&l&6&lЭлементик&f» '
+    lore:
+      - "&7Титул после покупки в /titles"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: false
+    price: 25
+    amount: 1
+    stock: 3
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjRiNTRmM2U2YTcwMTZhMTRlNzZlZWRjNTMwNDBmNDk2MDU4MWJhY2FjODE0ZmZiNTgxNmZhZTFhMTRiMDE4ZCJ9fX0='
+    command: 
+      - "lp user %player% permission set moontitles.elementik-global true"
+    shop: true
+  9:
+    name: '&fЭксклюзивный Титул «&c&lБутерброд&f» '
+    lore:
+      - "&7Титул после покупки в /titles"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: false
+    price: 25
+    amount: 1
+    stock: 3
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ5NjU4OWZiNWMxZjY5Mzg3YjdmYjE3ZDkyMzEyMDU4ZmY2ZThlYmViM2ViODllNGY3M2U3ODE5NjExM2IifX19'
+    command: 
+      - "lp user %player% permission set moontitles.sandwich-global true"
+    shop: true
+  10:
+    name: '&dЗелье Эльфа '
+    lore:
+      - "&7Прилив здоровья IV (1:00)"
+      - "&7Регенерация IV (1:00)"
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 4
+    amount: 1
+    stock: 8
+    icon: POTION
+    command: 
+      - "give %player% potion{CustomPotionEffects:[{Id:21,Amplifier:3,Duration:1200},{Id:10,Amplifier:3,Duration:240}],display:{Name:'{\"text\":\"Зелье Эльфа\",\"color\":\"light_purple\"}'}} 1"
+    shop: true
+  11:
+    name: '&b&lПолный сет Элементаля '
+    lore:
+      - "&7Защита V"
+      - "&7Прочность III"
+      - " "
+      - "&7В сет входит: "
+      - "&7Шлем, Нагрудник "
+      - "&7Поножи, Ботинки. "
+      - " "
+      - " &fЦена: &d%price% Элементов ❖"
+      - " &fОсталось в наличии: &e%stock%&f штук. "
+      - " "
+      - "&aПредметы обновятся через &a&l%hours%&a час. &a&l%minutes%&a мин. "
+      - " "
+      - "&7▶ &7Кликните, чтобы купить. "
+    enchantments: true
+    price: 32
+    amount: 1
+    stock: 4
+    icon: DIAMOND_CHESTPLATE
+    command: 
+      - "give %player% diamond_helmet{display:{Name:'{\"text\":\"Сет Элементаля\",\"color\":\"aqua\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:protection\",lvl:5},{id:\"minecraft:unbreaking\",lvl:3}]} 1"
+      - "give %player% diamond_chestplate{display:{Name:'{\"text\":\"Сет Элементаля\",\"color\":\"aqua\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:protection\",lvl:5},{id:\"minecraft:unbreaking\",lvl:3}]} 1"
+      - "give %player% diamond_leggings{display:{Name:'{\"text\":\"Сет Элементаля\",\"color\":\"aqua\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:protection\",lvl:5},{id:\"minecraft:unbreaking\",lvl:3}]} 1"
+      - "give %player% diamond_boots{display:{Name:'{\"text\":\"Сет Элементаля\",\"color\":\"aqua\",\"bold\":true}'}, Enchantments:[{id:\"minecraft:protection\",lvl:5},{id:\"minecraft:unbreaking\",lvl:3}]} 1"
+    shop: true
+
+messages:
+  player-not-have-balance-buy: '§cУ Вас недостаточно Элементов ❖ для покупки.'
+  player-not-have-balance-rerrol: '§cУ Вас недостаточно Элементов ❖ для обновления.'
+  player-make-rerrol: "&7╭ \n&7│ &fИгрок &b%s &fсделал обновление предметов у &cЭлементаля&f!\n&7│ &fУспевайте купить на &e&l/warp newyear\n&7╰"
+  player-buy-item: '§aВы успешно купили предмет!'
+  global-rerrol: "§7╭ \n§7│ §fТовары у §cЭлементаля§f были автоматически обновлены!\n§7│ §fУспевайте купить на §e§l/warp newyear\n§7╰"

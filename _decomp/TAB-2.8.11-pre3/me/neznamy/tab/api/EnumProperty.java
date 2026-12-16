@@ -1,0 +1,22 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.neznamy.tab.api;
+
+public enum EnumProperty
+{
+    TABPREFIX, 
+    CUSTOMTABNAME, 
+    TABSUFFIX, 
+    TAGPREFIX, 
+    CUSTOMTAGNAME, 
+    TAGSUFFIX, 
+    BELOWNAME, 
+    ABOVENAME;
+    
+    @Override
+    public String toString() {
+        return super.toString().toLowerCase();
+    }
+}

@@ -1,0 +1,11 @@
+# CONFIG FILE SIMPLE-RENAME
+Language: custom
+Metrics: true
+BlackList:
+- blaclistedwords
+BlackListID:
+- air
+CharacterLimit: 40
+Prefix: '&7[&FEC&7]'
+AnvilFeatures: true
+OverrideDefaultFormat: true

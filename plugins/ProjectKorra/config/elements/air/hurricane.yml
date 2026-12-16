@@ -1,0 +1,51 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+damage:
+- 0
+- 0
+- 0
+- 0
+- 1
+captureRadius:
+- 3
+- 6
+- 9
+- 9
+- 9
+duration:
+- 7000
+- 7000
+- 7000
+- 10000
+- 10000
+cooldown: 120000
+item-data:
+  material: PAPER
+  name: <dark_purple>Торнадо</dark_purple>
+  description:
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - "<green>УЛЬТА. </green><white>Создайте гигантский торнадо,</white>"
+  - <white>который затянет оказавшихся рядом</white>
+  - <white>врагов и будет постоянно наносить урон.</white>
+  - <white>С уровнем растет область захвата врагов</white>
+  - ""
+  - <aqua>☠ <white>Урон <aqua><damage> ед.
+  - <aqua>⌛ <white>Перезарядка <aqua><cooldown> сек.
+  - <aqua>⦞ <white>Дистанция <aqua>Средняя
+  - <aqua>▶▶ <white>Скорость <aqua>Медленная
+  - <aqua>⌚ <white>Длительность <aqua><duration> сек.
+  - ""
+  - <dark_red>Каждое применение ульты тратит 30 ур.</dark_red>
+  - <dark_red>опыта и накладывает общее для ульт КД.</dark_red>
+  customModelData: 10095
+model-data-if-not-learned: 10132

@@ -1,0 +1,134 @@
+messages:
+  tasks-were-reset: <gray>◜<newline><white> У тебя есть новые <gold>ежедневные задания<white>!
+    <newline><newline><white> Выполни их все – <yellow>/daily<newline><gray>◟
+  task-claim-success: <white>Вы получили награду (<gold><reward> ⛀<white>) за выполнение
+    ежедневного задания!
+  task-claim-failure-already-claimed: <red>Вы уже получили награду за это задание
+accepted-biomes:
+- PLAINS
+- DESERT
+- FOREST
+- TAIGA
+- SWAMP
+- NETHER_WASTES
+- JUNGLE
+- SAVANNA
+- OCEAN
+- MOUNTAINS
+accepted-mob-types:
+- PIG
+- SHEEP
+- COW
+- CHICKEN
+- LLAMA
+- RABBIT
+- SNOW_GOLEM
+- IRON_GOLEM
+- ZOMBIFIED_PIGLIN
+- CREEPER
+- SKELETON
+- STRAY
+- SPIDER
+- CAVE_SPIDER
+- ZOMBIE
+- HUSK
+- ZOMBIE_VILLAGER
+default-task-reward: 200
+bonus-task-reward: 400
+gui:
+  title: <white><b>▸ <white><b>ЕЖЕДНЕВНЫЕ ЗАДАНИЯ
+  structure:
+  - g g . . . . . g g
+  - g . . . . . . . g
+  - . 1 . 2 . 3 . + .
+  - g . . . . . . . g
+  - g g . . . . . g g
+  custom-items:
+    g:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: ' &6&l⚡ '
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates: {}
+  describing-item-templates:
+    Стандартное, не выполнено:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><gold>ЕЖЕДНЕВНОЕ ЗАДАНИЕ
+      lore:
+      - '%description% '
+      - ''
+      - '<white>Прогресс: <yellow>%progress% из %goal%'
+      - '<white>Награда: <gold>%reward% ⛀'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzhkMjkwMTMzNzM2MWUxOTFkYTMzNTQzYTI5MjdkZmEwMTFmNWViNjk0ZTMxZDUwMWJjY2ExNTI4MWQ0YSJ9fX0=
+    Стандартное, выполнено:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><green>ЕЖЕДНЕВНОЕ ЗАДАНИЕ
+      lore:
+      - '%description% '
+      - ''
+      - '<white>Прогресс: <yellow>%progress% из %goal%'
+      - '<white>Награда: <gold>%reward% ⛀'
+      - ''
+      - <gray>▶ Кликните, чтобы забрать награду.
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGM5MjY5NDQ4YWZmZmY0NDQ1MTc3NTJmNzI1YWJiNDliOTFlZjM4MGU5YmQ3M2Y5YmY5ZDgzNzA0ZWYzZDZiNSJ9fX0=
+    Стандартное, получена награда:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><gray>ЕЖЕДНЕВНОЕ ЗАДАНИЕ ВЫПОЛНЕНО
+      lore:
+      - '%description% '
+      - ''
+      - '<white>Вы получили награду: <gold>%reward% ⛀'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWFiNzM5ZjRjYjAyOGVmMmFjZjM0YTZkYzNiNGZmODVlYWM1Y2E5ODdiNTgzMmJmZGQwZjNjMzM1MWFhNDQzIn19fQ==
+    Бонусное, не выполнено:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><yellow>БОНУСНОЕ ЗАДАНИЕ
+      lore:
+      - '<white>Выполнить 3 ежедневных задания. '
+      - ''
+      - '<white>Прогресс: <yellow>%progress% из %goal%'
+      - '<white>Награда: <gold>%reward% ⛀</gold>, <light_purple>3 ❖</light_purple>'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGUxMDMwMTBkYmUyZGIyYWEwMzczZTYwYTgzZGRlNWJkY2I3NTg0OGM2ZmM3NzU4MzI2ZmVjZjczNDU5NDVlIn19fQ==
+    Бонусное, выполнено:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><green>БОНУСНОЕ ЗАДАНИЕ
+      lore:
+      - '<white>Выполнить 3 ежедневных задания. '
+      - ''
+      - '<white>Прогресс: <yellow>%progress% из %goal%'
+      - '<white>Награда: <gold>%reward% ⛀</gold>, <light_purple>3 ❖</light_purple>'
+      - ''
+      - <gray>▶ Кликните, чтобы забрать награду.
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdhMzcwMzgzODc1NThkYjY1ZmRlOTMyNGMxZTU3MjlmYmIzNDkwYWM2YWFkZDc3MjVmZjJjN2ExZmU2In19fQ==
+    Бонусное, получена награда:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <bold><gray>БОНУСНОЕ ЗАДАНИЕ ВЫПОЛНЕНО
+      lore:
+      - '<white>Выполнить 3 ежедневных задания. '
+      - ''
+      - '<white>Вы получили награду: <gold>%reward% ⛀</gold>, <light_purple>3 ❖</light_purple>'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZlNjY0NWE0NDBmNzNiZmI4ZDI3NGY0YTFiMGNkMDI3MWY1MjIzM2FiZDA3YTQ3N2IxZTdkZDdlODRiNGJkIn19fQ==
+completed-toast-command: announcerplus sendtoast <player> diamond challenge "<green>Ежедневное
+  задание выполнено!" "<yellow>Заберите награду - /daily"
+bonus-task-commands:
+- points give {PLAYER} 3

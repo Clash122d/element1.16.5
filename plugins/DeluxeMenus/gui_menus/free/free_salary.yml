@@ -1,0 +1,835 @@
+menu_title: '&f&l▸ &f&l&nЗАРПЛАТА'
+open_command: salary
+size: 27
+items:
+  "1":
+    material: GOLD_INGOT
+    slot: 2
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.default
+    display_name: "&fЗарплата &7[Игрок]"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &6500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &6500 ⛀'
+      - '[console] eco give %player_name% 500'
+      - '[console] lp user %player_name% permission settemp freesalary.default false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.defaultcooldown true 1h'
+  "2":
+    material: GOLD_INGOT
+    slot: 3
+    priority: 1
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.water
+    display_name: "&fЗарплата &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &6750 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[console] eco give %player_name% 750'
+      - '[console] lp user %player_name% permission settemp freesalary.water false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.watercooldown true 1h'
+  "3":
+    material: GOLD_INGOT
+    slot: 4
+    priority: 1
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.chi
+    display_name: "&fЗарплата &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &61000 ⛀'
+      - '[console] eco give %player_name% 1000'
+      - '[console] lp user %player_name% permission settemp freesalary.chi false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.chicooldown true 1h'
+  "4":
+    material: GOLD_INGOT
+    slot: 5
+    priority: 1
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.earth
+    display_name: "&fЗарплата &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61250 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &61250 ⛀'
+      - '[console] eco give %player_name% 1250'
+      - '[console] lp user %player_name% permission settemp freesalary.earth false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.earthcooldown true 1h'
+  "5":
+    material: GOLD_INGOT
+    slot: 6
+    priority: 1
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.air
+    display_name: "&fЗарплата &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &61500 ⛀'
+      - '[console] eco give %player_name% 1500'
+      - '[console] lp user %player_name% permission settemp freesalary.air false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.aircooldown true 1h'
+  "6":
+    material: GOLD_INGOT
+    slot: 11
+    priority: 1
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.lava
+    display_name: "&fЗарплата &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &62000 ⛀'
+      - '[console] eco give %player_name% 2000'
+      - '[console] lp user %player_name% permission settemp freesalary.lava false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.lavacooldown true 1h'
+  "7":
+    material: GOLD_INGOT
+    slot: 12
+    priority: 1
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.lfire
+    display_name: "&fЗарплата &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &62500 ⛀'
+      - '[console] eco give %player_name% 2500'
+      - '[console] lp user %player_name% permission settemp freesalary.lfire false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.lfirecooldown true 1h'
+  "8":
+    material: GOLD_INGOT
+    slot: 13
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.blood
+    display_name: "&fЗарплата &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &63000 ⛀'
+      - '[console] eco give %player_name% 3000'
+      - '[console] lp user %player_name% permission settemp freesalary.blood false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.bloodcooldown true 1h'
+  "9":
+    material: GOLD_INGOT
+    slot: 14
+    priority: 1
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.avatar
+    display_name: "&fЗарплата &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &63500 ⛀'
+      - '[console] eco give %player_name% 3500'
+      - '[console] lp user %player_name% permission settemp freesalary.avatar false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.avatarcooldown true 1h'
+  "10":
+    material: GOLD_INGOT
+    slot: 15
+    priority: 1
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.sdux
+    display_name: "&fЗарплата &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &64000 ⛀'
+      - '[console] eco give %player_name% 4000'
+      - '[console] lp user %player_name% permission settemp freesalary.sdux false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.sduxcooldown true 1h'
+  "11":
+    material: GOLD_INGOT
+    slot: 21
+    priority: 1
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.ddux
+    display_name: "&fЗарплата &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &64500 ⛀'
+      - '[console] eco give %player_name% 4500'
+      - '[console] lp user %player_name% permission settemp freesalary.ddux false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.dduxcooldown true 1h'
+  "12":
+    material: GOLD_INGOT
+    slot: 22
+    priority: 1
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.great
+    display_name: "&fЗарплата &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &65000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &65000 ⛀'
+      - '[console] eco give %player_name% 5000'
+      - '[console] lp user %player_name% permission settemp freesalary.great false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.greatcooldown true 1h'
+  "13":
+    material: GOLD_INGOT
+    slot: 23
+    priority: 1
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.theruler
+    display_name: "&fЗарплата &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &67500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали зарплату в размере &67500 ⛀'
+      - '[console] eco give %player_name% 7500'
+      - '[console] lp user %player_name% permission settemp freesalary.theruler false 1h'
+      - '[console] lp user %player_name% permission settemp freesalary.therulercooldown true 1h'
+##########################################################
+  "2_no":
+    material: GOLD_INGOT
+    slot: 3
+    priority: 3
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &6750 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "3_no":
+    material: GOLD_INGOT
+    slot: 4
+    priority: 3
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "4_no":
+    material: GOLD_INGOT
+    slot: 5
+    priority: 3
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61250 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "5_no":
+    material: GOLD_INGOT
+    slot: 6
+    priority: 3
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "6_no":
+    material: GOLD_INGOT
+    slot: 11
+    priority: 3
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "7_no":
+    material: GOLD_INGOT
+    slot: 12
+    priority: 3
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "8_no":
+    material: GOLD_INGOT
+    slot: 13
+    priority: 3
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "9_no":
+    material: GOLD_INGOT
+    slot: 14
+    priority: 3
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "10_no":
+    material: GOLD_INGOT
+    slot: 15
+    priority: 3
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "11_no":
+    material: GOLD_INGOT
+    slot: 21
+    priority: 3
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "12_no":
+    material: GOLD_INGOT
+    slot: 22
+    priority: 3
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &65000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "13_no":
+    material: GOLD_INGOT
+    slot: 23
+    priority: 3
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fЗарплата &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &67500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "1_no_no":
+    material: GOLD_INGOT
+    slot: 2
+    priority: 2
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.defaultcooldown
+    display_name: "&fЗарплата &7[Игрок]"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &6500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.default%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "2_no_no":
+    material: GOLD_INGOT
+    slot: 3
+    priority: 2
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.watercooldown
+    display_name: "&fЗарплата &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &6750 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.water%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "3_no_no":
+    material: GOLD_INGOT
+    slot: 4
+    priority: 2
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.chicooldown
+    display_name: "&fЗарплата &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.chi%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "4_no_no":
+    material: GOLD_INGOT
+    slot: 5
+    priority: 2
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.earthcooldown
+    display_name: "&fЗарплата &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61250 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.earth%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "5_no_no":
+    material: GOLD_INGOT
+    slot: 6
+    priority: 2
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.aircooldown
+    display_name: "&fЗарплата &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &61500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.air%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "6_no_no":
+    material: GOLD_INGOT
+    slot: 11
+    priority: 2
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.lavacooldown
+    display_name: "&fЗарплата &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.lava%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "7_no_no":
+    material: GOLD_INGOT
+    slot: 12
+    priority: 2
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.lfirecooldown
+    display_name: "&fЗарплата &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &62500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.lfire%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "8_no_no":
+    material: GOLD_INGOT
+    slot: 13
+    priority: 2
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.bloodcooldown
+    display_name: "&fЗарплата &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.blood%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "9_no_no":
+    material: GOLD_INGOT
+    slot: 14
+    priority: 2
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.avatarcooldown
+    display_name: "&fЗарплата &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &63500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.avatar%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "10_no_no":
+    material: GOLD_INGOT
+    slot: 15
+    priority: 2
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.sduxcooldown
+    display_name: "&fЗарплата &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.sdux%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "11_no_no":
+    material: GOLD_INGOT
+    slot: 21
+    priority: 2
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.dduxcooldown
+    display_name: "&fЗарплата &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &64500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.ddux%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "12_no_no":
+    material: GOLD_INGOT
+    slot: 22
+    priority: 2
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.greatcooldown
+    display_name: "&fЗарплата &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &65000 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.great%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "13_no_no":
+    material: GOLD_INGOT
+    slot: 23
+    priority: 2
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freesalary.therulercooldown
+    display_name: "&fЗарплата &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fРазмер зарплаты: &67500 ⛀"
+        - "&b▪ &fЗадержка на получение: &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freesalary.theruler%"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Подождите окончания задержки!"
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 7
+        - 8
+        - 9
+        - 17
+        - 19
+        - 25
+        - 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Бесплатные подарки"
+    left_click_commands:
+      - '[openguimenu] free_menu'

@@ -1,0 +1,20 @@
+location: tutorial2:-45.4:38:-38,2
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fНадеемся, вам понравится &eElementCraft&f!'
+    height: 0.25
+  - content: '  '
+    height: 0.25
+  - content: '&fЗапомните две самые &cважные &fкоманды:'
+    height: 0.25
+  - content: '&b&l/help &8- &fполучить помощь'
+    height: 0.25
+  - content: '&b&l/menu &8- &fоткрыть меню сервера'
+    height: 0.25
+  actions: {}

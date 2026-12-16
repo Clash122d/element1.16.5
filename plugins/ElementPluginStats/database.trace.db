@@ -1,0 +1,106 @@
+2025-01-21 20:13:35 jdbc[9]: exception
+java.sql.SQLException: GeneralError
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.convert(DbException.java:400)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.toSQLException(DbException.java:367)
+	at ru.elementcraft.commons.__libraries__.h2.message.TraceObject.logAndConvert(TraceObject.java:365)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:368)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.PoolBase.quietlyCloseConnection(PoolBase.java:142)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.HikariPool.lambda$closeConnection$1(HikariPool.java:458)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.NoClassDefFoundError: ru/elementcraft/commons/__libraries__/h2/table/TableType
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.getDependentTable(Database.java:1597)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSchemaObject(Database.java:1652)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.closeImpl(Database.java:1192)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.close(Database.java:1144)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSession(Database.java:1072)
+	at ru.elementcraft.commons.__libraries__.h2.engine.SessionLocal.close(SessionLocal.java:899)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:360)
+	... 5 more
+Caused by: java.lang.ClassNotFoundException: ru.elementcraft.commons.__libraries__.h2.table.TableType
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:155)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:114)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 12 more
+2025-01-28 21:47:07 jdbc[262]: exception
+ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcSQLNonTransientException: (Message HY000 not found) [50000-214]
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.getJdbcSQLException(DbException.java:554)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.getJdbcSQLException(DbException.java:477)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.get(DbException.java:212)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.convert(DbException.java:391)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.toSQLException(DbException.java:367)
+	at ru.elementcraft.commons.__libraries__.h2.message.TraceObject.logAndConvert(TraceObject.java:365)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:368)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.PoolBase.quietlyCloseConnection(PoolBase.java:142)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.HikariPool.lambda$closeConnection$1(HikariPool.java:458)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NoClassDefFoundError: ru/elementcraft/commons/__libraries__/h2/table/TableType
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.getDependentTable(Database.java:1597)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSchemaObject(Database.java:1652)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.closeImpl(Database.java:1192)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.close(Database.java:1144)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSession(Database.java:1072)
+	at ru.elementcraft.commons.__libraries__.h2.engine.SessionLocal.close(SessionLocal.java:899)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:360)
+	... 5 more
+Caused by: java.lang.ClassNotFoundException: ru.elementcraft.commons.__libraries__.h2.table.TableType
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:155)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:114)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 12 more
+2025-01-28 22:07:31 jdbc[67]: exception
+ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcSQLNonTransientException: (Message HY000 not found) [50000-214]
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.getJdbcSQLException(DbException.java:554)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.getJdbcSQLException(DbException.java:477)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.get(DbException.java:212)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.convert(DbException.java:391)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.toSQLException(DbException.java:367)
+	at ru.elementcraft.commons.__libraries__.h2.message.TraceObject.logAndConvert(TraceObject.java:365)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:368)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.PoolBase.quietlyCloseConnection(PoolBase.java:142)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.HikariPool.lambda$closeConnection$1(HikariPool.java:458)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NoClassDefFoundError: ru/elementcraft/commons/__libraries__/h2/table/TableType
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.getDependentTable(Database.java:1597)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSchemaObject(Database.java:1652)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.closeImpl(Database.java:1192)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.close(Database.java:1144)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSession(Database.java:1072)
+	at ru.elementcraft.commons.__libraries__.h2.engine.SessionLocal.close(SessionLocal.java:899)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:360)
+	... 5 more
+Caused by: java.lang.ClassNotFoundException: ru.elementcraft.commons.__libraries__.h2.table.TableType
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:155)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:114)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 12 more
+2025-01-29 13:32:21 jdbc[197]: exception
+java.sql.SQLException: GeneralError
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.convert(DbException.java:400)
+	at ru.elementcraft.commons.__libraries__.h2.message.DbException.toSQLException(DbException.java:367)
+	at ru.elementcraft.commons.__libraries__.h2.message.TraceObject.logAndConvert(TraceObject.java:365)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:368)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.PoolBase.quietlyCloseConnection(PoolBase.java:142)
+	at ru.elementcraft.commons.__libraries__.com.zaxxer.hikari.pool.HikariPool.lambda$closeConnection$1(HikariPool.java:458)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NoClassDefFoundError: ru/elementcraft/commons/__libraries__/h2/table/TableType
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.getDependentTable(Database.java:1597)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSchemaObject(Database.java:1652)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.closeImpl(Database.java:1192)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.close(Database.java:1144)
+	at ru.elementcraft.commons.__libraries__.h2.engine.Database.removeSession(Database.java:1072)
+	at ru.elementcraft.commons.__libraries__.h2.engine.SessionLocal.close(SessionLocal.java:899)
+	at ru.elementcraft.commons.__libraries__.h2.jdbc.JdbcConnection.close(JdbcConnection.java:360)
+	... 5 more
+Caused by: java.lang.ClassNotFoundException: ru.elementcraft.commons.__libraries__.h2.table.TableType
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:155)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:114)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 12 more

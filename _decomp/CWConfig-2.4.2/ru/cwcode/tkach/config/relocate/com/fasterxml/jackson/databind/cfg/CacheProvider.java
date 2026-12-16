@@ -1,0 +1,23 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.cfg;
+
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JsonSerializer;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.util.TypeKey;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.SerializationConfig;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JsonDeserializer;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JavaType;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.util.LookupCache;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.DeserializationConfig;
+import java.io.Serializable;
+
+public interface CacheProvider extends Serializable
+{
+    LookupCache<JavaType, JsonDeserializer<Object>> forDeserializerCache(final DeserializationConfig p0);
+    
+    LookupCache<TypeKey, JsonSerializer<Object>> forSerializerCache(final SerializationConfig p0);
+    
+    LookupCache<Object, JavaType> forTypeFactory();
+}

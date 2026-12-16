@@ -1,0 +1,9 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.redisson.api;
+
+public interface RListMultimapCacheNative<K, V> extends RListMultimap<K, V>, RMultimapCache<K, V>
+{
+}

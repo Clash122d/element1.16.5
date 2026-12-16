@@ -1,0 +1,432 @@
+hud-send-period: 10
+cooldown-frames: 4
+menu-hud-arrow: '§f:offset_-80::train4::offset_29:'
+info-item:
+  name: '&eПОМОЩЬ'
+  lore: "&fЭто меню способностей. \n&fПеретаскивай способки вниз\n&fна панель, что\
+    бы использовать.\n\n&aХочешь быстро привязать?\n&fЖми цифры 1–9 или пиши:\n&f/b\
+    \ bind (название способки)"
+messages:
+  ability-disabled: §r §7Откл. Жми Shift+F
+  click-to-bind: |2-
+
+    &7▶ Кликните, чтобы привязать способность,
+    &7 а затем поместите её в панель быстрого доступа
+  passive-ability: |2-
+
+    &7▶ Это пассивная способность, нажмите, чтобы переключить
+  combo-ability: |2-
+
+    &7▶ Это комбо, его нельзя привязывать
+    &7▶ Для активации выполните указанные действия со способками.
+  click-to-clear: |2-
+
+    &7▶ Нажмите Q, чтобы отвязать способность
+  click-to-upgrade: Нажмите чтобы вложить уровень
+  next-page: Переход на страницу %page% >>
+  prev-page: << Переход на страницу %page%
+  back-to-menu: '&c<<< Вернуться в меню стихий'
+  binding-help: §7Чтобы забиндить способность, поместите её в золотистый ряд в нижней
+    части меню
+  name-format-combo: '%ability% &d&lCOMBO'
+  name-format-passive: '%ability% &e&lPASSIVE'
+  ability-disabled-region: §r §7Тут способности отключены!
+binding:
+  __default__:
+    color: '&c'
+    name: Выбор абилок
+    models:
+      ability: air
+    abilities: []
+  adv:
+    color: '&e&l'
+    name: УЛУЧШЕННЫЕ СПОСОБНОСТИ
+    abilities:
+    - SurgeAdm
+    - OctopusFormAdm
+    - WaterSpoutAdm
+    - FrostBreathAdm
+    - Ravager
+    - PhaseChangeAdm
+    - EarthTunnelAdm
+    - CrystalPrisonAdm
+    - ExplosiveGrowthAdm
+    - AirShieldAdm
+    - TornadoAdm
+    - GaleGustAdm
+    - FireVortexAdm
+    - CombustionAdm
+    - FireShotsAdm
+    - LavaFlowAdm
+    models:
+      ability: ruler
+  fire:
+    color: '&c&l'
+    name: СТИХИЯ ОГНЯ
+    abilities:
+    - FireBall
+    - Explode
+    - FireJet
+    - FireBreath
+    - FireDisc
+    - FireVortex
+    - WallOfFire
+    - FireComet
+    - Combustion
+    - FireSpear
+    - FireShots
+    - DragonsBreath
+    - DragonsComet
+    - DragonsScales
+    - DragonFire
+    - Blaze
+    - FireShield
+    - FireBlast
+    - FireBurst
+    - HeatControl
+    - DragonSpin
+    - DragonsSlam
+    - FireSwirl
+    - FireSpin
+    - Boil
+    - JetBlast
+    - FireKick
+    - JetBlaze
+    - FireWheel
+    - Illumination
+    models:
+      ability: fire
+  air:
+    color: '&f&l'
+    name: СТИХИЯ ВОЗДУХА
+    abilities:
+    - AirBlade
+    - Mirage
+    - AirShield
+    - Flatulate
+    - GaleGust
+    - AirBreath
+    - AirSpout
+    - AirPunch
+    - AirGlide
+    - Zephyr
+    - Tornado
+    - AirLift
+    - Meditate
+    - Suffocate
+    - SonicBlast
+    - AirScooter
+    - AirSaws
+    - AirCocoon
+    - Pressure
+    - AirSwipe
+    - AirSuction
+    - AirBlast
+    - AirBurst
+    - ColorSwipe
+    - AirFlow
+    - Tailwind
+    - AirSpray
+    - AirDash
+    - AirSpin
+    - SummonSelf
+    - AirSlam
+    - Twister
+    - AirStream
+    - AirSweep
+    - AirWheel
+    - AirSaturation
+    - AirAgility
+    - GracefulDescent
+    models:
+      ability: air
+  avatar:
+    color: '&b&l'
+    name: СПОСОБНОСТИ АВАТАРА
+    abilities:
+    - AvatarState
+    - SpiritBeam
+    - EnergyBeam
+    - ElementSphere
+    - AbilityControl
+    models:
+      ability: avatar
+  blood:
+    color: '&4&l'
+    name: СТИХИЯ КРОВИ
+    abilities:
+    - BloodLet
+    - Bloodbending
+    - BloodShards
+    - BloodRip
+    - BloodPuppet
+    - Transfusion
+    models:
+      ability: blood
+  chi:
+    color: '&3&l'
+    name: СТИХИЯ ЦИ
+    abilities:
+    - HighJump
+    - WarriorStance
+    - Smokescreen
+    - NinjaStance
+    - AcrobatStance
+    - DaggerThrow
+    - Jab
+    - SideStep
+    - RapidPunch
+    - QuickStrike
+    - SwiftKick
+    - Backstab
+    - ChestPalm
+    - PressurePoint
+    - Bola
+    - Paralyze
+    - ColorScreen
+    - FlyingKick
+    - Immobilize
+    - ChiSaturation
+    - Camouflage
+    - Acrobatics
+    - Dodging
+    models:
+      ability: chi
+  darkspirit:
+    color: '&8&l'
+    name: СПОСОБНОСТИ ДУХА ТЬМЫ
+    abilities:
+    - Shackle
+    - Strike
+    - Float
+    - Corruption
+    - Vanish
+    - Intoxicate
+    - Possess
+    - Shadow
+    - Onslaught
+    - DarkBeam
+    - BackShadow
+    - Agility
+    - Infest
+    - Skyrocket
+    - Pandemonium
+    - Phase
+    - Nightmare
+    - SinisterAura
+    - DarkAlliance
+    models:
+      ability: dark
+  earth:
+    color: '&a&l'
+    name: СТИХИЯ ЗЕМЛИ
+    abilities:
+    - EarthKick
+    - Crumble
+    - EarthMole
+    - QuickSand
+    - EarthSense
+    - EarthSurf
+    - Earthquake
+    - Bulwark
+    - EarthTunnel
+    - EarthPillar
+    - Tremorsense
+    - Dig
+    - Bulldoze
+    - Landslide
+    - DustDevils
+    - CrystalPrison
+    - EarthLine
+    - Miner
+    - EarthBlast
+    - EarthDisc
+    - MudSurge
+    - Accretion
+    - SandBlast
+    - SandSurge
+    - EarthShard
+    - EarthSmash
+    - Catapult
+    - EarthGrab
+    - RaiseEarth
+    - Collapse
+    - EarthArmor
+    - Shockwave
+    - ColorSlap
+    - Burrow
+    - EarthDome
+    - Crush
+    - Stalagmites
+    - Crevice
+    - EarthRift
+    - RockSlide
+    - EarthPillars
+    - Toss
+    - LandLaunch
+    - DensityShift
+    models:
+      ability: earth
+  lightning:
+    color: '&c&l'
+    name: ЛОРД ОГНЯ
+    abilities:
+    - Discharge
+    - DragonsBolt
+    - Redirect
+    - LightningBurst
+    - Lightning
+    - ArcSpark
+    - BoomBurst
+    - FireJab
+    - FireSpray
+    - FireDrive
+    - FireBlade
+    - DragonsJet
+    - RagingFire
+    - FlameRush
+    models:
+      ability: electro
+  energy:
+    color: '&5&l'
+    name: СТИХИЯ ЭНЕРГИИ
+    abilities:
+    - EnergyDash
+    - PowerVines
+    - EnergyBlast
+    - EnergyTp
+    - EnergyHole
+    - EnergyRage
+    - EnergySphere
+    - EnergyFists
+    - PowerfulSplash
+    - EnergyState
+    - Escape
+    models:
+      ability: energy
+  lava:
+    color: '&6&l'
+    name: СТИХИЯ ЛАВЫ
+    abilities:
+    - LavaFlux
+    - MagmaSlap
+    - IgneousShift
+    - RockWrecker
+    - LavaThrow
+    - LavaDisc
+    - LavaLine
+    - Erupt
+    - LavaStream
+    - Fissure
+    - LavaTendril
+    - LavaFlow
+    - MagmaMelt
+    - MagmaBlast
+    models:
+      ability: lava
+  lightspirit:
+    color: '&f&l'
+    name: СПОСОБНОСТИ ДУХА СВЕТА
+    abilities:
+    - Float
+    - Safeguard
+    - Vanish
+    - Wish
+    - Enlightenment
+    - Possess
+    - Orb
+    - LightBeam
+    - Agility
+    - Alleviate
+    - Shelter
+    - SkyRocket
+    - Rejuvenate
+    - Sanctuary
+    - Awakening
+    - Phase
+    - WishfulThinking
+    - Afterglow
+    models:
+      ability: light
+  metal:
+    color: '&2&l'
+    name: СТИХИЯ МЕТАЛЛА
+    abilities:
+    - MetalWhip
+    - MetalHook
+    - Extraction
+    - MetalShots
+    - MetalFragments
+    - GoldDigger
+    - MetalStrips
+    - MetalClips
+    - FerroControl
+    models:
+      ability: metal
+  plant:
+    color: '&9&l'
+    name: СТИХИЯ РАСТЕНИЙ
+    abilities:
+    - PlantArmor
+    - PlantBlast
+    - Lumberjack
+    - RapidGrowth
+    - LeafStorm
+    models:
+      ability: plant
+  sound:
+    color: '&7&l'
+    name: СТИХИЯ ЗВУКА
+    abilities:
+    - SoundBlock
+    - BurstBeam
+    - NoiseBlast
+    - SonicVortex
+    - SoundTherapy
+    - HypersonicBeam
+    - DiaphragmRoar
+    - Dissonance
+    - SoundTrap
+    - AcousticImpact
+    - DissonanceTrap
+    models:
+      ability: sound
+  water:
+    color: '&9&l'
+    name: СТИХИЯ ВОДЫ
+    abilities:
+    - SnowballStrike
+    - FrostBreath
+    - Drain
+    - WakeFishing
+    - IceWall
+    - IceClaws
+    - AquaFit
+    - IceBlast
+    - FrostTrap
+    - FrostCuffs
+    - IceSpit
+    - WaterManipulation
+    - OctopusForm
+    - Surge
+    - PhaseChange
+    - WaterBubble
+    - HealingWaters
+    - IceSpike
+    - HydroTherapy
+    - WaterSpout
+    - Torrent
+    - WaterArms
+    - IceWave
+    - Maelstrom
+    - WaterBlock
+    - IceCatapult
+    - Mist
+    - Shatter
+    - WaterGimbal
+    - IceBullet
+    - WaterFlow
+    - Skate
+    - FastSwim
+    models:
+      ability: water

@@ -1,0 +1,30 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_metrics
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+statistics:
+  pvp-zones:
+    pvp:
+    - pvp_arena
+  spawn-zones:
+    spawn:
+    - spawn
+  max-party-radius: 24.0
+  server-name: grief5
+  choose-command: /choose
+  ignored-abilities:
+  - Tremorsense
+  - HealingWaters
+  - Illumination
+  - WallRun
+  origin-world-name: world
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+server-name: grief5

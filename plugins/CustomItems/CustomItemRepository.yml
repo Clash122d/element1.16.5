@@ -1,0 +1,244 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+entries:
+- !<customFurnace>
+  key: custom_items:custom_furnace
+  cookSpeedMultiplier: 3.0
+- !<unbreakableAnvil>
+  key: custom_items:unbreakable_anvil
+- !<mendingItem>
+  key: custom_items:mending_item
+  cooldown: 1000
+  particles:
+    particle: REDSTONE
+    color:
+      RED: 255
+      BLUE: 0
+      GREEN: 0
+    amount: 0
+    dX: 0.0
+    dY: 0.0
+    dZ: 0.0
+    range: 5.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<antimage>
+  key: custom_items:antimag
+  range: 10.0
+  effectDuration: 60000
+  cooldown: 240000
+  particles:
+    particle: REDSTONE
+    color:
+      RED: 225
+      BLUE: 255
+      GREEN: 156
+    amount: 0
+    dX: 0.0
+    dY: -0.7
+    dZ: 0.0
+    range: 10.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<chronos>
+  key: custom_items:chronos
+  range: 10.0
+  cooldownModifier: 3.0
+  effectDuration: 60000
+  cooldown: 80000
+  particles:
+    particle: REDSTONE
+    color:
+      RED: 188
+      BLUE: 40
+      GREEN: 188
+    amount: 0
+    dX: 0.0
+    dY: -0.7
+    dZ: 0.0
+    range: 10.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<customTnt>
+  key: custom_items:tnt_plus
+  yield: 6.0
+  isIncendiary: false
+  fuseTicks: 60
+  activatedWith:
+  - FLINT_AND_STEEL
+  - FIRE_CHARGE
+  breakUnbreakableBlocks: []
+  unbreakableBlocksBreakRange: 3
+- !<customTnt>
+  key: custom_items:tnt_plus_plus
+  yield: 13.0
+  isIncendiary: false
+  fuseTicks: 60
+  activatedWith:
+  - FLINT_AND_STEEL
+  - FIRE_CHARGE
+  breakUnbreakableBlocks: []
+  unbreakableBlocksBreakRange: 3
+- !<customTnt>
+  key: custom_items:razrushitel
+  yield: 3.0
+  isIncendiary: false
+  fuseTicks: 60
+  activatedWith:
+  - FLINT_AND_STEEL
+  - FIRE_CHARGE
+  breakUnbreakableBlocks:
+  - OBSIDIAN
+  - NETHERITE_BLOCK
+  unbreakableBlocksBreakRange: 3
+- !<customTnt>
+  key: custom_items:yaderka
+  yield: 3.0
+  isIncendiary: false
+  fuseTicks: 60
+  activatedWith:
+  - FLINT_AND_STEEL
+  - FIRE_CHARGE
+  breakUnbreakableBlocks:
+  - OBSIDIAN
+  - WATER
+  - NETHERITE_BLOCK
+  unbreakableBlocksBreakRange: 3
+- !<potionEffect>
+  key: custom_items:durman
+  range: 10.0
+  cooldown: 45000
+  effects:
+  - effect: WITHER
+    duration: 200
+    amplifier: 2
+    ambient: true
+    has-particles: true
+    has-icon: true
+  - effect: SLOW
+    duration: 100
+    amplifier: 4
+    ambient: true
+    has-particles: true
+    has-icon: true
+  - effect: SLOW_DIGGING
+    duration: 100
+    amplifier: 4
+    ambient: true
+    has-particles: true
+    has-icon: true
+  - effect: CONFUSION
+    duration: 60
+    amplifier: 1
+    ambient: true
+    has-particles: true
+    has-icon: true
+  - effect: BLINDNESS
+    duration: 60
+    amplifier: 1
+    ambient: true
+    has-particles: true
+    has-icon: true
+  particles:
+    particle: REDSTONE
+    color:
+      RED: 76
+      BLUE: 153
+      GREEN: 0
+    amount: 0
+    dX: 0.0
+    dY: -0.7
+    dZ: 0.0
+    range: 10.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<potionEffect>
+  key: custom_items:svetlyachok
+  range: 10.0
+  cooldown: 60000
+  effects:
+  - effect: GLOWING
+    duration: 600
+    amplifier: 1
+    ambient: true
+    has-particles: true
+    has-icon: true
+  - effect: BLINDNESS
+    duration: 20
+    amplifier: 1
+    ambient: true
+    has-particles: true
+    has-icon: true
+  particles:
+    particle: REDSTONE
+    color:
+      RED: 252
+      BLUE: 93
+      GREEN: 186
+    amount: 0
+    dX: 0.0
+    dY: -0.7
+    dZ: 0.0
+    range: 10.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<schematic>
+  schematic: trap.schem
+  key: custom_items:trapka
+  duration: 15000
+  cooldown: 30000
+  dX: -2
+  dY: -1
+  dZ: -2
+  flags:
+    PVP: allow
+  particlesData:
+    particle: REDSTONE
+    color:
+      RED: 255
+      BLUE: 0
+      GREEN: 0
+    amount: 0
+    dX: 0.0
+    dY: -0.7
+    dZ: 0.0
+    range: 0.0
+    density: 0.25
+    viewDistance: 50.0
+  allowedActions:
+  - RIGHT_CLICK_BLOCK
+  - RIGHT_CLICK_AIR
+- !<spawnerBreakerTnt>
+  key: custom_items:spawnokrad
+  yield: 2.0
+  isIncendiary: false
+  fuseTicks: 60
+  activatedWith:
+  - FLINT_AND_STEEL
+  - FIRE_CHARGE
+  spawnerDropChance: 0.75
+  baseSpawnerSNBT: "{id:\"minecraft:spawner\",rtagDataVersion:16.03f,tag:{BlockEntityTag:{SpawnData:{id:\"{TYPE}\"},SpawnPotentials:[{Weight:1,Entity:{id:\"{TYPE}\"}}]}},Count:1b}"

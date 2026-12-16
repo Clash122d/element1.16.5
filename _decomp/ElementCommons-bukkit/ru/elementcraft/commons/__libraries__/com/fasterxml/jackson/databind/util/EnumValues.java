@@ -1,0 +1,209 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.util;
+
+import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.Arrays;
+import java.util.Collection;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.EnumNamingStrategy;
+import java.util.List;
+import java.util.ArrayList;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.AnnotationIntrospector;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.cfg.DatatypeFeature;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.cfg.EnumFeature;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.cfg.MapperConfig;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.SerializationFeature;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.introspect.AnnotatedClass;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.databind.SerializationConfig;
+import java.util.EnumMap;
+import ru.elementcraft.commons.__libraries__.com.fasterxml.jackson.core.SerializableString;
+import java.io.Serializable;
+
+public final class EnumValues implements Serializable
+{
+    private static final long serialVersionUID = 1L;
+    private final Class<Enum<?>> _enumClass;
+    private final Enum<?>[] _values;
+    private final SerializableString[] _textual;
+    private transient EnumMap<?, SerializableString> _asMap;
+    
+    private EnumValues(final Class<Enum<?>> enumClass, final SerializableString[] textual) {
+        this._enumClass = enumClass;
+        this._values = enumClass.getEnumConstants();
+        this._textual = textual;
+    }
+    
+    public static EnumValues construct(final SerializationConfig config, final AnnotatedClass annotatedClass) {
+        if (config.isEnabled(SerializationFeature.WRITE_ENUMS_USING_TO_STRING)) {
+            return constructFromToString(config, annotatedClass);
+        }
+        return constructFromName(config, annotatedClass);
+    }
+    
+    @Deprecated
+    public static EnumValues constructFromName(final MapperConfig<?> config, final Class<Enum<?>> enumClass) {
+        final Class<? extends Enum<?>> enumCls = ClassUtil.findEnumType(enumClass);
+        final boolean useLowerCase = config.isEnabled(EnumFeature.WRITE_ENUMS_TO_LOWERCASE);
+        final Enum<?>[] enumValues = (Enum<?>[])enumCls.getEnumConstants();
+        if (enumValues == null) {
+            throw new IllegalArgumentException("Cannot determine enum constants for Class " + enumClass.getName());
+        }
+        final String[] names = config.getAnnotationIntrospector().findEnumValues(enumCls, enumValues, new String[enumValues.length]);
+        final SerializableString[] textual = new SerializableString[enumValues.length];
+        for (int i = 0, len = enumValues.length; i < len; ++i) {
+            final Enum<?> en = enumValues[i];
+            final String name = _findNameToUse(names[i], enumValues[i].name(), useLowerCase);
+            textual[en.ordinal()] = config.compileString(name);
+        }
+        return construct(enumClass, textual);
+    }
+    
+    public static EnumValues constructFromName(final MapperConfig<?> config, final AnnotatedClass annotatedClass) {
+        final AnnotationIntrospector ai = config.getAnnotationIntrospector();
+        final boolean useLowerCase = config.isEnabled(EnumFeature.WRITE_ENUMS_TO_LOWERCASE);
+        final Class<?> enumCls0 = annotatedClass.getRawType();
+        final Class<Enum<?>> enumCls2 = _enumClass(enumCls0);
+        final Enum<?>[] enumConstants = _enumConstants(enumCls0);
+        final String[] names = ai.findEnumValues(config, annotatedClass, enumConstants, new String[enumConstants.length]);
+        final SerializableString[] textual = new SerializableString[enumConstants.length];
+        for (int i = 0, len = enumConstants.length; i < len; ++i) {
+            final Enum<?> enumValue = enumConstants[i];
+            final String name = _findNameToUse(names[i], enumValue.name(), useLowerCase);
+            textual[enumValue.ordinal()] = config.compileString(name);
+        }
+        return construct(enumCls2, textual);
+    }
+    
+    public static EnumValues constructFromToString(final MapperConfig<?> config, final AnnotatedClass annotatedClass) {
+        final AnnotationIntrospector ai = config.getAnnotationIntrospector();
+        final boolean useLowerCase = config.isEnabled(EnumFeature.WRITE_ENUMS_TO_LOWERCASE);
+        final Class<?> enumCls0 = annotatedClass.getRawType();
+        final Class<Enum<?>> enumCls2 = _enumClass(enumCls0);
+        final Enum<?>[] enumConstants = _enumConstants(enumCls0);
+        final String[] names = new String[enumConstants.length];
+        if (ai != null) {
+            ai.findEnumValues(config, annotatedClass, enumConstants, names);
+        }
+        final SerializableString[] textual = new SerializableString[enumConstants.length];
+        for (int i = 0; i < enumConstants.length; ++i) {
+            String enumToString = enumConstants[i].toString();
+            enumToString = ((enumToString == null) ? "" : enumToString);
+            final String name = _findNameToUse(names[i], enumToString, useLowerCase);
+            textual[i] = config.compileString(name);
+        }
+        return construct(enumCls2, textual);
+    }
+    
+    @Deprecated
+    public static EnumValues constructFromToString(final MapperConfig<?> config, final Class<Enum<?>> enumClass) {
+        final Class<? extends Enum<?>> cls = ClassUtil.findEnumType(enumClass);
+        final Enum<?>[] values = (Enum<?>[])cls.getEnumConstants();
+        if (values == null) {
+            throw new IllegalArgumentException("Cannot determine enum constants for Class " + enumClass.getName());
+        }
+        final ArrayList<String> external = new ArrayList<String>(values.length);
+        for (final Enum<?> en : values) {
+            external.add(en.toString());
+        }
+        return construct(config, enumClass, external);
+    }
+    
+    public static EnumValues constructUsingEnumNamingStrategy(final MapperConfig<?> config, final AnnotatedClass annotatedClass, final EnumNamingStrategy namingStrategy) {
+        final AnnotationIntrospector ai = config.getAnnotationIntrospector();
+        final boolean useLowerCase = config.isEnabled(EnumFeature.WRITE_ENUMS_TO_LOWERCASE);
+        final Class<?> enumCls0 = annotatedClass.getRawType();
+        final Class<Enum<?>> enumCls2 = _enumClass(enumCls0);
+        final Enum<?>[] enumConstants = _enumConstants(enumCls0);
+        final String[] names = new String[enumConstants.length];
+        if (ai != null) {
+            ai.findEnumValues(config, annotatedClass, enumConstants, names);
+        }
+        final SerializableString[] textual = new SerializableString[enumConstants.length];
+        for (int i = 0, len = enumConstants.length; i < len; ++i) {
+            final Enum<?> enumValue = enumConstants[i];
+            final String name = _findNameToUse(names[i], namingStrategy.convertEnumToExternalName(enumValue.name()), useLowerCase);
+            textual[i] = config.compileString(name);
+        }
+        return construct(enumCls2, textual);
+    }
+    
+    @Deprecated
+    public static EnumValues constructUsingEnumNamingStrategy(final MapperConfig<?> config, final Class<Enum<?>> enumClass, final EnumNamingStrategy namingStrategy) {
+        final Class<? extends Enum<?>> cls = ClassUtil.findEnumType(enumClass);
+        final Enum<?>[] values = (Enum<?>[])cls.getEnumConstants();
+        if (values == null) {
+            throw new IllegalArgumentException("Cannot determine enum constants for Class " + enumClass.getName());
+        }
+        final ArrayList<String> external = new ArrayList<String>(values.length);
+        for (final Enum<?> en : values) {
+            external.add(namingStrategy.convertEnumToExternalName(en.name()));
+        }
+        return construct(config, enumClass, external);
+    }
+    
+    public static EnumValues construct(final MapperConfig<?> config, final Class<Enum<?>> enumClass, final List<String> externalValues) {
+        final int len = externalValues.size();
+        final SerializableString[] textual = new SerializableString[len];
+        for (int i = 0; i < len; ++i) {
+            textual[i] = config.compileString(externalValues.get(i));
+        }
+        return construct(enumClass, textual);
+    }
+    
+    public static EnumValues construct(final Class<Enum<?>> enumClass, final SerializableString[] externalValues) {
+        return new EnumValues(enumClass, externalValues);
+    }
+    
+    protected static Class<Enum<?>> _enumClass(final Class<?> enumCls0) {
+        return (Class<Enum<?>>)enumCls0;
+    }
+    
+    protected static Enum<?>[] _enumConstants(final Class<?> enumCls) {
+        final Enum<?>[] enumValues = (Enum<?>[])ClassUtil.findEnumType(enumCls).getEnumConstants();
+        if (enumValues == null) {
+            throw new IllegalArgumentException("No enum constants for class " + enumCls.getName());
+        }
+        return enumValues;
+    }
+    
+    protected static String _findNameToUse(final String explicitName, final String otherName, final boolean toLowerCase) {
+        if (explicitName != null) {
+            return explicitName;
+        }
+        if (toLowerCase) {
+            return otherName.toLowerCase();
+        }
+        return otherName;
+    }
+    
+    public SerializableString serializedValueFor(final Enum<?> key) {
+        return this._textual[key.ordinal()];
+    }
+    
+    public Collection<SerializableString> values() {
+        return Arrays.asList(this._textual);
+    }
+    
+    public List<Enum<?>> enums() {
+        return Arrays.asList(this._values);
+    }
+    
+    public EnumMap<?, SerializableString> internalMap() {
+        EnumMap<?, SerializableString> result = this._asMap;
+        if (result == null) {
+            final Map<Enum<?>, SerializableString> map = new LinkedHashMap<Enum<?>, SerializableString>();
+            for (final Enum<?> en : this._values) {
+                map.put(en, this._textual[en.ordinal()]);
+            }
+            result = (this._asMap = new EnumMap<Object, SerializableString>(map));
+        }
+        return result;
+    }
+    
+    public Class<Enum<?>> getEnumClass() {
+        return this._enumClass;
+    }
+}

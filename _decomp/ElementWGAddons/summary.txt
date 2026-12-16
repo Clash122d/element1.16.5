@@ -1,0 +1,13 @@
+Summary for /run/media/clash/UTASHI/media/c_l_a_s_h/UTASHI/сборки ек/ElementCraft/plugins/ElementWGAddons.jar
+Decompiled with CFR 0.152
+
+
+ru.elementcraft.wgaddons.repository.TransferRepository
+----------------------------
+
+isBannedByBanManager(java.util.UUID )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 3 blocks at once
+isMutedByBanManager(java.util.UUID )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 3 blocks at once
+isPlayerExistsInBanManager(java.util.UUID )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 3 blocks at once

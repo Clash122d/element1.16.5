@@ -1,0 +1,621 @@
+menu_title: '&f&lНАБОР &4&lВЛАСТИТЕЛЬ'
+size: 53
+items:
+  "netherite_helmet":
+    material: NETHERITE_HELMET
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lШ&#CB0000&lл&#D11100&lе&#D92A00&lм &#E14400&lВ&#EA5D00&lл&#F27700&lа&#FA9000&lс&#FFA400&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Шанс на защиту I"
+      - "&7Защита от магии V"
+    enchantments:
+      - WATER_WORKER;1
+      - PROTECTION_EXPLOSIONS;5
+      - PROTECTION_FIRE;5
+      - MENDING;1
+      - PROTECTION_PROJECTILE;5
+      - PROTECTION_ENVIRONMENTAL;5
+      - OXYGEN;3
+      - THORNS;3
+      - DURABILITY;5
+  
+  "netherite_chestplate":
+    material: NETHERITE_CHESTPLATE
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lН&#CB0C00&lа&#CE1700&lг&#D22300&lр&#D62E00&lу&#DA3A00&lд&#DD4600&lн&#E15100&lи&#E55D01&lк &#EC7401&lВ&#F08001&lл&#F48B01&lа&#F89701&lс&#FBA201&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Защита от магии V"
+      - "&7Шанс на защиту I"
+    enchantments:
+      - PROTECTION_EXPLOSIONS;5
+      - PROTECTION_FIRE;5
+      - MENDING;1
+      - PROTECTION_PROJECTILE;5
+      - PROTECTION_ENVIRONMENTAL;5
+      - THORNS;3
+      - DURABILITY;5
+  
+  "netherite_leggings":
+    material: NETHERITE_LEGGINGS
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lП&#CC1000&lо&#D12000&lн&#D62F00&lо&#DB3F00&lжи &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Защита от магии V"
+      - "&7Шанс на защиту I"
+    enchantments:
+      - PROTECTION_EXPLOSIONS;5
+      - PROTECTION_FIRE;5
+      - MENDING;1
+      - PROTECTION_PROJECTILE;5
+      - PROTECTION_ENVIRONMENTAL;5
+      - THORNS;3
+      - DURABILITY;5
+  
+  "netherite_boots":
+    material: NETHERITE_BOOTS
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lБ&#CB0D00&lо&#D01B00&lт&#D42800&lи&#D83600&lн&#DD4300&lк&#E15000&lи &#E96B01&lВ&#EE7801&lл&#F28601&lа&#F69301&lс&#FBA101&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Защита от магии V"
+      - "&7Шанс на защиту I"
+    enchantments:
+      - PROTECTION_EXPLOSIONS;5
+      - DEPTH_STRIDER;3
+      - PROTECTION_FALL;4
+      - PROTECTION_FIRE;5
+      - MENDING;1
+      - PROTECTION_PROJECTILE;5
+      - PROTECTION_ENVIRONMENTAL;5
+      - SOUL_SPEED;3
+      - THORNS;3
+      - DURABILITY;5
+  
+  "netherite_sword":
+    material: NETHERITE_SWORD
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lМ&#CD1300&lе&#D32700&lч &#E04D00&lВ&#E66101&lл&#EC7401&lа&#F38701&lс&#F99B01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Усиление магии VII"
+      - "&7Крит-шанс I"
+      - "&7Треск брони II"
+    enchantments:
+      - DAMAGE_ARTHROPODS;7
+      - FIRE_ASPECT;2
+      - LOOT_BONUS_MOBS;5
+      - MENDING;1
+      - DAMAGE_ALL;7
+      - DAMAGE_UNDEAD;7
+      - SWEEPING_EDGE;3
+      - DURABILITY;5
+  
+  "netherite_pickaxe":
+    material: NETHERITE_PICKAXE
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lК&#CC1000&lи&#D12000&lр&#D62F00&lк&#DB3F00&lа &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Автоплавка I"
+      - "&7Притяжение I"
+      - "&7Фильтрация I"
+      - "&7Неразрушимость I"
+      - "&7Бонус опыт III"
+      - "&7Бур II"
+    enchantments:
+      - DIG_SPEED;10
+      - LOOT_BONUS_BLOCKS;5
+      - MENDING;1
+      - DURABILITY;5
+
+  "netherite_shovel":
+    material: NETHERITE_SHOVEL
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lЛ&#CC0F00&lо&#D01D00&lп&#D52C00&lа&#DA3A00&lт&#DE4900&lа &#E86601&lВ&#EC7401&lл&#F18301&lа&#F69101&lс&#FAA001&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Бур II"
+      - "&7Неразрушимость I"
+      - "&7Бонус опыт III"
+    enchantments:
+      - DIG_SPEED;5
+      - LOOT_BONUS_BLOCKS;5
+      - MENDING;1
+      - DURABILITY;5
+  
+  "netherite_axe":
+    material: NETHERITE_AXE
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lТ&#CC1000&lо&#D12000&lп&#D62F00&lо&#DB3F00&lр &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+      - "&7Неразрушимость I"
+      - "&7Бонус опыт III"
+    enchantments:
+      - DIG_SPEED;5
+      - LOOT_BONUS_BLOCKS;5
+      - MENDING;1
+      - DURABILITY;5
+  
+  "elytra":
+    material: ELYTRA
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&#B30000&k&lA &#C70000&lЭ&#CC0F00&lл&#D01D00&lи&#D52C00&lт&#DA3A00&lр&#DE4900&lы &#E86601&lВ&#EC7401&lл&#F18301&lа&#F69101&lс&#FAA001&lт&#FFAE01&lи &#FFB802&k&lA"
+    enchantments:
+      - MENDING;1
+      - DURABILITY;5
+    unbreakable: false
+  
+  "golden_apples":
+    material: GOLDEN_APPLE
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 48
+  
+  "enchanted_golden_apples":
+    material: ENCHANTED_GOLDEN_APPLE
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  
+  "cooked_porkchop":
+    material: COOKED_PORKCHOP
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "chorus_fruit":
+    material: CHORUS_FRUIT
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "chorus_fruit2":
+    material: CHORUS_FRUIT
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "ender_pearl":
+    material: ENDER_PEARL
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  
+  "ender_pearl2":
+    material: ENDER_PEARL
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  
+  "totem1":
+    material: TOTEM_OF_UNDYING
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  "totem2":
+    material: TOTEM_OF_UNDYING
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  "totem3":
+    material: TOTEM_OF_UNDYING
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  "totem4":
+    material: TOTEM_OF_UNDYING
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  "totem5":
+    material: TOTEM_OF_UNDYING
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  "totem6":
+    material: TOTEM_OF_UNDYING
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  
+  "experience_bottle1":
+    material: EXPERIENCE_BOTTLE
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "experience_bottle2":
+    material: EXPERIENCE_BOTTLE
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "experience_bottle3":
+    material: EXPERIENCE_BOTTLE
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "experience_bottle4":
+    material: EXPERIENCE_BOTTLE
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "ender_chest":
+    material: ENDER_CHEST
+    slot: 26
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 1
+  
+  "obsidian":
+    material: OBSIDIAN
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "firework_rocket":
+    material: FIREWORK_ROCKET
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "bone":
+    material: BONE
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "blaze_rod":
+    material: BLAZE_ROD
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "gunpowder":
+    material: GUNPOWDER
+    slot: 31
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "spider_eye":
+    material: SPIDER_EYE
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  
+  "end_crystal":
+    material: END_CRYSTAL
+    slot: 33
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 6
+  "default":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmZmYxYjNjNWQ4NWZlM2NkZDU2NTY4NjliYWEwZWFkZTVlNTNhY2E5ZDU2MTQyNzY0OGNjNzJmNWUyNWE5In19fQ==
+    slot: 48
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ НАБОР"
+    lore:
+        - "&b▪ &fДоступен только &4&n[Властитель]&f. "
+        - "&b▪ &fЗадержка: &77 дней&f."
+        - " "
+        - "&7▶ &7Кликните, для получения кита. "
+    left_click_commands:
+      - '[player] kit theruler'
+      - '[close]'
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZjZTY2Nzg5Yjc3YjI2MWU2NjliMjM5ZmNkNGE2Mjk2OTY1NTg1YWQwMTkzM2Y4MzBkZTdhOTNkZTQzNzRjZSJ9fX0=
+    slot: 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&d&lКУПИТЬ ЗА ЭЛЕМЕНТЫ"
+    lore:
+        - " "
+        - "&fТы сразу же получишь"
+        - "&fполный кит без задержки. "
+        - " "
+        - "&d◈ &fЦена: &d2990 ❖"
+        - "&6◉ &fДоступен к покупке: &6Всем"
+        - " "
+        - "&7▶ &7Кликните, для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 2990'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: javascript
+          expression: '%player_empty_slots% >= 1'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot2:
+          type: javascript
+          expression: '%player_empty_slots% >= 2'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot3:
+          type: javascript
+          expression: '%player_empty_slots% >= 3'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot4:
+          type: javascript
+          expression: '%player_empty_slots% >= 4'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot5:
+          type: javascript
+          expression: '%player_empty_slots% >= 5'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot6:
+          type: javascript
+          expression: '%player_empty_slots% >= 6'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot7:
+          type: javascript
+          expression: '%player_empty_slots% >= 7'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot8:
+          type: javascript
+          expression: '%player_empty_slots% >= 8'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot9:
+          type: javascript
+          expression: '%player_empty_slots% >= 9'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot10:
+          type: javascript
+          expression: '%player_empty_slots% >= 10'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot11:
+          type: javascript
+          expression: '%player_empty_slots% >= 11'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot12:
+          type: javascript
+          expression: '%player_empty_slots% >= 12'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot13:
+          type: javascript
+          expression: '%player_empty_slots% >= 13'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot14:
+          type: javascript
+          expression: '%player_empty_slots% >= 14'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot15:
+          type: javascript
+          expression: '%player_empty_slots% >= 15'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot16:
+          type: javascript
+          expression: '%player_empty_slots% >= 16'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot17:
+          type: javascript
+          expression: '%player_empty_slots% >= 17'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot18:
+          type: javascript
+          expression: '%player_empty_slots% >= 18'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot19:
+          type: javascript
+          expression: '%player_empty_slots% >= 19'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot20:
+          type: javascript
+          expression: '%player_empty_slots% >= 20'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot21:
+          type: javascript
+          expression: '%player_empty_slots% >= 21'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot22:
+          type: javascript
+          expression: '%player_empty_slots% >= 22'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot23:
+          type: javascript
+          expression: '%player_empty_slots% >= 23'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot24:
+          type: javascript
+          expression: '%player_empty_slots% >= 24'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot25:
+          type: javascript
+          expression: '%player_empty_slots% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot26:
+          type: javascript
+          expression: '%player_empty_slots% >= 26'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot27:
+          type: javascript
+          expression: '%player_empty_slots% >= 27'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot28:
+          type: javascript
+          expression: '%player_empty_slots% >= 28'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot29:
+          type: javascript
+          expression: '%player_empty_slots% >= 29'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot30:
+          type: javascript
+          expression: '%player_empty_slots% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot31:
+          type: javascript
+          expression: '%player_empty_slots% >= 31'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot32:
+          type: javascript
+          expression: '%player_empty_slots% >= 32'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot33:
+          type: javascript
+          expression: '%player_empty_slots% >= 33'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot34:
+          type: javascript
+          expression: '%player_empty_slots% >= 34'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot35:
+          type: javascript
+          expression: '%player_empty_slots% >= 35'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+        empty_slot36:
+          type: javascript
+          expression: '%player_empty_slots% >= 36'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c36&f свободных слотов.'
+    left_click_commands:
+      - '[message] &b&l► &fКит &aуспешно&f куплен! '
+      - '[console] points take %player_name% 2990'
+      - '[console] kit give theruler %player_name%'
+      - '[console] ep add %player_name% Кит_Властитель'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 36
+        - 46
+        - 52
+        - 53
+        - 44
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 37-43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'

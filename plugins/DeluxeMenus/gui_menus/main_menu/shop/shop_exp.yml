@@ -1,0 +1,267 @@
+menu_title: '&f&l▸ &f&l&nОПЫТ'
+size: 54
+items:
+  "farm_sword":
+    material: netherite_sword
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+      - fire_aspect;2
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&aМеч Выгодный Фарм"
+    lore:
+        - " "
+        - "&6Особенность:"
+        - "&e– При убийстве мобов выпадает"
+        - "&e  в 2 раза больше опыта"
+        - " "
+        - "&d◈ &fЦена: &d299 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 299'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 299'
+      - "[console] give %player_name% netherite_sword 1 0 {PublicBukkitValues:{\"customenchantments:booster\":2,\"ces:custom_enchantments_lore\":{\"k:0\":\"booster\",\"k:s\":1,\"v:0\":0},\"ces:custom_enchantments\":{\"k:0\":\"booster\",\"k:s\":1,\"v:0\":2}},Enchantments:[{id:\"minecraft:impaling\",lvl:0s}],HideFlags:1,Damage:0,display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"color\":\"aqua\",\"text\":\"МЕЧ ВЫГОДНЫЙ ФАРМ\"}],\"text\":\"\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Бустер II\"}']}}"
+      - '[console] ep add %player_name% &aМеч_Выгодный_Фарм'
+  "exp_30":
+    material: experience_bottle
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l30 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a1395&f очков опыта"
+        - " "
+        - "&d◈ &fЦена: &d39 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 39'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 39'
+      - '[console] xp give %player_name% 1395'
+      - '[console] ep add %player_name% Опыт_30ур'
+  "exp_50":
+    material: experience_bottle
+    slot: 22
+    priority: 1
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l50 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a5345&f очков опыта"
+        - " "
+        - "&d◈ &fЦена: &d89 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 89'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 89'
+      - '[console] xp give %player_name% 5345'
+      - '[console] ep add %player_name% Опыт_50ур'
+  "exp_100":
+    material: experience_bottle
+    slot: 23
+    priority: 1
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l100 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a30970&f очков опыта"
+        - "&7– &cВыгода 230%"
+        - " "
+        - "&d◈ &fЦена: &d239 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 239'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 239'
+      - '[console] xp give %player_name% 30970'
+      - '[console] ep add %player_name% Опыт_100ур'
+  "exp_150":
+    material: experience_bottle
+    slot: 30
+    priority: 1
+    amount: 4
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l150 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a79095&f очков опыта"
+        - "&7– &cВыгода 250%"
+        - " "
+        - "&d◈ &fЦена: &d699 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 699'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 699'
+      - '[console] xp give %player_name% 79095'
+      - '[console] ep add %player_name% Опыт_150ур'
+  "exp_250":
+    material: experience_bottle
+    slot: 31
+    priority: 1
+    amount: 5
+    update: true
+    enchantments:
+        - fire_aspect;2
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l250 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a242845&f очков опыта"
+        - "&7– &cВыгода 300%"
+        - " "
+        - "&d◈ &fЦена: &d1799 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 1799'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 1799'
+      - '[console] xp give %player_name% 242845'
+      - '[console] ep add %player_name% Опыт_250ур'
+  "exp_500":
+    material: experience_bottle
+    slot: 32
+    priority: 1
+    amount: 6
+    update: true
+    enchantments:
+        - fire_aspect;3
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&l500 УРОВНЕЙ ОПЫТА"
+    lore:
+        - " "
+        - "&7– &f+&a1045970&f очков опыта"
+        - "&7– &cВыгода 380%"
+        - " "
+        - "&d◈ &fЦена: &d5499 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 5499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 5499'
+      - '[console] xp give %player_name% 1045970'
+      - '[console] ep add %player_name% Опыт_500ур'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 3
+        - 5
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

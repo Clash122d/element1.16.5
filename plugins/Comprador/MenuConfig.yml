@@ -1,0 +1,343 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+categorySelectShape:
+  type: !<chest>
+    size: 45
+  name: <white><b>ВЫБЕРИ КАТЕГОРИЮ
+  shape:
+  - PPP___PPP
+  - P___#___P
+  - P__#H#__P
+  - P___#___P
+  - PPP___PPP
+  ingredientMap:
+    P: !<simple>
+      name: <white>
+      description: null
+      amount: 1
+      type: LIGHT_BLUE_STAINED_GLASS_PANE
+      customModelData: 0
+    H: !<extra>
+      name: <red><b>ГОРЯЧИЕ ТОВАРЫ
+      description:
+      - "<white>Кликни, чтобы открыть категорию."
+      amount: 1
+      type: NETHER_STAR
+      customModelData: 0
+      extras:
+      - !<bind>
+        actions:
+          LEFT: !<setView>
+            view: hot
+defaultCategoryShape:
+  type: !<chest>
+    size: 45
+  name: <category>
+  shape:
+  - ___BU____
+  - __#####__
+  - ___#_#___
+  - _________
+  ingredientMap:
+    B: !<extra>
+      name: Назад
+      description: null
+      amount: 1
+      type: SPECTRAL_ARROW
+      customModelData: 0
+      extras:
+      - !<bind>
+        actions:
+          LEFT: !<setView>
+            view: default
+categoryShapeOverride:
+  ferma:
+    type: !<chest>
+      size: 27
+    name: <category>
+    shape:
+    - PP__U__PP
+    - P_#####_P
+    - BP__#__PP
+    ingredientMap:
+      P: !<simple>
+        name: <white>
+        description: null
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+      B: !<extra>
+        name: <red>⋘ Вернуться в категории скупщика
+        description: null
+        amount: 1
+        type: GRAY_STAINED_GLASS_PANE
+        customModelData: 0
+        extras:
+        - !<bind>
+          actions:
+            LEFT: !<setView>
+              view: default
+      U: !<simple>
+        name: <aqua><b>ПРОКАЧКА КАТЕГОРИИ
+        description:
+        - "<gold>★<reset> <white>Уровень: <gold><level>/10"
+        - "<yellow>◆<reset> <white>Прогресс: <yellow><progress>/<max_progress> стаков"
+        - "<red>⛀<reset> <white>Множитель монет: <red>x<multiplier>"
+        - ""
+        - "<white>Продавай товары, чтобы"
+        - <white>множитель монет в этой
+        - <white>категории стал больше!
+        amount: 1
+        type: EXPERIENCE_BOTTLE
+        customModelData: 0
+  eat:
+    type: !<chest>
+      size: 27
+    name: <category>
+    shape:
+    - PP__U__PP
+    - P_#####_P
+    - BP_#_#_PP
+    ingredientMap:
+      P: !<simple>
+        name: <white>
+        description: null
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+      B: !<extra>
+        name: <red>⋘ Вернуться в категории скупщика
+        description: null
+        amount: 1
+        type: GRAY_STAINED_GLASS_PANE
+        customModelData: 0
+        extras:
+        - !<bind>
+          actions:
+            LEFT: !<setView>
+              view: default
+      U: !<simple>
+        name: <aqua><b>ПРОКАЧКА КАТЕГОРИИ
+        description:
+        - "<gold>★<reset> <white>Уровень: <gold><level>/10"
+        - "<yellow>◆<reset> <white>Прогресс: <yellow><progress>/<max_progress> стаков"
+        - "<red>⛀<reset> <white>Множитель монет: <red>x<multiplier>"
+        - ""
+        - "<white>Продавай товары, чтобы"
+        - <white>множитель монет в этой
+        - <white>категории стал больше!
+        amount: 1
+        type: EXPERIENCE_BOTTLE
+        customModelData: 0
+  mobs:
+    type: !<chest>
+      size: 36
+    name: <category>
+    shape:
+    - PP__U__PP
+    - P_#####_P
+    - P__###__P
+    - BP__#__PP
+    ingredientMap:
+      P: !<simple>
+        name: <white>
+        description: null
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+      B: !<extra>
+        name: <red>⋘ Вернуться в категории скупщика
+        description: null
+        amount: 1
+        type: GRAY_STAINED_GLASS_PANE
+        customModelData: 0
+        extras:
+        - !<bind>
+          actions:
+            LEFT: !<setView>
+              view: default
+      U: !<simple>
+        name: <aqua><b>ПРОКАЧКА КАТЕГОРИИ
+        description:
+        - "<gold>★<reset> <white>Уровень: <gold><level>/10"
+        - "<yellow>◆<reset> <white>Прогресс: <yellow><progress>/<max_progress> стаков"
+        - "<red>⛀<reset> <white>Множитель монет: <red>x<multiplier>"
+        - ""
+        - "<white>Продавай товары, чтобы"
+        - <white>множитель монет в этой
+        - <white>категории стал больше!
+        amount: 1
+        type: EXPERIENCE_BOTTLE
+        customModelData: 0
+  gold:
+    type: !<chest>
+      size: 27
+    name: <category>
+    shape:
+    - PP__U__PP
+    - P_#####_P
+    - BP_###_PP
+    ingredientMap:
+      P: !<simple>
+        name: <white>
+        description: null
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+      B: !<extra>
+        name: <red>⋘ Вернуться в категории скупщика
+        description: null
+        amount: 1
+        type: GRAY_STAINED_GLASS_PANE
+        customModelData: 0
+        extras:
+        - !<bind>
+          actions:
+            LEFT: !<setView>
+              view: default
+      U: !<simple>
+        name: <aqua><b>ПРОКАЧКА КАТЕГОРИИ
+        description:
+        - "<gold>★<reset> <white>Уровень: <gold><level>/10"
+        - "<yellow>◆<reset> <white>Прогресс: <yellow><progress>/<max_progress> стаков"
+        - "<red>⛀<reset> <white>Множитель монет: <red>x<multiplier>"
+        - ""
+        - "<white>Продавай товары, чтобы"
+        - <white>множитель монет в этой
+        - <white>категории стал больше!
+        amount: 1
+        type: EXPERIENCE_BOTTLE
+        customModelData: 0
+hotItemsShape:
+  type: !<chest>
+    size: 36
+  name: <red><b>ГОРЯЧИЕ ТОВАРЫ
+  shape:
+  - PP_____PP
+  - P__###__P
+  - P__###__P
+  - BPP___PPP
+  ingredientMap:
+    P: !<simple>
+      name: <white>
+      description: null
+      amount: 1
+      type: LIGHT_BLUE_STAINED_GLASS_PANE
+      customModelData: 0
+    B: !<extra>
+      name: <red>⋘ Вернуться в категории скупщика
+      description: null
+      amount: 1
+      type: GRAY_STAINED_GLASS_PANE
+      customModelData: 0
+      extras:
+      - !<bind>
+        actions:
+          LEFT: !<setView>
+            view: default
+categoryIngredient: !<simple>
+  name: <aqua><name>
+  description:
+  - "<white>Кликни, чтобы открыть категорию."
+  amount: 1
+  type: PAPER
+  customModelData: 0
+sellItemIngredient: !<simple>
+  name: <name>
+  description:
+  - "<white>Цена за <aqua>1 шт<white>: <gold><price> ⛀"
+  - ""
+  - "<aqua>[Кликни Q] <white>переключить авто-скупку"
+  - "<white>Авто-скупка: <auto_sell_status>"
+  - ""
+  - "<aqua>[Кликни ПКМ] <white>настроить"
+  - <sell_mode_1> ⏩ <gray>Продать <sell_mode_1>1 шт
+  - <sell_mode_16> ⏩ <gray>Продать <sell_mode_16>16 шт
+  - <sell_mode_64> ⏩ <gray>Продать <sell_mode_64>64 шт
+  - <sell_mode_all> ⏩ <gray>Продать <sell_mode_all>ВСЁ
+  - ""
+  - <white>Для прокачки засчитывается
+  - <white>максимум <yellow><max_progress> стаков
+  - "<white>Текущий прогресс: <yellow><progress> стаков"
+  - ""
+  - <white>(1 единица предмета
+  - <white>считается как за <yellow><counts_as> шт<white>)
+  - ""
+  - "<gray>◈ Кликни, чтобы продать"
+  amount: 1
+  type: PAPER
+  customModelData: 0
+sellItemCountsAs1Ingredient: !<simple>
+  name: <name>
+  description:
+  - "<white>Цена за <aqua>1 шт<white>: <gold><price> ⛀"
+  - ""
+  - "<aqua>[Кликни Q] <white>переключить авто-скупку"
+  - "<white>Авто-скупка: <auto_sell_status>"
+  - ""
+  - "<aqua>[Кликни ПКМ] <white>настроить"
+  - <sell_mode_1> ⏩ <gray>Продать <sell_mode_1>1 шт
+  - <sell_mode_16> ⏩ <gray>Продать <sell_mode_16>16 шт
+  - <sell_mode_64> ⏩ <gray>Продать <sell_mode_64>64 шт
+  - <sell_mode_all> ⏩ <gray>Продать <sell_mode_all>ВСЁ
+  - ""
+  - <white>Для прокачки засчитывается
+  - <white>максимум <yellow><max_progress> стаков
+  - "<white>Текущий прогресс: <yellow><progress> стаков"
+  - ""
+  - "<gray>◈ Кликни, чтобы продать"
+  amount: 1
+  type: PAPER
+  customModelData: 0
+sellItemNoProgressIngredient: !<simple>
+  name: <name>
+  description:
+  - "<white>Цена за <aqua>1 шт<white>: <gold><price> ⛀"
+  - ""
+  - "<aqua>[Кликни Q] <white>переключить авто-скупку"
+  - "<white>Авто-скупка: <auto_sell_status>"
+  - ""
+  - "<aqua>[Кликни ПКМ] <white>настроить"
+  - <sell_mode_1> ⏩ <gray>Продать <sell_mode_1>1 шт
+  - <sell_mode_16> ⏩ <gray>Продать <sell_mode_16>16 шт
+  - <sell_mode_64> ⏩ <gray>Продать <sell_mode_64>64 шт
+  - <sell_mode_all> ⏩ <gray>Продать <sell_mode_all>ВСЁ
+  - ""
+  - <red>Предмет не засчитывается для прокачки
+  - ""
+  - "<gray>◈ Кликни, чтобы продать"
+  amount: 1
+  type: PAPER
+  customModelData: 0
+sellItemHotIngredient: !<simple>
+  name: <name>
+  description:
+  - "<white>Цена за <aqua>1 шт<white>: <gold><price> ⛀"
+  - ""
+  - "<aqua>[Кликни ПКМ] <white>настроить"
+  - <sell_mode_1> ⏩ <gray>Продать <sell_mode_1>1 шт
+  - <sell_mode_16> ⏩ <gray>Продать <sell_mode_16>16 шт
+  - <sell_mode_64> ⏩ <gray>Продать <sell_mode_64>64 шт
+  - <sell_mode_all> ⏩ <gray>Продать <sell_mode_all>ВСЁ
+  - ""
+  - "<white>Лимит: <aqua><sold>/<limit>"
+  - ""
+  - "<white>Новые товары через: <aqua><refresh>"
+  - ""
+  - "<gray>◈ Кликни, чтобы продать"
+  amount: 1
+  type: PAPER
+  customModelData: 0
+autoSellEnabled: <green>включена
+autoSellDisabled: <red>выключена
+sellModeEnabled: <green>
+sellModeDisabled: <dark_gray>

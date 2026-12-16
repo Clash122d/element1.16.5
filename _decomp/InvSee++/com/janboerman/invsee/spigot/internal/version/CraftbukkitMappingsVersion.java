@@ -1,0 +1,51 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.janboerman.invsee.spigot.internal.version;
+
+import java.lang.reflect.Method;
+import org.bukkit.UnsafeValues;
+import java.lang.reflect.InvocationTargetException;
+import org.bukkit.Server;
+
+public class CraftbukkitMappingsVersion
+{
+    static final String _1_17 = "acd6e6c27e5a0a9440afba70a96c27c9";
+    static final String _1_17_1 = "f0e3dfc7390de285a4693518dd5bd126";
+    static final String _1_18 = "9e9fe6961a80f3e586c25601590b51ec";
+    static final String _1_18_1 = "20b026e774dbf715e40a0b2afe114792";
+    static final String _1_18_2 = "eaeedbff51b16ead3170906872fda334";
+    static final String _1_19 = "7b9de0da1357e5b251eddde9aa762916";
+    static final String _1_19_1 = "4cc0cc97cac491651bff3af8b124a214";
+    static final String _1_19_2 = "69c84c88aeb92ce9fa9525438b93f4fe";
+    static final String _1_19_3 = "1afe2ffe8a9d7fc510442a168b3d4338";
+    static final String _1_19_4 = "3009edc0fff87fa34680686663bd59df";
+    static final String _1_20 = "34f399b4f2033891290b7f0700e9e47b";
+    static final String _1_20_1 = "bcf3dcb22ad42792794079f9443df2c0";
+    static final String _1_20_2 = "3478a65bfd04b15b431fe107b3617dfc";
+    static final String _1_20_3 = "60a2bb6bf2684dc61c56b90d7c41bddc";
+    static final String _1_20_4 = "60a2bb6bf2684dc61c56b90d7c41bddc";
+    static final String _1_20_5 = "ad1a88fd7eaf2277f2507bf34d7b994c";
+    static final String _1_20_6 = "ee13f98a43b9c5abffdcc0bb24154460";
+    static final String _1_21 = "229d7afc75b70a6c388337687ac4da1f";
+    static final String _1_21_1 = "7092ff1ff9352ad7e2260dc150e6a3ec";
+    static final String _1_21_2 = "ec8b033a89c54252f1dfcb809eab710a";
+    static final String _1_21_3 = "61a218cda78417b6039da56e08194083";
+    static final String _1_21_4 = "60ac387ca8007aa018e6aeb394a6988c";
+    static final String _1_21_5 = "7ecad754373a5fbc43d381d7450c53a5";
+    
+    private CraftbukkitMappingsVersion() {
+    }
+    
+    static String getMappingsVersion(final Server server) {
+        final UnsafeValues craftMagicNumbers = server.getUnsafe();
+        try {
+            final Method method = craftMagicNumbers.getClass().getMethod("getMappingsVersion", (Class[])new Class[0]);
+            return (String)method.invoke(craftMagicNumbers, new Object[0]);
+        }
+        catch (final NoSuchMethodException | InvocationTargetException | IllegalAccessException | ClassCastException e) {
+            return null;
+        }
+    }
+}

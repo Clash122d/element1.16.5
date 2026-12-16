@@ -1,0 +1,105 @@
+after-teleport-protection:
+  enabled: false
+  duration: 5 сек
+remove-drop:
+  enabled: false
+  exclusions:
+  - EMERALD
+  - IRON_INGOT
+  - IRON_NUGGET
+  - ARROW
+  - POTION
+sit:
+  cmd-block-mess: <red>Вы не можете использовать команду сидя!
+  block-commands:
+  - /spec
+  - /spectate
+fix-tp:
+  show-message: false
+  max-distance: 15
+  enabled: true
+personal-transfer:
+  no-permissions: <white>Неизвестная команда. Напишите /help, чтобы узнать команды
+    сервера!
+  user-is-not-exists: <red>%player% никогда не был на сервере!
+  successfully: <red>Перенос успешно завершен с ника %first% на ник %second%
+  enabled: true
+  ignored-groups:
+  - ownerfire
+  - ownerwater
+  - ownerair
+  - ownerearth
+  banned: <red>Ник %name% находится в бане. Перенос невозможен.
+  maria-d-b-configuration:
+    address: 185.207.214.148
+    port: 3306
+    database: basa_banman
+    user: kmtArbYF
+    password: gIYlR2p4JJ9w43RF
+    parameters:
+    - useServerPrepStmts=true
+    simultaneous-connections-count: 3
+  ignored-ban-reason:
+  - Ник нарушающий правила чата
+  on-donate-test: <red>Ник %name% находится в состоянии тестирования доната. Перенос
+    невозможен.
+  player-not-exists: <red>Игрок %name% никогда не был на сервере!
+  muted: <red>Ник %name% находится в муте. Перенос невозможен.
+  ban-manager-ban-table-name: bm_player_bans
+  ban-manager-mute-table-name: bm_player_mutes
+  baroness-auth-table-name: ba_users
+  ban-manager-players-table-name: bm_players
+no-permissions: <red>У вас не достаточно прав!
+bca-format: '<red>[Объявление]: <yellow><text> <gray>(Отправитель: <sender>)'
+shulker-dispense:
+  disabled: true
+item-remover:
+  enabled: true
+  patterns:
+  - ⚔ ДОБЫЧА С КЛАНОВОЙ ВОЙНЫ ⚔
+  - ДОБЫЧА С КЛАНОВОЙ ВОЙНЫ
+  delete-stacked-skulls: false
+world-guard-members:
+  region-not-found: <red>Указанный регион не найден. Пожалуйста, перепроврьте правильность
+    ввода.
+  player-not-found: <red>Указанного игрока никогда не было на сервере.
+  no-permissions: <red>У вас не достаточно прав!
+  successfully-add-member: <yellow>Вы успешно добавили нового участника {NAME} в регион
+    '{REGION}'
+  successfully-remove-member: <yellow>Вы успешно удалили участника {NAME} из региона
+    '{REGION}'
+  successfully-add-owner: <yellow>Вы успешно добавили нового владельца {NAME} в регион
+    '{REGION}'
+  successfully-remove-owner: <yellow>Вы успешно удалили владельца {NAME} из региона
+    '{REGION}'
+  member-already-exists: <red>Участник {NAME} уже добавлен в этот регион.
+  owner-already-exists: <red>Владелец {NAME} уже добавлен в этот регион.
+  member-not-exists: <red>Участника {NAME} нет в этом регионе.
+  owner-not-exists: <red>Владельца {NAME} нет в этом регионе.
+view-shulker:
+  no-permission-message: <red>Только донатеры могут смотреть содержимое шалкера, не
+    ставя его.
+  ignore-when-click-block:
+  - OAK_BUTTON
+  - SPRUCE_BUTTON
+  - BIRCH_BUTTON
+  - JUNGLE_BUTTON
+  - ACACIA_BUTTON
+  - DARK_OAK_BUTTON
+  - CRIMSON_BUTTON
+  - WARPED_BUTTON
+  - STONE_BUTTON
+  - OAK_FENCE_GATE
+  - SPRUCE_FENCE_GATE
+  - BIRCH_FENCE_GATE
+  - JUNGLE_FENCE_GATE
+  - DARK_OAK_FENCE_GATE
+  - ACACIA_FENCE_GATE
+  - CHEST
+  - ENDER_CHEST
+  - TRAPPED_CHEST
+  - LEVER
+too-large-item-fix:
+  enabled: false
+  max-keys: 1000
+  log-keys-amount: true

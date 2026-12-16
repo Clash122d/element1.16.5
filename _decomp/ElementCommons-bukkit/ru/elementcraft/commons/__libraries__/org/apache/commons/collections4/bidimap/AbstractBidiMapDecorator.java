@@ -1,0 +1,49 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.bidimap;
+
+import java.util.Collection;
+import java.util.Set;
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.MapIterator;
+import java.util.Map;
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.BidiMap;
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.map.AbstractMapDecorator;
+
+public abstract class AbstractBidiMapDecorator<K, V> extends AbstractMapDecorator<K, V> implements BidiMap<K, V>
+{
+    protected AbstractBidiMapDecorator(final BidiMap<K, V> map) {
+        super(map);
+    }
+    
+    @Override
+    protected BidiMap<K, V> decorated() {
+        return (BidiMap)super.decorated();
+    }
+    
+    @Override
+    public MapIterator<K, V> mapIterator() {
+        return this.decorated().mapIterator();
+    }
+    
+    @Override
+    public K getKey(final Object value) {
+        return this.decorated().getKey(value);
+    }
+    
+    @Override
+    public K removeValue(final Object value) {
+        return this.decorated().removeValue(value);
+    }
+    
+    @Override
+    public BidiMap<V, K> inverseBidiMap() {
+        return this.decorated().inverseBidiMap();
+    }
+    
+    @Override
+    public Set<V> values() {
+        return this.decorated().values();
+    }
+}

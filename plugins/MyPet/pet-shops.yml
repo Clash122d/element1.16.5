@@ -1,0 +1,495 @@
+Shops:
+  all:
+# When Default is set to true /petshop will open the sop instead of the shop selection GUI
+#    Default: true
+    Name: "&eСтандартные питомцы"
+    Balance:
+      Type: Private
+    Pets:
+#      a_unique_name:
+#        Position: 0
+#        Name: "Ingame Name"
+#        Description:
+#        - <green>This is a description!
+#        PetType: PetTypeName
+#        EXP: 0
+#        Price: 750
+#        Skilltree: "skilltreename"
+#        Options:
+#          - baby
+#          - saddle
+      chicken:
+        Name: Курица
+        Description:
+        - <green> Курица!
+        PetType: Chicken
+        EXP: 0
+        Price: 750
+      cow:
+        Name: Корова
+        Description:
+        - <green> Корова!
+        PetType: Cow
+        EXP: 0
+        Price: 750
+      donkey:
+        Name: Осел
+        Description:
+        - <green> Осел!
+        PetType: Donkey
+        EXP: 0
+        Price: 750
+      endermite:
+        Name: Эндермит
+        Description:
+        - <green>Эндермит!
+        PetType: Endermite
+        EXP: 0
+        Price: 750
+      guardian:
+        Name: Страж
+        Description:
+        - <green> Страж!
+        PetType: Guardian
+        EXP: 0
+        Price: 750
+      llama:
+        Name: Лама
+        Description:
+        - <green> Лама!
+        PetType: Llama
+        EXP: 0
+        Price: 750
+      pig:
+        Name: Свинья
+        Description:
+        - <green> Свинья!
+        PetType: Pig
+        EXP: 0
+        Price: 750
+      pigzombie:
+        Name: Свинозомби
+        Description:
+        - <green> Свинозомби!
+        PetType: PigZombie
+        EXP: 0
+        Price: 750
+      rabbit:
+        Name: Кролик
+        Description:
+        - <green> Кролик!
+        PetType: Rabbit
+        EXP: 0
+        Price: 750
+      sheep:
+        Name: Овца
+        Description:
+        - <green> Овца!
+        PetType: Sheep
+        EXP: 0
+        Price: 750
+      skeleton:
+        Name: Скелет
+        Description:
+        - <green> Скелет!
+        PetType: Skeleton
+        EXP: 0
+        Price: 750
+      slime:
+        Name: Слизьняк
+        Description:
+        - <green> Слизьняк!
+        PetType: Slime
+        EXP: 0
+        Price: 750
+        Options:
+          - size:2
+      spider:
+        Name: Паук
+        Description:
+        - <green> Паук!
+        PetType: Spider
+        EXP: 0
+        Price: 750
+      wolf:
+        Name: Волк
+        Description:
+        - <green> Волк!
+        PetType: Wolf
+        EXP: 0
+        Price: 750
+        Options:
+          - tamed
+      villager:
+        Name: Житель
+        Description:
+        - <green> Житель!
+        PetType: Villager
+        EXP: 0
+        Price: 750
+#      enderdragon:
+#        Name: EnderDragon
+#        Description:
+#        - <green>It's an EnderDragon!
+#        PetType: EnderDragon
+#        EXP: 0
+#        Price: 750
+#      ghast:
+#        Name: Ghast
+#        Description:
+#        - <green>It's a Ghast!
+#        PetType: Ghast
+#        EXP: 0
+#        Price: 750
+#      giant:
+#        Name: Giant
+#        Description:
+#        - <green>It's a Giant!
+#        PetType: Giant
+#        EXP: 0
+#        Price: 750
+  babies:
+    Name: "&aМини-Питомцы"
+    Balance:
+      Type: Private
+    Pets:
+      baby_chicken:
+        Name: "Цыплёнок"
+        Description:
+        - <green> Цыплёнок!
+        PetType: Chicken
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_cow:
+        Name: "Телёнок"
+        Description:
+        - <green> Телёнок!
+        PetType: Cow
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_donkey:
+        Name: Ослёнок
+        Description:
+        - <green> Ослёнок!
+        PetType: Donkey
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_horse:
+        Name: "Жеребёнок"
+        Description:
+        - <green> Жеребёнок!
+        PetType: Horse
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_llama:
+        Name: Лама
+        Description:
+        - <green> малыш Ламы!
+        PetType: Llama
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_mooshroom:
+        Name: "Грибная корова"
+        Description:
+        - <green> Грибной Телёнок!
+        PetType: Mooshroom
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_mule:
+        Name: Мул
+        Description:
+        - <green> малыш Мула!
+        PetType: Mule
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_ocelot:
+        Name: "Оцелот"
+        Description:
+        - <green> малыш Оцелота!
+        PetType: Ocelot
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_pig:
+        Name: "Свинья"
+        Description:
+        - <green> Поросёнок!
+        PetType: Pig
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_pig_zombie:
+        Name: "Свино-зомби"
+        Description:
+        - <green> Свино-зомбик!
+        PetType: PigZombie
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_polar_bear:
+        Name: "Медвеженок"
+        Description:
+        - <green> Медвеженок!
+        PetType: PolarBear
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_rabbit:
+        Name: "Кролик"
+        Description:
+        - <green> малыш Кролика!
+        PetType: Rabbit
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_sheep:
+        Name: "Овца"
+        Description:
+        - <green> малыш Овцы!
+        PetType: Sheep
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_skeleton_horse:
+        Name: Скелет-жеребёнок
+        Description:
+        - <green> Скелет-жеребёнок!
+        PetType: SkeletonHorse
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_villager:
+        Name: "Житель"
+        Description:
+        - <green> Пацан!
+        PetType: Villager
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_wither:
+        Name: "Иссушитель"
+        Description:
+        - <green> малыш Иссушителя!
+        PetType: Wither
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_wolf:
+        Name: "Волчёнок"
+        Description:
+        - <green> Волчёнок!
+        PetType: Wolf
+        EXP: 0
+        Price: 750
+        Options:
+          - tamed
+          - baby
+      baby_zombie:
+        Name: "Зомбик"
+        Description:
+        - <green> Зомбик!
+        PetType: Zombie
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_zombie_horse:
+        Name: Зомби-жеребёнок
+        Description:
+        - <green> Зомби-жеребёнок!
+        PetType: ZombieHorse
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+      baby_zombie_villager:
+        Name: Зомби-пацан
+        Description:
+        - <green> Зомби-пацан!
+        PetType: ZombieVillager
+        EXP: 0
+        Price: 750
+        Options:
+          - baby
+  donate:
+    Name: "&6Уникальные питомцы"
+    Balance:
+      Type: Private
+    Pets:
+      zombie_horse:
+        Name: Зомби-лошадь
+        Description:
+        - <green> Зомби-лошадь!
+        PetType: ZombieHorse
+        EXP: 0
+        Price: 750
+      vex:
+        Name: Досаждатель
+        Description:
+        - <green> Досаждатель!
+        PetType: Vex
+        EXP: 0
+        Price: 750
+      squid:
+        Name: Спрут
+        Description:
+        - <green> Спрут!
+        PetType: Squid
+        EXP: 0
+        Price: 750
+      snowman:
+        Name: Снеговик
+        Description:
+        - <green> Снеговик!
+        PetType: Snowman
+        EXP: 0
+        Price: 750
+      skeleton_horse:
+        Name: Лошадь-скелет 
+        Description:
+        - <green> Лошадь-скелет !
+        PetType: SkeletonHorse
+        EXP: 0
+        Price: 750
+      silverfish:
+        Name: Чешуйница
+        Description:
+        - <green> Чешуйница!
+        PetType: Silverfish
+        EXP: 0
+        Price: 750
+      parrot:
+        Name: Попугай
+        Description:
+        - <green>Попугай!
+        PetType: Parrot
+        EXP: 0
+        Price: 750
+      evoker:
+        Name: Вызыватель
+        Description:
+        - <green>Вызыватель!
+        PetType: Evoker
+        EXP: 0
+        Price: 750
+      mooshroom:
+        Name: Грибная корова
+        Description:
+        - <green> Грибная корова!
+        PetType: Mooshroom
+        EXP: 0
+        Price: 750
+      magmacube:
+        Name: Куб магмы
+        Description:
+        - <green> Куб магмы!
+        PetType: MagmaCube
+        EXP: 0
+        Price: 750
+        Options:
+          - size:2
+      illusioner:
+        Name: Иллюзионист
+        Description:
+        - <green>Иллюзионист!
+        PetType: Illusioner
+        EXP: 0
+        Price: 750
+      iron_golem:
+        Name: Железный Голем
+        Description:
+        - <green> Железный Голем!
+        PetType: IronGolem
+        EXP: 0
+        Price: 750
+      enderman:
+        Name: Эндермен
+        Description:
+        - <green>Эндермен!
+        PetType: Enderman
+        EXP: 0
+        Price: 750
+      creeper:
+        Name: Крипер
+        Description:
+        - <green> Крипер!
+        PetType: Creeper
+        EXP: 0
+        Price: 750
+      zombie_villager:
+        Name: Зомби-житель
+        Description:
+        - <green> Зомби-житель!
+        PetType: ZombieVillager
+        EXP: 0
+        Price: 750
+      ocelot:
+        Name: Оцелот
+        Description:
+        - <green>Оцелот!
+        PetType: Ocelot
+        EXP: 0
+        Price: 750
+      wither_skeleton:
+        Name: Визер-скелет
+        Description:
+        - <green> Визер-скелет!
+        PetType: WitherSkeleton
+        EXP: 0
+        Price: 750
+      stray:
+        Name: Бомж
+        Description:
+        - <green> Бомж!
+        PetType: Stray
+        EXP: 0
+        Price: 750
+      bat:
+        Name: Летучая мышь
+        Description:
+        - <green> Летучая мышь!
+        PetType: Bat
+        EXP: 0
+        Price: 750
+      cavespider:
+        Name: Пещерный паук
+        Description:
+        - <green> Пещерный паук!
+        PetType: CaveSpider
+        EXP: 0
+        Price: 750
+  with:
+    Name: "&cИссушитель"
+    Balance:
+      Type: Private
+    Pets:
+      wither:
+        Name: Иссушитель
+        Description:
+        - <green> Иссушитель!
+        PetType: Wither
+        EXP: 0
+        Price: 750

@@ -1,0 +1,379 @@
+menu_title: '&f&l▸ &f&l&nБРОНЯ'
+size: 53
+items:
+  "diamond_helmet1":
+    material: diamond_helmet
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e¤ &4&lШлем Хозяина Огня &e¤"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Прочность V&f "
+        - " "
+        - "&d◈ &fЦена: &d279 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 279'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 279'
+      - '[console] give %player_name% diamond_helmet 1 protection:5 durability:5 name:&e¤_&4&lШлем_Хозяина_Огня_&e¤'
+      - '[console] ep add %player_name% Шлем_Хозяина_Огня'
+  "diamond_chestplate1":
+    material: diamond_chestplate
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e¤ &4&lКираса Хозяина Огня &e¤"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Прочность V&f "
+        - " "
+        - "&d◈ &fЦена: &d279 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 279'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 279'
+      - '[console] give %player_name% diamond_chestplate 1 protection:5 durability:5 name:&e¤_&4&lКираса_Хозяина_Огня_&e¤'
+      - '[console] ep add %player_name% Кираса_Хозяина_Огня'
+  "diamond_leggings1":
+    material: diamond_leggings
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e¤ &4&lПоножи Хозяина Огня &e¤"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Прочность V&f "
+        - " "
+        - "&d◈ &fЦена: &d279 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 279'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 279'
+      - '[console] give %player_name% diamond_leggings 1 protection:5 durability:5 name:&e¤_&4&lПоножи_Хозяина_Огня_&e¤'
+      - '[console] ep add %player_name% Поножи_Хозяина_Огня'
+  "diamond_boots1":
+    material: diamond_boots
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e¤ &4&lБотинки Хозяина Огня &e¤"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Прочность V&f "
+        - " "
+        - "&d◈ &fЦена: &d279 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 279'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 279'
+      - '[console] give %player_name% diamond_boots 1 protection:5 durability:5 name:&e¤_&4&lБотинки_Хозяина_Огня_&e¤'
+      - '[console] ep add %player_name% Ботинки_Хозяина_Огня'
+  "diamond_helmet2":
+    material: diamond_helmet
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lШлем &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Подводное дыхание III&f "
+        - "&e– Подводник&f "
+        - "&e– Шипы V&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d639 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 639'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 639'
+      - '[console] give %player_name% diamond_helmet 1 protection:5 respiration:3 WATER_WORKER:1 THORNS:5 durability:5 MENDING:1 name:&b☄_&f&lШлем_&b&lАватара_&b☄'
+      - '[console] ep add %player_name% Шлем_Аватара'
+  "diamond_chestplate2":
+    material: diamond_chestplate
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lКираса &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Шипы V&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d639 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 639'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 639'
+      - '[console] give %player_name% diamond_chestplate 1 protection:5 THORNS:5 durability:5 MENDING:1 name:&b☄_&f&lКираса_&b&lАватара_&b☄'
+      - '[console] ep add %player_name% Кираса_Аватара'
+  "diamond_leggings2":
+    material: diamond_leggings
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lПоножи &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Шипы V&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d639 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 639'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 639'
+      - '[console] give %player_name% diamond_leggings 1 protection:5 THORNS:5 durability:5 MENDING:1 name:&b☄_&f&lПоножи_&b&lАватара_&b☄'
+      - '[console] ep add %player_name% Поножи_Аватара'
+  "diamond_boots2":
+    material: diamond_boots
+    slot: 41
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lТяги &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Невосомость V&f "
+        - "&e– Шипы V&f "
+        - "&e– Подводная ходьба III&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d639 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 639'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 639'
+      - '[console] give %player_name% diamond_boots 1 protection:5 PROTECTION_FALL:5 THORNS:5 DEPTH_STRIDER:3 durability:5 MENDING:1 name:&b☄_&f&lТяги_&b&lАватара_&b☄'
+      - '[console] ep add %player_name% Ботинки_Аватара'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 49
+        - 3
+        - 4
+        - 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] shop'

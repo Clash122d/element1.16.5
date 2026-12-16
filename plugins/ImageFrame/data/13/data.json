@@ -1,0 +1,29 @@
+{
+  "type": "com.loohp.imageframe.objectholders.URLStaticImageMap",
+  "index": 13,
+  "name": "cases",
+  "url": "https://i.ibb.co/dJVCXG54/cases-noise.png",
+  "width": 3,
+  "height": 1,
+  "ditheringType": "nearest-color",
+  "creator": "78a1760e-3314-3c31-bc8c-630bab3b09b1",
+  "hasAccess": {},
+  "creationTime": 1741640810409,
+  "mapdata": [
+    {
+      "mapid": 269,
+      "image": "0.png",
+      "markers": []
+    },
+    {
+      "mapid": 270,
+      "image": "1.png",
+      "markers": []
+    },
+    {
+      "mapid": 271,
+      "image": "2.png",
+      "markers": []
+    }
+  ]
+}

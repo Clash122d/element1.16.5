@@ -1,0 +1,29 @@
+{
+  "type": "com.loohp.imageframe.objectholders.URLStaticImageMap",
+  "index": 12,
+  "name": "donate",
+  "url": "https://i.ibb.co/v0ZscZQ/donate-noise.png",
+  "width": 3,
+  "height": 1,
+  "ditheringType": "nearest-color",
+  "creator": "78a1760e-3314-3c31-bc8c-630bab3b09b1",
+  "hasAccess": {},
+  "creationTime": 1741640744260,
+  "mapdata": [
+    {
+      "mapid": 266,
+      "image": "0.png",
+      "markers": []
+    },
+    {
+      "mapid": 267,
+      "image": "1.png",
+      "markers": []
+    },
+    {
+      "mapid": 268,
+      "image": "2.png",
+      "markers": []
+    }
+  ]
+}

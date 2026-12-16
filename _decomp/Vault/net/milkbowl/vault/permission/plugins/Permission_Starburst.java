@@ -1,0 +1,264 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.milkbowl.vault.permission.plugins;
+
+import org.bukkit.event.server.PluginDisableEvent;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.server.PluginEnableEvent;
+import java.util.logging.Logger;
+import org.bukkit.entity.Player;
+import com.dthielke.starburst.GroupManager;
+import java.util.List;
+import java.util.Set;
+import com.dthielke.starburst.User;
+import com.dthielke.starburst.GroupSet;
+import org.bukkit.OfflinePlayer;
+import java.util.ArrayList;
+import java.util.Iterator;
+import com.dthielke.starburst.Group;
+import org.bukkit.event.Listener;
+import org.bukkit.Bukkit;
+import org.bukkit.plugin.Plugin;
+import com.dthielke.starburst.StarburstPlugin;
+import net.milkbowl.vault.permission.Permission;
+
+public class Permission_Starburst extends Permission
+{
+    private StarburstPlugin perms;
+    private final String name = "Starburst";
+    
+    public Permission_Starburst(final Plugin plugin) {
+        this.plugin = plugin;
+        Bukkit.getServer().getPluginManager().registerEvents((Listener)new PermissionServerListener(), plugin);
+        if (this.perms == null) {
+            final Plugin p = plugin.getServer().getPluginManager().getPlugin("Starburst");
+            if (p != null) {
+                this.perms = (StarburstPlugin)p;
+                Permission_Starburst.log.info(String.format("[%s][Permission] %s hooked.", plugin.getDescription().getName(), "Starburst"));
+            }
+        }
+    }
+    
+    @Override
+    public String[] getGroups() {
+        final String[] s = new String[this.perms.getGroupManager().getDefaultGroupSet().getGroups().size()];
+        int i = 0;
+        for (final Group g : this.perms.getGroupManager().getDefaultGroupSet().getGroups()) {
+            s[i] = g.getName();
+            ++i;
+        }
+        return s;
+    }
+    
+    @Override
+    public String getName() {
+        return "Starburst";
+    }
+    
+    @Override
+    public String[] getPlayerGroups(final String world, final String player) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        final Set<Group> children = user.getChildren(true);
+        final List<String> groups = new ArrayList<String>();
+        for (final Group child : children) {
+            groups.add(child.getName());
+        }
+        return groups.toArray(new String[groups.size()]);
+    }
+    
+    @Override
+    public String getPrimaryGroup(final String world, final String player) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        final Set<Group> children = user.getChildren(false);
+        if (!children.isEmpty()) {
+            return children.iterator().next().getName();
+        }
+        return null;
+    }
+    
+    @Override
+    public boolean groupAdd(final String world, final String group, String permission) {
+        final GroupManager gm = this.perms.getGroupManager();
+        final GroupSet set = gm.getWorldSet(Bukkit.getWorld(world));
+        if (set.hasGroup(group)) {
+            final Group g = set.getGroup(group);
+            final boolean value = !permission.startsWith("^");
+            permission = (value ? permission : permission.substring(1));
+            g.addPermission(permission, value, true, true);
+            for (final User user : gm.getAffectedUsers(g)) {
+                user.applyPermissions(gm.getFactory());
+            }
+            return true;
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean groupHas(final String world, final String group, final String permission) {
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        if (set.hasGroup(group)) {
+            final Group g = set.getGroup(group);
+            return g.hasPermission(permission, true);
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean groupRemove(final String world, final String group, String permission) {
+        final GroupManager gm = this.perms.getGroupManager();
+        final GroupSet set = gm.getWorldSet(Bukkit.getWorld(world));
+        if (!set.hasGroup(group)) {
+            return false;
+        }
+        final Group g = set.getGroup(group);
+        final boolean value = !permission.startsWith("^");
+        permission = (value ? permission : permission.substring(1));
+        if (g.hasPermission(permission, false)) {
+            g.removePermission(permission, true);
+            for (final User user : gm.getAffectedUsers(g)) {
+                user.applyPermissions(gm.getFactory());
+            }
+            return true;
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean hasSuperPermsCompat() {
+        return true;
+    }
+    
+    @Override
+    public boolean isEnabled() {
+        return this.perms != null && this.perms.isEnabled();
+    }
+    
+    @Override
+    public boolean playerAdd(final String world, final String player, String permission) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        final boolean value = !permission.startsWith("^");
+        permission = (value ? permission : permission.substring(1));
+        user.addPermission(permission, value, true, true);
+        if (user.isActive()) {
+            user.applyPermissions(this.perms.getGroupManager().getFactory());
+        }
+        return true;
+    }
+    
+    @Override
+    public boolean playerAddGroup(final String world, final String player, final String group) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        if (!set.hasGroup(group)) {
+            return false;
+        }
+        final Group g = set.getGroup(group);
+        if (!user.hasChild(g, false)) {
+            user.addChild(g, true);
+            if (user.isActive()) {
+                user.applyPermissions(this.perms.getGroupManager().getFactory());
+            }
+            return true;
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean playerHas(final String world, final String player, final String permission) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        if (op.isOnline()) {
+            final Player p = (Player)op;
+            if (p.getWorld().getName().equalsIgnoreCase(world)) {
+                return p.hasPermission(permission);
+            }
+        }
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final Group user = (Group)set.getUser(op);
+        return user.hasPermission(permission, true);
+    }
+    
+    @Override
+    public boolean playerInGroup(final String world, final String player, final String group) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        if (set.hasGroup(group)) {
+            final Group g = set.getGroup(group);
+            return user.hasChild(g, true);
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean playerRemove(final String world, final String player, String permission) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        final boolean value = !permission.startsWith("^");
+        permission = (value ? permission : permission.substring(1));
+        if (user.hasPermission(permission, false)) {
+            user.removePermission(permission, true);
+            if (user.isActive()) {
+                user.applyPermissions(this.perms.getGroupManager().getFactory());
+            }
+            return true;
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean playerRemoveGroup(final String world, final String player, final String group) {
+        final OfflinePlayer op = Bukkit.getOfflinePlayer(player);
+        final GroupSet set = this.perms.getGroupManager().getWorldSet(Bukkit.getWorld(world));
+        final User user = set.getUser(op);
+        if (!set.hasGroup(group)) {
+            return false;
+        }
+        final Group g = set.getGroup(group);
+        if (user.hasChild(g, false)) {
+            user.removeChild(g, true);
+            if (user.isActive()) {
+                user.applyPermissions(this.perms.getGroupManager().getFactory());
+            }
+            return true;
+        }
+        return false;
+    }
+    
+    @Override
+    public boolean hasGroupSupport() {
+        return true;
+    }
+    
+    public class PermissionServerListener implements Listener
+    {
+        @EventHandler(priority = EventPriority.MONITOR)
+        public void onPluginEnable(final PluginEnableEvent event) {
+            if (Permission_Starburst.this.perms == null) {
+                final Plugin p = event.getPlugin();
+                if (p.getDescription().getName().equals("Starburst")) {
+                    Permission_Starburst.this.perms = (StarburstPlugin)p;
+                    Permission_Starburst.log.info(String.format("[%s][Permission] %s hooked.", Permission_Starburst.this.plugin.getDescription().getName(), "Starburst"));
+                }
+            }
+        }
+        
+        @EventHandler(priority = EventPriority.MONITOR)
+        public void onPluginDisable(final PluginDisableEvent event) {
+            if (Permission_Starburst.this.perms != null && event.getPlugin().getDescription().getName().equals("Starburst")) {
+                Permission_Starburst.this.perms = null;
+                Permission_Starburst.log.info(String.format("[%s][Permission] %s un-hooked.", Permission_Starburst.this.plugin.getDescription().getName(), "Starburst"));
+            }
+        }
+    }
+}

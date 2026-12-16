@@ -1,0 +1,174 @@
+# 
+#                                                                 #
+#                  ChatFilter config file                         #
+#                                                                 #
+#   If you need any support or have any problems feel free        #
+#   to join the support discord:                                  #
+#   https://discord.gg/VKCwEh94hN                                 #
+#                                                                 #
+#   https://github.com/A4Papers/ChatFilter                        #
+#                                                                 #
+locale: en
+settings:
+  blockFancyChat: false
+  antiRepeatEnabled: false
+  repeatDelay: 1
+  similarMessagePercent: 60%
+  deCap: true
+  capsAmount: 7
+  allowURL: true
+  swearHighLight: '&c%catch%&r'
+antiSpam:
+  enable: false
+  aboveAmount: 4
+  replaceAmount: 4
+enableLeetSpeak: true
+URL_REGEX: ^((https?|ftp)://|(www|ftp)\\.)
+EventPriority:
+  SwearListener: HIGHEST
+  SignListener: NORMAL
+  RepeatCharListener: NORMAL
+  PauseChatListener: HIGHEST
+  CommandListener: NORMAL
+  ChatDelayListener: NORMAL
+  CapsListener: NORMAL
+  BookListener: NORMAL
+  AdvilListener: NORMAL
+perWordOptions:
+  enabled: false
+  nameOfList: PresetWordsList
+default:
+  word:
+    Enabled: false
+    Warn:
+      Staff: true
+      Player: true
+      Console: true
+    CancelChat:
+      Cancel: true
+      Replace: false
+      ReplaceWith: Cookies
+    Action:
+    - none
+  ip:
+    Enabled: false
+    Warn:
+      Staff: true
+      Player: true
+      Console: true
+    CancelChat:
+      Cancel: true
+      Replace: false
+      ReplaceWith: Cookies
+    Action:
+    - none
+checkCommands: true
+commands:
+  me:
+    swear: true
+    ip: false
+  say:
+    swear: true
+    ip: false
+  action:
+    swear: true
+    ip: false
+  eaction:
+    swear: true
+    ip: false
+  describe:
+    swear: true
+    ip: false
+  edescribe:
+    swear: true
+    ip: false
+  eme:
+    swear: true
+    ip: false
+  w:
+    swear: true
+    ip: false
+  m:
+    swear: true
+    ip: false
+  pm:
+    swear: true
+    ip: false
+  whisper:
+    swear: true
+    ip: false
+  ewhisper:
+    swear: true
+    ip: false
+  emsg:
+    swear: true
+    ip: false
+  msg:
+    swear: true
+    ip: false
+  etell:
+    swear: true
+    ip: false
+  tell:
+    swear: true
+    ip: false
+  er:
+    swear: true
+    ip: false
+  r:
+    swear: true
+    ip: false
+  reply:
+    swear: true
+    ip: false
+  ereply:
+    swear: true
+    ip: false
+  ac:
+    swear: true
+    ip: false
+  eac:
+    swear: true
+    ip: false
+  amsg:
+    swear: true
+    ip: false
+  eamsg:
+    swear: true
+    ip: false
+  pmsg:
+    swear: true
+    ip: false
+  t:
+    swear: true
+    ip: false
+  cc:
+    swear: true
+    ip: false
+  cchat:
+    swear: true
+    ip: false
+  clanchat:
+    swear: true
+    ip: false
+  c:
+    swear: true
+    ip: false
+  clan:
+    swear: true
+    ip: false
+  ban:
+    swear: true
+    ip: false
+  tempban:
+    swear: true
+    ip: false
+  mute:
+    swear: true
+    ip: false
+  tempmute:
+    swear: true
+    ip: false
+  kick:
+    swear: true
+    ip: false

@@ -1,0 +1,32 @@
+Prefix: '&7[&bChristmasPresents&7]'
+CommandPermission: christmaspresents.admin
+TopCommandPermission: christmaspresents.top
+TopValue: 10
+TopChatFormat: '%prefix% &f%place%&7. &c%player% &7Presents Found: &f%presents%'
+FinalCommandEnabled: false
+FinalCommand: say &e%player% &7found every present!
+PresentFoundAnimation:
+  Firework: false
+  FireworkColorRandom: true
+  FireworkColorR: 255
+  FireworkColorG: 255
+  FireworkColorB: 255
+Messages:
+  Enabled: true
+  Claimed: '&e[&lПОДАРКИ&e] ► &fПоздравляем! Ты нашёл &a%presentsfound% &fиз &a%totalpresents% &fподарков! Этот подарок открыл для тебя новую способность &bСтихии Нового Года&f. Вводи &e/b &fи используй её! &fНе забудь выбрать стихию - &5/choose'
+  AlreadyClaimed: '&e[&lПОДАРКИ&e] ► &fТы уже &cнашёл &fэтот подарок!'
+Sound:
+  Enabled: false
+  Claimed: BLOCK_ANVIL_HIT
+  AlreadyClaimed: BLOCK_ANVIL_USE
+PresentLocations:
+- 'spawn:3:30:-5: '
+- 'spawn:16:43:-39: '
+- 'spawn:63:30:-137: '
+- 'spawn:46:30:2: '
+- 'spawn:-49:28:6: '
+- 'spawn:-56:28:-130: '
+- 'spawn:-46:31:-43: '
+- 'spawn:50:28:-44: '
+- 'spawn:-16:28:-49: '
+- 'spawn:-27:28:-30: '

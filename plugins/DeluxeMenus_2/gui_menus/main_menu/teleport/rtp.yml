@@ -1,0 +1,105 @@
+menu_title: '&f&l▸ &f&l&nРАНДОМНАЯ ТЕЛЕПОРТАЦИЯ'
+open_command: rtp
+size: 44
+items:
+  "rtp":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg3ZjM2ODZjYTJjYzIyMTg1YzQ1NGYzZjk2Zjg2NzNlMDM0ODE0OTVhZDgzNjIzNjEyZGU1MTdhYmNkZWI2ZCJ9fX0=
+    slot: 20
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lСТАНДАРТНОЕ РТП"
+    lore:
+        - " "
+        - "&b▪ &fСтандартная рандомная телепортация. "
+        - "&b▪ &fМаксимальная дальность: &e0 - 1200 блоков "
+        - "&b▪ &fДоступно: &7&nВсем&f. "
+        - " "
+        - "&b▪ &fБыстрая команда — &b&l/rtp def"
+        - " "
+        - "&7▶ &7Кликните, чтобы телепортироваться. "
+    left_click_commands:
+      - '[player] rtp def'
+      - '[close]'
+  "rtpfar":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjU5ZThkNDE5NmZlYTgyNzAyNWMyOTI3YTZmY2Q2ZTk4ZDAzMDA1NzM3MTIzOGE3N2FlNGNkZGViY2U4NjQ3NyJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lДАЛЬНЕЕ РТП"
+    lore:
+        - " "
+        - "&b▪ &fДалёкая рандомная телепортация "
+        - "&b▪ &fМаксимальная дальность: &e1200 - 2500 блоков "
+        - "&b▪ &fДоступно от: &2&n[Царь Земли]&f. "
+        - " "
+        - "&b▪ &fБыстрая команда — &b&l/rtp far"
+        - " "
+        - "&7▶ &7Кликните, чтобы телепортироваться. "
+    left_click_commands:
+      - '[player] rtp far'
+      - '[close]'
+  "rtpnear":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RkMjVhNGNjYmE5NTY4NDJlOTc2N2Y4ZDA0YWJlODc1NDQyMTNhOTQ5MzhiZjVkNDVjZjljZDZiMjQ4NTg5OCJ9fX0=
+    slot: 24
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lРТП К ИГРОКАМ"
+    lore:
+        - " "
+        - "&b▪ &fТелепортирует Вас близко к игрокам. "
+        - "&b▪ &fДоступно от: &b&n[Аватар]&f. "
+        - " "
+        - "&b▪ &fБыстрая команда — &b&l/rtp near"
+        - " "
+        - "&7▶ &7Кликните, чтобы телепортироваться. "
+    left_click_commands:
+      - '[player] rtp near'
+      - '[close]'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 1
+        - 9
+        - 7
+        - 35
+        - 43
+        - 27
+        - 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 8
+        - 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Телепоратций"
+    left_click_commands:
+      - '[openguimenu] portals'

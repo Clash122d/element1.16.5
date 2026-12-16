@@ -1,0 +1,129 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+entries:
+- !<item>
+  key: Vrk5B
+  cooldown: 20000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:potion\",rtagDataVersion:16.03f,tag:{Potion:\"minecraft:healing\"},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: Vrk5fgsdB
+  cooldown: 20000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:potion\",rtagDataVersion:16.03f,tag:{Potion:\"minecraft:strong_healing\"},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: cherepaha1
+  cooldown: 150000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:potion\",rtagDataVersion:16.03f,tag:{Potion:\"minecraft:turtle_master\"},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: cherepaha2
+  cooldown: 150000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:potion\",rtagDataVersion:16.03f,tag:{Potion:\"minecraft:long_turtle_master\"},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: cherepaha3
+  cooldown: 150000
+  restrictedActions:
+  - USE
+  - INTERACT_LEFT
+  - INTERACT_RIGHT
+  - CONSUME
+  item: "{id:\"minecraft:potion\",rtagDataVersion:16.03f,tag:{Potion:\"minecraft:strong_turtle_master\"},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik1
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"dark_red\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"obfuscated\":false,\"color\":\"dark_red\",\"text\":\"Т\"},{\"bold\":true,\"italic\":false,\"color\":\"dark_red\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"color\":\"dark_red\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"color\":\"dark_red\",\"text\":\"и\"},{\"bold\":true,\"italic\":false,\"color\":\"dark_red\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"color\":\"dark_red\",\"text\":\"м\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"н \"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"color\":\"gold\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"obfuscated\":true,\"color\":\"gold\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +40% Магический урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Твердость брони\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +4 Максимальное здоровье\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Броня\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +3 Урон\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;0,1866024015,-1,-1216410261],Slot:\"offhand\",Amount:4.0d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;0,1036078266,-1,-1823818975],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.attackDamage\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,UUID:[I;-1,-1069396007,0,1904242377],Slot:\"offhand\",Amount:3.0d}],totem:\"totem_vlasti\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik2
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Света [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +30% Магический урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Максимальное здоровье\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Броня\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Урон\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;0,1117341776,0,616376176],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;-1,-1396357423,-1,-2067638446],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.attackDamage\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,UUID:[I;-1,-242988804,-1,-2093364081],Slot:\"offhand\",Amount:2.0d}],totem:\"totem_light\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik3
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Тьмы [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +70% Магический урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +5 Урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -4 Максимальное здоровье\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;-1,-262125654,-1,-1393286809],Slot:\"offhand\",Amount:-4.0d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;0,865945152,0,2022222063],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.attackDamage\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,UUID:[I;-1,-932560049,-1,-1315470994],Slot:\"offhand\",Amount:0.5d}],totem:\"totem_dark\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik4
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Зуко [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +15% Скорость\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +40% Магический урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +3 Урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -4 Максимальное здоровье\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;0,1473201169,-1,-514257492],Slot:\"offhand\",Amount:-4.0d},{Name:\"generic.movementSpeed\",AttributeName:\"minecraft:generic.movement_speed\",Operation:2,UUID:[I;-1,-551010060,-1,-1435701580],Slot:\"offhand\",Amount:0.15d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;-1,-1858515832,-1,-21567943],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.attackDamage\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,UUID:[I;0,1842499391,0,846797425],Slot:\"offhand\",Amount:0.3d}],totem:\"totem_zyko\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik5
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Ярости [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +80% Магический урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +6 Урон\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -2 Твердость брони\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -4 Максимальное здоровье\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -2 Броня\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;0,1413693810,0,1236383573],Slot:\"offhand\",Amount:-4.0d},{Name:\"generic.movementSpeed\",AttributeName:\"minecraft:generic.movement_speed\",Operation:2,UUID:[I;0,1237140467,0,2123767824],Slot:\"offhand\",Amount:0.15d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;-1,-464761945,0,1107517453],Slot:\"offhand\",Amount:-2.0d},{Name:\"generic.attackDamage\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,UUID:[I;-1,-2010890011,-1,-1102392754],Slot:\"offhand\",Amount:0.6d}],totem:\"totem_rage\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik6
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Айро [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +10% Скорость атаки\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +25% Скорость КД магии\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +6 Максимальное здоровье\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;0,782716772,-1,-1761122483],Slot:\"offhand\",Amount:6.0d},{Name:\"generic.attackSpeed\",AttributeName:\"minecraft:generic.attack_speed\",Operation:2,UUID:[I;-1,-1580709766,0,1689755126],Slot:\"offhand\",Amount:0.1d}],totem:\"totem_airo\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<item>
+  key: talik7
+  cooldown: 120000
+  restrictedActions:
+  - CONSUME
+  item: "{id:\"minecraft:totem_of_undying\",rtagDataVersion:16.03f,tag:{display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"[\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"] Талисман Юи [\"},{\"bold\":true,\"italic\":false,\"color\":\"yellow\",\"text\":\"※\"},{\"bold\":false,\"italic\":false,\"color\":\"gold\",\"text\":\"]\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"При разрушении снимает все \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"эффекты контроля и даёт к ним \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"иммунитет на 3 секунды.\"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"dark_gray\",\"text\":\"Когда во второй руке: \"}],\"text\":\"\"}','{\"extra\":[{\"text\":\" \"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Максимальное здоровье\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\" +2 Броня\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\" -2 Твердость брони\"}],\"text\":\"\"}']},Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],AttributeModifiers:[{Name:\"generic.maxHealth\",AttributeName:\"minecraft:generic.max_health\",Operation:0,UUID:[I;-1,-1868020190,0,196181200],Slot:\"offhand\",Amount:2.0d},{Name:\"generic.attackSpeed\",AttributeName:\"minecraft:generic.attack_speed\",Operation:2,UUID:[I;-1,-66502160,-1,-1785394444],Slot:\"offhand\",Amount:1.0d},{Name:\"generic.armor\",AttributeName:\"minecraft:generic.armor\",Operation:0,UUID:[I;0,1221349281,-1,-1285658915],Slot:\"offhand\",Amount:2.0d}],totem:\"totem_ui\",HideFlags:11},Count:1b}"
+  addCooldownToMaterial: false
+- !<material>
+  key: 2TKhv
+  cooldown: 25000
+  restrictedActions:
+  - INTERACT_LEFT
+  - INTERACT_RIGHT
+  material: ENDER_PEARL
+- !<material>
+  key: 2TGFD
+  cooldown: 20000
+  restrictedActions:
+  - CONSUME
+  material: CHORUS_FRUIT
+- !<material>
+  key: 2s23f
+  cooldown: 240000
+  restrictedActions:
+  - CONSUME
+  material: ENCHANTED_GOLDEN_APPLE
+- !<pdc>
+  key: namespace:key
+  cooldown: 1000
+  restrictedActions:
+  - USE
+  - INTERACT_LEFT
+  - INTERACT_RIGHT
+  - CONSUME
+  pdcKey: namespace:key
+  pdcValue: value
+  addCooldownToMaterial: false

@@ -1,0 +1,117 @@
+GENERAL:
+  PREFIX: ''
+  CURRENCY: ⛀
+  YOU_KILLED_AN_ENTITY_AND_EARN_MONEY: '&fВы убили &6{1}&f. И получили с моба &6⛀{5}
+    &7(Буст +&2{4}&7)&f.'
+  YOU_KILLED_BY_ENTITY_AND_LOSE_MONEY: '&fВы убили &6{1}&f. Вы потеряли &6⛀{2}&f.'
+  YOU_PICKED_UP_MONEY_FROM: '&fВы подобрали &6⛀{1}&f с моба &7(Дон. буст +&e⛀{2}&7)'
+  YOU_PICKED_UP_MONEY_FROM_PLAYER: '&fВы подобрали &6⛀{0}&f c игрока &e{1}'
+  CONFIGS_ARE_RELOADED: '&7Configs are reloaded'
+  LIMIT_REACHED: '&aLimit reached. &7Limit will be reset after {0}'
+  YOU_KILLED_A_PLAYER: '&fВы убили &6{0}&f. И забрали у него &6⛀{1}&f.'
+  YOU_KILLED_BY_PLAYER: '&fВас только что убил &e{0}&f и с вас выпало &6⛀{1}'
+  KILLED_PLAYER_HAS_BYPASS: '&fУбитый Вами игрок &6{0}&f – &4Властитель&f, и с него
+    не выпадают монеты!'
+  YOU_KILLED_AN_ENTITY_AND_LOSE_MONEY: '&7You killed a(n) entity (&a{0}&7, &a{1}&7).
+    You lost &a${2}&7. Your damage was: &a{3}'
+  YOU_PICKED_UP_MONEY: '&fВы подобрали &6⛀{1}&f с моба &7(Дон. буст +&e⛀{2}&7)'
+MULTIPLIER:
+  SET_NEW_MULTIPLIER_VALUE: '&7You set multiplier to &a{0}x&7. Time left: &a{1}'
+  GET_CURRENT_MULTIPLIER: '&7Current multiplier value is &a{0}x&7. Time left: &a{1}'
+  CANCEL_CUSTOM_MULTIPLIER: '&7You cancelled custom multiplier value. Set it to default
+    value (&a1x&7)'
+  THERE_IS_NOT_CUSTOM_MULTIPLIER_SET: '&7There is not custom multiplier set'
+  THE_MULTIPLIER_MUST_BE_GREATER_THAN_ZERO: '&7The multiplier must be greater than
+    0'
+  THE_MINUTE_MUST_BE_GREATER_THAN_ZERO: '&7The minute must be greater than 0'
+  INVALID_VALUE: '&7Invalid value: Multiplier and minutes must be a positive number
+    and greater than 0'
+COMMANDS:
+  SHARED_THIS_COMMAND_ONLY_USABLE_BY_PLAYER: '&7This command is only usable by player'
+  SHARED_THIS_COMMAND_ONLY_USABLE_BY_CONSOLE: '&7This command is only usable by console'
+  SHARED_YOU_HAVE_NOT_ENOUGH_PERMISSION: '&7You have not enough permission (&a{0}&7)'
+  SHARED_INVALID_VALUE: '&7Invalid value: Must be on or off'
+  KM_MESSAGES_ENABLED: '&7Kill messages &aenabled&7.'
+  KM_MESSAGES_DISABLED: '&7Kill messages &cdisabled&7.'
+  KM_MESSAGES_CURRENTLY_ENABLED: '&7The kill messages enabled. You can disable it
+    with &a/km enable-messages off'
+  KM_MESSAGES_CURRENTLY_DISABLED: '&7The kill messages disabled. You can enable it
+    with &a/km enable-messages on'
+  KMADMIN_LIMIT_RESET: '&7You reset all limit values to 0.'
+  KMADMIN_COMMAND_MULTIPLIER_USAGE: '&7Usage: &a/km multiplier &7<&aset&7, &aget&7,
+    &acancel&7>'
+  KMADMIN_COMMAND_MULTIPLIER_SET_USAGE: '&7Usage: &a/km multiplier set &7<&amultiplier
+    value&7> <&aminute&7>'
+  KMADMIN_COMMAND_LIMIT_USAGE: '&7Missing parameter. Usage: &a/km limit reset'
+ENTITIES:
+  BAT: Летучую Мышь
+  BEE: Пчелу
+  BLAZE: Ифрита
+  CAT: Кошку
+  CAVE_SPIDER: Ядовитого паука
+  CHICKEN: Курицу
+  COD: Рыбку
+  COW: Корову
+  CREEPER: Крипера
+  DOLPHIN: Дельфина
+  DONKEY: Осла
+  DROWNED: Утопленника
+  ELDER_GUARDIAN: Древнего стража
+  ENDER_DRAGON: Эндер-Дракона
+  ENDERMAN: Эндермена
+  ENDERMITE: Эндермита
+  EVOKER: Заклинателя
+  FOX: Лису
+  GHAST: Гаста
+  GIANT: Гиганта
+  GUARDIAN: Стража
+  HOGLIN: Хоглина
+  HORSE: Лошадь
+  HUSK: Хаска
+  IRON_GOLEM: Железного Голема
+  LLAMA: Ламу
+  MAGMA_CUBE: Магма-Куба
+  MULE: Мула
+  MUSHROOM_COW: Грибную корову
+  OCELOT: Оцелота
+  PANDA: Панду
+  PARROT: Попугая
+  PHANTOM: Фантома
+  PIG: Свинью
+  PIG_ZOMBIE: Свинозомби
+  PIGLIN: Пиглина
+  PILLAGER: Разбойника
+  PLAYER: Игрока
+  POLAR_BEAR: Северного Медведя
+  PUFFERFISH: Рыбку
+  RABBIT: Кролика
+  RAVAGER: Разорителя
+  SALMON: Рыбу
+  SHEEP: Овцу
+  SHULKER: Шалкера
+  SILVERFISH: Чешуйницу
+  SKELETON: Скелета
+  SKELETON_HORSE: Лошадь-Скелета
+  SLIME: Слайма
+  SNOWMAN: Снеговика
+  SPIDER: Паука
+  SQUID: Спрута
+  STRAY: Бродягу
+  STRIDER: Страйдера
+  PIGLIN_BRUTE: Брутальный пинглин
+  TRADER_LLAMA: Ламу-Трейдера
+  TROPICAL_FISH: Тропическую Рыбку
+  TURTLE: Черепаху
+  VEX: Досаждателя
+  VILLAGER: Жителя
+  VINDICATOR: Поборника
+  WANDERING_TRADER: Трейдера
+  WITCH: Ведьму
+  WITHER: Визера
+  WITHER_SKELETON: Скелета Иссушителя
+  WOLF: Волка
+  ZOGLIN: Зоглина
+  ZOMBIFIED_PIGLIN: Зомбифицированный пиглин
+  ZOMBIE: Зомби
+  ZOMBIE_HORSE: Лошадь-Зомби
+  ZOMBIE_VILLAGER: Зомби-Жителя

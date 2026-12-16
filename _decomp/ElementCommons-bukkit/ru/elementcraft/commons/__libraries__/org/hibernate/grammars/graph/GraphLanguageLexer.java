@@ -1,0 +1,125 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.hibernate.grammars.graph;
+
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.atn.ATNDeserializer;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.VocabularyImpl;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.RuntimeMetaData;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.atn.LexerATNSimulator;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.CharStream;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.atn.ATN;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.Vocabulary;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.atn.PredictionContextCache;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.dfa.DFA;
+import ru.elementcraft.commons.__libraries__.org.antlr.v4.runtime.Lexer;
+
+public class GraphLanguageLexer extends Lexer
+{
+    protected static final DFA[] _decisionToDFA;
+    protected static final PredictionContextCache _sharedContextCache;
+    public static final int WS = 1;
+    public static final int COLON = 2;
+    public static final int COMMA = 3;
+    public static final int DOT = 4;
+    public static final int LPAREN = 5;
+    public static final int RPAREN = 6;
+    public static final int ATTR_NAME = 7;
+    public static final int TYPE_NAME = 8;
+    public static final int WHITESPACE_CHANNEL = 2;
+    public static String[] channelNames;
+    public static String[] modeNames;
+    public static final String[] ruleNames;
+    private static final String[] _LITERAL_NAMES;
+    private static final String[] _SYMBOLIC_NAMES;
+    public static final Vocabulary VOCABULARY;
+    @Deprecated
+    public static final String[] tokenNames;
+    public static final String _serializedATN = "\u0004\u0000\bL\u0006\uffff\uffff\u0002\u0000\u0007\u0000\u0002\u0001\u0007\u0001\u0002\u0002\u0007\u0002\u0002\u0003\u0007\u0003\u0002\u0004\u0007\u0004\u0002\u0005\u0007\u0005\u0002\u0006\u0007\u0006\u0002\u0007\u0007\u0007\u0002\b\u0007\b\u0002\t\u0007\t\u0002\n\u0007\n\u0002\u000b\u0007\u000b\u0002\f\u0007\f\u0001\u0000\u0001\u0000\u0003\u0000\u001e\b\u0000\u0001\u0000\u0001\u0000\u0001\u0001\u0004\u0001#\b\u0001\u000b\u0001\f\u0001$\u0001\u0002\u0001\u0002\u0001\u0003\u0001\u0003\u0001\u0004\u0001\u0004\u0001\u0005\u0001\u0005\u0001\u0006\u0001\u0006\u0001\u0007\u0001\u0007\u0005\u00073\b\u0007\n\u0007\f\u00076\t\u0007\u0001\b\u0001\b\u0005\b:\b\b\n\b\f\b=\t\b\u0001\t\u0001\t\u0001\n\u0001\n\u0003\nC\b\n\u0001\u000b\u0001\u000b\u0003\u000bG\b\u000b\u0001\f\u0001\f\u0003\fK\b\f\u0000\u0000\r\u0001\u0001\u0003\u0000\u0005\u0002\u0007\u0003\t\u0004\u000b\u0005\r\u0006\u000f\u0007\u0011\b\u0013\u0000\u0015\u0000\u0017\u0000\u0019\u0000\u0001\u0000\u0004\u0003\u0000\t\t\f\f  \u0002\u0000\n\n\r\r\u0002\u0000$$__\u0003\u000009AZazM\u0000\u0001\u0001\u0000\u0000\u0000\u0000\u0005\u0001\u0000\u0000\u0000\u0000\u0007\u0001\u0000\u0000\u0000\u0000\t\u0001\u0000\u0000\u0000\u0000\u000b\u0001\u0000\u0000\u0000\u0000\r\u0001\u0000\u0000\u0000\u0000\u000f\u0001\u0000\u0000\u0000\u0000\u0011\u0001\u0000\u0000\u0000\u0001\u001d\u0001\u0000\u0000\u0000\u0003\"\u0001\u0000\u0000\u0000\u0005&\u0001\u0000\u0000\u0000\u0007(\u0001\u0000\u0000\u0000\t*\u0001\u0000\u0000\u0000\u000b,\u0001\u0000\u0000\u0000\r.\u0001\u0000\u0000\u0000\u000f0\u0001\u0000\u0000\u0000\u00117\u0001\u0000\u0000\u0000\u0013>\u0001\u0000\u0000\u0000\u0015B\u0001\u0000\u0000\u0000\u0017F\u0001\u0000\u0000\u0000\u0019J\u0001\u0000\u0000\u0000\u001b\u001e\u0007\u0000\u0000\u0000\u001c\u001e\u0003\u0003\u0001\u0000\u001d\u001b\u0001\u0000\u0000\u0000\u001d\u001c\u0001\u0000\u0000\u0000\u001e\u001f\u0001\u0000\u0000\u0000\u001f \u0006\u0000\u0000\u0000 \u0002\u0001\u0000\u0000\u0000!#\u0007\u0001\u0000\u0000\"!\u0001\u0000\u0000\u0000#$\u0001\u0000\u0000\u0000$\"\u0001\u0000\u0000\u0000$%\u0001\u0000\u0000\u0000%\u0004\u0001\u0000\u0000\u0000&'\u0005:\u0000\u0000'\u0006\u0001\u0000\u0000\u0000()\u0005,\u0000\u0000)\b\u0001\u0000\u0000\u0000*+\u0005.\u0000\u0000+\n\u0001\u0000\u0000\u0000,-\u0005(\u0000\u0000-\f\u0001\u0000\u0000\u0000./\u0005)\u0000\u0000/\u000e\u0001\u0000\u0000\u000004\u0003\u0015\n\u000013\u0003\u0019\f\u000021\u0001\u0000\u0000\u000036\u0001\u0000\u0000\u000042\u0001\u0000\u0000\u000045\u0001\u0000\u0000\u00005\u0010\u0001\u0000\u0000\u000064\u0001\u0000\u0000\u00007;\u0003\u0017\u000b\u00008:\u0003\u0019\f\u000098\u0001\u0000\u0000\u0000:=\u0001\u0000\u0000\u0000;9\u0001\u0000\u0000\u0000;<\u0001\u0000\u0000\u0000<\u0012\u0001\u0000\u0000\u0000=;\u0001\u0000\u0000\u0000>?\u0007\u0002\u0000\u0000?\u0014\u0001\u0000\u0000\u0000@C\u0003\u0013\t\u0000AC\u0002az\u0000B@\u0001\u0000\u0000\u0000BA\u0001\u0000\u0000\u0000C\u0016\u0001\u0000\u0000\u0000DG\u0003\u0013\t\u0000EG\u0002AZ\u0000FD\u0001\u0000\u0000\u0000FE\u0001\u0000\u0000\u0000G\u0018\u0001\u0000\u0000\u0000HK\u0003\u0013\t\u0000IK\u0007\u0003\u0000\u0000JH\u0001\u0000\u0000\u0000JI\u0001\u0000\u0000\u0000K\u001a\u0001\u0000\u0000\u0000\b\u0000\u001d$4;BFJ\u0001\u0000\u0002\u0000";
+    public static final ATN _ATN;
+    
+    private static String[] makeRuleNames() {
+        return new String[] { "WS", "EOL", "COLON", "COMMA", "DOT", "LPAREN", "RPAREN", "ATTR_NAME", "TYPE_NAME", "NON_ALPHANUM_EXTENTION", "ATTR_NAME_START", "TYPE_NAME_START", "NAME_CONTINUATION" };
+    }
+    
+    private static String[] makeLiteralNames() {
+        return new String[] { null, null, "':'", "','", "'.'", "'('", "')'" };
+    }
+    
+    private static String[] makeSymbolicNames() {
+        return new String[] { null, "WS", "COLON", "COMMA", "DOT", "LPAREN", "RPAREN", "ATTR_NAME", "TYPE_NAME" };
+    }
+    
+    @Deprecated
+    @Override
+    public String[] getTokenNames() {
+        return GraphLanguageLexer.tokenNames;
+    }
+    
+    @Override
+    public Vocabulary getVocabulary() {
+        return GraphLanguageLexer.VOCABULARY;
+    }
+    
+    public GraphLanguageLexer(final CharStream input) {
+        super(input);
+        this._interp = (ATNInterpreter)new LexerATNSimulator(this, GraphLanguageLexer._ATN, GraphLanguageLexer._decisionToDFA, GraphLanguageLexer._sharedContextCache);
+    }
+    
+    @Override
+    public String getGrammarFileName() {
+        return "GraphLanguageLexer.g4";
+    }
+    
+    @Override
+    public String[] getRuleNames() {
+        return GraphLanguageLexer.ruleNames;
+    }
+    
+    @Override
+    public String getSerializedATN() {
+        return "\u0004\u0000\bL\u0006\uffff\uffff\u0002\u0000\u0007\u0000\u0002\u0001\u0007\u0001\u0002\u0002\u0007\u0002\u0002\u0003\u0007\u0003\u0002\u0004\u0007\u0004\u0002\u0005\u0007\u0005\u0002\u0006\u0007\u0006\u0002\u0007\u0007\u0007\u0002\b\u0007\b\u0002\t\u0007\t\u0002\n\u0007\n\u0002\u000b\u0007\u000b\u0002\f\u0007\f\u0001\u0000\u0001\u0000\u0003\u0000\u001e\b\u0000\u0001\u0000\u0001\u0000\u0001\u0001\u0004\u0001#\b\u0001\u000b\u0001\f\u0001$\u0001\u0002\u0001\u0002\u0001\u0003\u0001\u0003\u0001\u0004\u0001\u0004\u0001\u0005\u0001\u0005\u0001\u0006\u0001\u0006\u0001\u0007\u0001\u0007\u0005\u00073\b\u0007\n\u0007\f\u00076\t\u0007\u0001\b\u0001\b\u0005\b:\b\b\n\b\f\b=\t\b\u0001\t\u0001\t\u0001\n\u0001\n\u0003\nC\b\n\u0001\u000b\u0001\u000b\u0003\u000bG\b\u000b\u0001\f\u0001\f\u0003\fK\b\f\u0000\u0000\r\u0001\u0001\u0003\u0000\u0005\u0002\u0007\u0003\t\u0004\u000b\u0005\r\u0006\u000f\u0007\u0011\b\u0013\u0000\u0015\u0000\u0017\u0000\u0019\u0000\u0001\u0000\u0004\u0003\u0000\t\t\f\f  \u0002\u0000\n\n\r\r\u0002\u0000$$__\u0003\u000009AZazM\u0000\u0001\u0001\u0000\u0000\u0000\u0000\u0005\u0001\u0000\u0000\u0000\u0000\u0007\u0001\u0000\u0000\u0000\u0000\t\u0001\u0000\u0000\u0000\u0000\u000b\u0001\u0000\u0000\u0000\u0000\r\u0001\u0000\u0000\u0000\u0000\u000f\u0001\u0000\u0000\u0000\u0000\u0011\u0001\u0000\u0000\u0000\u0001\u001d\u0001\u0000\u0000\u0000\u0003\"\u0001\u0000\u0000\u0000\u0005&\u0001\u0000\u0000\u0000\u0007(\u0001\u0000\u0000\u0000\t*\u0001\u0000\u0000\u0000\u000b,\u0001\u0000\u0000\u0000\r.\u0001\u0000\u0000\u0000\u000f0\u0001\u0000\u0000\u0000\u00117\u0001\u0000\u0000\u0000\u0013>\u0001\u0000\u0000\u0000\u0015B\u0001\u0000\u0000\u0000\u0017F\u0001\u0000\u0000\u0000\u0019J\u0001\u0000\u0000\u0000\u001b\u001e\u0007\u0000\u0000\u0000\u001c\u001e\u0003\u0003\u0001\u0000\u001d\u001b\u0001\u0000\u0000\u0000\u001d\u001c\u0001\u0000\u0000\u0000\u001e\u001f\u0001\u0000\u0000\u0000\u001f \u0006\u0000\u0000\u0000 \u0002\u0001\u0000\u0000\u0000!#\u0007\u0001\u0000\u0000\"!\u0001\u0000\u0000\u0000#$\u0001\u0000\u0000\u0000$\"\u0001\u0000\u0000\u0000$%\u0001\u0000\u0000\u0000%\u0004\u0001\u0000\u0000\u0000&'\u0005:\u0000\u0000'\u0006\u0001\u0000\u0000\u0000()\u0005,\u0000\u0000)\b\u0001\u0000\u0000\u0000*+\u0005.\u0000\u0000+\n\u0001\u0000\u0000\u0000,-\u0005(\u0000\u0000-\f\u0001\u0000\u0000\u0000./\u0005)\u0000\u0000/\u000e\u0001\u0000\u0000\u000004\u0003\u0015\n\u000013\u0003\u0019\f\u000021\u0001\u0000\u0000\u000036\u0001\u0000\u0000\u000042\u0001\u0000\u0000\u000045\u0001\u0000\u0000\u00005\u0010\u0001\u0000\u0000\u000064\u0001\u0000\u0000\u00007;\u0003\u0017\u000b\u00008:\u0003\u0019\f\u000098\u0001\u0000\u0000\u0000:=\u0001\u0000\u0000\u0000;9\u0001\u0000\u0000\u0000;<\u0001\u0000\u0000\u0000<\u0012\u0001\u0000\u0000\u0000=;\u0001\u0000\u0000\u0000>?\u0007\u0002\u0000\u0000?\u0014\u0001\u0000\u0000\u0000@C\u0003\u0013\t\u0000AC\u0002az\u0000B@\u0001\u0000\u0000\u0000BA\u0001\u0000\u0000\u0000C\u0016\u0001\u0000\u0000\u0000DG\u0003\u0013\t\u0000EG\u0002AZ\u0000FD\u0001\u0000\u0000\u0000FE\u0001\u0000\u0000\u0000G\u0018\u0001\u0000\u0000\u0000HK\u0003\u0013\t\u0000IK\u0007\u0003\u0000\u0000JH\u0001\u0000\u0000\u0000JI\u0001\u0000\u0000\u0000K\u001a\u0001\u0000\u0000\u0000\b\u0000\u001d$4;BFJ\u0001\u0000\u0002\u0000";
+    }
+    
+    @Override
+    public String[] getChannelNames() {
+        return GraphLanguageLexer.channelNames;
+    }
+    
+    @Override
+    public String[] getModeNames() {
+        return GraphLanguageLexer.modeNames;
+    }
+    
+    @Override
+    public ATN getATN() {
+        return GraphLanguageLexer._ATN;
+    }
+    
+    static {
+        RuntimeMetaData.checkVersion("4.13.0", "4.13.0");
+        _sharedContextCache = new PredictionContextCache();
+        GraphLanguageLexer.channelNames = new String[] { "DEFAULT_TOKEN_CHANNEL", "HIDDEN", "WHITESPACE_CHANNEL" };
+        GraphLanguageLexer.modeNames = new String[] { "DEFAULT_MODE" };
+        ruleNames = makeRuleNames();
+        _LITERAL_NAMES = makeLiteralNames();
+        _SYMBOLIC_NAMES = makeSymbolicNames();
+        VOCABULARY = new VocabularyImpl(GraphLanguageLexer._LITERAL_NAMES, GraphLanguageLexer._SYMBOLIC_NAMES);
+        tokenNames = new String[GraphLanguageLexer._SYMBOLIC_NAMES.length];
+        for (int i = 0; i < GraphLanguageLexer.tokenNames.length; ++i) {
+            GraphLanguageLexer.tokenNames[i] = GraphLanguageLexer.VOCABULARY.getLiteralName(i);
+            if (GraphLanguageLexer.tokenNames[i] == null) {
+                GraphLanguageLexer.tokenNames[i] = GraphLanguageLexer.VOCABULARY.getSymbolicName(i);
+            }
+            if (GraphLanguageLexer.tokenNames[i] == null) {
+                GraphLanguageLexer.tokenNames[i] = "<INVALID>";
+            }
+        }
+        _ATN = new ATNDeserializer().deserialize("\u0004\u0000\bL\u0006\uffff\uffff\u0002\u0000\u0007\u0000\u0002\u0001\u0007\u0001\u0002\u0002\u0007\u0002\u0002\u0003\u0007\u0003\u0002\u0004\u0007\u0004\u0002\u0005\u0007\u0005\u0002\u0006\u0007\u0006\u0002\u0007\u0007\u0007\u0002\b\u0007\b\u0002\t\u0007\t\u0002\n\u0007\n\u0002\u000b\u0007\u000b\u0002\f\u0007\f\u0001\u0000\u0001\u0000\u0003\u0000\u001e\b\u0000\u0001\u0000\u0001\u0000\u0001\u0001\u0004\u0001#\b\u0001\u000b\u0001\f\u0001$\u0001\u0002\u0001\u0002\u0001\u0003\u0001\u0003\u0001\u0004\u0001\u0004\u0001\u0005\u0001\u0005\u0001\u0006\u0001\u0006\u0001\u0007\u0001\u0007\u0005\u00073\b\u0007\n\u0007\f\u00076\t\u0007\u0001\b\u0001\b\u0005\b:\b\b\n\b\f\b=\t\b\u0001\t\u0001\t\u0001\n\u0001\n\u0003\nC\b\n\u0001\u000b\u0001\u000b\u0003\u000bG\b\u000b\u0001\f\u0001\f\u0003\fK\b\f\u0000\u0000\r\u0001\u0001\u0003\u0000\u0005\u0002\u0007\u0003\t\u0004\u000b\u0005\r\u0006\u000f\u0007\u0011\b\u0013\u0000\u0015\u0000\u0017\u0000\u0019\u0000\u0001\u0000\u0004\u0003\u0000\t\t\f\f  \u0002\u0000\n\n\r\r\u0002\u0000$$__\u0003\u000009AZazM\u0000\u0001\u0001\u0000\u0000\u0000\u0000\u0005\u0001\u0000\u0000\u0000\u0000\u0007\u0001\u0000\u0000\u0000\u0000\t\u0001\u0000\u0000\u0000\u0000\u000b\u0001\u0000\u0000\u0000\u0000\r\u0001\u0000\u0000\u0000\u0000\u000f\u0001\u0000\u0000\u0000\u0000\u0011\u0001\u0000\u0000\u0000\u0001\u001d\u0001\u0000\u0000\u0000\u0003\"\u0001\u0000\u0000\u0000\u0005&\u0001\u0000\u0000\u0000\u0007(\u0001\u0000\u0000\u0000\t*\u0001\u0000\u0000\u0000\u000b,\u0001\u0000\u0000\u0000\r.\u0001\u0000\u0000\u0000\u000f0\u0001\u0000\u0000\u0000\u00117\u0001\u0000\u0000\u0000\u0013>\u0001\u0000\u0000\u0000\u0015B\u0001\u0000\u0000\u0000\u0017F\u0001\u0000\u0000\u0000\u0019J\u0001\u0000\u0000\u0000\u001b\u001e\u0007\u0000\u0000\u0000\u001c\u001e\u0003\u0003\u0001\u0000\u001d\u001b\u0001\u0000\u0000\u0000\u001d\u001c\u0001\u0000\u0000\u0000\u001e\u001f\u0001\u0000\u0000\u0000\u001f \u0006\u0000\u0000\u0000 \u0002\u0001\u0000\u0000\u0000!#\u0007\u0001\u0000\u0000\"!\u0001\u0000\u0000\u0000#$\u0001\u0000\u0000\u0000$\"\u0001\u0000\u0000\u0000$%\u0001\u0000\u0000\u0000%\u0004\u0001\u0000\u0000\u0000&'\u0005:\u0000\u0000'\u0006\u0001\u0000\u0000\u0000()\u0005,\u0000\u0000)\b\u0001\u0000\u0000\u0000*+\u0005.\u0000\u0000+\n\u0001\u0000\u0000\u0000,-\u0005(\u0000\u0000-\f\u0001\u0000\u0000\u0000./\u0005)\u0000\u0000/\u000e\u0001\u0000\u0000\u000004\u0003\u0015\n\u000013\u0003\u0019\f\u000021\u0001\u0000\u0000\u000036\u0001\u0000\u0000\u000042\u0001\u0000\u0000\u000045\u0001\u0000\u0000\u00005\u0010\u0001\u0000\u0000\u000064\u0001\u0000\u0000\u00007;\u0003\u0017\u000b\u00008:\u0003\u0019\f\u000098\u0001\u0000\u0000\u0000:=\u0001\u0000\u0000\u0000;9\u0001\u0000\u0000\u0000;<\u0001\u0000\u0000\u0000<\u0012\u0001\u0000\u0000\u0000=;\u0001\u0000\u0000\u0000>?\u0007\u0002\u0000\u0000?\u0014\u0001\u0000\u0000\u0000@C\u0003\u0013\t\u0000AC\u0002az\u0000B@\u0001\u0000\u0000\u0000BA\u0001\u0000\u0000\u0000C\u0016\u0001\u0000\u0000\u0000DG\u0003\u0013\t\u0000EG\u0002AZ\u0000FD\u0001\u0000\u0000\u0000FE\u0001\u0000\u0000\u0000G\u0018\u0001\u0000\u0000\u0000HK\u0003\u0013\t\u0000IK\u0007\u0003\u0000\u0000JH\u0001\u0000\u0000\u0000JI\u0001\u0000\u0000\u0000K\u001a\u0001\u0000\u0000\u0000\b\u0000\u001d$4;BFJ\u0001\u0000\u0002\u0000".toCharArray());
+        _decisionToDFA = new DFA[GraphLanguageLexer._ATN.getNumberOfDecisions()];
+        for (int i = 0; i < GraphLanguageLexer._ATN.getNumberOfDecisions(); ++i) {
+            GraphLanguageLexer._decisionToDFA[i] = new DFA(GraphLanguageLexer._ATN.getDecisionState(i), i);
+        }
+    }
+}

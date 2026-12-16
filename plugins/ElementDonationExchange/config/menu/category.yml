@@ -1,0 +1,128 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+entries:
+- !<CategoryMenuIngredient>
+  category: donate
+  view-name: Привилегии
+  menu-item: !<head>
+    name: "&eПривилегии"
+    description:
+    - ""
+    - "<gray>▶ Кликни, чтобы выбрать. "
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjdkMWMzMzM0NzNmMjYwZDNlMWU4MWYyMWY2NzA3NzRkOGQ5ODliMTU2ZjhhODM0MDRjNWFhNmI0ZjBmZWFhMSJ9fX0=
+  menu-shape:
+    type: !<chest>
+      size: 45
+    name: "&f&lПРИВИЛЕГИИ"
+    shape:
+    - '..11111..'
+    - '.1#####1.'
+    - '11#####11'
+    - '.11#1#11.'
+    - 'X.11111..'
+    ingredientMap:
+      ".": !<simple>
+        name: <white>
+        description:
+        - ""
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+  menuChar: C
+- !<CategoryMenuIngredient>
+  category: cases
+  view-name: Кейсы с донатом
+  menu-item: !<head>
+    name: "&eКейсы c донатом"
+    description:
+    - ""
+    - "<gray>▶ Кликни, чтобы выбрать. "
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+  menu-shape:
+    type: !<chest>
+      size: 45
+    name: "&f&lКЕЙСЫ С ДОНАТОМ"
+    shape:
+    - '..11111..'
+    - '.1111111.'
+    - '11##1##11'
+    - '.1111111.'
+    - 'X.11111..'
+    ingredientMap:
+      ".": !<simple>
+        name: <white>
+        description:
+        - ""
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+  menuChar: B
+- !<CategoryMenuIngredient>
+  category: elements
+  view-name: Элементы
+  menu-item: !<head>
+    name: "&eЭлементы"
+    description:
+    - ""
+    - "<gray>▶ Кликни, чтобы выбрать. "
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+  menu-shape:
+    type: !<chest>
+      size: 45
+    name: "&f&lЭЛЕМЕНТЫ"
+    shape:
+    - '..11111..'
+    - '.1#####1.'
+    - '111###111'
+    - '.111#111.'
+    - 'X.11111..'
+    ingredientMap:
+      ".": !<simple>
+        name: <white>
+        description:
+        - ""
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+  menuChar: D
+- !<CategoryMenuIngredient>
+  category: other
+  view-name: Разное
+  menu-item: !<head>
+    name: "&eРазное"
+    description:
+    - ""
+    - "<gray>▶ Кликни, чтобы выбрать. "
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjcwZDdhOGZlZTFkOWUzNmY0MGE5MWRjYzkxODQ4ZTY0MTBhOTVmZjIwNjdlNDE2ZmM4ZmZhZGExMjhiYzUxOSJ9fX0=
+  menu-shape:
+    type: !<chest>
+      size: 45
+    name: "&f&lРАЗНОЕ"
+    shape:
+    - '..11111..'
+    - '.1111111.'
+    - '111#1#111'
+    - '.1111111.'
+    - 'X.11111..'
+    ingredientMap:
+      ".": !<simple>
+        name: <white>
+        description:
+        - ""
+        amount: 1
+        type: LIGHT_BLUE_STAINED_GLASS_PANE
+        customModelData: 0
+  menuChar: G

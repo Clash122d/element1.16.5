@@ -1,0 +1,10 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.extendedclip.deluxemenus.libs.nashorn.api.tree;
+
+public interface ContinueTree extends GotoTree
+{
+    String getLabel();
+}

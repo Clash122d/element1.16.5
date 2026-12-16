@@ -1,0 +1,14 @@
+mariadb:
+  address: 147.45.237.223
+  port: 3306
+  database: admin_element
+  user: admin_element
+  password: ZimoDGyBHZVwh5uIcq0LcwmGitoTGDuV
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <red>Игрок не найден!

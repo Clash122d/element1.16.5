@@ -1,0 +1,413 @@
+menu_title: '&f&l▸ &f&l&nЗЕЛЬЯ'
+size: 53
+items:
+  "potion_power":
+    material: potion
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 170, 0, 170
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lЗ&#CC1000&lе&#D12000&lл&#D62F00&lь&#DB3F00&lе &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#B30000&k&lA "
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&e– Сила III &7(8м)&f "
+        - "&e– Скорость IV &7(8м)&f "
+        - "&e– Невидимость &7(8м)&f "
+        - "&e– Спешка II &7(1:30м)&f "
+        - "&e– Регенерация II &7(30с)&f "
+        - "&e– Сопротивление II &7(30с)&f "
+        - "&e– Исцеление II&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - "[console] give %player_name% potion 1 0 {display:{Name:'[{\"text\":\"§r§kA§r З\",\"color\":\"#C70000\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#CC1000\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#D12000\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#D62F00\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#DB3F00\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rВ\",\"color\":\"#E65F01\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#EB6F01\",\"bold\":true,\"italic\":false},{\"text\":\"§rа\",\"color\":\"#F07F01\",\"bold\":true,\"italic\":false},{\"text\":\"§rс\",\"color\":\"#F58E01\",\"bold\":true,\"italic\":false},{\"text\":\"§rт\",\"color\":\"#FA9E01\",\"bold\":true,\"italic\":false},{\"text\":\"§rи §r§kA§r\",\"color\":\"#FFAE01\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§e– Сила III §7(8м)§f\\\"\",\"\\\"§e– Скорость IV §7(8м)§f\\\"\",\"\\\"§e– Невидимость §7(8м)§f\\\"\",\"\\\"§e– Спешка II §7(1:30м)§f\\\"\",\"\\\"§e– Регенерация II §7(30сек)§f\\\"\",\"\\\"§e– Сопротивление II §7(30сек)§f\\\"\",\"\\\"§e– Исцеление II §7(мгновенно)§f\\\"\"]},HideFlags:32,CustomPotionColor:11141120,CustomPotionEffects:[{Id:5,Amplifier:2,Duration:9600},{Id:1,Amplifier:3,Duration:9600},{Id:14,Amplifier:0,Duration:9600},{Id:3,Amplifier:1,Duration:1800},{Id:10,Amplifier:1,Duration:600},{Id:11,Amplifier:1,Duration:600},{Id:6,Amplifier:1,Duration:1}]}"
+      - '[console] ep add %player_name% Зелье_Власти'
+
+  "potion_legend":
+    material: splash_potion
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 255, 215, 0
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#FCD05C&lЗ&#FCC855&lе&#FDBF4D&lл&#FDB746&lь&#FDAE3E&lе &#FE9E2F&lЛ&#FE9528&lе&#FE8D20&lг&#FE8419&lе&#FF7C11&lн&#FF730A&lд&#FF6B02&lы"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&e– Прилив здоровья II &7(3м)&f "
+        - "&e– Невидимость &7(15м)&f "
+        - "&e– Регенерация II &7(1м)&f "
+        - "&e– Сопротивление &7(1м)&f "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#FCD05C\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FCC855\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#FDBF4D\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#FDB746\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FDAE3E\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rЛ\",\"color\":\"#FE9E2F\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FE9528\",\"bold\":true,\"italic\":false},{\"text\":\"§rг\",\"color\":\"#FE8D20\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FE8419\",\"bold\":true,\"italic\":false},{\"text\":\"§rн\",\"color\":\"#FF7C11\",\"bold\":true,\"italic\":false},{\"text\":\"§rд\",\"color\":\"#FF730A\",\"bold\":true,\"italic\":false},{\"text\":\"§rы\",\"color\":\"#FF6B02\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§e– Прилив здоровья II §7(3м)§f\\\"\",\"\\\"§e– Невидимость §7(15м)§f\\\"\",\"\\\"§e– Регенерация II §7(1м)§f\\\"\",\"\\\"§e– Сопротивление §7(1м)§f\\\"\"]},HideFlags:32,CustomPotionColor:16766720,CustomPotionEffects:[{Id:21,Amplifier:1,Duration:3600},{Id:14,Amplifier:0,Duration:18000},{Id:10,Amplifier:1,Duration:1200},{Id:11,Amplifier:0,Duration:1200}]}"
+      - '[console] ep add %player_name% Зелье_Легенды'
+
+  "potion_rot":
+    material: splash_potion
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 150, 75, 0
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#964B00&lЗ&#A15408&lе&#AB5D0F&lл&#B66617&lь&#C06F1F&lе &#D5822E&lГ&#E08B36&lн&#EA943E&lи&#F59D45&lл&#FFA64D&lи"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&c– Слепота &7(10с)&f "
+        - "&c– Свечение &7(3м)&f "
+        - "&c– Голод X &7(1:30с)&f "
+        - "&c– Замедление III &7(3м)&f "
+        - "&c– Иссушение V &7(30с)&f "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#964B00\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#A15408\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#AB5D0F\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#B66617\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#C06F1F\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rГ\",\"color\":\"#D5822E\",\"bold\":true,\"italic\":false},{\"text\":\"§rн\",\"color\":\"#E08B36\",\"bold\":true,\"italic\":false},{\"text\":\"§rи\",\"color\":\"#EA943E\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#F59D45\",\"bold\":true,\"italic\":false},{\"text\":\"§rи\",\"color\":\"#FFA64D\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§c– Слепота §7(10сек)§f\\\"\",\"\\\"§c– Свечение §7(3мин)§f\\\"\",\"\\\"§c– Голод X §7(1:30м)§f\\\"\",\"\\\"§c– Замедление III §7(3мин)§f\\\"\",\"\\\"§c– Иссушение V §7(30сек)§f\\\"\"]},HideFlags:32,CustomPotionColor:9849600,CustomPotionEffects:[{Id:15,Amplifier:0,Duration:200},{Id:24,Amplifier:0,Duration:3600},{Id:17,Amplifier:9,Duration:1800},{Id:2,Amplifier:2,Duration:3600},{Id:20,Amplifier:4,Duration:600}]}"
+      - '[console] ep add %player_name% Зелье_Гнили'
+
+  "potion_nausea":
+    material: splash_potion
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 10, 157, 14
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#0A9D0E&lЗ&#1AA31A&lе&#29AA26&lл&#39B032&lь&#49B63E&lе &#68C356&lТ&#78C962&lо&#87D06E&lш&#97D67A&lн&#A7DC86&lя&#B6E392&lк&#C6E99E&lа"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&c– Отравление II &7(50с)&f "
+        - "&c– Замедление IV &7(1:30с)&f "
+        - "&c– Слабость III &7(1:30с)&f "
+        - "&c– Иссушение V &7(30с)&f "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#0A9D0E\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#1AA31A\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#29AA26\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#39B032\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#49B63E\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rТ\",\"color\":\"#68C356\",\"bold\":true,\"italic\":false},{\"text\":\"§rо\",\"color\":\"#78C962\",\"bold\":true,\"italic\":false},{\"text\":\"§rш\",\"color\":\"#87D06E\",\"bold\":true,\"italic\":false},{\"text\":\"§rн\",\"color\":\"#97D67A\",\"bold\":true,\"italic\":false},{\"text\":\"§rя\",\"color\":\"#A7DC86\",\"bold\":true,\"italic\":false},{\"text\":\"§rк\",\"color\":\"#B6E392\",\"bold\":true,\"italic\":false},{\"text\":\"§rа\",\"color\":\"#C6E99E\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§c– Отравление II §7(50сек)§f\\\"\",\"\\\"§c– Замедление IV §7(1:30м)§f\\\"\",\"\\\"§c– Слабость III §7(1:30м)§f\\\"\",\"\\\"§c– Иссушение V §7(30сек)§f\\\"\"]},HideFlags:32,CustomPotionColor:695566,CustomPotionEffects:[{Id:19,Amplifier:1,Duration:1000},{Id:2,Amplifier:3,Duration:1800},{Id:18,Amplifier:2,Duration:1800},{Id:20,Amplifier:4,Duration:600}]}"
+      - '[console] ep add %player_name% Зелье_Тошняка'
+
+  "potion_spark":
+    material: splash_potion
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 255, 255, 0
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#FFFF1A&lЗ&#FFFF34&lе&#FFFF4E&lл&#FFFF68&lь&#FFFF82&lе &#FFFF9C&lИ&#FFFF88&lс&#FFFF74&lк&#FFFF60&lр&#FFFF4C&lы"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&c– Слепота &7(20с)&f "
+        - "&e– Свечение IV &7(4м)&f "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#FFFF1A\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FFFF34\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#FFFF4E\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#FFFF68\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FFFF82\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rИ\",\"color\":\"#FFFF9C\",\"bold\":true,\"italic\":false},{\"text\":\"§rс\",\"color\":\"#FFFF88\",\"bold\":true,\"italic\":false},{\"text\":\"§rк\",\"color\":\"#FFFF74\",\"bold\":true,\"italic\":false},{\"text\":\"§rр\",\"color\":\"#FFFF60\",\"bold\":true,\"italic\":false},{\"text\":\"§rы\",\"color\":\"#FFFF4C\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§c– Слепота §7(20сек)§f\\\"\",\"\\\"§e– Свечение IV §7(4мин)§f\\\"\"]},HideFlags:32,CustomPotionColor:16776960,CustomPotionEffects:[{Id:15,Amplifier:0,Duration:400},{Id:24,Amplifier:0,Duration:4800}]}"
+      - '[console] ep add %player_name% Зелье_Искры'
+
+  "potion_healer":
+    material: splash_potion
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 255, 92, 210
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#FF0CB3&lЗ&#FD17B6&lе&#FC22B9&lл&#FA2EBC&lь&#F839BF&lе &#F54FC5&lЦ&#F35BC8&lе&#F166CB&lл&#F071CE&lи&#EE7CD1&lт&#EC88D4&lе&#EB93D7&lл&#E99EDA&lя"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&e– Прилив здоровья III &7(45с)&f "
+        - "&e– Регенерация III &7(45с)&f "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#FF0CB3\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#FD17B6\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#FC22B9\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#FA2EBC\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#F839BF\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rЦ\",\"color\":\"#F54FC5\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#F35BC8\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#F166CB\",\"bold\":true,\"italic\":false},{\"text\":\"§rи\",\"color\":\"#F071CE\",\"bold\":true,\"italic\":false},{\"text\":\"§rт\",\"color\":\"#EE7CD1\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#EC88D4\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#EB93D7\",\"bold\":true,\"italic\":false},{\"text\":\"§rя\",\"color\":\"#E99EDA\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§e– Прилив здоровья III §7(45сек)§f\\\"\",\"\\\"§e– Регенерация III §7(45сек)§f\\\"\"]},HideFlags:32,CustomPotionColor:16735442,CustomPotionEffects:[{Id:21,Amplifier:2,Duration:900},{Id:10,Amplifier:2,Duration:900}]}"
+      - '[console] ep add %player_name% Зелье_Целителя'
+
+  "potion_owl":
+    material: splash_potion
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 64, 64, 64
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#9544E8&lЗ&#A05DEE&lе&#AB76F4&lл&#B68FFA&lь&#C1A8FF&lе &#CCC1FF&lС&#C8B2FF&lы&#C4A3FF&lч&#C094FF&lа"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&e– Огнестойкость &7(15м)&f "
+        - "&e– Спешка &7(3м)&f "
+        - "&e– Невидимость &7(15м)&f "
+        - "&e– Скорость IV &7(15м)&f "
+        - "&e– Сила III &7(5м)&f "
+        - " "
+        - "&d◈ &fЦена: &d119 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 119'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 119'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#9544E8\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#A05DEE\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#AB76F4\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#B68FFA\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#C1A8FF\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rС\",\"color\":\"#CCC1FF\",\"bold\":true,\"italic\":false},{\"text\":\"§rы\",\"color\":\"#C8B2FF\",\"bold\":true,\"italic\":false},{\"text\":\"§rч\",\"color\":\"#C4A3FF\",\"bold\":true,\"italic\":false},{\"text\":\"§rа\",\"color\":\"#C094FF\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§e– Огнестойкость §7(15м)§f\\\"\",\"\\\"§e– Спешка §7(3м)§f\\\"\",\"\\\"§e– Невидимость §7(15м)§f\\\"\",\"\\\"§e– Скорость IV §7(15м)§f\\\"\",\"\\\"§e– Сила III §7(5м)§f\\\"\"]},HideFlags:32,CustomPotionColor:4210752,CustomPotionEffects:[{Id:12,Amplifier:0,Duration:18000},{Id:3,Amplifier:0,Duration:3600},{Id:14,Amplifier:0,Duration:18000},{Id:1,Amplifier:3,Duration:18000},{Id:5,Amplifier:2,Duration:6000}]}"
+      - '[console] ep add %player_name% Зелье_Сыча'
+
+  "potion_carnage":
+    material: splash_potion
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 255, 0, 0
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#A01010&lЗ&#B52020&lе&#CA3030&lл&#DF4040&lь&#F45050&lе &#FF6060&lР&#F05555&lе&#E14A4A&lз&#D23F3F&lн&#C33434&lи"
+    lore:
+        - " "
+        - "&6Эффекты: "
+        - "&e– Сопротивление &7(3м)&f "
+        - "&e– Сила IV &7(1:30м)&f "
+        - " "
+        - "&d◈ &fЦена: &d119 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 119'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 119'
+      - "[console] give %player_name% splash_potion 1 0 {display:{Name:'[{\"text\":\"§rЗ\",\"color\":\"#A01010\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#B52020\",\"bold\":true,\"italic\":false},{\"text\":\"§rл\",\"color\":\"#CA3030\",\"bold\":true,\"italic\":false},{\"text\":\"§rь\",\"color\":\"#DF4040\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#F45050\",\"bold\":true,\"italic\":false},{\"text\":\"§r \",\"color\":\"white\"},{\"text\":\"§rР\",\"color\":\"#FF6060\",\"bold\":true,\"italic\":false},{\"text\":\"§rе\",\"color\":\"#F05555\",\"bold\":true,\"italic\":false},{\"text\":\"§rз\",\"color\":\"#E14A4A\",\"bold\":true,\"italic\":false},{\"text\":\"§rн\",\"color\":\"#D23F3F\",\"bold\":true,\"italic\":false},{\"text\":\"§rи\",\"color\":\"#C33434\",\"bold\":true,\"italic\":false}]',Lore:[\"\\\"\\\"\",\"\\\"§6Эффекты:\\\"\",\"\\\"§e– Сопротивление §7(3м)§f\\\"\",\"\\\"§e– Сила IV §7(1:30м)§f\\\"\"]},HideFlags:32,CustomPotionColor:16711680,CustomPotionEffects:[{Id:11,Amplifier:0,Duration:3600},{Id:5,Amplifier:3,Duration:1800}]}"
+      - '[console] ep add %player_name% Зелье_Резни'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 49
+        - 3
+        - 4
+        - 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

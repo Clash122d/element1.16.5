@@ -1,0 +1,111 @@
+menu_title: '&f%img_offset_-46%%img_choose_gui%%img_offset_-190%&0&l⋄ ВЫБЕРИ СВОЮ СТИХИЮ'
+open_command: choose
+register_command: true
+size: 53
+items:
+  "earth":
+    material: itemsadder-korra_abilities:element__earth
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&lЗЕМЛЯ"
+    lore:
+        - "&fКликай, чтобы выбрать &aЗемлю&f!  "
+        - " "
+        - " "
+        - "&eХарактер:"
+        - "&fПроста в освоении. Средний урон."
+        - "&fДля тех, кто любит лёгкость."
+    left_click_commands:
+      - '[openguimenu] choose_earth_confirm'
+  "water":
+    material: itemsadder-korra_abilities:element__water
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&9&lВОДА"
+    lore:
+        - "&fКликай, чтобы выбрать &9Воду&f!  "
+        - " "
+        - " "
+        - "&eХарактер:"
+        - "&fУрон, уклон, контратаки."
+        - "&fСложна, но сильна в умелых руках."
+    left_click_commands:
+      - '[openguimenu] choose_water_confirm'
+  "air":
+    material: itemsadder-korra_abilities:element__air
+    slot: 34
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lВОЗДУХ"
+    lore:
+        - "&fКликай, чтобы выбрать &7Воздух&f!  "
+        - " "
+        - " "
+        - "&eХарактер:"
+        - "&fСредне-высокий урон и уклоны."
+        - "&fДля фанатов скорости."
+    left_click_commands:
+      - '[openguimenu] choose_air_confirm'
+  "fire":
+    material: itemsadder-korra_abilities:element__fire
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&lОГОНЬ"
+    lore:
+        - "&fКликай, чтобы выбрать &cОгонь&f!  "
+        - " "
+        - " "
+        - "&eХарактер:"
+        - "&fВысокий урон и поджог врагов."
+        - "&fДля любителей мощи."
+    left_click_commands:
+      - '[openguimenu] choose_fire_confirm'
+  # "blue":
+    # material: light_blue_stained_glass_pane
+    # data: 3
+    # slots:
+        # - 0
+        # - 1
+        # - 9
+        # - 7
+        # - 8
+        # - 17
+        # - 44
+        # - 53
+        # - 52
+        # - 46
+        # - 45
+        # - 36
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &b&l⚡ "
+  # "white":
+    # material: white_stained_glass_pane
+    # data: 0
+    # slots:
+        # - 2-6
+        # - 47-51
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &f&l⚡ "

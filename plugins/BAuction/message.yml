@@ -1,0 +1,76 @@
+messages:
+  successful_loading: "&e▶ &fУспешно загружено %s предметов за %s мс."
+  plugin_reload: "&e▶ &fПлагин успешно перезагружен за %s мс."
+  must_be_player: "&e▶ &fВы должны быть игроком!"
+  item_in_hand_required: "&e▶ &fУ Вас в руке должен быть предмет"
+  price_tag: "[цена]"
+  quantity_tag: "[количество]"
+  sale_time_tag: "[время продажи]"
+  cannot_trade_filled_shulker: "&e▶ &fШалкер с предметами внутри продавать запрещено."
+  successful_listing: "&e▶ &fВы успешно выставили %s предметов на продажу за %s миллисекунд!"
+  cannot_trade_air: "&e▶ &fВы не можете торговать воздухом!"
+  tags_required: "&e▶ &fУкажите теги!"
+  start_entering_item_name: ""
+  auction_item_limit_reached: "&e▶ &fВы достигли лимита по количеству предметов на аукционе!"
+  error_occurred: "&e▶ &fТовар уже приобретен!"
+  not_item_owner: "&e▶ &fВы не владелец предмета!"
+  item_already_sold_or_removed: "&e▶ &fПредмет уже продан или снят с продажи!"
+  item_not_found: "&e▶ &fКажется такого предмета больше нет!"
+  item_owner: "&e▶ &fВы владелец предмета!"
+  quantity_limit_exceeded: "&e▶ &fКто-то выкупил часть товара и вы больше не можете купить этот предмет в таком количестве!"
+  insufficient_balance: "&e▶ &fУ Вас не хватает баланса для покупки предмета!"
+  something_went_wrong: "&e▶ &fЧто-то пошло не так!"
+  price_not_specified: "&e▶ &fВы должны указать цену!"
+  insufficient_balance_for_purchase: "&e▶ &fУ Вас не хватает баланса для покупки хотя бы одного предмета!"
+  item_no_longer_exists: "&e▶ &fКажется этого предмета больше не существует"
+  has_no_external_time: 'нет'
+  player-not-found: '&e▶ &fИгрок не найден!'
+  player-not-selected: '&e▶ &fВы должны указать игрока!'
+  auc-clear-confirm: '&e▶ &fВы уверены что хотите очистить аукцион?'
+  auc-cleared: '&e▶ &fАукцион очищен!'
+  count-req: '&e▶ &fУкажите число для продажи определённого количества предметов!'
+  sale-by-the-piece-format-off: 'отключена'
+  sale-by-the-piece-format-on: 'включена'
+  item-in-black-list: '&e▶ &fВы не можете выставить "{item_name}&f" на продажу!'
+  update-msg-raw: '["",{"text":"[Bauction]","color":"green"},{"text":" Вышла новая версия плагина!"},{"text":"
+  Текущая ''"},{"text":"%s","color":"red"},{"text":"'', новая ''"},{"text":"%s","color":"green"},{"text":"''","color":"#6AAB73"},{"text":"\n"},{"text":"[Bauction]","color":"green"},{"text":"
+  Ссылка на скачивание "},{"text":"%s","italic":true,"color":"aqua","clickEvent":{"action":"open_url","value":"%s"},"hoverEvent":{"action":"show_text","contents":"%s"}}]'
+  item-size-limit: '&e▶ &fВы не можете выставить этот предмет на продажу!'
+  online-seller: '&aонлайн'
+  offline-seller: '&cоффлайн'
+  search-type: ''
+time-format:
+  ago: 'назад'
+  in: 'через'
+  just-now: 'Только что'
+  formats:
+    years: '%years% %months%'
+    months: '%months% %days%'
+    days: '%days% %hours%'
+    hours: '%hours% %minutes%'
+    minutes: '%minutes% %seconds%'
+    seconds: '%seconds%'
+  years:
+    form-1: 'г.'
+    form-2: 'г.'
+    form-5: 'л.'
+  months:
+    form-1: 'мес.'
+    form-2: 'мес.'
+    form-5: 'мес.'
+  days:
+    form-1: 'дн.'
+    form-2: 'дн.'
+    form-5: 'дн.'
+  hours:
+    form-1: 'ч.'
+    form-2: 'ч.'
+    form-5: 'ч.'
+  minutes:
+    form-1: 'мин.'
+    form-2: 'мин.'
+    form-5: 'мин.'
+  seconds:
+    form-1: 'сек.'
+    form-2: 'сек.'
+    form-5: 'сек.'

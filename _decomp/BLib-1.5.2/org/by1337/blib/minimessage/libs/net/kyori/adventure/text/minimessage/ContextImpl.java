@@ -1,0 +1,123 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage;
+
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.internal.parser.node.TagPart;
+import org.jetbrains.annotations.Nullable;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.tag.Tag;
+import java.util.List;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.tag.resolver.ArgumentQueue;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.internal.parser.ParsingExceptionImpl;
+import java.util.Objects;
+import org.jetbrains.annotations.NotNull;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.Component;
+import java.util.function.UnaryOperator;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.tag.resolver.TagResolver;
+import java.util.function.Consumer;
+import org.by1337.blib.minimessage.libs.net.kyori.adventure.text.minimessage.internal.parser.Token;
+
+class ContextImpl implements Context
+{
+    private static final Token[] EMPTY_TOKEN_ARRAY;
+    private final boolean strict;
+    private final Consumer<String> debugOutput;
+    private String message;
+    private final MiniMessage miniMessage;
+    private final TagResolver tagResolver;
+    private final UnaryOperator<String> preProcessor;
+    private final UnaryOperator<Component> postProcessor;
+    
+    ContextImpl(final boolean strict, final Consumer<String> debugOutput, final String message, final MiniMessage miniMessage, @NotNull final TagResolver extraTags, final UnaryOperator<String> preProcessor, final UnaryOperator<Component> postProcessor) {
+        this.strict = strict;
+        this.debugOutput = debugOutput;
+        this.message = message;
+        this.miniMessage = miniMessage;
+        this.tagResolver = extraTags;
+        this.preProcessor = ((preProcessor == null) ? UnaryOperator.identity() : preProcessor);
+        this.postProcessor = ((postProcessor == null) ? UnaryOperator.identity() : postProcessor);
+    }
+    
+    static ContextImpl of(final boolean strict, final Consumer<String> debugOutput, final String input, final MiniMessageImpl miniMessage, final TagResolver extraTags, final UnaryOperator<String> preProcessor, final UnaryOperator<Component> postProcessor) {
+        return new ContextImpl(strict, debugOutput, input, miniMessage, extraTags, preProcessor, postProcessor);
+    }
+    
+    public boolean strict() {
+        return this.strict;
+    }
+    
+    public Consumer<String> debugOutput() {
+        return this.debugOutput;
+    }
+    
+    @NotNull
+    public String message() {
+        return this.message;
+    }
+    
+    void message(@NotNull final String message) {
+        this.message = message;
+    }
+    
+    @NotNull
+    public TagResolver extraTags() {
+        return this.tagResolver;
+    }
+    
+    public UnaryOperator<Component> postProcessor() {
+        return this.postProcessor;
+    }
+    
+    public UnaryOperator<String> preProcessor() {
+        return this.preProcessor;
+    }
+    
+    @NotNull
+    @Override
+    public Component deserialize(@NotNull final String message) {
+        return this.miniMessage.deserialize(Objects.requireNonNull(message, "message"), this.tagResolver);
+    }
+    
+    @NotNull
+    @Override
+    public Component deserialize(@NotNull final String message, @NotNull final TagResolver resolver) {
+        return this.miniMessage.deserialize(Objects.requireNonNull(message, "message"), TagResolver.builder().resolver(this.tagResolver).resolver(Objects.requireNonNull(resolver, "resolver")).build());
+    }
+    
+    @NotNull
+    @Override
+    public Component deserialize(@NotNull final String message, @NotNull final TagResolver... resolvers) {
+        return this.miniMessage.deserialize(Objects.requireNonNull(message, "message"), TagResolver.builder().resolver(this.tagResolver).resolvers((TagResolver[])Objects.requireNonNull(resolvers, "resolvers")).build());
+    }
+    
+    @NotNull
+    @Override
+    public ParsingException newException(@NotNull final String message) {
+        return new ParsingExceptionImpl(message, this.message, null, false, ContextImpl.EMPTY_TOKEN_ARRAY);
+    }
+    
+    @NotNull
+    @Override
+    public ParsingException newException(@NotNull final String message, @NotNull final ArgumentQueue tags) {
+        return new ParsingExceptionImpl(message, this.message, null, false, tagsToTokens(((ArgumentQueueImpl)tags).args));
+    }
+    
+    @NotNull
+    @Override
+    public ParsingException newException(@NotNull final String message, @Nullable final Throwable cause, @NotNull final ArgumentQueue tags) {
+        return new ParsingExceptionImpl(message, this.message, cause, false, tagsToTokens(((ArgumentQueueImpl)tags).args));
+    }
+    
+    private static Token[] tagsToTokens(final List<? extends Tag.Argument> tags) {
+        final Token[] tokens = new Token[tags.size()];
+        for (int i = 0, length = tokens.length; i < length; ++i) {
+            tokens[i] = ((TagPart)tags.get(i)).token();
+        }
+        return tokens;
+    }
+    
+    static {
+        EMPTY_TOKEN_ARRAY = new Token[0];
+    }
+}

@@ -1,0 +1,29 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.commons.math3.ode.sampling;
+
+public enum StepNormalizerBounds
+{
+    NEITHER(false, false), 
+    FIRST(true, false), 
+    LAST(false, true), 
+    BOTH(true, true);
+    
+    private final boolean first;
+    private final boolean last;
+    
+    private StepNormalizerBounds(final boolean first, final boolean last) {
+        this.first = first;
+        this.last = last;
+    }
+    
+    public boolean firstIncluded() {
+        return this.first;
+    }
+    
+    public boolean lastIncluded() {
+        return this.last;
+    }
+}

@@ -1,0 +1,22 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.reactor.util.concurrent;
+
+import java.util.concurrent.atomic.AtomicLongFieldUpdater;
+
+class SpscArrayQueueConsumer<T> extends SpscArrayQueueP2<T>
+{
+    private static final long serialVersionUID = 4075549732218321659L;
+    volatile long consumerIndex;
+    static final AtomicLongFieldUpdater<SpscArrayQueueConsumer> CONSUMER_INDEX;
+    
+    SpscArrayQueueConsumer(final int length) {
+        super(length);
+    }
+    
+    static {
+        CONSUMER_INDEX = AtomicLongFieldUpdater.newUpdater(SpscArrayQueueConsumer.class, "consumerIndex");
+    }
+}

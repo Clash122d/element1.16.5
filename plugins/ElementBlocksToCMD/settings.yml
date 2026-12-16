@@ -1,0 +1,32 @@
+messages:
+  already-clicked: <red>Вы уже получили эту часть способностей!
+blocks:
+- location:
+    world: spawn
+    x: 108
+    y: 26
+    z: 188
+  clickable-just-once: true
+  commands:
+  - command: lp user {player} permission set bending.ability.dragonspin true
+    run-as-console: true
+  - command: lp user {player} permission set bending.ability.ColorScreen true
+    run-as-console: true
+  messages:
+  - <green>Поздравляем, первая часть найдена! Ты получил секретную способность Ци
+    и Огня!
+  - <yellow>Вторую часть ты откроешь, взобравшись по разноцветному стеклу ввысь.
+- location:
+    world: spawn
+    x: 228
+    y: 94
+    z: 276
+  clickable-just-once: true
+  commands:
+  - command: lp user {player} permission set bending.ability.ColorSwipe true
+    run-as-console: true
+  - command: lp user {player} permission set bending.ability.ColorSlap true
+    run-as-console: true
+  messages:
+  - <green>Поздравляем, вторая и последняя часть найдены! Ты получил секретную способность
+    Воздуха и Земли. <yellow>Продолжай исследовать спавн, тут ещё много чего интересного!

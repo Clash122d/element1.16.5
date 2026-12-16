@@ -1,0 +1,43 @@
+messages-configuration:
+  spawning-soon: '&b&l[ЗАЩИТА ЕЛИ] ► &fГотовьтесь! До нападения на &aЕль &fостаётся
+    &e1 минута'
+  tree-spawned: '<newline>  &fЗлые силы пытаются похитить &aпраздничную ель! <newline>  &eКоординаты
+    нападения: &fX: %x% Y: %y% Z: %z% <newline>  &fОтправляйтесь туда и &cзащитите
+    &fпраздник!<newline>'
+  boss-bar: '&aЗащита ёлки: &e&l%hp_percent%'
+  boss-bar-far: '&aКоординаты Ели - &f&lX: &f%x% &f&lY: &f%y% &f&lZ: &f%z%'
+  mob-stage-end: <newline>  &aЁлка защищена&f! <newline>  Скорее лутай &bшалкера &fпод
+    ёлкой с &eценными наградами&f! <newline>
+item-stack-chances:
+- material: COOKIE
+  chance: 20.0
+- material: SPIDER_EYE
+  chance: 4.0
+- material: GLOWSTONE_DUST
+  chance: 4.0
+- material: REDSTONE
+  chance: 4.0
+- material: GUNPOWDER
+  chance: 4.0
+- material: MELON_SLICE
+  chance: 4.0
+- material: SUGAR
+  chance: 4.0
+- material: CARROT
+  chance: 4.0
+- chance: 0.0
+spawn-interval: 48000
+location-offset-radius: 1000
+blocked-abilities:
+- SpiritBeam
+- EnergyHole
+- AirShield
+- MetalClips
+- IgneousShift
+no-players-despawn-seconds: 180
+random-firework-count: 5
+place-snow-radius: 32
+block-break-forbidden-radius: 40
+mob-spawn-offset: 24
+player-check-radius: 40
+max-location-check: 20

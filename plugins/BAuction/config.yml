@@ -1,0 +1,99 @@
+version: 12 # НЕ МЕНЯТЬ
+# список бустов
+boosts: # it's list
+  - name: default # имя (может быть любым)
+    permission: 'auc.slot.default' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 5 # (дополнительные слоты)
+    external-sell-time: '12h' # (дополнительное время продажи)
+  - name: don1 # имя (может быть любым)
+    permission: 'auc.slot.don1' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 2 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don2 # имя (может быть любым)
+    permission: 'auc.slot.don2' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don3 # имя (может быть любым)
+    permission: 'auc.slot.don3' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don4 # имя (может быть любым)
+    permission: 'auc.slot.don4' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don5 # имя (может быть любым)
+    permission: 'auc.slot.don5' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 2 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don6 # имя (может быть любым)
+    permission: 'auc.slot.don6' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don7 # имя (может быть любым)
+    permission: 'auc.slot.don7' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don8 # имя (может быть любым)
+    permission: 'auc.slot.don8' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don9 # имя (может быть любым)
+    permission: 'auc.slot.don9' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don10 # имя (может быть любым)
+    permission: 'auc.slot.don10' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 1 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don11 # имя (может быть любым)
+    permission: 'auc.slot.don11' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 5 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+  - name: don12 # имя (может быть любым)
+    permission: 'auc.slot.don12' # (пермишен по которому будет определяться наличие буста)
+    external-slots: 80 # (дополнительные слоты)
+    external-sell-time: '0' # (дополнительное время продажи)
+    # (ниже следующий буст)
+  - name: unlimited-slots
+    permission: 'bauc.unlimited.slots'
+    external-slots: 999999
+    external-sell-time: '0'
+
+  - name: unlimited-sell-time
+    permission: 'bauc.unlimited.sell-time'
+    external-slots: 0
+    external-sell-time: '0'
+
+lang: 'ru_ru' # Плагин подгружает имена предметов, полный список поддерживаемых языков https://github.com/InventivetalentDev/minecraft-assets/tree/1.16.5/assets/minecraft/lang
+home-menu: 'home' # id меню которое будет открыто командой /ah
+player-items-view-menu: 'playerItemsView'
+default-slots: 0
+logging: false # включить ли логирование сделок.
+# Ограничение на размер предмета, если предмет весит больше то его не получится выставить на аукцион
+item-max-size: 70000
+# Плагин будет сжимать предмет если он весит больше чем {compress-if-more-than} байтов.
+compress-if-more-than: 30000
+# Если после сжатия предмет влазит в {item-max-size}, то тогда проверяется следующий лимит
+# Нормальный размер предмета с большим количеством хексов менее 10к байтов.
+# Для шалкеров это менее 100к байтов. Но это всё равно очень большие предметы.
+maximum-uncompressed-item-size: 350000
+
+allow-buy-count: true
+
+# Время жизни офера по умолчанию. Для указания времени можно использовать: 1s1m1h1d1w1mo1y
+default-offer-time: '10d'
+
+offer-min-price: 1
+offer-max-price: 1000000000
+
+economy: 'Vault' # Vault | PlayerPoints | BVault (https://github.com/By1337/BVault)
+BVault-setting:
+  current-bank: vault
+
+remove-expired-items:
+  enable: true # Удалять ли просроченные предметы?
+  time: '3d' # Если да то через сколько
+
+# здесь необходимо указать теги
+black-list:
+  - 'debug_stick'

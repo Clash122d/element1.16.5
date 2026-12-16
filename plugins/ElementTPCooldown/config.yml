@@ -1,0 +1,353 @@
+# Made by NeoDev - https://dsc.gg/neodevds
+
+# Группы команд / Command Groups
+
+command-groups:
+  backcommands: # Обычная группа команд / Standard Command Group
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown: # Кулдаун для телепортаций / Cooldown for teleportations
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 0
+    permission: "essentials.back"
+    commands-cooldown:
+      - back
+      - eback 
+      - return 
+      - ereturn
+
+  onewordcommands: # Обычная группа команд / Standard Command Group
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown: # Кулдаун для телепортаций / Cooldown for teleportations
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 0 # Пример - /spawn / Example - /spawn
+    commands-cooldown: # Команды для которых применяются настройки из этой группы / Commands that apply these settings
+      - spawn
+      - espawn
+
+  twowordscommands:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown:
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 1
+    commands-cooldown:
+      - warp
+
+  hometpcommands:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown: # Кулдаун для телепортаций / Cooldown for teleportations
+      1:
+        permission: warmup.default # Пермишен для кулдауна / Permission for cooldown
+        cooldown: 7 # Время кулдауна (в секундах) / Cooldown time (in seconds)
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args:
+    commands-cooldown:
+      - home_auto
+      
+  calltpcommands:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown: # Кулдаун для телепортаций / Cooldown for teleportations
+      1:
+        permission: warmup.default # Пермишен для кулдауна / Permission for cooldown
+        cooldown: 7 # Время кулдауна (в секундах) / Cooldown time (in seconds)
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args:
+    commands-cooldown:
+      - call_auto
+
+  rtpdefcommand:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown:
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 1
+    commands-cooldown:
+      - rtp_def_auto
+
+  rtpfarcommand:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown:
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 1
+    permission: "ElementRTP.rtpfar"
+    commands-cooldown:
+      - rtp_far_auto
+      
+  rtpnearcommand:
+    bossbar:
+      enable: true
+      color: GREEN
+      style: SEGMENTED_6
+    title:
+      enable: true
+      title-text: "&6Вы телепортированы!"
+      subtitle-text: ""
+    cooldown:
+      1:
+        permission: warmup.default
+        cooldown: 7
+      2:
+        permission: warmup.water.and.chi
+        cooldown: 5
+      3:
+        permission: warmup.earth.and.air
+        cooldown: 4
+      4:
+        permission: warmup.lava.and.lfire
+        cooldown: 3
+      5:
+        permission: warmup.blood.and.avatar
+        cooldown: 2
+      6:
+        permission: warmup.sdux.and.ddux
+        cooldown: 1
+      7:
+        permission: warmup.great.and.theruler
+        cooldown: 0
+    sound-enable: true
+    sound: ENTITY_CREEPER_DEATH
+    effects-enable: false
+    effects:
+      - "BLINDNESS:1"
+    commands-args: 1
+    permission: "ElementRTP.rtpnear"
+    commands-cooldown:
+      - rtp_near_auto
+
+messages:
+  teleport-is-cancel: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fВы отменили телепорт"
+  on-damage: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fВы получили урон, телепортация отменена!"
+  you-damager: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fВы нанесли урон, телепортация отменена!"
+  bossbar-msg: "&fТелепортация через: &6&l{time} сек."
+  info-text: "&f\n&6 ► &fНе получайте урон от игроков \n&6 ► &fТелепортация начнётся через &6{cooldown} &fсекунд\n&f"
+  not-teleport: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fУ вас нет телепортаций"
+  cooldown-commands: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fПодождите ещё пару секунд для использования команды"
+  no-permission: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fУ вас нет прав"
+  use-tab-completer: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fИспользуйте &6/NeoCommands info &f| &6reload &f| &6newcommand"
+  save-reload: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fПерезагрузите плагин для сохранения команды"
+  reload: "&6[&6&lТЕЛЕПОРТАЦИЯ&6] ► &fПлагин успешно перезагружен"
+
+# Время кулдауна для повторного использования команд из - commands-cooldown / Cooldown time for reusing commands from - commands-cooldown
+
+cooldown-commands: 0 # Время кулдауна на использование команд из - commands-cooldown при телепортации (в секундах) / Cooldown time for using commands from - commands-cooldown during teleportation (in seconds)
+
+# Кнопка отмены телепортации / Teleportation cancel button
+
+cancel-button:
+  text: "\n&6[&lОтменить телепорт&6]\n"    # EN - &c• &c[Cancel Teleport]

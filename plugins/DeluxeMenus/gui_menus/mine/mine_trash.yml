@@ -1,0 +1,352 @@
+menu_title: '&f&l▸ ОЧИСТИТЬ МУСОР'
+open_command: trasher
+register_command: true
+size: 45
+items:
+  'fon-magenta-steklo':
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots:
+     - 1-7
+     - 37-44
+  
+  'fon-fioletovoe-steklo':
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: 
+      - 0-0
+      - 8-9
+      - 17-18
+      - 35-36 
+      - 26-27
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Автошахту"
+    left_click_commands:
+      - '[openguimenu] mine'
+  
+  '1':
+    material: QUARTZ
+    display_name: "&bКварц"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 10
+    left_click_commands:
+    - '[console] clear %player_name% quartz 64'
+    right_click_commands:
+    - '[console] clear %player_name% quartz'
+  '2':
+    material: DIRT
+    display_name: "&bЗемля"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 11
+    left_click_commands:
+    - '[console] clear %player_name% dirt 64'
+    right_click_commands:
+    - '[console] clear %player_name% dirt'
+  '3':
+    material: STONE
+    display_name: "&bКамень"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 12
+    left_click_commands:
+    - '[console] clear %player_name% stone 64'
+    right_click_commands:
+    - '[console] clear %player_name% stone'
+  '4':
+    material: GRANITE
+    display_name: "&bГранит"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 13
+    left_click_commands:
+    - '[console] clear %player_name% granite 64'
+    right_click_commands:
+    - '[console] clear %player_name% granite'
+  '5':
+    material: DIORITE
+    display_name: "&bДиорит"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 14
+    left_click_commands:
+    - '[console] clear %player_name% diorite 64'
+    right_click_commands:
+    - '[console] clear %player_name% diorite'
+  '6':
+    material: ANDESITE
+    display_name: "&bАндезит"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 15
+    left_click_commands:
+    - '[console] clear %player_name% andesite 64'
+    right_click_commands:
+    - '[console] clear %player_name% andesite'
+  '7':
+    material: NETHER_BRICK
+    display_name: "&bНезерский кирпич"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 16
+    left_click_commands:
+    - '[console] clear %player_name% nether_brick 64'
+    right_click_commands:
+    - '[console] clear %player_name% nether_brick'
+  '8':
+    material: LAPIS_LAZULI
+    display_name: "&bЛазурит"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 19
+    left_click_commands:
+    - '[console] clear %player_name% lapis_lazuli 64'
+    right_click_commands:
+    - '[console] clear %player_name% lapis_lazuli'
+  '9':
+    material: COARSE_DIRT
+    display_name: "&bКаменистая земля"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 20
+    left_click_commands:
+    - '[console] clear %player_name% coarse_dirt 64'
+    right_click_commands:
+    - '[console] clear %player_name% coarse_dirt'
+  '10':
+    material: COBBLESTONE
+    display_name: "&bБулыжник"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 21
+    left_click_commands:
+    - '[console] clear %player_name% cobblestone 64'
+    right_click_commands:
+    - '[console] clear %player_name% cobblestone'
+  '11':
+    material: SAND
+    display_name: "&bПесок"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 22
+    left_click_commands:
+    - '[console] clear %player_name% sand 64'
+    right_click_commands:
+    - '[console] clear %player_name% sand'
+  '12':
+    material: RED_SAND
+    display_name: "&bКрасный песок"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 23
+    left_click_commands:
+    - '[console] clear %player_name% red_sand 64'
+    right_click_commands:
+    - '[console] clear %player_name% red_sand'
+  '13':
+    material: GRAVEL
+    display_name: "&bГравий"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 24
+    left_click_commands:
+    - '[console] clear %player_name% gravel 64'
+    right_click_commands:
+    - '[console] clear %player_name% gravel'
+  '14':
+    material: BRICK
+    display_name: "&bКирпич"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 25
+    left_click_commands:
+    - '[console] clear %player_name% brick 64'
+    right_click_commands:
+    - '[console] clear %player_name% brick'
+  '15':
+    material: REDSTONE
+    display_name: "&bРедстоун"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 28
+    left_click_commands:
+    - '[console] clear %player_name% redstone 64'
+    right_click_commands:
+    - '[console] clear %player_name% redstone'
+  '16':
+    material: CRIMSON_NYLIUM
+    display_name: "&bБагровый нилий"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 29
+    left_click_commands:
+    - '[console] clear %player_name% crimson_nylium 64'
+    right_click_commands:
+    - '[console] clear %player_name% crimson_nylium'
+  '17':
+    material: WARPED_NYLIUM
+    display_name: "&bИскаженный нилий"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 30
+    left_click_commands:
+    - '[console] clear %player_name% warped_nylium 64'
+    right_click_commands:
+    - '[console] clear %player_name% warped_nylium'
+  '18':
+    material: NETHERRACK
+    display_name: "&bНезерак"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 31
+    left_click_commands:
+    - '[console] clear %player_name% netherrack 64'
+    right_click_commands:
+    - '[console] clear %player_name% netherrack'
+  '19':
+    material: BASALT
+    display_name: "&bБазальт"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 32
+    left_click_commands:
+    - '[console] clear %player_name% basalt 64'
+    right_click_commands:
+    - '[console] clear %player_name% basalt'
+  '20':
+    material: BLACKSTONE
+    display_name: "&bЧернит"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 33
+    left_click_commands:
+    - '[console] clear %player_name% blackstone 64'
+    right_click_commands:
+    - '[console] clear %player_name% blackstone'
+  '21':
+    material: CLAY_BALL
+    display_name: "&bКомок глины"
+    lore:
+      - '&b▪ &fНажмите, чтобы очистить'
+      - ''
+      - '&b[ЛКМ] &fУдалить &b64 шт.'
+      - '&b[ПКМ] &fУдалить &bвсе.'
+    slot: 34
+    left_click_commands:
+    - '[console] clear %player_name% clay_ball 64'
+    right_click_commands:
+    - '[console] clear %player_name% clay_ball'
+
+  'clear_trash':
+    material: BUCKET
+    display_name: "&bОчистить Мусор"
+    lore:
+      - ''
+      - '&b▪ &fНажмите, чтобы очистить'
+      - '&b▪ &fинвентарь от всего Мусора'
+      - ''
+    slot: 39
+    left_click_commands:
+    - '[console] clear %player_name% quartz'
+    - '[console] clear %player_name% dirt'
+    - '[console] clear %player_name% stone'
+    - '[console] clear %player_name% granite'
+    - '[console] clear %player_name% diorite'
+    - '[console] clear %player_name% andesite'
+    - '[console] clear %player_name% nether_brick'
+    - '[console] clear %player_name% lapis_lazuli'
+    - '[console] clear %player_name% coarse_dirt'
+    - '[console] clear %player_name% cobblestone'
+    - '[console] clear %player_name% sand'
+    - '[console] clear %player_name% red_sand'
+    - '[console] clear %player_name% gravel'
+    - '[console] clear %player_name% brick'
+    - '[console] clear %player_name% redstone'
+    - '[console] clear %player_name% crimson_nylium'
+    - '[console] clear %player_name% warped_nylium'
+    - '[console] clear %player_name% netherrack'
+    - '[console] clear %player_name% basalt'
+    - '[console] clear %player_name% blackstone'
+    - '[console] clear %player_name% clay_ball'
+    - '[message] &b&l► &fВы успешно очистили инвентарь от мусора'
+    - '[close]'
+  'clear_inventory':
+    material: PAPER
+    display_name: "&bОчистить Инвентарь"
+    lore:
+      - ''
+      - '&b▪ &fКликни сюда, чтобы &cбезвозвратно удалить все предметы'
+      - '&b▪ &fв твоем инвентаре'
+      - '&b▪ &fДоступ от: &6&n[Маг Лавы] &7(команда /ci)'
+      - ''
+    slot: 41
+    left_click_commands:
+    - '[player] clear'
+    - '[close]'

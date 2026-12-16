@@ -1,0 +1,168 @@
+menu_title: '&f%img_offset_-46%%img_choose_gui%%img_offset_-190%&0&l⋄ ВЫБЕРИ СВОЮ СТИХИЮ'
+size: 53
+items:
+  "earth":
+    material: itemsadder-korra_abilities:element__earth
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&lЗЕМЛЯ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &aЗемли&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[player] b choose Earth'
+      - '[openguimenu] earth_tutorial'
+  "water":
+    material: itemsadder-korra_abilities:element__water
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&9&lВОДА"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &9Воды&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[player] b choose Water'
+      - '[openguimenu] water_tutorial'
+  "air":
+    material: itemsadder-korra_abilities:element__air
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lВОЗДУХ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &7Воздуха&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[player] b choose Air'
+      - '[openguimenu] air_tutorial'
+  "fire":
+    material: itemsadder-korra_abilities:element__fire
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&lОГОНЬ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &cОгня&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[player] b choose Fire'
+      - '[openguimenu] fire_tutorial'
+  # "blue":
+    # material: light_blue_stained_glass_pane
+    # data: 3
+    # slots:
+        # - 0
+        # - 1
+        # - 9
+        # - 7
+        # - 8
+        # - 17
+        # - 44
+        # - 53
+        # - 52
+        # - 46
+        # - 45
+        # - 36
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &b&l⚡ "
+  # "white":
+    # material: white_stained_glass_pane
+    # data: 0
+    # slots:
+        # - 2-6
+        # - 47-51
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &f&l⚡ "
+  "choosehelp":
+    material: head-%player_name%
+    slot: 49
+    priority: 1
+    display_name: "&b&lВАША СТИХИЯ"
+    lore:
+        - " "
+        - " &fВаша основная выбранная стихия: "
+        - " &r%projectkorra_activeElement% "
+        - " "
+    view_requirement:
+      minimum_requirements: 1
+      stop_at_success: true
+      requirements:
+        default:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'default'
+          optional: true
+        water:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'water'
+          optional: true
+        chi:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'chi'
+          optional: true
+        earth:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'earth'
+          optional: true
+        air:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'air'
+          optional: true
+  "whiteoverlap":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWI3YWY5ZTQ0MTEyMTdjN2RlOWM2MGFjYmQzYzNmZDY1MTk3ODMzMzJhMWIzYmM1NmZiZmNlOTA3MjFlZjM1In19fQ
+    data: 0
+    slot: 49
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "

@@ -1,0 +1,1325 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+entries:
+- !<Donate>
+  name: other1
+  view-name: Разбан
+  coins-price: 349
+  lifetime: 86400000
+  menu-category: other
+  sell-menu-item: !<head>
+    name: <red>Разбан
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVlZTgzNTkxZWZmZTE4NmNlMDVlZTg4NDAyMDJmNGM2OTA4ZTFhNjNkNzA0NTY3OWE0MjJiNjFiMmRlZTM0YSJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <red>Разбан <recipient>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVlZTgzNTkxZWZmZTE4NmNlMDVlZTg4NDAyMDJmNGM2OTA4ZTFhNjNkNzA0NTY3OWE0MjJiNjFiMmRlZTM0YSJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <red>Разбан <recipient>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVlZTgzNTkxZWZmZTE4NmNlMDVlZTg4NDAyMDJmNGM2OTA4ZTFhNjNkNzA0NTY3OWE0MjJiNjFiMmRlZTM0YSJ9fX0=
+    customModelData: 0
+  can-buy-for-other: true
+  command: sync console bungee unban <recipient>
+
+- !<Donate>
+  name: other2
+  view-name: Размут
+  coins-price: 49
+  lifetime: 86400000
+  menu-category: other
+  sell-menu-item: !<head>
+    name: <red>Размут
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzVmZjkzZTFhNThkMTExOTdkMTdkYjE2YjliYzEwMDllYjVkODUzMTA3NzFkYzUyZDdlZTk5ZTg1YTIwY2I5YyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <red>Размут
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzVmZjkzZTFhNThkMTExOTdkMTdkYjE2YjliYzEwMDllYjVkODUzMTA3NzFkYzUyZDdlZTk5ZTg1YTIwY2I5YyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <red>Размут
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzVmZjkzZTFhNThkMTExOTdkMTdkYjE2YjliYzEwMDllYjVkODUzMTA3NzFkYzUyZDdlZTk5ZTg1YTIwY2I5YyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: true
+  command: sync console bungee unmute <recipient>
+
+- !<Donate>
+  name: cases1
+  view-name: 1 кейс с Донатом
+  coins-price: 149
+  lifetime: 86400000
+  menu-category: cases
+  sell-menu-item: !<head>
+    name: <aqua>1 кейс с Донатом
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <aqua>1 кейс с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <aqua>1 кейс с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: cases give <recipient> donate 1
+
+- !<Donate>
+  name: cases2
+  view-name: 3 кейса с Донатом
+  coins-price: 290
+  lifetime: 86400000
+  menu-category: cases
+  sell-menu-item: !<head>
+    name: <aqua>3 кейса с Донатом
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 3
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+  buy-menu-item: !<head>
+    name: <aqua>3 кейса с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 3
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <aqua>3 кейса с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 3
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: cases give <recipient> donate 3
+
+- !<Donate>
+  name: cases3
+  view-name: 5 кейсов с Донатом
+  coins-price: 390
+  lifetime: 86400000
+  menu-category: cases
+  sell-menu-item: !<head>
+    name: <aqua>5 кейсов с Донатом
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 5
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+  buy-menu-item: !<head>
+    name: <aqua>5 кейсов с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 5
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <aqua>5 кейсов с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 5
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: cases give <recipient> donate 5
+
+- !<Donate>
+  name: cases4
+  view-name: 15 кейсов с Донатом
+  coins-price: 790
+  lifetime: 86400000
+  menu-category: cases
+  sell-menu-item: !<head>
+    name: <aqua>15 кейсов с Донатом
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 15
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+  buy-menu-item: !<head>
+    name: <aqua>15 кейс с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 15
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <aqua>15 кейс с Донатом
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 15
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: cases give <recipient> donate 15
+
+- !<Donate>
+  name: element9
+  view-name: 100 ❖ элементов
+  coins-price: 39
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>100 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>100 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>100 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 100
+
+- !<Donate>
+  name: element8
+  view-name: 500 ❖ элементов
+  coins-price: 149
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>500 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 2
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>500 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>500 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 500
+
+- !<Donate>
+  name: element7
+  view-name: 1.000 ❖ элементов
+  coins-price: 249
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>1.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 3
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>1.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>1.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 1000
+
+- !<Donate>
+  name: element6
+  view-name: 2.000 ❖ элементов
+  coins-price: 449
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>2.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 4
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>2.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>2.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 2000
+
+- !<Donate>
+  name: element5
+  view-name: 5.000 ❖ элементов
+  coins-price: 890
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>5.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 5
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>5.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>5.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 5000
+
+- !<Donate>
+  name: element4
+  view-name: 10.000 ❖ элементов
+  coins-price: 1490
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>10.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 6
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>10.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>10.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 10000
+
+- !<Donate>
+  name: element3
+  view-name: 20.000 ❖ элементов
+  coins-price: 2490
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>20.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 7
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>20.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>20.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 20000
+
+- !<Donate>
+  name: element2
+  view-name: 50.000 ❖ элементов
+  coins-price: 4990
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>50.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 8
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>50.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>50.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 50000
+
+- !<Donate>
+  name: element1
+  view-name: 100.000 ❖ элементов
+  coins-price: 7900
+  lifetime: 86400000
+  menu-category: elements
+  sell-menu-item: !<head>
+    name: <light_purple>100.000 ❖ элементов
+    description:
+    - "<white>Минимальная стоимость: <gold><money-cost> ⛀"
+    - ""
+    - "<yellow>▶ Кликни, чтобы создать заказ."
+    amount: 9
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  buy-menu-item: !<head>
+    name: <light_purple>100.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  user-sells-menu-item: !<head>
+    name: <light_purple>100.000 ❖ элементов
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    customModelData: 0
+  can-buy-for-other: false
+  command: p give <recipient> 100000
+
+- !<GroupDonate>
+  name: donate1
+  view-name: Вождь воды
+  group: water
+  priority: 1
+  coins-price: 79
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <blue><u>[Вождь воды]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+  buy-menu-item: !<head>
+    name: <blue><u>[Вождь воды]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+  user-sells-menu-item: !<head>
+    name: <blue><u>[Вождь воды]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 19
+    90: 49
+
+- !<GroupDonate>
+  name: donate2
+  view-name: Циблокер
+  group: chi
+  priority: 2
+  coins-price: 149
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <aqua><u>[Циблокер]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 2
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+  buy-menu-item: !<head>
+    name: <aqua><u>[Циблокер]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+  user-sells-menu-item: !<head>
+    name: <aqua><u>[Циблокер]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 79
+    90: 109
+
+- !<GroupDonate>
+  name: donate3
+  view-name: Царь Земли
+  group: earth
+  priority: 3
+  coins-price: 190
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <dark_green><u>[Царь Земли]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 3
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+  buy-menu-item: !<head>
+    name: <dark_green><u>[Царь Земли]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+  user-sells-menu-item: !<head>
+    name: <dark_green><u>[Царь Земли]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 89
+    90: 149
+
+- !<GroupDonate>
+  name: donate4
+  view-name: Сенсей Воздуха
+  group: air
+  priority: 4
+  coins-price: 290
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <white><u>[Сенсей Воздуха]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 4
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+  buy-menu-item: !<head>
+    name: <white><u>[Сенсей Воздуха]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+  user-sells-menu-item: !<head>
+    name: <white><u>[Сенсей Воздуха]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 129
+    90: 190
+
+- !<GroupDonate>
+  name: donate5
+  view-name: Маг Лавы
+  group: lava
+  priority: 5
+  coins-price: 390
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <gold><u>[Маг Лавы]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 5
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+  buy-menu-item: !<head>
+    name: <gold><u>[Маг Лавы]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+  user-sells-menu-item: !<head>
+    name: <gold><u>[Маг Лавы]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 190
+    90: 290
+
+- !<GroupDonate>
+  name: donate6
+  view-name: Лорд Огня
+  group: lfire
+  priority: 6
+  coins-price: 490
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <red><u>[Лорд Огня]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 6
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+  buy-menu-item: !<head>
+    name: <red><u>[Лорд Огня]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+  user-sells-menu-item: !<head>
+    name: <red><u>[Лорд Огня]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 290
+    90: 390
+
+- !<GroupDonate>
+  name: donate7
+  view-name: Маг Крови
+  group: blood
+  priority: 7
+  coins-price: 749
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <dark_red><u>[Маг Крови]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 7
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+  buy-menu-item: !<head>
+    name: <dark_red><u>[Маг Крови]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+  user-sells-menu-item: !<head>
+    name: <dark_red><u>[Маг Крови]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 349
+    90: 490
+
+- !<GroupDonate>
+  name: donate8
+  view-name: Аватар
+  group: avatar
+  priority: 8
+  coins-price: 1190
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <aqua><u>[Аватар]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 8
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+  buy-menu-item: !<head>
+    name: <aqua><u>[Аватар]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+  user-sells-menu-item: !<head>
+    name: <aqua><u>[Аватар]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 649
+    90: 890
+
+- !<GroupDonate>
+  name: donate9
+  view-name: Дух Света
+  group: sdux
+  priority: 9
+  coins-price: 1390
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <green><u>[Дух Света]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 9
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+  buy-menu-item: !<head>
+    name: <green><u>[Дух Света]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+  user-sells-menu-item: !<head>
+    name: <green><u>[Дух Света]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 749
+    90: 990
+
+- !<GroupDonate>
+  name: donate10
+  view-name: Дух Тьмы
+  group: ddux
+  priority: 10
+  coins-price: 2900
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <dark_gray><u>[Дух Тьмы]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 10
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+  buy-menu-item: !<head>
+    name: <dark_gray><u>[Дух Тьмы]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+  user-sells-menu-item: !<head>
+    name: <dark_gray><u>[Дух Тьмы]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 1090
+    90: 1990
+
+- !<GroupDonate>
+  name: donate11
+  view-name: Великий
+  group: great
+  priority: 11
+  coins-price: 3900
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <red><u>[Великий]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 11
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+  buy-menu-item: !<head>
+    name: <red><u>[Великий]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+  user-sells-menu-item: !<head>
+    name: <red><u>[Великий]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 1990
+    90: 2890
+
+- !<GroupDonate>
+  name: donate12
+  view-name: Властитель
+  group: theruler
+  priority: 12
+  coins-price: 8900
+  lifetime: 86400000
+  menu-category: donate
+  sell-menu-item: !<head>
+    name: <dark_red><u>[Властитель]
+    description:
+    - "<selected>⏩ <white>Время: <aqua><time><white> <gray>(<group-min-price><gray>)"
+    - ""
+    - "<aqua>[ЛКМ] <white>- Создать заказ"
+    - "<aqua>[ПКМ] <white>- Изменить длительность"
+    amount: 12
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+  buy-menu-item: !<head>
+    name: <dark_red><u>[Властитель]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Заказ игрока: <aqua><customer>"
+    - "<aqua>▪ <white>Даст монет: <gold>⛀<money-offered>"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>▪ <white>Цена в биржа-коинах: <yellow><coins-cost> ◊"
+    - "<aqua>▪ <white>Твой баланс коинов: <yellow><coins-balance> ◊"
+    - ""
+    - "<gray>▶ Кликни, чтобы выполнить заказ."
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+  user-sells-menu-item: !<head>
+    name: <dark_red><u>[Властитель]<reset> <white><time>
+    description:
+    - ""
+    - "<aqua>▪ <white>Вы предложили монет: <gold><money-offered> ⛀"
+    - "<aqua>▪ <white>Курс: &6⛀<profit>&f за &e1 ◊ "
+    - "<aqua>▪ <white>Истекает: &a<lifetime> "
+    - ""
+    - "<aqua>[ЛКМ] <white>- Изменить цену"
+    - "<aqua>[ПКМ] <white>- Убрать заказ"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+  can-buy-for-other: false
+  command: lp user <recipient> parent set <group>
+  timed-command: lp user <recipient> parent addtemp <group> <time>d replace;lp user <recipient> permission settemp <time>d.buydonate.<group> true <time>d
+  variants:
+    30: 2890
+    90: 6490

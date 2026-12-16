@@ -1,0 +1,596 @@
+menu_title: '&f%img_offset_-46%%img_elements_gui%%img_offset_-190%&0&l▸ &0&l&nСТИХИИ И СПОСОБНОСТИ'
+open_command: b
+size: 53
+items:
+  "earth":
+    material: itemsadder-korra_abilities:element__earth
+    slot: 40
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lСТИХИЯ ЗЕМЛИ"
+    lore:
+        - '&fДоступна с привилегии "&2&n[Царь Земли]&f"'
+        - "&fИли после выбора в /choose"
+        - " "
+        - "&8Описание: "
+        - "&7Проста в освоении, имеет средний урон "
+        - "&7и позволяет богатеть на глазах за счет "
+        - "&7быстрого поиска ресурсов под землей! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu earth'
+  "water":
+    material: itemsadder-korra_abilities:element__water
+    slot: 38
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lСТИХИЯ ВОДЫ"
+    lore:
+        - '&fДоступна с привилегии "&9&n[Вождь Воды]&f"'
+        - "&fИли после выбора в /choose"
+        - " "
+        - "&8Описание: "
+        - "&7Она предлагает высокий урон, уклонение "
+        - "&7и перенаправление атак, но требует серьёзных "
+        - "&7усилий на освоение, новичкам будет нелегко! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu water'
+  "air":
+    material: itemsadder-korra_abilities:element__air
+    slot: 41
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lСТИХИЯ ВОЗДУХА"
+    lore:
+        - '&fДоступна с привилегии "&f&n[Сенсей Воздуха]&f"'
+        - "&fИли после выбора в /choose"
+        - " "
+        - "&8Описание: "
+        - "&7Требует некоторого времени на освоение, "
+        - "&7обладает средне-высоким уроном, позволяет "
+        - "&7легко уклоняться от атак и практически летать! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu air'
+  "fire":
+    material: itemsadder-korra_abilities:element__fire
+    slot: 39
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСТИХИЯ ОГНЯ"
+    lore:
+        - '&fДоступен с привилегии "&c&n[Лорд Огня]&f" '
+        - "&fИли после выбора в /choose"
+        - " "
+        - "&8Описание: "
+        - "&7Быстрое освоение и высокий поджигающий урон. "
+        - "&7Вашим врагам точно не поздоровится! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu fire'
+  "chi":
+    material: itemsadder-korra_abilities:element__chi
+    slot: 30
+    priority: 1
+    display_name: "&3&lСТИХИЯ ЦИ"
+    lore:
+        - '&fДоступна с привилегии "&b&n[Циблокер]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Стихия Ци основана на рукопашном бою. "
+        - "&7Циблокеры используют ловкость и скорость, "
+        - "&7чтобы остановить врага. "
+        - "&7Они очень опасны для любого мага!"
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.chi
+    left_click_commands:
+      - '[player] bmenu chi'
+  "chinot":
+    material: itemsadder-korra_abilities:blocked_element__chi
+    slot: 30
+    priority: 10
+    display_name: "&3&lСТИХИЯ ЦИ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступна с привилегии "&b&n[Циблокер]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Стихия Ци основана на рукопашном бою. "
+        - "&7Циблокеры используют ловкость и скорость, "
+        - "&7чтобы остановить врага. "
+        - "&7Они очень опасны для любого мага!"
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu chi'
+  "lord_fire":
+    material: itemsadder-korra_abilities:element__electro
+    slot: 21
+    priority: 1
+    display_name: "&c&lЛОРД ОГНЯ"
+    lore:
+        - '&fДоступен с привилегии "&c&n[Лорд Огня]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Лорд Огня обладает сильнейшими способностями Огня "
+        - "&7которые могут сносить за 1 раз больше половины хп! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.fire
+    left_click_commands:
+      - '[player] bmenu lightning'
+  "lord_firenot":
+    material: itemsadder-korra_abilities:blocked_element__electro
+    slot: 21
+    priority: 10
+    display_name: "&c&lЛОРД ОГНЯ &4&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступен с привилегии "&c&n[Лорд Огня]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Лорд Огня обладает сильнейшими способностями Огня "
+        - "&7которые могут сносить за 1 раз больше половины хп! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu lightning'
+  "blood_magic":
+    material: itemsadder-korra_abilities:element__blood
+    slot: 22
+    priority: 1
+    display_name: "&4&lСТИХИЯ КРОВИ"
+    lore:
+        - '&fДоступна с привилегии "&4&n[Маг Крови]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Маг Крови мастер манипуляций. "
+        - "&7Он доминирует в командных боях, "
+        - "&7могущ заставить врага атаковать "
+        - "&7своих союзников и наносить огромный урон. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.blood
+    left_click_commands:
+      - '[player] bmenu blood'
+  "blood_magicnot":
+    material: itemsadder-korra_abilities:blocked_element__blood
+    slot: 22
+    priority: 10
+    display_name: "&4&lСТИХИЯ КРОВИ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступна с привилегии "&4&n[Маг Крови]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Маг Крови мастер манипуляций. "
+        - "&7Он доминирует в командных боях,"
+        - "&7могущ заставить врага атаковать "
+        - "&7своих союзников и наносить огромный урон. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu blood'
+  "avatar_magic":
+    material: itemsadder-korra_abilities:element__avatar
+    slot: 23
+    priority: 1
+    display_name: "&b&lСПОСОБНОСТИ АВАТАРА"
+    lore:
+        - '&fДоступны с привилегии "&b&n[Аватар]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Аватар собрал в себя силу всех 4 стихий! "
+        - "&7Он может всего 1 способкой убить врага, "
+        - "&7летать и разрушать всё на своём пути! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.avatar
+    left_click_commands:
+      - '[player] bmenu avatar'
+  "avatar_magicnot":
+    material: itemsadder-korra_abilities:blocked_element__avatar
+    slot: 23
+    priority: 10
+    display_name: "&b&lСПОСОБНОСТИ АВАТАРА &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступны с привилегии "&b&n[Аватар]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Аватар собрал в себя силу всех 4 стихий! "
+        - "&7Он может всего 1 способкой убить врага, "
+        - "&7летать и разрушать всё на своём пути! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu avatar'
+  "svet_magic":
+    material: itemsadder-korra_abilities:element__svet_magic
+    slot: 12
+    priority: 1
+    display_name: "&f&lСПОСОБНОСТИ ДУХА СВЕТА"
+    lore:
+        - '&fДоступны с привилегии "&a&n[Дух Света]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Духи Света – это лекари. "
+        - "&7Они могут укреплять свою защиту, за миг"
+        - "&7восстанавливать всё хп себе и союзникам."
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.svetdux
+    left_click_commands:
+      - '[player] bmenu lightspirit'
+  "svet_magicnot":
+    material: itemsadder-korra_abilities:blocked_element__svet_magic
+    slot: 12
+    priority: 10
+    display_name: "&f&lСПОСОБНОСТИ ДУХА СВЕТА &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступны с привилегии "&a&n[Дух Света]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Духи Света – это лекари. "
+        - "&7Они могут укреплять свою защиту, за миг"
+        - "&7восстанавливать всё хп себе и союзникам."
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu lightspirit'
+  "dark_magic":
+    material: itemsadder-korra_abilities:element__dark_magic
+    slot: 13
+    priority: 1
+    display_name: "&8&lСПОСОБНОСТИ ДУХА ТЬМЫ"
+    lore:
+        - '&fДоступны с привилегии "&8&n[Дух Тьмы]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Духи Тьмы быстры и ловки. "
+        - "&7Они могут отравлять и иссушать врагов, "
+        - "&7создавать ловушки и уничтожать неопытных магов. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.darkdux
+    left_click_commands:
+      - '[player] bmenu darkspirit'
+  "dark_magicnot":
+    material: itemsadder-korra_abilities:blocked_element__dark_magic
+    slot: 13
+    priority: 10
+    display_name: "&8&lСПОСОБНОСТИ ДУХА ТЬМЫ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступны с привилегии "&8&n[Дух Тьмы]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Духи Тьмы быстры и ловки. "
+        - "&7Они могут отравлять и иссушать врагов, "
+        - "&7создавать ловушки и уничтожать неопытных магов. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu darkspirit'
+  "lava_bucket":
+    material: itemsadder-korra_abilities:element__lava
+    slot: 33
+    priority: 1
+    display_name: "&6&lСТИХИЯ ЛАВЫ"
+    lore:
+        - '&fДоступна с привилегии "&6&n[Маг Лавы]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Маги Лавы могут создать под ногами врага "
+        - "&7раскалённую лаву, лишая его шансов на побег. "
+        - "&7Они также могут запускать опасные потоки лавы "
+        - "&7в своих противников. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.lava
+    left_click_commands:
+      - '[player] bmenu lava'
+  "lava_bucketnot":
+    material: itemsadder-korra_abilities:blocked_element__lava
+    slot: 33
+    priority: 10
+    hide_enchantments: true
+    display_name: "&6&lСТИХИЯ ЛАВЫ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступна с привилегии "&6&n[Маг Лавы]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Маги Лавы могут создать под ногами врага "
+        - "&7раскалённую лаву, лишая его шансов на побег. "
+        - "&7Они также могут запускать опасные потоки лавы "
+        - "&7в своих противников. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu lava'
+  "energy_magic":
+    material: itemsadder-korra_abilities:element__energy
+    slot: 14
+    priority: 1
+    display_name: "&5&lСТИХИЯ ЭНЕРГИИ"
+    lore:
+        - '&fДоступна с привилегии "&c&n[Великий]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Стихия жизненной энергии доступна только "
+        - "&7мудрым и опытным магам. Она включает в себя "
+        - "&7лишение магических сил врага, разрушительные "
+        - "&7взрывы и мгновенную телепортацию. "
+        - "&7И это лишь малая часть её мощи. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.great
+    left_click_commands:
+      - '[player] bmenu energy'
+  "energy_magicnot":
+    material: itemsadder-korra_abilities:blocked_element__energy
+    slot: 14
+    priority: 10
+    display_name: "&5&lСТИХИЯ ЭНЕРГИИ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступна с привилегии "&c&n[Великий]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Стихия жизненной энергии доступна только "
+        - "&7мудрым и опытным магам. Она включает в себя "
+        - "&7лишение магических сил врага, разрушительные "
+        - "&7взрывы и мгновенную телепортацию. "
+        - "&7И это лишь малая часть её мощи. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu energy'
+  "plants":
+    material: itemsadder-korra_abilities:element__plant
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lСТИХИЯ РАСТЕНИЙ"
+    lore:
+        - '&fДоступна с привилегии "&9&n[Вождь Воды]&f"'
+        - " "
+        - "&8Описание: "
+        - "&7Стихия Растений позволяет контролировать "
+        - "&7воду в растениях и управлять ими. "
+        - "&7Она помогает защищаться, уклоняться "
+        - "&7и быстро атаковать. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.water
+    left_click_commands:
+       - '[player] bmenu plant'
+  "plantsnot":
+    material: itemsadder-korra_abilities:blocked_element__plant
+    slot: 29
+    priority: 10
+    display_name: "&9&lСТИХИЯ РАСТЕНИЙ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступна с привилегии "&9&n[Вождь Воды]&f"'
+        - " "
+        - "&8Описание: "
+        - "&7Стихия Растений позволяет контролировать "
+        - "&7воду в растениях и управлять ими. "
+        - "&7Она помогает защищаться, уклоняться "
+        - "&7и быстро атаковать. "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+       - '[player] bmenu plant'
+  "metal":
+    material: itemsadder-korra_abilities:element__metal
+    slot: 31
+    priority: 1
+    display_name: "&2&lCТИХИЯ МЕТАЛЛА"
+    lore:
+      - '&fДоступна с привилегии "&2&n[Царь Земли]&f"'
+      - " "
+      - "&8Описание: "
+      - "&7Стихия Металла управляет металлами. "
+      - "&7Она позволяет добывать руды без инструментов, "
+      - "&7использовать металлический крюк для перемещения "
+      - "&7и эффективно атаковать. "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.earth
+    left_click_commands:
+       - '[player] bmenu metal'
+  "metalnot":
+    material: itemsadder-korra_abilities:blocked_element__metal
+    slot: 31
+    priority: 10
+    hide_attributes: true
+    display_name: "&2&lCТИХИЯ МЕТАЛЛА &c&lНЕДОСТУПНО"
+    lore:
+      - '&fДоступна с привилегии "&2&n[Царь Земли]&f"'
+      - " "
+      - "&8Описание: "
+      - "&7Стихия Металла управляет металлами. "
+      - "&7Она позволяет добывать руды без инструментов, "
+      - "&7использовать металлический крюк для перемещения "
+      - "&7и эффективно атаковать. "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+       - '[player] bmenu metal'
+  "sound":
+    material: itemsadder-korra_abilities:element__sound
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lCТИХИЯ ЗВУКА"
+    lore:
+      - '&fДоступна с привилегии "&f&n[Сенсей Воздуха]&f"'
+      - " "
+      - "&8Описание: "
+      - "&7Стихия Звука буквально позволяет вам "
+      - "&7использовать звуки мира в своих целях. "
+      - "&7Звуковое лечение, звуковые атаки,  "
+      - "&7громкие звуковые лучи, ловушки и другое! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: b.add.air
+    left_click_commands:
+       - '[player] bmenu sound'
+  "soundnot":
+    material: itemsadder-korra_abilities:blocked_element__sound
+    slot: 32
+    priority: 10
+    display_name: "&7&lCТИХИЯ ЗВУКА &c&lНЕДОСТУПНО"
+    lore:
+      - '&fДоступна с привилегии "&f&n[Сенсей Воздуха]&f"'
+      - " "
+      - "&8Описание: "
+      - "&7Стихия Звука буквально позволяет вам "
+      - "&7использовать звуки мира в своих целях. "
+      - "&7Звуковое лечение, звуковые атаки,  "
+      - "&7громкие звуковые лучи, ловушки и другое! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+       - '[player] bmenu sound'
+  "adv_abilites":
+    material: itemsadder-korra_abilities:element__ruler
+    slot: 4
+    priority: 1
+    display_name: "&e&lУЛУЧШЕННЫЕ СПОСОБНОСТИ"
+    lore:
+        - '&fДоступны с привилегии "&4&n[Властитель]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Властители обладают огромной силой, "
+        - "&7позволяющей им подчинять и улучшать "
+        - "&7способности, усиливая их в десятки раз. "
+        - "&7Обычные способности становятся "
+        - "&7смертоносной и несокрушимой мощью! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: djp.theruler
+    left_click_commands:
+      - '[player] bmenu adv'
+  "adv_abilitesnot":
+    material: itemsadder-korra_abilities:blocked_element__ruler
+    slot: 4
+    priority: 10
+    display_name: "&e&lУЛУЧШЕННЫЕ СПОСОБНОСТИ &c&lНЕДОСТУПНО"
+    lore:
+        - '&fДоступны с привилегии "&4&n[Властитель]&f" '
+        - " "
+        - "&8Описание: "
+        - "&7Властители обладают огромной силой, "
+        - "&7позволяющей им подчинять и улучшать "
+        - "&7способности, усиливая их в десятки раз. "
+        - "&7Обычные способности становятся "
+        - "&7смертоносной и несокрушимой мощью! "
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu adv'
+  "newyear_main":
+    material: itemsadder-korra_abilities:element__secret
+    slot: 42
+    display_name: "&f&lНОВАЯ СТИХИЯ, СКОРО!"
+  # "blue":
+    # material: light_blue_stained_glass_pane
+    # data: 3
+    # slots:
+        # - 0
+        # - 1
+        # - 9
+        # - 7
+        # - 8
+        # - 17
+        # - 44
+        # - 53
+        # - 52
+        # - 36
+        # - 46
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &b&l⚡ "
+  # "white":
+    # material: white_stained_glass_pane
+    # data: 0
+    # slots:
+        # - 2
+        # - 18
+        # - 27
+        # - 47
+        # - 51
+        # - 35
+        # - 26
+        # - 6
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &f&l⚡ "
+  "exit":
+    material: itemsadder-korra_abilities:back_button
+    data: 7
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] menu'

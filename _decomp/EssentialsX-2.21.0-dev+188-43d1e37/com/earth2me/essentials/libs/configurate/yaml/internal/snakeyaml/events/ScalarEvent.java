@@ -1,0 +1,80 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.earth2me.essentials.libs.configurate.yaml.internal.snakeyaml.events;
+
+import com.earth2me.essentials.libs.configurate.yaml.internal.snakeyaml.error.Mark;
+import com.earth2me.essentials.libs.configurate.yaml.internal.snakeyaml.DumperOptions;
+
+public final class ScalarEvent extends NodeEvent
+{
+    private final String tag;
+    private final DumperOptions.ScalarStyle style;
+    private final String value;
+    private final ImplicitTuple implicit;
+    
+    public ScalarEvent(final String anchor, final String tag, final ImplicitTuple implicit, final String value, final Mark startMark, final Mark endMark, final DumperOptions.ScalarStyle style) {
+        super(anchor, startMark, endMark);
+        this.tag = tag;
+        this.implicit = implicit;
+        if (value == null) {
+            throw new NullPointerException("Value must be provided.");
+        }
+        this.value = value;
+        if (style == null) {
+            throw new NullPointerException("Style must be provided.");
+        }
+        this.style = style;
+    }
+    
+    public String getTag() {
+        return this.tag;
+    }
+    
+    public DumperOptions.ScalarStyle getScalarStyle() {
+        return this.style;
+    }
+    
+    public String getValue() {
+        return this.value;
+    }
+    
+    public ImplicitTuple getImplicit() {
+        return this.implicit;
+    }
+    
+    @Override
+    protected String getArguments() {
+        return super.getArguments() + ", tag=" + this.tag + ", style=" + this.style + "," + this.implicit + ", value=" + this.value;
+    }
+    
+    @Override
+    public ID getEventId() {
+        return ID.Scalar;
+    }
+    
+    public boolean isPlain() {
+        return this.style == DumperOptions.ScalarStyle.PLAIN;
+    }
+    
+    public boolean isLiteral() {
+        return this.style == DumperOptions.ScalarStyle.LITERAL;
+    }
+    
+    public boolean isSQuoted() {
+        return this.style == DumperOptions.ScalarStyle.SINGLE_QUOTED;
+    }
+    
+    public boolean isDQuoted() {
+        return this.style == DumperOptions.ScalarStyle.DOUBLE_QUOTED;
+    }
+    
+    public boolean isFolded() {
+        return this.style == DumperOptions.ScalarStyle.FOLDED;
+    }
+    
+    public boolean isJson() {
+        return this.style == DumperOptions.ScalarStyle.JSON_SCALAR_STYLE;
+    }
+}

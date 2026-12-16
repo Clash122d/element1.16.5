@@ -1,0 +1,58 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.bouncycastle.util.io;
+
+import java.io.IOException;
+import java.io.OutputStream;
+import java.io.InputStream;
+
+public class TeeInputStream extends InputStream
+{
+    private final InputStream input;
+    private final OutputStream output;
+    
+    public TeeInputStream(final InputStream input, final OutputStream output) {
+        this.input = input;
+        this.output = output;
+    }
+    
+    @Override
+    public int available() throws IOException {
+        return this.input.available();
+    }
+    
+    @Override
+    public int read(final byte[] array) throws IOException {
+        return this.read(array, 0, array.length);
+    }
+    
+    @Override
+    public int read(final byte[] array, final int n, final int len) throws IOException {
+        final int read = this.input.read(array, n, len);
+        if (read > 0) {
+            this.output.write(array, n, read);
+        }
+        return read;
+    }
+    
+    @Override
+    public int read() throws IOException {
+        final int read = this.input.read();
+        if (read >= 0) {
+            this.output.write(read);
+        }
+        return read;
+    }
+    
+    @Override
+    public void close() throws IOException {
+        this.input.close();
+        this.output.close();
+    }
+    
+    public OutputStream getOutputStream() {
+        return this.output;
+    }
+}

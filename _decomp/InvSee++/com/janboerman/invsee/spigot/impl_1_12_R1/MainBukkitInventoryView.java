@@ -1,0 +1,78 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.janboerman.invsee.spigot.impl_1_12_R1;
+
+import com.janboerman.invsee.spigot.internal.inventory.AbstractNmsInventory;
+import org.bukkit.inventory.Inventory;
+import com.janboerman.invsee.spigot.api.SpectatorInventory;
+import org.bukkit.event.inventory.InventoryType;
+import javax.annotation.Nullable;
+import com.janboerman.invsee.spigot.api.logging.DifferenceTracker;
+import com.janboerman.invsee.spigot.api.logging.Difference;
+import org.bukkit.craftbukkit.v1_12_R1.inventory.CraftItemStack;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.entity.HumanEntity;
+import org.bukkit.inventory.PlayerInventory;
+import com.janboerman.invsee.spigot.api.MainSpectatorInventory;
+import com.janboerman.invsee.spigot.api.MainSpectatorInventoryView;
+import com.janboerman.invsee.spigot.api.template.PlayerInventorySlot;
+
+class MainBukkitInventoryView extends BukkitInventoryView<PlayerInventorySlot> implements MainSpectatorInventoryView
+{
+    final MainNmsContainer nms;
+    
+    MainBukkitInventoryView(final MainNmsContainer nms) {
+        super(nms.creationOptions);
+        this.nms = nms;
+    }
+    
+    @Override
+    public MainSpectatorInventory getTopInventory() {
+        return ((AbstractNmsInventory<Slot, MainSpectatorInventory, NMS>)this.nms.top).bukkit();
+    }
+    
+    public PlayerInventory getBottomInventory() {
+        return this.nms.player.getBukkitEntity().getInventory();
+    }
+    
+    public HumanEntity getPlayer() {
+        return (HumanEntity)this.nms.player.getBukkitEntity();
+    }
+    
+    public void setItem(final int slot, final ItemStack item) {
+        final net.minecraft.server.v1_12_R1.ItemStack stack = CraftItemStack.asNMSCopy(item);
+        if (slot >= 0) {
+            this.nms.getSlot(slot).set(stack);
+        }
+        else {
+            this.nms.player.drop(stack, false);
+        }
+    }
+    
+    public ItemStack getItem(final int slot) {
+        if (slot < 0) {
+            return null;
+        }
+        net.minecraft.server.v1_12_R1.ItemStack nmsStack;
+        if (slot < this.nms.top.getSize()) {
+            nmsStack = this.nms.top.getContents().get(slot);
+        }
+        else {
+            nmsStack = this.nms.getSlot(slot).getItem();
+        }
+        return (ItemStack)CraftItemStack.asCraftMirror(nmsStack);
+    }
+    
+    @Nullable
+    public Difference getTrackedDifference() {
+        final DifferenceTracker tracker = this.nms.tracker;
+        return (tracker == null) ? null : tracker.getDifference();
+    }
+    
+    @Override
+    public InventoryType getType() {
+        return InventoryType.CHEST;
+    }
+}

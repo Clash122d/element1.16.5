@@ -1,0 +1,748 @@
+menu_title: '&f&l▸ &f&l&nРЕСУРСЫ И ПРЕДМЕТЫ'
+size: 53
+items:
+  "coal":
+    material: coal
+    slot: 11
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lУголь"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d10 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 10'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 10'
+      - '[console] give %player_name% coal 32'
+      - '[console] ep add %player_name% Ресурсы_Уголь'
+  "diamond":
+    material: diamond
+    slot: 12
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lАлмаз"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d75 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 75'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 75'
+      - '[console] give %player_name% diamond 32'
+      - '[console] ep add %player_name% Ресурсы_Алмазы'
+  "iron_ingot":
+    material: iron_ingot
+    slot: 13
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЖелезный слиток"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d24 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 24'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 24'
+      - '[console] give %player_name% iron_ingot 32'
+      - '[console] ep add %player_name% Ресурсы_Железный_слиток'
+  "gold_ingot":
+    material: gold_ingot
+    slot: 14
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЗолотой слиток"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d35 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 35'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 35'
+      - '[console] give %player_name% gold_ingot 32'
+      - '[console] ep add %player_name% Ресурсы_Золотой_слиток'
+  "emerald":
+    material: emerald
+    slot: 15
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lИзумруд"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] give %player_name% emerald 32'
+      - '[console] ep add %player_name% Ресурсы_Изумруд'
+  "GLOWSTONE_DUST":
+    material: GLOWSTONE_DUST
+    slot: 20
+    priority: 1
+    amount: 32
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСветокаменная пыль"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d25 ❖"
+        - "&6◉ &fКол-во: &632 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 25'
+      - '[console] give %player_name% GLOWSTONE_DUST 32'
+      - '[console] ep add %player_name% Ресурсы_Светокаменная_пыль'
+  "SULPHUR":
+    material: gunpowder
+    slot: 21
+    priority: 1
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lПорох"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d20 ❖"
+        - "&6◉ &fКол-во: &64 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 20'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 20'
+      - '[console] give %player_name% gunpowder 4'
+      - '[console] ep add %player_name% Ресурсы_Порох'
+  "SLIME_BALL":
+    material: SLIME_BALL
+    slot: 22
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСгусток слизи"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d39 ❖"
+        - "&6◉ &fКол-во: &68 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 39'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 39'
+      - '[console] give %player_name% SLIME_BALL 8'
+      - '[console] ep add %player_name% Ресурсы_Сгусток_слизи'
+  "BLAZE_ROD":
+    material: BLAZE_ROD
+    slot: 23
+    priority: 1
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lОгненный стержень"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d20 ❖"
+        - "&6◉ &fКол-во: &64 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 20'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 20'
+      - '[console] give %player_name% BLAZE_ROD 4'
+      - '[console] ep add %player_name% Ресурсы_Огненный_стержень'
+  "GHAST_TEAR":
+    material: GHAST_TEAR
+    slot: 24
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСлеза гаста"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d42 ❖"
+        - "&6◉ &fКол-во: &68 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 42'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 42'
+      - '[console] give %player_name% GHAST_TEAR 8'
+      - '[console] ep add %player_name% Ресурсы_Слеза_гаста'
+  "ENDER_PORTAL_FRAME":
+    material: end_portal_frame
+    slot: 29
+    priority: 1
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lПортал в Энд"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d849 ❖"
+        - "&6◉ &fКол-во: &612 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 849'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 849'
+      - '[console] give %player_name% END_PORTAL_FRAME 12'
+      - '[console] ep add %player_name% Ресурсы_Портал_в_Энд'
+  "ENDER_PEARL":
+    material: ENDER_PEARL
+    slot: 30
+    priority: 1
+    amount: 16
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЭндер-жемчуг"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d35 ❖"
+        - "&6◉ &fКол-во: &616 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 35'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 35'
+      - '[console] give %player_name% ENDER_PEARL 16'
+      - '[console] ep add %player_name% Ресурсы_Эндер_жемчуг'
+  "EYE_OF_ENDER":
+    material: ender_eye
+    slot: 31
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lОко Эндера"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d25 ❖"
+        - "&6◉ &fКол-во: &68 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 25'
+      - '[console] give %player_name% ender_eye 8'
+      - '[console] ep add %player_name% Ресурсы_Око_Эндера'
+  "END_CRYSTAL":
+    material: END_CRYSTAL
+    slot: 32
+    priority: 1
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lКристалл Энда"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &69 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] give %player_name% END_CRYSTAL 9'
+      - '[console] ep add %player_name% Ресурсы_Кристалл_Энда'
+  "SHULKER_SHELL":
+    material: SHULKER_SHELL
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lПанцирь шалкера"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d30 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 30'
+      - '[console] give %player_name% SHULKER_SHELL 1'
+      - '[console] ep add %player_name% Ресурсы_Панцирь_шалкера'
+  "totem_of_undying":
+    material: totem_of_undying
+    slot: 38
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lТотем бессмертия"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d149 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 149'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 149'
+      - '[console] give %player_name% totem_of_undying 1'
+      - '[console] ep add %player_name% Ресурсы_Тотем_бессмертия'
+  "elytra":
+    material: elytra
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЭлитры"
+    lore:
+        - " "
+        - "&6Особенность: "
+        - "&e– Неразрушимые&f "
+        - " "
+        - "&d◈ &fЦена: &d699 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 699'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 699'
+      - '[console] give %player_name% elytra 1 {Unbreakable:1,ench:[{}],HideFlags:1}'
+      - '[console] ep add %player_name% Ресурсы_Элитры_Неразрушимые'
+  "EXPERIENCE_BOTTLE":
+    material: experience_bottle
+    slot: 40
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lПузырёк опыта"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d4 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 4'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 4'
+      - '[console] give %player_name% EXPERIENCE_BOTTLE 1'
+      - '[console] ep add %player_name% Ресурсы_Пузырёк_опыта'
+  "TNT":
+    material: TNT
+    slot: 41
+    priority: 1
+    amount: 16
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lДинамит"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d109 ❖"
+        - "&6◉ &fКол-во: &616 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 109'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 109'
+      - '[console] give %player_name% TNT 16'
+      - '[console] ep add %player_name% Ресурсы_Динамит'
+  "BEACON":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzk1M2I2YzY4NDQ4ZTdlNmI2YmY4ZmIyNzNkNzIwM2FjZDhlMWJlMTllODE0ODFlYWQ1MWY0NWRlNTlhOCJ9fX0=
+    slot: 42
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧереп визер-скелета"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d119 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 119'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 119'
+      - '[console] give %player_name% wither_skeleton_skull 1'
+      - '[console] ep add %player_name% Ресурсы_Череп_визер_скелета'
+  "GAPPLE":
+    material: GOLDEN_APPLE
+    data: 1
+    slot: 49
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЗолотое зачарованное яблоко"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d749 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 749'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 749'
+      - '[console] give %player_name% enchanted_golden_apple 1'
+      - '[console] ep add %player_name% Ресурсы_Золотое_чар_яблоко'
+  "blue":
+    material: gray_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] shop'

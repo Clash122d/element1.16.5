@@ -1,0 +1,262 @@
+menu_title: '&f&l▸ &f&l&nБУСТЕРЫ'
+size: 54
+items:
+  "booster1":
+    material: experience_bottle
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lБУСТЕР ОПЫТА"
+    lore:
+        - " "
+        - "&eИнформация:"
+        - "&fДействует 24 часа после покупки"
+        - "&fТекущий бустер: &6%booster_experiencebooster%"
+        - ""
+        - "&fУвеличивает количество выпадаемого"
+        - "&fопыта со всех мобов на 25%"
+        - " "
+        - "&d◈ &fЦена: &d399 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 399'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 399'
+      - "[console] boosters add %player_name% experiencebooster 24h"
+      - '[console] ep add %player_name% Бустер_Опыта'
+  "booster2":
+    material: gold_ingot
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    enchantments:
+      - fire_aspect;2
+    display_name: "&6&lБУСТЕР МОНЕТ"
+    lore:
+        - " "
+        - "&eИнформация:"
+        - "&fДействует 24 часа после покупки"
+        - "&fТекущий бустер: &6%booster_moneybooster%"
+        - ""
+        - "&fУвеличивает количество выпадаемых"
+        - "&fмонет с мобов на 25%"
+        - " "
+        - "&d◈ &fЦена: &d299 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 299'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 299'
+      - "[console] boosters add %player_name% moneybooster 24h"
+      - '[console] ep add %player_name% Бустер_Монет'
+  "booster3":
+    material: wheat
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    enchantments:
+      - fire_aspect;2
+    display_name: "&2&lБУСТЕР ФЕРМЕРА"
+    lore:
+        - " "
+        - "&eИнформация:"
+        - "&fДействует 24 часа после покупки"
+        - "&fТекущий бустер: &6%booster_farmerbooster%"
+        - ""
+        - "&fУвеличивает количество выпадаемых культур"
+        - "&f(какао-бобы, морковь, тыква, тростник, нарост,"
+        - "&fарбуз морковь, пшеница, картошка, свекла,"
+        - "&fсладкие ягоды, плод хоруса) на 25%."
+        - " "
+        - "&d◈ &fЦена: &d299 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 299'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 299'
+      - "[console] boosters add %player_name% farmerbooster 24h"
+      - '[console] ep add %player_name% Бустер_Фермера'
+  "booster4":
+    material: emerald
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    enchantments:
+      - fire_aspect;2
+    display_name: "&c&lБУСТЕР СКУПЩИКА"
+    lore:
+        - " "
+        - "&eИнформация:"
+        - "&fДействует 24 часа после покупки"
+        - "&fТекущий бустер: &6%booster_compradorbooster%"
+        - ""
+        - "&fПолучай на 20% больше монет с"
+        - "&fпродажи любых вещей скупщику"
+        - " "
+        - "&d◈ &fЦена: &d299 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 299'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 299'
+      - "[console] boosters add %player_name% compradorbooster 24h"
+      - '[console] ep add %player_name% Бустер_Скупщика'
+  "booster5":
+    material: beacon
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    enchantments:
+      - fire_aspect;2
+    display_name: "&b&lБУСТЕР ВСЕ И СРАЗУ"
+    lore:
+        - " "
+        - "&eИнформация:"
+        - "&fДействует 24 часа после покупки"
+        - "&fТекущий бустер: &6%booster-all%"
+        - ""
+        - "&fДает все бустеры сразу"
+        - " "
+        - "&d◈ &fЦена: &d990 ❖"
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 990'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 990'
+      - "[console] boosters add %player_name% experiencebooster 24h"
+      - "[console] boosters add %player_name% moneybooster 24h"
+      - "[console] boosters add %player_name% farmerbooster 24h"
+      - "[console] boosters add %player_name% compradorbooster 24h"
+      - '[console] ep add %player_name% Бустер_Все'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 3
+        - 5
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

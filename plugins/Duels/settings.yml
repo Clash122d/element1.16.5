@@ -1,0 +1,643 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_duels
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  title: <white><bold>▸ ЛИГИ ДУЭЛЕЙ
+  info:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+    amount: 1
+    display-name: <aqua><b>ИНФОРМАЦИЯ
+    lore:
+    - ''
+    - '<dark_gray> — <white>Для того чтобы <aqua>заработать<white> рейтинг и <aqua>повышать<white>
+      лиги, Вам '
+    - '<dark_gray>   <white>нужно <aqua>играть<white> и <aqua>выигрывать<white> дуэли.
+      Чем <aqua>больше<white> у Вашего '
+    - '<dark_gray>   <aqua>противника<white> рейтинга, тем больше Вы <aqua>получите<white>
+      его при победе. '
+    - ''
+    - '<dark_gray> — <white>За <aqua>каждую<white> пройденную лигу Вы получаете <aqua>уникальную<white> '
+    - '<dark_gray>   <white>награду, которую можно <aqua>забрать<white> снизу в меню. '
+    - ''
+    - '<dark_gray> — <white>Рейтинг <aqua>очищается<white> каждый вайп. '
+    - ''
+    flags: []
+    enchantments: {}
+    durability: 0
+  first:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEyZjI1NWRlOTU5OGQ1ZDJmOGViZmNmYzBlMTgzNTdhMzI4MWM1Y2JlMGEwMjZkYTMxZmE2YzRmMTQzN2M1In19fQ==
+    amount: 1
+    display-name: <aqua><b>МОЯ СТАТИСТИКА
+    lore:
+    - ''
+    - ' <yellow>☉ <white>Рейтинг: <aqua>%duels_rating%<white> ℜ'
+    - ''
+    - ' <yellow>★ <white>Победы: <aqua>%duels_wins%<white> '
+    - ' <yellow>∷ <white>Поражения: <aqua>%duels_losses%<white> '
+    - ''
+    - ' <yellow>⊷ <white>Любимая карта: <aqua>%duels_favoritemap%<white> '
+    - ' <yellow>⊶ <white>Любимый кит: <aqua>%duels_favoritekit%<white> '
+    - ''
+    flags: []
+    enchantments: {}
+    durability: 0
+  second:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg0N2ZkNTUxN2M3ZGU5MGU4OGM0YWE2YWNiZTI1MGVkNDJlOTI4ZDQ2YTY1M2I4MWUwOTU2ZTQ1OWU4Mjk1YSJ9fX0=
+    amount: 1
+    display-name: <aqua><b>ТОП ПО РЕЙТИНГУ
+    lore:
+    - ''
+    - '<white>В конце вайпа топ 3 самых '
+    - '<white>лучших дуэлянта заберут '
+    - '<white>много <light_purple>Элементов ❖ '
+    - ''
+    - ' <green>⒈ <white>%ajlb_lb_duels_rating_1_alltime_name% <gray>► <green>%ajlb_lb_duels_rating_1_alltime_value%
+      ℜ <white>(<light_purple>2000 ❖<white>)'
+    - ' <yellow>⒉ <white>%ajlb_lb_duels_rating_2_alltime_name% <gray>► <yellow>%ajlb_lb_duels_rating_2_alltime_value%
+      ℜ <white>(<light_purple>1500 ❖<white>)'
+    - ' <gold>⒊ <white>%ajlb_lb_duels_rating_3_alltime_name% <gray>► <gold>%ajlb_lb_duels_rating_3_alltime_value%
+      ℜ <white>(<light_purple>1000 ❖<white>)'
+    - ' <red>4. <white>%ajlb_lb_duels_rating_4_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_4_alltime_value%
+      ℜ'
+    - ' <red>5. <white>%ajlb_lb_duels_rating_5_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_5_alltime_value%
+      ℜ'
+    - ' <red>6. <white>%ajlb_lb_duels_rating_6_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_6_alltime_value%
+      ℜ'
+    - ' <red>7. <white>%ajlb_lb_duels_rating_7_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_7_alltime_value%
+      ℜ'
+    - ' <red>8. <white>%ajlb_lb_duels_rating_8_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_8_alltime_value%
+      ℜ'
+    - ' <red>9. <white>%ajlb_lb_duels_rating_9_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_9_alltime_value%
+      ℜ'
+    - ' <red>10. <white>%ajlb_lb_duels_rating_10_alltime_name% <gray>► <red>%ajlb_lb_duels_rating_10_alltime_value%
+      ℜ'
+    - ''
+    flags: []
+    enchantments: {}
+    durability: 0
+  leagues:
+    1:
+      min-rating: 0
+      max-rating: 19
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTMwNTM5YmIzMGNhZjZiZDc0YzI0YzZiNGRmYTdmZWZhNWE2ODRiZDYzZjcyNmNlNzExY2RlOTFlMTdjMDJhZCJ9fX0=
+        amount: 1
+        display-name: <gray>[☍] <white><b>ЛИГА НОВИЧКА
+        lore:
+        - ''
+        - <yellow>▪ <white>0 <dark_gray>— <white>19 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>300 монет ⛀'
+        - ' <white><i>— <reset><white>Щит Новичка Дуэлей. <gray>Прочность III'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTMwNTM5YmIzMGNhZjZiZDc0YzI0YzZiNGRmYTdmZWZhNWE2ODRiZDYzZjcyNmNlNzExY2RlOTFlMTdjMDJhZCJ9fX0=
+        amount: 1
+        display-name: <gray>[☍] <white><b>ЛИГА НОВИЧКА
+        lore:
+        - ''
+        - <yellow>▪ <white>0 <dark_gray>— <white>19 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>300 монет ⛀'
+        - ' <white><i>— <reset><white>Щит Новичка Дуэлей. <gray>Прочность III'
+        - ''
+        - <red>▶ Для получения этой награды Вам нужно отыграть одну Дуэль. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTMwNTM5YmIzMGNhZjZiZDc0YzI0YzZiNGRmYTdmZWZhNWE2ODRiZDYzZjcyNmNlNzExY2RlOTFlMTdjMDJhZCJ9fX0=
+        amount: 1
+        display-name: <gray>[☍] <white><b>ЛИГА НОВИЧКА
+        lore:
+        - ''
+        - <yellow>▪ <white>0 <dark_gray>— <white>19 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>300 монет ⛀'
+        - ' <white><i>— <reset><white>Щит Новичка Дуэлей. <gray>Прочность III'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - give %player% minecraft:shield 1 {display:{Name:'{"text":"§fЩит Новичка Дуэлей"}'},Enchantments:[{id:unbreaking,lvl:3}],BlockEntityTag:{Base:15,Patterns:[{Color:1,Pattern:"moj"},{Color:1,Pattern:"flo"},{Color:15,Pattern:"hh"},{Color:1,Pattern:"mr"},{Color:15,Pattern:"tt"},{Color:15,Pattern:"ts"}]}}
+      - eco give %player% 300
+    2:
+      min-rating: 20
+      max-rating: 49
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ4Yjg0ZmI4ZGQyOWY3YWU3ODYyMWVmMmU2ZTcyYTExNTljOTRhMmQ1Yjg3NDhhNTgzYmMyODVhMzU5OTE5NiJ9fX0=
+        amount: 1
+        display-name: <dark_green>[☊] <green><b>ЛИГА ПУШИСТОЙ ЛАПКИ
+        lore:
+        - ''
+        - <yellow>▪ <white>20 <dark_gray>— <white>49 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>25 элементов ❖'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ4Yjg0ZmI4ZGQyOWY3YWU3ODYyMWVmMmU2ZTcyYTExNTljOTRhMmQ1Yjg3NDhhNTgzYmMyODVhMzU5OTE5NiJ9fX0=
+        amount: 1
+        display-name: <dark_green>[☊] <green><b>ЛИГА ПУШИСТОЙ ЛАПКИ
+        lore:
+        - ''
+        - <yellow>▪ <white>20 <dark_gray>— <white>49 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>25 элементов ❖'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ4Yjg0ZmI4ZGQyOWY3YWU3ODYyMWVmMmU2ZTcyYTExNTljOTRhMmQ1Yjg3NDhhNTgzYmMyODVhMzU5OTE5NiJ9fX0=
+        amount: 1
+        display-name: <dark_green>[☊] <green><b>ЛИГА ПУШИСТОЙ ЛАПКИ
+        lore:
+        - ''
+        - <yellow>▪ <white>20 <dark_gray>— <white>49 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>25 элементов ❖'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 500
+      - p give %player% 25
+    3:
+      min-rating: 50
+      max-rating: 99
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YwODdhMjU0ZGM4NjU3ZTc0NTBlMDJjZmZlOTgwMjdmMGExNDAwZTc4ZTkxNDhlY2U5NzVhMWYwNTQ3MDNkMyJ9fX0
+        amount: 1
+        display-name: <yellow>[◍] <gold><b>ЛИГА КИОШИ
+        lore:
+        - ''
+        - <yellow>▪ <white>50 <dark_gray>— <white>99 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>40 элементов ❖'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YwODdhMjU0ZGM4NjU3ZTc0NTBlMDJjZmZlOTgwMjdmMGExNDAwZTc4ZTkxNDhlY2U5NzVhMWYwNTQ3MDNkMyJ9fX0
+        amount: 1
+        display-name: <yellow>[◍] <gold><b>ЛИГА КИОШИ
+        lore:
+        - ''
+        - <yellow>▪ <white>50 <dark_gray>— <white>99 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>40 элементов ❖'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YwODdhMjU0ZGM4NjU3ZTc0NTBlMDJjZmZlOTgwMjdmMGExNDAwZTc4ZTkxNDhlY2U5NzVhMWYwNTQ3MDNkMyJ9fX0
+        amount: 1
+        display-name: <yellow>[◍] <gold><b>ЛИГА КИОШИ
+        lore:
+        - ''
+        - <yellow>▪ <white>50 <dark_gray>— <white>99 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>40 элементов ❖'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 750
+      - p give %player% 40
+    4:
+      min-rating: 100
+      max-rating: 179
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTU1ZjViY2Y1ZmQxMDk3YTBjNGFmNTM1YWNmOGNhZjQwZWI5NjdhN2EzOTlhNjczMDg5YjRkYjM0ODRmNTg3ZiJ9fX0
+        amount: 1
+        display-name: <aqua>[※] <blue><b>ЛИГА КОРРЫ
+        lore:
+        - ''
+        - <yellow>▪ <white>100 <dark_gray>— <white>179 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1000 монет ⛀'
+        - ' <white><i>— <reset><light_purple>70 элементов ❖'
+        - ' <white><i>— <reset><gold>Кейс с монетами ⛀'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTU1ZjViY2Y1ZmQxMDk3YTBjNGFmNTM1YWNmOGNhZjQwZWI5NjdhN2EzOTlhNjczMDg5YjRkYjM0ODRmNTg3ZiJ9fX0
+        amount: 1
+        display-name: <aqua>[※] <blue><b>ЛИГА КОРРЫ
+        lore:
+        - ''
+        - <yellow>▪ <white>100 <dark_gray>— <white>179 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1000 монет ⛀'
+        - ' <white><i>— <reset><light_purple>70 элементов ❖'
+        - ' <white><i>— <reset><gold>Кейс с монетами ⛀'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTU1ZjViY2Y1ZmQxMDk3YTBjNGFmNTM1YWNmOGNhZjQwZWI5NjdhN2EzOTlhNjczMDg5YjRkYjM0ODRmNTg3ZiJ9fX0
+        amount: 1
+        display-name: <aqua>[※] <blue><b>ЛИГА КОРРЫ
+        lore:
+        - ''
+        - <yellow>▪ <white>100 <dark_gray>— <white>179 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1000 монет ⛀'
+        - ' <white><i>— <reset><light_purple>70 элементов ❖'
+        - ' <white><i>— <reset><gold>Кейс с монетами ⛀'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 1000
+      - p give %player% 70
+      - cases give %player% money 1
+    5:
+      min-rating: 180
+      max-rating: 299
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU0NTIxMGI4MTBmM2QyZGIyN2M4N2Y0NDNhNWZiODEyYmI4NWQxNGQxOTIyZDA4ZjUwYTJlYmIxYjI0ODc4OCJ9fX0
+        amount: 1
+        display-name: <light_purple>[☄] <dark_purple><b>ЛИГА РОКУ
+        lore:
+        - ''
+        - <yellow>▪ <white>180 <dark_gray>— <white>299 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1250 монет ⛀'
+        - ' <white><i>— <reset><light_purple>90 элементов ❖'
+        - ' <white><i>— <reset><aqua>Рандомный Талисман <yellow>(из /shop)'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU0NTIxMGI4MTBmM2QyZGIyN2M4N2Y0NDNhNWZiODEyYmI4NWQxNGQxOTIyZDA4ZjUwYTJlYmIxYjI0ODc4OCJ9fX0
+        amount: 1
+        display-name: <light_purple>[☄] <dark_purple><b>ЛИГА РОКУ
+        lore:
+        - ''
+        - <yellow>▪ <white>180 <dark_gray>— <white>299 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1250 монет ⛀'
+        - ' <white><i>— <reset><light_purple>90 элементов ❖'
+        - ' <white><i>— <reset><aqua>Рандомный Талисман <yellow>(из /shop)'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU0NTIxMGI4MTBmM2QyZGIyN2M4N2Y0NDNhNWZiODEyYmI4NWQxNGQxOTIyZDA4ZjUwYTJlYmIxYjI0ODc4OCJ9fX0
+        amount: 1
+        display-name: <light_purple>[☄] <dark_purple><b>ЛИГА РОКУ
+        lore:
+        - ''
+        - <yellow>▪ <white>180 <dark_gray>— <white>299 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1250 монет ⛀'
+        - ' <white><i>— <reset><light_purple>90 элементов ❖'
+        - ' <white><i>— <reset><aqua>Рандомный Талисман <yellow>(из /shop)'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 1250
+      - p give %player% 90
+      - randomtalismans %player%
+    6:
+      min-rating: 300
+      max-rating: 449
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQzZDI1MGUyNWJiY2EzYTYyYmU1YjNlZjAyY2ZjYWI2ZGNkYzQyNDg4NGM5YTdkNWNjOTVjOWQwIn19fQ
+        amount: 1
+        display-name: <yellow>[<gold><b>☬<reset><yellow>] <light_purple><b><u>ЛИГА
+          ИЗМЕРЕНИЙ
+        lore:
+        - ''
+        - <yellow>▪ <white>300 <dark_gray>— <white>449 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>125 элементов ❖'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQzZDI1MGUyNWJiY2EzYTYyYmU1YjNlZjAyY2ZjYWI2ZGNkYzQyNDg4NGM5YTdkNWNjOTVjOWQwIn19fQ
+        amount: 1
+        display-name: <yellow>[<gold><b>☬<reset><yellow>] <light_purple><b><u>ЛИГА
+          ИЗМЕРЕНИЙ
+        lore:
+        - ''
+        - <yellow>▪ <white>300 <dark_gray>— <white>449 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>125 элементов ❖'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQzZDI1MGUyNWJiY2EzYTYyYmU1YjNlZjAyY2ZjYWI2ZGNkYzQyNDg4NGM5YTdkNWNjOTVjOWQwIn19fQ
+        amount: 1
+        display-name: <yellow>[<gold><b>☬<reset><yellow>] <light_purple><b><u>ЛИГА
+          ИЗМЕРЕНИЙ
+        lore:
+        - ''
+        - <yellow>▪ <white>300 <dark_gray>— <white>449 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>125 элементов ❖'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 1500
+      - p give %player% 125
+    7:
+      min-rating: 450
+      max-rating: 599
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQ0NTIxZjUyMGViOWY2ZTE3NzkwODhiMzgxYjRkZTQwNDQ3NWVlNDllN2M5Y2JkOTE2NmMxOTk2YTNiNWVmNyJ9fX0
+        amount: 1
+        display-name: <white>[<dark_red><b>☠<reset><white>] <red><b><u>ЛИГА ДРАКОНОВ
+        lore:
+        - ''
+        - <yellow>▪ <white>450 <dark_gray>— <white>599 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>140 элементов ❖'
+        - ' <white><i>— <reset><white><b>Меч <dark_red>✴ <red><b>Дракон Созина<reset>
+          <dark_red>✴ <yellow>(из /shop)'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQ0NTIxZjUyMGViOWY2ZTE3NzkwODhiMzgxYjRkZTQwNDQ3NWVlNDllN2M5Y2JkOTE2NmMxOTk2YTNiNWVmNyJ9fX0
+        amount: 1
+        display-name: <white>[<dark_red><b>☠<reset><white>] <red><b><u>ЛИГА ДРАКОНОВ
+        lore:
+        - ''
+        - <yellow>▪ <white>450 <dark_gray>— <white>599 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>140 элементов ❖'
+        - ' <white><i>— <reset><white><b>Меч <dark_red>✴ <red><b>Дракон Созина<reset>
+          <dark_red>✴ <yellow>(из /shop)'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQ0NTIxZjUyMGViOWY2ZTE3NzkwODhiMzgxYjRkZTQwNDQ3NWVlNDllN2M5Y2JkOTE2NmMxOTk2YTNiNWVmNyJ9fX0
+        amount: 1
+        display-name: <white>[<dark_red><b>☠<reset><white>] <red><b><u>ЛИГА ДРАКОНОВ
+        lore:
+        - ''
+        - <yellow>▪ <white>450 <dark_gray>— <white>599 Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>1750 монет ⛀'
+        - ' <white><i>— <reset><light_purple>140 элементов ❖'
+        - ' <white><i>— <reset><white><b>Меч <dark_red>✴ <red><b>Дракон Созина<reset>
+          <dark_red>✴ <yellow>(из /shop)'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 1750
+      - p give %player% 140
+      - give %player% diamond_sword 1 name:&4✴_&c&lДракон_Созина_&4✴ DAMAGE_ALL:5
+        LOOT_BONUS_MOBS:3 Sweeping_Edge:3 DURABILITY:5
+    8:
+      min-rating: 600
+      max-rating: 10000
+      ready:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0
+        amount: 1
+        display-name: <gold>[<yellow><bold>✇<reset><gold>] <aqua><b><u>ЛИГА АВАТАРА
+        lore:
+        - ''
+        - <yellow>▪ <white>600+ Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>2500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>200 элементов ❖'
+        - ' <white><i>— <reset><aqua><b>Щит Мастера Дуэлей.<reset> <yellow>Неразрушаемый'
+        - ' <white><i>— <reset><white>Уникальный титул<reset> <aqua><b>ЛИГА АВАТАРА'
+        - ''
+        - '<yellow>▶ Награда доступна! Кликните чтобы забрать.<reset> '
+        flags: []
+        enchantments: {}
+        durability: 0
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0
+        amount: 1
+        display-name: <gold>[<yellow><bold>✇<reset><gold>] <aqua><b><u>ЛИГА АВАТАРА
+        lore:
+        - ''
+        - <yellow>▪ <white>600+ Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>2500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>200 элементов ❖'
+        - ' <white><i>— <reset><aqua><b>Щит Мастера Дуэлей.<reset> <yellow>Неразрушаемый'
+        - ' <white><i>— <reset><white>Уникальный титул<reset> <aqua><b>ЛИГА АВАТАРА'
+        - ''
+        - <red>▶ Достигните этой лиги чтобы получить награду! <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      taken:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0
+        amount: 1
+        display-name: <gold>[<yellow><bold>✇<reset><gold>] <aqua><b><u>ЛИГА АВАТАРА
+        lore:
+        - ''
+        - <yellow>▪ <white>600+ Рейтинга
+        - '<yellow>▪ <white>Число игроков в этой лиге: <aqua>%league_players% '
+        - ''
+        - '<yellow>☉ <white>Ваш рейтинг: <aqua>%rating%<white> ℜ'
+        - ''
+        - ' <green><i>Награда за достижение лиги:'
+        - ' <white><i>— <reset><gold>2500 монет ⛀'
+        - ' <white><i>— <reset><light_purple>200 элементов ❖'
+        - ' <white><i>— <reset><aqua><b>Щит Мастера Дуэлей.<reset> <yellow>Неразрушаемый'
+        - ' <white><i>— <reset><white>Уникальный титул<reset> <aqua><b>ЛИГА АВАТАРА'
+        - ''
+        - <gray>▶ Вы уже забрали награду за эту лигу. <reset>
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewards:
+      - eco give %player% 2500
+      - p give %player% 200
+      - give %player% shield 1 0 {display:{Name:"§b§lЩит Мастера Дуэлей %player%"},Unbreakable:1,BlockEntityTag:{Base:5,Patterns:[{Color:0,Pattern:"drs"},{Color:0,Pattern:"tr"},{Color:0,Pattern:"flo"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"gru"}]}}
+      - lp user %player% permission set moontitles.rating-avatar-global true
+no-matches-exists: Вы не отыграли ни одну Дуэль

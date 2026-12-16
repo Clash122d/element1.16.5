@@ -1,0 +1,22 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.google.j2objc.annotations;
+
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Retention;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Target;
+
+@Target({ ElementType.LOCAL_VARIABLE })
+@Retention(RetentionPolicy.SOURCE)
+public @interface LoopTranslation {
+    LoopStyle value();
+    
+    public enum LoopStyle
+    {
+        JAVA_ITERATOR, 
+        FAST_ENUMERATION;
+    }
+}

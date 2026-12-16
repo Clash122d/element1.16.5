@@ -1,0 +1,30 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.sk89q.jchronic.handlers;
+
+import com.sk89q.jchronic.Chronic;
+import com.sk89q.jchronic.tags.Pointer;
+import com.sk89q.jchronic.repeaters.Repeater;
+import com.sk89q.jchronic.tags.Scalar;
+import com.sk89q.jchronic.Options;
+import com.sk89q.jchronic.utils.Span;
+import com.sk89q.jchronic.utils.Token;
+import java.util.List;
+
+public class SRPHandler implements IHandler
+{
+    public Span handle(final List<Token> tokens, final Span span, final Options options) {
+        final int distance = tokens.get(0).getTag(Scalar.class).getType();
+        final Repeater<?> repeater = tokens.get(1).getTag(Repeater.class);
+        final Pointer.PointerType pointer = tokens.get(2).getTag(Pointer.class).getType();
+        return repeater.getOffset(span, distance, pointer);
+    }
+    
+    public Span handle(final List<Token> tokens, final Options options) {
+        final Repeater<?> repeater = tokens.get(1).getTag(Repeater.class);
+        final Span span = Chronic.parse("this second", new Options(options.getNow(), false));
+        return this.handle(tokens, span, options);
+    }
+}

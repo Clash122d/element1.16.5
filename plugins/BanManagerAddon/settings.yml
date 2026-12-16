@@ -1,0 +1,10 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_bmaddon
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - autoReconnect=true
+  simultaneousConnectionsCount: 2
+  simultaneous-connections-count: 3

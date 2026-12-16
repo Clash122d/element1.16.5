@@ -1,0 +1,384 @@
+menu_title: '&e&l&nУЛУЧШЕННЫЕ СПОСОБНОСТИ'
+size: 44
+items:
+  "Surge":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lSurgeAdm &7/ &9&lВсплеск "
+    lore:
+        - "&9Улучшенный Surge имеет сильно увеличенный "
+        - "&9радиус волны и наносит дополнительный урон!"
+        - " "
+        - " &9&l☄ &fДлительность: &90.3 &fсек."
+        - " &9&l⌛ &fПерезарядка: &910 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на воду, затем ЛКМ. "
+        - "&f&o   Заморозьте волну рядом с врагом, нажав Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SurgeAdm'
+  "OctopusForm":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lOctopusFormAdm &7/ &9&lВодяной Осьминог"
+    lore:
+        - "&9Способность работает без зажатия Shift. "
+        - "&9Увеличен урон и возможность использования на суше."
+        - " "
+        - " &9&l☠ &fУрон: &93 &fед."
+        - " &9&l⚡ &fРадиус: &94 &fблок."
+        - " &9&l⌛ &fПерезарядка: &930 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ на воду, затем зажмите Shift. "
+        - "&f&o   Атакуйте врагов щупальцами, нажимая ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] OctopusFormAdm'
+  "WaterSpout":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterSpoutAdm &7/ &9&lВодный Стояк "
+    lore:
+        - "&9Легендарная способность с"
+        - "&9большим радиусом и высотой."
+        - " "
+        - " &9&l☄ &fДлительность: &90 &fсек."
+        - " &9&l⌛ &fПерезарядка: &90 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) В воде нажмите ЛКМ в любом направлении, кроме воды. "
+        - "&f&o   Используйте пробел для подъема, Shift — для спуска. "
+        - " "
+        - "&f2) Нажмите ЛКМ на источник воды, затем "
+        - "&f   зажмите и отпустите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] WaterSpoutAdm'
+  "FrostBreath":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lFrostBreathAdm &7/ &9&lЛедяное Дыхание "
+    lore:
+        - "&9Радиус способности стал шире и дальше,"
+        - "&9а также появился небольшой урон."
+        - " "
+        - " &9&l☄ &fДлительность: &93 &fсек."
+        - " &9&l⌛ &fПерезарядка: &920 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] FrostBreathAdm'
+  "PhaseChange":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lPhaseChangeAdm &7/ &9&lФазовый Переход"
+    lore:
+        - "&9Значительно увеличен радиус действия."
+        - " "
+        - " &9&l⌛ &fПерезарядка: &90.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ на воду. "
+        - " "
+        - "&f2) Зажмите Shift на лёд. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PhaseChangeAdm'
+  "EarthTunnel":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthTunnelAdm &7/ &a&lЗемляной Тоннель"
+    lore:
+        - "&aБолее широкий и быстрый туннель, "
+        - "&aкоторый не регенерируется! "
+        - " "
+        - " &a&l⚡ &fДальность: &a25 &fблок."
+        - " &a&l⌛ &fПерезарядка: &a0 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на землю. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EarthTunnelAdm'
+  "Ravager":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lRavager &7/ &a&lРазоритель"
+    lore:
+        - "&aС помощью этой способности можно быстро "
+        - "&aдобывать дерево, руду и растения. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Ravager'
+  "CrystalPrison":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCrystalPrisonAdm &7/ &a&lИзумрудная Ловушка"
+    lore:
+        - "&aПрокаченная версия ловушки."
+        - "&aТеперь вы можете закрыть врага, "
+        - "&aили остаться в тюрьме с ним 1 на 1. "
+        - " "
+        - " &a&l☄ &fДлительность: &a8 &fсек."
+        - " &a&l⌛ &fПерезарядка: &a180 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на противника. "
+        - "&f&o  Расходует 1 изумруд при каждом применении"
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] CrystalPrisonAdm'
+  "ExplosiveGrowthAdm":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lExplosiveGrowthAdm &7/ &a&lВзрывной рост"
+    lore:
+        - "&aУлучшенный вариант &lRapidGrowth&a. Вы взываете к "
+        - "&aдухам природы для бурного роста всех растений вокруг. "
+        - " "
+        - " &a&l★ &fПодготовка: &a3 &fсек."
+        - " &a&l⚡ &fРадиус: &a10 &fблок."
+        - " &a&l⌛ &fПерезарядка: &a20 &fсек."
+        - " "
+        - "&aМожно активировать во время эффектов контроля. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц, отпустите. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц, затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] ExplosiveGrowthAdm'
+  "AirShield":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirShieldAdm &7/ &f&lВоздушный Щит"
+    lore:
+        - "&fСильно увеличена сила отталкивания от щита. "
+        - " "
+        - " &7&l⚡ &fРадиус: &77 &fблок."
+        - " &7&l⌛ &fПерезарядка: &76 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] AirShieldAdm"
+  "Tornado":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lTornadoAdm &7/ &f&lТорнадо"
+    lore:
+        - "&fСпособность засасывает выше, шире и сильнее! "
+        - " "
+        - " &7&l⚡ &fРадиус: &725 &fблок."
+        - " &7&l⌛ &fПерезарядка: &76 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] TornadoAdm"
+  "GaleGust":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lGaleGustAdm &7/ &f&lCиловой Выстрел"
+    lore:
+        - "&fУлучшенный силовой выстрел с увеличенным радиусом, "
+        - "&fуроном и скоростью. Попадание вызывает парализацию."
+        - " "
+        - " &7&l⚡ &fРадиус: &71.7 &fблок."
+        - " &7&l⌛ &fПерезарядка: &711 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] GaleGustAdm"
+  "FireVortex":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireVortexAdm &7/ &c&lОгненный Вихрь"
+    lore:
+        - "&cУвеличенный урон и радиус! О чём можно ещё мечтать? "
+        - "&cЕсли только об огромном высоком вихре! И он тут есть... "
+        - " "
+        - " &c&l☠ &fУрон: &c2.5 &fед."
+        - " &c&l⚡ &fРадиус: &c8 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c33 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireVortexAdm"
+  "Combustion":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lCombustionAdm &7/ &c&lОгненная Ракета"
+    lore:
+        - "&cРакета стала обладать огромной взрывной мощью! "
+        - "&cКроме того, слегка увеличился урон "
+        - "&cи немного уменьшилась задержка. "
+        - " "
+        - " &c&l★ &fПодготовка: &c10 &fсек."
+        - " &c&l☠ &fУрон: &c8 &fед."
+        - " &c&l⚡ &fРадиус: &c100 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c4 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Направляйте ракету взглядом."
+        - "&f&o   ЛКМ взрывает её.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] CombustionAdm"
+  "FireShots":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireShotsAdm &7/ &c&lПули Огня"
+    lore:
+        - "&cБольше пуль - больше угрозы! "
+        - " "
+        - " &c&l☠ &fУрон: &c2.2 &fед."
+        - " &c&l⌛ &fПерезарядка: &c4 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift, а после нажимайте ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireShotsAdm"
+  "LavaFlow":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaFlowAdm &7/ &6&lЛава-Флоу"
+    lore:
+        - "&6Ничего не будем писать про эту способность."
+        - "&6Вам нужно самим на неё посмотреть... (Это жесть) "
+        - " "
+        - " &6&l☄ &fДлительность: &615 &fсек."
+        - " &6&l⌛ &fПерезарядка: &660 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift, чтобы создать лаву вокруг. "
+        - "&f&o   Нажмите Shift, чтобы затвердить лаву. "
+        - " "
+        - "&f2) Нажмите ЛКМ по блоку. "
+        - " "
+        - "&f3) Нажмите ЛКМ по лаве. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaFlowAdm'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjEyNDFmYWJmNmJmNzU4NjFlMTAyMmU1N2Y5YTgzOWYzODE4ZGExMTQ0MzQxY2IwNTAyODQ3ZDk0Y2U3YzUifX19
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZmNmQyMWQ2ZDFlMDU2MjVmYWNjZmRmNGE1MTc1ZTk5Njg0ZDllZDljYzdmOTZlNTg3ZWI5NWI2NzNlNTYwZSJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&eОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] adv_clearslot'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&eВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

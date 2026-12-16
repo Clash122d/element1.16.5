@@ -1,0 +1,22 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.citizensnpcs.nms.v1_8_R3.network;
+
+import java.io.IOException;
+import net.citizensnpcs.nms.v1_8_R3.util.NMSImpl;
+import net.minecraft.server.v1_8_R3.EnumProtocolDirection;
+import net.minecraft.server.v1_8_R3.NetworkManager;
+
+public class EmptyNetworkManager extends NetworkManager
+{
+    public EmptyNetworkManager(final EnumProtocolDirection flag) throws IOException {
+        super(flag);
+        NMSImpl.initNetworkManager(this);
+    }
+    
+    public boolean g() {
+        return true;
+    }
+}

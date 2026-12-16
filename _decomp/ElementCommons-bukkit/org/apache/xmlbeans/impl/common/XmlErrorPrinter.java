@@ -1,0 +1,45 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package org.apache.xmlbeans.impl.common;
+
+import java.util.Collections;
+import java.util.Iterator;
+import java.net.URI;
+import org.apache.xmlbeans.XmlError;
+import java.util.AbstractCollection;
+
+public class XmlErrorPrinter extends AbstractCollection<XmlError>
+{
+    private final boolean _noisy;
+    private final URI _baseURI;
+    
+    public XmlErrorPrinter(final boolean noisy, final URI baseURI) {
+        this._noisy = noisy;
+        this._baseURI = baseURI;
+    }
+    
+    @Override
+    public boolean add(final XmlError err) {
+        if (err != null) {
+            if (err.getSeverity() == 0 || err.getSeverity() == 1) {
+                System.err.println(err.toString(this._baseURI));
+            }
+            else if (this._noisy) {
+                System.out.println(err.toString(this._baseURI));
+            }
+        }
+        return false;
+    }
+    
+    @Override
+    public Iterator<XmlError> iterator() {
+        return Collections.emptyIterator();
+    }
+    
+    @Override
+    public int size() {
+        return 0;
+    }
+}

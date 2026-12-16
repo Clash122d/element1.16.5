@@ -1,0 +1,80 @@
+# 
+#  ExamplePortal:
+#    world: it will be the world name
+#    triggerblock: LAVA # will only be used if the hastriggerblock is true and can be id or text
+#    pos1: # dont mess with the data here, if you do it may stop the portal from working.
+#      X:
+#      Y:
+#      Z:
+#    pos2:
+#      X:
+#      Y:
+#      Z:
+#    destination:
+#      issetpoint: true # if this was false point name would not be used and the coordinates would be saved here, it just adds more customisation.
+#      pointname: examplepoint # if issetpoint is false this wont be here and tppos will be.
+#      tppos:
+#        X:
+#        Y:
+#        Z:
+
+
+
+
+
+rtpspawn:
+  world: spawn
+  triggerblock: AIR
+  pos1:
+    X: 1000
+    Y: 10
+    Z: 1000
+  pos2:
+    X: -1000
+    Y: -265
+    Z: -1000
+  portalArgs:
+    command:
+      '1': rtp def
+rtpspawn2:
+  world: spawn
+  triggerblock: END_PORTAL
+  pos1:
+    X: -10
+    Y: 14
+    Z: -42
+  pos2:
+    X: -15
+    Y: 14
+    Z: -47
+  portalArgs:
+    command:
+      '1': rtp def
+tutorialleave:
+  world: tutorial2
+  triggerblock: END_PORTAL
+  pos1:
+    X: -9
+    Y: 32
+    Z: -9
+  pos2:
+    X: -14
+    Y: 32
+    Z: -14
+  portalArgs:
+    command:
+      '1': tutorialleave
+tutorialleave2:
+  world: tutorial2
+  triggerblock: END_PORTAL
+  pos1:
+    X: -44
+    Y: 32
+    Z: -37
+  pos2:
+    X: -48
+    Y: 32
+    Z: -41
+  portalArgs:
+    command:
+      '1': tutorialleave

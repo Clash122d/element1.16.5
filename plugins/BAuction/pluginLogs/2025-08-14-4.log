@@ -1,0 +1,30 @@
+[22:51:35] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[22:51:49] [Server thread/INFO]: Enabling BAuction v${project.version}
+[22:51:49] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[22:51:49] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[22:51:49] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load db cfg
+[22:51:49] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load cfg
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load lang
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load logger
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load event manager
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load time util
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load econ
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load black list
+[22:51:49] [Server thread/INFO]: [DEBUG] enable load db
+[22:51:49] [Server thread/INFO]: [DEBUG] enable check version
+[22:51:49] [Server thread/INFO]: [DEBUG] enable init commands
+[22:51:49] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 694 предметов за 143 мс.
+[22:52:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ViRuS_XX} use command ah 
+[22:59:02] [Server thread/INFO]: Disabling BAuction v${project.version}
+[22:59:02] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[22:59:02] [Server thread/INFO]: [DEBUG] disable disable logger
+[22:59:02] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[22:59:02] [Server thread/INFO]: [DEBUG] disable disable db
+[22:59:02] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

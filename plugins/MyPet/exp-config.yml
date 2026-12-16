@@ -1,0 +1,227 @@
+# #####################################################################
+#               This is the exp configuration of MyPet                #
+#                 You can find more info on the wiki:                 #
+#   https://wiki.mypet-plugin.de/setup/configurations/exp-config.yml  #
+# #####################################################################
+
+Default:
+  PIGLIN_BRUTE:
+    Min: 20.0
+    Max: 23.0
+  ELDER_GUARDIAN:
+    Min: 10.0
+    Max: 10.0
+  WITHER_SKELETON:
+    Min: 5.0
+    Max: 15.0
+  STRAY:
+    Min: 5.0
+    Max: 15.0
+  HUSK:
+    Min: 5.0
+    Max: 15.0
+  ZOMBIE_VILLAGER:
+    Min: 5.0
+    Max: 15.0
+  SKELETON_HORSE:
+    Min: 5.0
+    Max: 15.0
+  ZOMBIE_HORSE:
+    Min: 5.0
+    Max: 15.0
+  DONKEY:
+    Min: 5.0
+    Max: 15.0
+  MULE:
+    Min: 5.0
+    Max: 15.0
+  EVOKER:
+    Min: 5.0
+    Max: 15.0
+  VEX:
+    Min: 5.0
+    Max: 15.0
+  VINDICATOR:
+    Min: 5.0
+    Max: 15.0
+  ILLUSIONER:
+    Min: 5.0
+    Max: 15.0
+  CREEPER:
+    Min: 5.0
+    Max: 15.0
+  SKELETON:
+    Min: 5.0
+    Max: 15.0
+  SPIDER:
+    Min: 5.0
+    Max: 15.0
+  GIANT:
+    Min: 5.0
+    Max: 15.0
+  ZOMBIE:
+    Min: 5.0
+    Max: 15.0
+  SLIME:
+    Min: 5.0
+    Max: 15.0
+  GHAST:
+    Min: 5.0
+    Max: 15.0
+  PIG_ZOMBIE:
+    Min: 5.0
+    Max: 15.0
+  ENDERMAN:
+    Min: 5.0
+    Max: 15.0
+  CAVE_SPIDER:
+    Min: 5.0
+    Max: 15.0
+  SILVERFISH:
+    Min: 5.0
+    Max: 15.0
+  BLAZE:
+    Min: 5.0
+    Max: 15.0
+  MAGMA_CUBE:
+    Min: 5.0
+    Max: 15.0
+  ENDER_DRAGON:
+    Min: 5.0
+    Max: 15.0
+  WITHER:
+    Min: 5.0
+    Max: 15.0
+  BAT:
+    Min: 5.0
+    Max: 15.0
+  WITCH:
+    Min: 5.0
+    Max: 15.0
+  ENDERMITE:
+    Min: 5.0
+    Max: 15.0
+  GUARDIAN:
+    Min: 5.0
+    Max: 15.0
+  SHULKER:
+    Min: 5.0
+    Max: 15.0
+  PIG:
+    Min: 5.0
+    Max: 15.0
+  SHEEP:
+    Min: 5.0
+    Max: 15.0
+  COW:
+    Min: 5.0
+    Max: 15.0
+  CHICKEN:
+    Min: 5.0
+    Max: 15.0
+  SQUID:
+    Min: 5.0
+    Max: 15.0
+  WOLF:
+    Min: 5.0
+    Max: 15.0
+  MUSHROOM_COW:
+    Min: 5.0
+    Max: 15.0
+  SNOWMAN:
+    Min: 5.0
+    Max: 15.0
+  OCELOT:
+    Min: 5.0
+    Max: 15.0
+  IRON_GOLEM:
+    Min: 5.0
+    Max: 15.0
+  HORSE:
+    Min: 1.0
+    Max: 3.0
+  RABBIT:
+    Min: 5.0
+    Max: 15.0
+  POLAR_BEAR:
+    Min: 5.0
+    Max: 15.0
+  LLAMA:
+    Min: 5.0
+    Max: 15.0
+  PARROT:
+    Min: 5.0
+    Max: 15.0
+  VILLAGER:
+    Min: 5.0
+    Max: 15.0
+  ENDER_CRYSTAL:
+    Min: 5.0
+    Max: 15.0
+  ZOMBIFIED_PIGLIN:
+    Min: 5.0
+    Max: 15.0
+  TURTLE:
+    Min: 5.0
+    Max: 15.0
+  PHANTOM:
+    Min: 5.0
+    Max: 15.0
+  COD:
+    Min: 5.0
+    Max: 15.0
+  SALMON:
+    Min: 5.0
+    Max: 15.0
+  PUFFERFISH:
+    Min: 5.0
+    Max: 15.0
+  TROPICAL_FISH:
+    Min: 5.0
+    Max: 15.0
+  DROWNED:
+    Min: 5.0
+    Max: 15.0
+  DOLPHIN:
+    Min: 5.0
+    Max: 15.0
+  CAT:
+    Min: 5.0
+    Max: 15.0
+  PANDA:
+    Min: 5.0
+    Max: 15.0
+  PILLAGER:
+    Min: 5.0
+    Max: 15.0
+  RAVAGER:
+    Min: 5.0
+    Max: 15.0
+  TRADER_LLAMA:
+    Min: 5.0
+    Max: 15.0
+  WANDERING_TRADER:
+    Min: 5.0
+    Max: 15.0
+  FOX:
+    Min: 5.0
+    Max: 15.0
+  BEE:
+    Min: 5.0
+    Max: 15.0
+  HOGLIN:
+    Min: 5.0
+    Max: 15.0
+  PIGLIN:
+    Min: 5.0
+    Max: 15.0
+  STRIDER:
+    Min: 5.0
+    Max: 15.0
+  ZOGLIN:
+    Min: 5.0
+    Max: 15.0
+Custom:
+  §cBig Boss:
+    Max: 300.0
+    Min: 150.0

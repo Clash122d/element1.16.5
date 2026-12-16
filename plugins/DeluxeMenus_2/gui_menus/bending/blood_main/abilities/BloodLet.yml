@@ -1,0 +1,111 @@
+menu_title: '&4&lПривязать способность BloodLet'
+size: 35
+items:
+  "BloodLet1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM5Yzg0NmY2NWQ1ZjI3MmE4MzlmZDljMmFlYjExYmRjOGUzZjgyMjlmYmUzNTgzNDg2ZTc4ZjRjMjNjOGI1YiJ9fX0=
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 1"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 1 "
+    left_click_commands:
+      - '[player] b bind BloodLet 1'
+  "BloodLet2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQxNWM0ZDBjN2I4MTQxNTAxOTQ5ZjczY2UwYzc4YjJiMWU5OTAyNTUzNzFhN2ZjNzE5OTk2MGM5YjAzN2Q1MSJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 2"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 2 "
+    left_click_commands:
+      - '[player] b bind BloodLet 2'
+  "BloodLet3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZDNjOGNiMDk4M2E0ZjU2Y2MyNmE3MWZmY2VkYmQ3YmVjYzUyMTI5MWM3ODM2MWZmMWU5OWRmNDE0NGNiYyJ9fX0=
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 3"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 3 "
+    left_click_commands:
+      - '[player] b bind BloodLet 3'
+  "BloodLet4":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEyNzgxMjE2NmUxNDE4NmRlY2YxNzUxOTYwM2IzNTU2OTk0OTlhNTQ1Mzk3Zjg5MzE3OTRmYWQ2ZTllZmQ5MiJ9fX0=
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 4"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 4 "
+    left_click_commands:
+      - '[player] b bind BloodLet 4'
+  "BloodLet5":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmUxMDA4NTkyZTNhZDI0ZDY1ZGZhNGZmNWEzYzgwMGQ3OGEzZGIxMzRjYmQ4ZTllYzNjYmFjMWVhODM5MWI5ZCJ9fX0=
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 5"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 5 "
+    left_click_commands:
+      - '[player] b bind BloodLet 5'
+  "BloodLet6":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTMwOThmM2E5OTRjMWNkNjhlMGU4NjJhMDA2ODg4NjZmMmU2NzM0ODFjZDM0NDdjODVkOTgwMWJjMDMxN2I1ZiJ9fX0=
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 6"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 6 "
+    left_click_commands:
+      - '[player] b bind BloodLet 6'
+  "BloodLet7":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODEwMmE4ZWIwZmZkZmU1OTgyMDczZGJjNDFiNzViYzIyZTU3N2UzYjFhZDAwYmIxNDg2OGNlZTM4NGJlYzdiIn19fQ==
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 7"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 7 "
+    left_click_commands:
+      - '[player] b bind BloodLet 7'
+  "BloodLet8":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODNhNmQ5ZWNhNjg2Mjg1MThlNmI5OTA1NGJjMGExZjdmY2M3OWUyYzk2OWYzZWI4ZjllZjAzNDE2NWUwM2JiNSJ9fX0=
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 8"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 8 "
+    left_click_commands:
+      - '[player] b bind BloodLet 8'
+  "BloodLet9":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjUyMjc0NmYyZDExMTEzZGIyYzdkZTVkYzczNTI3NjE0MmRjNGJhZGU3YmVkNDczNDQyYTk1NGExYzQyMjc5ZiJ9fX0=
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4&lСЛОТ 9"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 9 "
+    left_click_commands:
+      - '[player] b bind BloodLet 9'
+  "BloodLetex":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTc0OTQyZTMyNGE2NDhlOWFlZDcyZWFmMzY0NjkyMGEyOTI2NDM4YmU2NWVmM2FlYjkzZjZhMmVjYjAzZTU5NiJ9fX0=
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&4⋘ Вернуться к выбору способностей"
+    left_click_commands:
+      - '[openguimenu] blood_magic'

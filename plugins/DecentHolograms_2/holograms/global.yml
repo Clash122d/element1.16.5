@@ -1,0 +1,34 @@
+location: spawn:202.706:38.222:214.730
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b⚡ &f&lＥｌｅｍｅｎｔＣｒａｆｔ &b⚡'
+    height: 0.25
+  - content: '&fПривет, &b{player}'
+    height: 0.25
+  - content: ''
+    height: 0.25
+  - content: Выбрать стихию – &e&l/choose
+    height: 0.25
+  - content: Привязать способности – &e&l/b
+    height: 0.25
+  - content: Получить стартовый набор – &e&l/kit
+    height: 0.25
+  - content: Рандомно телепортироваться – &e&l/rtp
+    height: 0.25
+  - content: Узнать о других командах – &e&l/help
+    height: 0.3
+  - content: <#ANIM:wave:&f,&b>╰                                 ╯</#ANIM>
+    height: 0.25
+  - content: ''
+    height: 0.25
+  - content: Наш сайт &7›› &bEcDonate.ru
+    height: 0.25
+  - content: Наш ВК &7›› &bvk.com/mcelement
+    height: 0.25
+  actions: {}

@@ -1,0 +1,27 @@
+[15:45:46] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[15:46:09] [Server thread/INFO]: Enabling BAuction v1.3.3
+[15:46:09] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[15:46:09] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[15:46:09] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[15:46:09] [Server thread/INFO]: [DEBUG] enable load db cfg
+[15:46:09] [Server thread/SEVERE]: An error occurred while enabling on the handler: load db cfg
+java.lang.NullPointerException: Cannot invoke "org.by1337.blib.configuration.YamlContext.getAsString(String)" because "context" is null
+	at org.by1337.bauction.util.config.DbCfg$RedisConfig.load(DbCfg.java:113)
+	at org.by1337.bauction.util.config.DbCfg.load(DbCfg.java:38)
+	at org.by1337.bauction.util.config.DbCfg.<init>(DbCfg.java:23)
+	at org.by1337.bauction.Main.lambda$initEnablePipeline$1(Main.java:126)
+	at org.by1337.bauction.util.plugin.PluginEnablePipeline.onEnable(PluginEnablePipeline.java:49)
+	at org.by1337.bauction.Main.onEnable(Main.java:222)
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:263)
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:363)
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:499)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.enablePlugin(CraftServer.java:517)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.enablePlugins(CraftServer.java:431)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.loadWorld(MinecraftServer.java:598)
+	at net.minecraft.server.v1_16_R3.DedicatedServer.init(DedicatedServer.java:305)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1079)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[15:46:09] [Server thread/INFO]: Disabling BAuction v1.3.3
+[15:46:09] [Server thread/INFO]: [DEBUG] disable disable BMenuApi

@@ -1,0 +1,3952 @@
+prefix: '&6Element&6&lAC &8»'
+alerts:
+  format: '%prefix% &f%player% &7провалил &f%check% %dev%&7(&fType %type%&7)%dev%
+    &7[&4%vl%&7/&4%max-vl%&7]'
+  hover-message:
+  - '&7Пинг &c%ping% &8| &7TPS: &c%tps% &8| &7Версия: &c%version% &8| &7Клиент: &c%client-brand%'
+  - ''
+  - '&7Описание:'
+  - '&7%description%'
+  - ''
+  - '&7Информация:'
+  - '&7%info%'
+  - ''
+  - '&7Кликните, чтобы телепортироваться к &b%player%&7.'
+  click-commands:
+  - /tp %player%
+  click-alert-command-commands:
+  - vanish on
+  toggled-on-message: '%prefix% &7оповещения античита &aвключены&7!'
+  toggled-off-message: '%prefix% &7оповещения античита &cотключены&7!'
+  print-to-console: true
+  console-format: '[ElementAC] %player% провалил %check% %dev%(Type %type%)%dev% (%vl%/%max-vl%)'
+  custom-commands: []
+  severity:
+    violations:
+      '2': 2
+      '3': 4
+      '4': 8
+      '5': 12
+      '6': 16
+      '7': 16
+      '8': 16
+      '9': 16
+      '10': 16
+    colors:
+      '1': '&a'
+      '2': '&e'
+      '3': '&e'
+      '4': '&6'
+      '5': '&6'
+      '6': '&c'
+      '7': '&c'
+      '8': '&4'
+      '9': '&4'
+      '10': '&4'
+  experimental-symbol: '*'
+verbose:
+  format: '%prefix% &f%player% &7verbosed &f%check% &7(&f%type%&7) %dev% &7[&4%percent%%&7]'
+  hover-message:
+  - '&7Пинг &c%ping% &8| &7TPS: &c%tps% &8| &7Версия: &c%version%'
+  - ''
+  - '&7Описание:'
+  - '&7%description%'
+  - ''
+  - '&7Буффер:'
+  - '&7%buffer%/%max-buffer%'
+  - ''
+  - '&7Клик, чтобы телепортироваться к &b%player%&7.'
+  click-commands:
+  - /tp %player%
+  toggled-on-message: '%prefix% &7дополнительная информация от античита &aвключено&7!'
+  toggled-off-message: '%prefix% &7дополнительная информация от античита &cотключена&7!'
+log-file:
+  enabled: true
+  alert-message: '%player% провалил %check% %dev%(Тип %type%)%dev% [VL: %vl%] [Пинг:
+    %ping%] [TPS: %tps%] [Версия: %version%] [Клиент: %client-brand%]'
+  punishment-message: '%player% был наказан за %check% %dev%(Тип %type%)%dev% [VL:
+    %vl%] [Пинг: %ping%] [TPS: %tps%] [Клиент: %client-brand%]'
+unloaded-chunks:
+  setback-enabled: false
+  message: '%prefix% &c%player% &7был отброшен, т.к. попытался пройти в непрогруженный
+    чанк!'
+  max-ticks: 40
+punishment-file:
+  enabled: true
+violation-reset:
+  enabled: true
+  interval-in-minutes: 5
+  message-enabled: false
+  message: '%prefix% &7Очки подозрения для всех игроков сброшены!'
+client-brand-alerts:
+  resolve: true
+  enabled: true
+  ignore-alerts-list: []
+  message: '%prefix% &f%player% &7присоединился с клиента с именем &f%client-brand%&7!'
+  blocked-client-brands:
+  - impact
+  - matix
+  unallowed-client-brand-kick-message: '&cВы не можете входить с клиента с именем
+    %client-brand%!'
+  console: false
+  console-message: '[ElementAC] %player% joined using %client-brand%!'
+  whitelist-enabled: false
+  whitelisted-client-brands: []
+connection:
+  desync:
+    kick-enabled: true
+    max-ticks: 520
+    kick-message: 'Internal Exception: io.netty.handler.timeout.ReadTimeoutException'
+    staff-alert-message: '%prefix% &c%player% &7кикнут за несохранизацию с сервером!
+      &7(&c%ticks% &7ticks)'
+    console-message: '[ElementAC] &c%player% &7кикнут за несохранизацию с сервером!
+      &7(&c%ticks% &7ticks)'
+  transaction:
+    kick-enabled: true
+    max-delay: 45000
+    kick-message: 'Internal Exception: io.netty.handler.timeout.ReadTimeoutException'
+    staff-alert-message: '%prefix% &c%player% &7кикнут за многократную отправку пакетов
+      транзакций! &7(&c%delay%ms&7)'
+    console-message: '[ElementAC] &c%player% &7кикнут за многократную отправку пакетов
+      транзакций! &7(&c%delay%ms&7)'
+  keepalive:
+    kick-enabled: true
+    max-delay: 45000
+    kick-message: 'Internal Exception: io.netty.handler.timeout.ReadTimeoutException'
+    staff-alert-message: '%prefix% &c%player% &7кикнут за многократную отправку пакетов
+      KeepAlive! &7(&c%delay%ms&7)'
+    console-message: '[ElementAC] &c%player% &7кикнут за многократную отправку пакетов
+      KeepAlive! &7(&c%delay%ms&7)'
+  max-ping:
+    kick-enabled: true
+    max-ping: 12000
+    max-ticks: 100
+    kick-message: '&cВы были кикнуты за слишком высокий пинг! Скорее всего, это связано
+      с кратковременным сбоем вашего интернета. Перезайдите пожалуйста на сервер.'
+    staff-alert-message: '%prefix% &c%player% &7кикнут за слишком высокий пинг! &7(&c%ping%ms&7)'
+    console-message: '[ElementAC] &c%player% &7кикнут за слишком высокий пинг! &7(&c%ping%ms&7)'
+punishments:
+  message: '%prefix% &c%player% &7был наказан за &f%check% &7(&fType %type%&7) &7[&4x%vl%&7]'
+  broadcast:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cElementAC &7has detected &c%player% &7использует читы, удалите их чтобы играть
+    дальше.'
+  - '&7&m---»--*-------------------------------------*--«---'
+judgement-days:
+  started-broadcast:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cElementAC Судный день v1 начался...'
+  - '&7&m---»--*-------------------------------------*--«---'
+  ended-broadcast:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cСудный день закончился... %amount% игроки были наказаны.'
+  - '&7&m---»--*-------------------------------------*--«---'
+  commands:
+  - ban %player% &c[ElementAC] Судный день v1
+  broadcast:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&c%player% &7Был забанен за &c[ElementAC] Судный день v1&7.'
+  - '&7&m---»--*-------------------------------------*--«---'
+  cooldown: 1000
+  run-at-interval: false
+  interval: 36000
+freeze:
+  logged-out-while-frozen-commands: []
+gui:
+  title: Vulcan AntiCheat
+ghost-blocks-fix:
+  enabled: false
+  ghost-water-fix: true
+  minimum-tps: 18.5
+  buffer:
+    max: 3
+    decay: 0.1
+  setback: true
+  update-blocks: false
+  ticks: 3
+  message-enabled: false
+  message: '&cВы шли в призрачных блоках. Они были обновлены!'
+  staff-message-enabled: true
+  staff-message: '%prefix% &c%player%''s &7Позиция была обновлена чтобы он не оказался
+    в призрачном блоке! (%world%, %x%, %y%, %z%) &7[%ticks%]'
+  print-to-console: true
+  console-message: '%player% Позиция была обновлена чтобы он не оказался в призрачном
+    блоке! (%world%, %x%, %y%, %z%) &7[%ticks%]'
+messages:
+  no-permission: '&cУ вас нет прав на выполнение этой команды'
+  cant-execute-from-console: '&cВы не можете выполнить эту команду из консоли!'
+  ban-command-syntax: '%prefix% &7Правильный синтаксис: &c/ElementAC ban (player)&7.'
+  kb-command-syntax: '%prefix% &7Правильный синтаксис: &c/ElementAC knockback (player)
+    &8| &c/ElementAC kb (player)&7.'
+  profile-command-syntax: '%prefix% &7Правильный синтаксис: &c/ElementAC profile (player)&7.'
+  jday-command-syntax: '%prefix% &7Правильный синтаксис: &c/jday add (player) &8|
+    &c/jday execute &8| &c/jday list &8| &c/jday remove (player)&7.'
+  reload-success: '%prefix% &aУспешно перезагружено!'
+  invalid-target: '%prefix% &cУказанный игрок не найден!'
+  kb-test-success: '%prefix% &aУспешно пройдет тест на отбрасывание %player%!'
+  jday-no-pending-bans: '%prefix% &cОтложенных банов нет!'
+  jday-added-to-list: '%prefix% &c%player% &7Был успешно добавлен в список!'
+  reset-command: '%prefix% &7Нарушения для всех онлайн-игроков были сброшены!'
+  no-next-page: '%prefix% &cСледующей страницы нет!'
+  no-previous-page: '%prefix% &cПредыдущей страницы нет!'
+  enabled-all-checks: '%prefix% &aвключены все проверки!'
+  disabled-all-checks: '%prefix% &сотключены все проверки!'
+  enabled-all-punishments: '%prefix% &aвключены все наказания!'
+  disabled-all-punishments: '%prefix% &сотключены все наказания!'
+  disabled-check: '%prefix% &cотключены проверки %check%!'
+  enabled-check: '%prefix% &aвключены проверки %check%!'
+  disabled-punishment: '%prefix% &сотключены наказание за %check%!'
+  enabled-punishment: '%prefix% &aвключены наказание за %check%!'
+  disabled-hotbar-shuffle: '%prefix% &cПеретасовка Hotbar для %check% отключена!'
+  enabled-hotbar-shuffle: '%prefix% &aПеретасовка Hotbar для %check% включена!'
+  disabled-random-rotation: '%prefix% &cСлучайное вращение для %check% отключена!'
+  enabled-random-rotation: '%prefix% &aСлучайное вращение для %check% включена!'
+  disabled-broadcast-punishment: '%prefix% &cТрансляция наказания за %check% отключена!'
+  enabled-broadcast-punishment: '%prefix% &aТрансляция наказания за %check% включена!'
+  must-be-an-integer: '&cДолжно быть целым числом!'
+  must-be-positive: '&cДолжен быть позитивным!'
+  must-be-number: '&cДолжен быть числом!'
+  set-max-buffer: '%prefix% &aSet максимальный буфер для %check% to %value%!'
+  set-hotbar-shuffle-minimum-violations: '%prefix% &aУстановите минимальное количество
+    нарушений, чтобы перетасовать панель быстрого доступа для %check% to %value%!'
+  set-hotbar-shuffle-interval: '%prefix% &aУстановить интервал перетасовки панели
+    быстрого доступа для %check% to %value%!'
+  set-random-rotation-minimum-violations: '%prefix% &aУстановите минимальное количество
+    нарушений для произвольного чередования %check% to %value%!'
+  set-random-rotation-interval: '%prefix% &aУстановите случайный интервал вращения
+    для%check% to %value%!'
+  set-alert-interval: '%prefix% &aУстановите интервал оповещения для %check% to %value%!'
+  set-buffer-decay: '%prefix% &aУстановить затухание буфера для %check% to %value%!'
+  set-buffer-multiple: '%prefix% &aУстановить несколько буферов для %check% to %value%!'
+  set-max-violations: '%prefix% &aУстановить максимальное количество нарушений для
+    %check% to %value%!'
+  set-minimum-violations-to-alert: '%prefix% &aУстановите минимальное количество нарушений,
+    о которых следует предупреждать %check% to %value%!'
+  set-maximum-ping: '%prefix% &aУстановить максимальный пинг для %check% to %value%!'
+  set-minimum-tps: '%prefix% &aУстановить минимальный TPS для %check% to %value%!'
+  removed-punishment-command: '%prefix% &aУдалённая команда %command% from check %check%!'
+  invalid-index-number: '%prefix% &cНеверный номер индекса!'
+  stopped-editing-punishment-commands: '%prefix% &cПрекращено редактирование команды
+    наказания!'
+  added-punishment-command: '%prefix% &aДобавлена команда наказания %command% to check
+    %check%!'
+  enter-punishment-command: '%prefix% &aВведите команду, которую хотите добавить!
+    Введите STOP или CANCEL, чтобы выйти.!'
+  remove-punishment-command: '%prefix% &cВведите индекс команды, которую вы хотите
+    удалить. Введите STOP или CANCEL, чтобы выйти.!'
+  disable-check-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC disablecheck
+    (проверить имя) - с учетом регистра.'
+  invalid-check: '%prefix% &cНеправильное имя! Примеры: AimA, BadPacketsF, AutoClickerJ.'
+  removed-check: '%prefix% &cотключено check %check%!'
+  violations-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC violations
+    (player)'
+  no-logs: '%prefix% &cУ этого игрока нет логов!'
+  cps-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC cps (player)'
+  connection-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC connection
+    (player)'
+  logs-command-syntax: '%prefix% &cПравильный синтаксис: /logs (player) (page)'
+  no-logs-file: '%prefix% &cНет файла логов!'
+  logs-command-no-logs: '%prefix% &cНе найдены журналы для %player%!'
+  no-page: '%prefix% &cНет страницы %page% for %player%!'
+  update-available: '%prefix% &7Новое обновление для &cElementAC &7доступен! (&cv%new-version%&7)'
+  latest-version: '%prefix% &aВы используете последнюю версию ElementAC!'
+  injection-failure: Вы присоединились слишком быстро. Пожалуйста, попробуйте еще
+    раз!
+  frozen: '&cВы заморожены! Пожалуйста, ждите указаний от персонала.'
+  logged-out-while-frozen: '%prefix% &c%player% вышел из системы во время заморозки!'
+  froze: '%prefix% &7Вы заморозили &a%player%&7!'
+  unfroze: '%prefix% &7Вы разморозили &c%player%!'
+  freeze-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC freeze (player)'
+  shuffle-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC shuffle (player)'
+  shuffled-hotbar: '%prefix% &aSuccessfully shuffled hotbar for %player%!'
+  rotate-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC rotate (player)'
+  randomly-rotated: '%prefix% &aSuccessfully rotated %player%!'
+  reset-command-syntax: '%prefix% &cПравильный синтаксис: /ElementAC reset (player)'
+  violations-reset: '%prefix% &aУспешно сброшены нарушения для %player%!'
+  unknown-command: '%prefix% &cНеизвестная команда!'
+  unfroze-staff-broadcast: '%prefix% &c%player% &7был разморожен &c%staff%&7!'
+  froze-staff-broadcast: '%prefix% &c%player% &7был заморожен &c%staff%&7!'
+  removed-from-jday: '%prefix% &aУспешно удалено %player% от Судного Дня!'
+  jday-remove-syntax: '%prefix% &cПравильный синтаксис: /jday remove (player)'
+  punishlogs-syntax: '%prefix% &cПравильный синтаксис: /punishlogs (player)'
+  sent-test-alert: '%prefix% &aУспешно выполнено тестовое оповещение!'
+  description-command-syntax: '%prefix% &cProper Syntax: /vulcan description (checkname) '
+commands:
+  help:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cElementAC Обнаружение читов v%version% by &cfrep (frap#0002)'
+  - '&r'
+  - '&c/ElementAC help &8- &7Открывает help menu'
+  - '&c/ElementAC menu &8| &c/ElementAC gui &8- &7Открыть ElementAC''s GUI'
+  - '&c/ElementAC profile &8 - &7Показывает ElementAC профиль.'
+  - '&c/ElementAC ban (player) &8- &7Забанить игрока через ElementAC.'
+  - '&c/ElementAC reload &8- &7Перезагрузить все файлы.'
+  - '&c/ElementAC disablecheck (check) &8- &7Отключает проверку (с учетом регистра).'
+  - '&c/ElementAC violations (player) &8- &7Показывает все нарушения указанного игрока.'
+  - '&c/ElementAC cps (player) &8- &7Отображает CPS игрока.'
+  - '&c/ElementAC kb (player) &8 | &c/ElementAC knockback (player) &8- &7Отбрасывает
+    игрока.'
+  - '&c/ElementAC checks &8- &7Показывает все включенные проверки.'
+  - '&c/ElementAC connection (player) &8- &7Показывает информацию о подключении игрока.'
+  - '&c/ElementAC freeze (player) &8- &7Замораживает/размораживает игрока.'
+  - '&c/ElementAC rotate (player) &8- &7Случайным образом поворачивает yaw/pitch игрока.'
+  - '&c/ElementAC shuffle (player) &8- &7Случайным образом перетасовать слот панели
+    быстрого доступа игрока.'
+  - '&c/ElementAC top &8- &7Отображение игроков с наибольшим количеством нарушений
+    для каждой категории.'
+  - '&c/ElementAC testalert &8- &7Тесты Discord webhooks/интеграция.'
+  - '&r'
+  - '&c/jday add (player) &8- &7Добавляет игрока в Судный день.'
+  - '&c/jday execute &8- &7Исполняет Судный день.'
+  - ''
+  - '&c/verbose &8- &7Включить и отключить подробные уведомления.'
+  - '&c/alerts &8- &7Включать и выключать чит-оповещения.'
+  - ''
+  - '&c/logs (player) (page) &8- &7Читать нарушения игрока.'
+  - '&c/punishlogs (player) &8- &7Проверить наказания игрока'
+  - '&7&m---»--*-------------------------------------*--«---'
+  ban:
+    commands:
+    - ban %player% &cИспользование читов
+    broadcast:
+    - '&7&m---»--*-------------------------------------*--«---'
+    - '&cElementAC &7обнаружил что &c%player% &7использует читы!'
+    - '&7&m---»--*-------------------------------------*--«---'
+  profile:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cElementAC Profile for %player%:'
+  - ' &8» &7%uuid%'
+  - ''
+  - '&7Версия: &c%client-version%'
+  - '&7Клиент Brand: &c%client-brand%'
+  - '&7Чувствительность: &c%sensitivity%%'
+  - '&7Последний КПС: &c%cps% CPS'
+  - ''
+  - '&7Total Violations (&c%total-violations%&7):'
+  - ' &8» &7Combat: &c%combat-violations%'
+  - ' &8» &7Movement: &c%movement-violations%'
+  - ' &8» &7Player: &c%player-violations%'
+  - ''
+  - '&7Collisions:'
+  - '&8» &7Блоки поблизости: %nearby-blocks%'
+  - '&8» &7Ентити поблизости: %nearby-entities%'
+  - ''
+  - '&7Эффект зелья: %potion-effects%'
+  - '&7&m---»--*-------------------------------------*--«---'
+  cps: '%prefix% &7Последний КПС игрока &c%player%&7: &c%cps%'
+  connection:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cConnection Information for %player%:'
+  - ''
+  - '&7Transaction Ping: &c%transaction-ping%ms'
+  - '&7KeepAlive Ping: &c%keepalive-ping%ms'
+  - ''
+  - '&7Last Replied Transaction: &c%last-replied-transaction%ms ago'
+  - '&7Queued Transactions: &c%queued-transactions%'
+  - ''
+  - '&7Flying Delay: &c%flying-delay%ms'
+  - '&7&m---»--*-------------------------------------*--«---'
+  logs:
+    color: '&7'
+    header-footer: '&7&m---»--*--&r&7[ Logs for &c%player% &7(&c%page%&8/&c%max-pages%&7)
+      &7]&7&m--*--«---'
+  top:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&cТоп по очкам подозрения:'
+  - ' &8- &7%total-1-name% &7(&c%total-1-violations% VL&7)'
+  - ' &8- &7%total-2-name% &7(&c%total-2-violations% VL&7)'
+  - ' &8- &7%total-3-name% &7(&c%total-3-violations% VL&7)'
+  - ' &8- &7%total-4-name% &7(&c%total-4-violations% VL&7)'
+  - ' &8- &7%total-5-name% &7(&c%total-5-violations% VL&7)'
+  - ''
+  - '&cТоп по очкам подозрения по PVP:'
+  - ' &8- &7%combat-1-name% &7(&c%combat-1-violations% VL&7)'
+  - ' &8- &7%combat-2-name% &7(&c%combat-2-violations% VL&7)'
+  - ' &8- &7%combat-3-name% &7(&c%combat-3-violations% VL&7)'
+  - ' &8- &7%combat-4-name% &7(&c%combat-4-violations% VL&7)'
+  - ' &8- &7%combat-5-name% &7(&c%combat-5-violations% VL&7)'
+  - ''
+  - '&cТоп по очкам подозрения по движению:'
+  - ' &8- &7%movement-1-name% &7(&c%movement-1-violations% VL&7)'
+  - ' &8- &7%movement-2-name% &7(&c%movement-2-violations% VL&7)'
+  - ' &8- &7%movement-3-name% &7(&c%movement-3-violations% VL&7)'
+  - ' &8- &7%movement-4-name% &7(&c%movement-4-violations% VL&7)'
+  - ' &8- &7%movement-5-name% &7(&c%movement-5-violations% VL&7)'
+  - ''
+  - '&cТоп по очкам подозрения:'
+  - ' &8- &7%player-1-name% &7(&c%player-1-violations% VL&7)'
+  - ' &8- &7%player-2-name% &7(&c%player-2-violations% VL&7)'
+  - ' &8- &7%player-3-name% &7(&c%player-3-violations% VL&7)'
+  - ' &8- &7%player-4-name% &7(&c%player-4-violations% VL&7)'
+  - ' &8- &7%player-5-name% &7(&c%player-5-violations% VL&7)'
+  - '&7&m---»--*-------------------------------------*--«---'
+  jday:
+    list-header-footer: '&7&m---»--*-------------------------------------*--«---'
+    list-format: ' &8- &7%name%'
+  punishlogs:
+    header-footer: '&7&m---»--*--&r&7[ Журналы наказаний за &c%player% &7]&7&m--*--«---'
+  description: '%prefix% &7Description for &c%check%&7: %description%'
+punishment-statistics-broadcast:
+  enabled: false
+  interval: 18000
+  broadcast:
+  - '&7&m---»--*-------------------------------------*--«---'
+  - '&7За последние 7 дней, &cElementAC &7наказал &c%amount% &7игроков.'
+  - '&7&m---»--*-------------------------------------*--«---'
+settings:
+  toggle-alerts-on-join: true
+  per-check-severities: true
+  cinematic: false
+  debug: true
+  check-for-updates: true
+  inject-early: true
+  max-velocity-ticks: 20
+  max-logs-file-size: 7500
+  server-name: Default
+  async-alerts: true
+  enable-api: true
+  update-checker: false
+  punishment-delay: 10000
+  ignore-floodgate: true
+  ignore-flags-geyser-client-brand: false
+  join-check-wait-time: 2275
+  ignore-geyser-uuids: true
+  ignore-geyser-prefixes: true
+  ignore-geyser-prefix: '*'
+  max-alert-violation: 250
+  flight-cooldown: 40
+  top-command-unresolved: Unresolved
+  ignore-if-in-judgement-day: false
+  ignore-vivecraft: false
+  lenient-scaffolding: false
+  bstats: true
+  entity-collision: true
+  hook-mcmmo: true
+  hook-mythicmobs: true
+  hook-gsit: true
+  hook-brewery: true
+  ignore-alerts-over-max-violations: true
+  ignore-alerts-over-max-violations-amount: 10
+  incompatability-manager: true
+  plugin-messaging: true
+  dont-setback-lower-positions: false
+  min-ticks-existed: 2
+  velocity-world-border: false
+  entity-cram-fix-enabled: false
+  entity-cram-entities-amount: 10
+  entity-cram-exempt-ticks: 30
+  lenient-elytra-handling: true
+  handle-attributes: false
+discord-webhook:
+  cooldown: false
+  cooldown-reset-ticks: 12000
+  cooldown-max-webhooks: 100
+  alerts:
+    enabled: false
+    url: insert-webhook-url-here
+    avatar: https://i.imgur.com/JPG1Kwk.png
+    thumbnail: http://cravatar.eu/avatar/%name%/64.png
+    color-r: 252
+    color-g: 140
+    color-b: 3
+    username: ElementAC
+    title: ElementAC Alert
+    description: '**%player%** провалил %check% %dev%(Type %type%)%dev% [%vl%/%max-vl%]'
+    content: ''
+    information-field: false
+    client-version-field: true
+    client-brand-field: true
+    server-name-field: false
+    description-field: false
+    location-field: true
+    ping-tps-field: true
+  punishments:
+    enabled: false
+    url: insert-webhook-url-here
+    avatar: https://i.imgur.com/JPG1Kwk.png
+    thumbnail: http://cravatar.eu/avatar/%name%/64.png
+    color-r: 255
+    color-g: 0
+    color-b: 0
+    username: ElementAC
+    title: ElementAC Punishment
+    description: '**%player%** был наказан за %check% (Type %type%) [VL: %vl%]'
+    content: ''
+    description-field: false
+    server-name-field: false
+    client-brand-field: false
+    client-version-field: false
+    ping-tps-field: false
+    location-field: false
+checks:
+  combat:
+    aim:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-A)
+        buffer:
+          max: 3
+          multiple: 0.75
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-B)
+        buffer:
+          max: 5
+          multiple: 0.5
+          decay: 0.65
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-C))
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-D)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-E)
+        buffer:
+          max: 4
+          multiple: 0.75
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-F)
+        buffer:
+          max: 10
+          multiple: 0.5
+          decay: 0.45
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      g:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-G)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      h:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-H)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      i:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-I)
+        buffer:
+          max: 7
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      k:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-K)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      l:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-L)
+        buffer:
+          max: 8
+          multiple: 0.45
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      m:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-M)
+        buffer:
+          max: 2
+          multiple: 0.4
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      n:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-N)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      o:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-O)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      p:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-P)
+        buffer:
+          max: 2
+          multiple: 0.4
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      q:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-Q)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      r:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-R)
+        buffer:
+          max: 16
+          multiple: 0.3
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      s:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-S)
+        buffer:
+          max: 16
+          multiple: 0.25
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      u:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-U)
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      w:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-W)
+        buffer:
+          max: 16
+          multiple: 0.25
+          decay: 0.125
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      x:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-X)
+        buffer:
+          max: 10
+          multiple: 0.25
+          decay: 0.125
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      y:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AIM-Y)
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+    autoblock:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoblock-A)
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoblock-B)
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoblock-D)
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+    autoclicker:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-A)
+        max-cps: 25
+      b:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-B)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.5
+      c:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 25
+        alert-interval: 5
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-C)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 1
+      d:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-D)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.5
+      e:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-E)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.75
+      f:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-F)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 1.25
+      g:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-G)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 1.25
+      h:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-H)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 1
+      i:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-I)
+        buffer:
+          max: 5
+          multiple: 0.5
+          decay: 1.25
+      j:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-J)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 1.25
+      k:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-K)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.75
+      l:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-L)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 1
+      m:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-M)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.75
+      n:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-N)
+        buffer:
+          max: 25
+          multiple: 0.15
+          decay: 0.75
+      o:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-O)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 1.25
+      p:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-P)
+        buffer:
+          max: 2
+          multiple: 0.25
+      q:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-Q)
+        buffer:
+          max: 35
+          multiple: 0.3
+          decay: 2.0
+      r:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-R)
+        buffer:
+          max: 50
+          multiple: 0.15
+          decay: 10
+      s:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-S)
+        buffer:
+          max: 30
+          multiple: 0.15
+          decay: 0.825
+      t:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 16
+        alert-interval: 4
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (autoclicker-T)
+        buffer:
+          max: 25
+          multiple: 0.15
+          decay: 0.75
+        min-kurtosis: 13
+    reach:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (REACH-A)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.035
+        max-reach: 3.03
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (REACH-B)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.225
+        max-reach: 3.125
+    fastbow:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastbow-A)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.125
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+    criticals:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (criticals-A)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.05
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (criticals-B)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.05
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+    killaura:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-A)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.75
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-B)
+        buffer:
+          max: 4
+          multiple: 0.6
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-C)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.25
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-D)
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-F)
+        buffer:
+          max: 8
+          multiple: 0.25
+          decay: 2
+      g:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-G)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.05
+      h:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-H)
+      j:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-J)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.5
+      k:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-K)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.75
+      l:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (killaura-L)
+        buffer:
+          max: 5
+          multiple: 0.6
+          decay: 0.5
+        hotbar-shuffle:
+          enabled: false
+          minimum-vl-to-shuffle: 2
+          shuffle-every: 2
+        random-rotation:
+          enabled: false
+          minimum-vl-to-randomly-rotate: 2
+          rotate-every: 2
+    hitbox:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (hitbox-A)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.125
+        max-angle: 0.42
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (hitbox-B)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.125
+        max-angle: 45
+    velocity:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AntiKnockback-A)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.1
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AntiKnockback-B)
+        buffer:
+          max: 4
+          multiple: 0.35
+          decay: 0.15
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 5
+        dont-alert-until: 15
+        maximum-ping: 250
+        minimum-tps: 19.6
+        punishment-commands:
+        - kick %player% &cИспользование читов (AntiKnockback-C)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.2125
+      d:
+        enabled: false
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (AntiKnockback-D)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.075
+  movement:
+    noslow:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (NoSlow-A)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.15
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (NoSlow-B)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.075
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (NoSlow-C)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.15
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (NoSlow-D)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.15
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (NoSlow-E)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.15
+    motion:
+      a:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-A)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.25
+      b:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-B)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.25
+      c:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-C)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.1
+      d:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-D)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.05
+      e:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-E)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.05
+      g:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 3
+        dont-alert-until: 3
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-G)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.15
+      h:
+        enabled: false
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 3
+        dont-alert-until: 3
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Motion-H)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.15
+    jump:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (JUMP-A)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.175
+      b:
+        enabled: false
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 10
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 3
+        dont-alert-until: 3
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (JUMP-B)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.15
+      c:
+        enabled: false
+        punishable: false
+        discord-alert-interval: 1
+        setback: false
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 25
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 100000
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &c[Vulcan] Unfair Advantage
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.15
+    step:
+      a:
+        enabled: true
+        punishable: true
+        setback: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (step-A)
+      b:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (step-B)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.35
+      c:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (step-C)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.1
+    boatfly:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Boatfly-A)
+        buffer:
+          max: 2
+          multiple: 0.33
+          decay: 0.125
+        kick-out: false
+      b:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Boatfly-B)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.25
+        kick-out: false
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Boatfly-C)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.125
+        kick-out: false
+    entityflight:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Entityflight-A)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.25
+        kick-out: false
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Entityflight-B)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.25
+    antilevitation:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Antilevitation-A)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.075
+    nosaddle:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (nosaddle-A)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.125
+    entityspeed:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (entityspeed-A)
+        buffer:
+          max: 5
+          multiple: 0.5
+          decay: 0.25
+        kick-out: false
+        min-difference: 0.01
+    elytra:
+      a:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-A)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.25
+        max-speed: 4.25
+      b:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-B)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.125
+      c:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-C)
+        buffer:
+          max: 5
+          multiple: 0.5
+          decay: 0.125
+      f:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-F)
+        buffer:
+          max: 5
+          multiple: 0.25
+          decay: 0.075
+      g:
+        enabled: true
+        punishable: false
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 3
+        dont-alert-until: 3
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-G)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.1
+      i:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-I)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.1
+      k:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-K)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.1
+      l:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-L)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.1
+      m:
+        enabled: true
+        punishable: true
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (Elytra-M)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.1
+      n:
+        enabled: false
+        punishable: false
+        discord-alert-interval: 1
+        setback: false
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 100000
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &c[Vulcan] Unfair Advantage
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.045
+    speed:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1275
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (speed-A)
+        buffer:
+          max: 5
+          multiple: 0.35
+          decay: 0.125
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1275
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (speed-B)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.045
+        min-difference: 0.00245
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1275
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (speed-C)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.05
+        min-difference: 9.25E-4
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1275
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (speed-D)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.045
+        min-difference: 0.00245
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: false
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 100000
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &c[Vulcan] Unfair Advantage
+    fastclimb:
+      a:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastclimb-A)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.125
+    wallclimb:
+      a:
+        enabled: true
+        punishable: false
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (wallclimb-A)
+        buffer:
+          max: 2
+          multiple: 0.75
+          decay: 0.225
+    jesus:
+      a:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (jesus-A)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.025
+      b:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (jesus-B)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.175
+      c:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (jesus-C)
+        buffer:
+          max: 7
+          multiple: 0.45
+          decay: 0.75
+      d:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (jesus-D)
+        buffer:
+          max: 3
+          multiple: 0.45
+          decay: 0.175
+      e:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (jesus-E)
+        buffer:
+          max: 7
+          multiple: 0.25
+          decay: 0.175
+    flight:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 5
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 4
+        dont-alert-until: 6
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (flight-A)
+        buffer:
+          max: 3
+          multiple: 0.65
+          decay: 0.275
+        ignore-ghost-blocks: true
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 5
+        setback: true
+        min-vl-to-setback: 15
+        broadcast-punishment: false
+        max-violations: 30
+        alert-interval: 5
+        dont-alert-until: 10
+        maximum-ping: 250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (flight-B)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.5
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 5
+        setback: true
+        min-vl-to-setback: 15
+        broadcast-punishment: false
+        max-violations: 25
+        alert-interval: 5
+        dont-alert-until: 10
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (flight-C)
+        buffer:
+          max: 4
+          multiple: 0.75
+          decay: 0.225
+        ignore-ghost-blocks: true
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 5
+        setback: true
+        min-vl-to-setback: 12
+        broadcast-punishment: false
+        max-violations: 26
+        alert-interval: 2
+        dont-alert-until: 8
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (flight-D)
+        buffer:
+          max: 4
+          multiple: 0.35
+          decay: 0.275
+        ignore-ghost-blocks: true
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 5
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 25
+        alert-interval: 5
+        dont-alert-until: 10
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (flight-E)
+        buffer:
+          max: 3
+          multiple: 0.4
+          decay: 0.5
+        ignore-ghost-blocks: true
+    vclip:
+      a:
+        enabled: true
+        punishable: false
+        setback: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (vclip-A)
+    sprint:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 2
+        dont-alert-until: 4
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (sprint-A)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.4
+    strafe:
+      a:
+        enabled: true
+        punishable: true
+        setback: true
+        min-vl-to-setback: 1
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (strafe-A)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.05
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (strafe-B)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.075
+  player:
+    fastuse:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastuse-A)
+    fastplace:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastplace-A)
+        max-blocks: 12
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastplace-B)
+        buffer:
+          max: 1
+          multiple: 0.25
+          decay: 0.5
+        max-blocks: 4
+    fastbreak:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (fastbreak-A)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.5
+        min-difference: -120
+    tower:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (tower-A)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.75
+    scaffold:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-A)
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-B)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.25
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-C)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.5
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-D)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.5
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-E)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.5
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-F)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.1
+      g:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-G)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.25
+      h:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-H)
+        buffer:
+          max: 6
+          multiple: 0.25
+          decay: 0.35
+      i:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-I)
+      j:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 1500
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-J)
+      k:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-K)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.35
+        max-blocks: 7
+      m:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-M)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.25
+      n:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-N)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.25
+      o:
+        enabled: false
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (scaffold-O)
+    timer:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 270
+        minimum-tps: 19.75
+        punishment-commands:
+        - 'minecraft:kick %player% Internal Exception: io.netty.handler.timeout.ReadTimeoutException'
+        buffer:
+          max: 40
+          multiple: 0.425
+          decay: 1.85
+        max-speed: 1.035
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 4
+        maximum-ping: 270
+        minimum-tps: 19.7
+        punishment-commands:
+        - 'minecraft:kick %player% Internal Exception: io.netty.handler.timeout.ReadTimeoutException'
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.25
+        max-balance: 50.0
+    baritone:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 4200
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (baritone-A)
+        buffer:
+          max: 20
+          multiple: 0.5
+          decay: 0.25
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 4200
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (baritone-B)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.05
+    ghosthand:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 3
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (ghosthand-A)
+        cancel: true
+    airplace:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (airplace-A)
+    badpackets:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 2
+        dont-alert-until: 4
+        maximum-ping: 500
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-A)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.25
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-B)
+      c:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-C)
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-D)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.01
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-E)
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-F)
+      g:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-G)
+      h:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-H)
+      i:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-I)
+      j:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-J)
+      k:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-K)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.4
+      m:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 3
+        dont-alert-until: 1
+        maximum-ping: 520
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-M)
+        buffer:
+          max: 5
+          multiple: 0.33
+          decay: 0.75
+      n:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-N)
+        buffer:
+          max: 20
+          multiple: 0.25
+          decay: 2.5
+      o:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-O)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.15
+      p:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-P)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.15
+      q:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-Q)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.15
+      r:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-R)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.25
+      s:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-S)
+      t:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-T)
+      u:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-U)
+      v:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-V)
+        buffer:
+          max: 8
+          multiple: 0.5
+          decay: 0.075
+        kick-out: false
+      w:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-W)
+        buffer:
+          max: 8
+          multiple: 0.5
+          decay: 0.75
+      x:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-X)
+        buffer:
+          max: 6
+          multiple: 0.5
+          decay: 0.35
+      y:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-Y)
+      z:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-Z)
+      '1':
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 20
+        alert-interval: 2
+        dont-alert-until: 4
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-1)
+        buffer:
+          max: 12
+          multiple: 0.25
+          decay: 0.25
+      '2':
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 15
+        alert-interval: 3
+        dont-alert-until: 3
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-2)
+        buffer:
+          max: 12
+          multiple: 0.25
+          decay: 0.25
+      '4':
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 10
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-4)
+        buffer:
+          max: 4
+          multiple: 0.25
+          decay: 0.25
+      '5':
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 8
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-5)
+      '6':
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-6)
+        buffer:
+          max: 3
+          multiple: 0.25
+          decay: 0.05
+      '7':
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (badpackets-7)
+        buffer:
+          max: 15
+          multiple: 0.25
+          decay: 0.05
+    inventory:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 500
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (inventory-A)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.5
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (inventory-B)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.25
+    invalid:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-A)
+        buffer:
+          max: 2
+          multiple: 0.25
+          decay: 0.05
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-C)
+        buffer:
+          max: 2.5
+          multiple: 0.25
+          decay: 0.05
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-D)
+        buffer:
+          max: 8
+          multiple: 0.25
+          decay: 0.5
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-E)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.0125
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 5
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 1250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-F)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.01
+      g:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-G)
+        buffer:
+          max: 2
+          multiple: 0.5
+          decay: 0.025
+      h:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-H)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.05
+      i:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-I)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.05
+      j:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        setback: true
+        min-vl-to-setback: 1
+        broadcast-punishment: false
+        max-violations: 12
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2000
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (invalid-J)
+        buffer:
+          max: 1
+          multiple: 0.5
+          decay: 0.05
+    groundspoof:
+      a:
+        enabled: true
+        punishable: false
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 6
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (groundspoof-A)
+        buffer:
+          max: 4
+          multiple: 0.5
+          decay: 0.125
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 4
+        alert-interval: 1
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (groundspoof-B)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.125
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 7
+        alert-interval: 1
+        dont-alert-until: 2
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (groundspoof-C)
+        buffer:
+          max: 3
+          multiple: 0.5
+          decay: 0.125
+    improbable:
+      a:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 2
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 750
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-A)
+        max-combat-violations: 25
+      b:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 1
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-B)
+        max-movement-violations: 30
+      c:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 1
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-C)
+        max-player-violations: 30
+      d:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 1
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-D)
+        max-autoclicker-violations: 25
+      e:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 1
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-E)
+        max-total-violations: 50
+      f:
+        enabled: true
+        punishable: true
+        discord-alert-interval: 1
+        broadcast-punishment: false
+        max-violations: 1
+        alert-interval: 2
+        dont-alert-until: 1
+        maximum-ping: 2250
+        minimum-tps: 19.0
+        punishment-commands:
+        - kick %player% &cИспользование читов (improbable-F)
+        max-scaffold-violations: 25

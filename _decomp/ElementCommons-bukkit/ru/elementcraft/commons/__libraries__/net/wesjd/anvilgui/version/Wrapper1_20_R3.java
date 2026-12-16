@@ -1,0 +1,141 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.net.wesjd.anvilgui.version;
+
+import org.bukkit.inventory.Inventory;
+import net.minecraft.world.IInventory;
+import net.minecraft.world.inventory.Slot;
+import net.minecraft.world.level.World;
+import net.minecraft.world.inventory.ContainerAccess;
+import net.minecraft.core.BlockPosition;
+import org.bukkit.craftbukkit.v1_20_R3.CraftWorld;
+import net.minecraft.world.inventory.ContainerAnvil;
+import net.minecraft.world.inventory.Container;
+import net.minecraft.network.protocol.game.PacketPlayOutExperience;
+import net.minecraft.network.protocol.game.PacketPlayOutCloseWindow;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.PacketPlayOutOpenWindow;
+import net.minecraft.network.chat.IChatBaseComponent;
+import net.minecraft.world.inventory.Containers;
+import net.minecraft.world.entity.player.EntityHuman;
+import org.bukkit.craftbukkit.v1_20_R3.event.CraftEventFactory;
+import org.bukkit.craftbukkit.v1_20_R3.entity.CraftPlayer;
+import net.minecraft.server.level.EntityPlayer;
+import org.bukkit.entity.Player;
+
+public final class Wrapper1_20_R3 implements VersionWrapper
+{
+    private int getRealNextContainerId(final Player player) {
+        return this.toNMS(player).nextContainerCounter();
+    }
+    
+    private EntityPlayer toNMS(final Player player) {
+        return ((CraftPlayer)player).getHandle();
+    }
+    
+    @Override
+    public int getNextContainerId(final Player player, final AnvilContainerWrapper container) {
+        return ((AnvilContainer)container).getContainerId();
+    }
+    
+    @Override
+    public void handleInventoryCloseEvent(final Player player) {
+        CraftEventFactory.handleInventoryCloseEvent((EntityHuman)this.toNMS(player));
+        this.toNMS(player).s();
+    }
+    
+    @Override
+    public void sendPacketOpenWindow(final Player player, final int containerId, final Object inventoryTitle) {
+        this.toNMS(player).c.b((Packet)new PacketPlayOutOpenWindow(containerId, Containers.i, (IChatBaseComponent)inventoryTitle));
+    }
+    
+    @Override
+    public void sendPacketCloseWindow(final Player player, final int containerId) {
+        this.toNMS(player).c.b((Packet)new PacketPlayOutCloseWindow(containerId));
+    }
+    
+    @Override
+    public void sendPacketExperienceChange(final Player player, final int experienceLevel) {
+        this.toNMS(player).c.b((Packet)new PacketPlayOutExperience(0.0f, 0, experienceLevel));
+    }
+    
+    @Override
+    public void setActiveContainerDefault(final Player player) {
+        this.toNMS(player).bS = (Container)this.toNMS(player).bR;
+    }
+    
+    @Override
+    public void setActiveContainer(final Player player, final AnvilContainerWrapper container) {
+        this.toNMS(player).bS = (Container)container;
+    }
+    
+    @Override
+    public void setActiveContainerId(final AnvilContainerWrapper container, final int containerId) {
+    }
+    
+    @Override
+    public void addActiveContainerSlotListener(final AnvilContainerWrapper container, final Player player) {
+        this.toNMS(player).a((Container)container);
+    }
+    
+    @Override
+    public AnvilContainerWrapper newContainerAnvil(final Player player, final Object title) {
+        return new AnvilContainer(player, this.getRealNextContainerId(player), (IChatBaseComponent)title);
+    }
+    
+    @Override
+    public Object literalChatComponent(final String content) {
+        return IChatBaseComponent.b(content);
+    }
+    
+    @Override
+    public Object jsonChatComponent(final String json) {
+        return IChatBaseComponent.ChatSerializer.a(json);
+    }
+    
+    private static class AnvilContainer extends ContainerAnvil implements AnvilContainerWrapper
+    {
+        public AnvilContainer(final Player player, final int containerId, final IChatBaseComponent guiTitle) {
+            super(containerId, ((CraftPlayer)player).getHandle().fS(), ContainerAccess.a((World)((CraftWorld)player.getWorld()).getHandle(), new BlockPosition(0, 0, 0)));
+            this.checkReachable = false;
+            this.setTitle(guiTitle);
+        }
+        
+        public void m() {
+            final Slot output = this.b(2);
+            if (!output.h()) {
+                output.e(this.b(0).g().p());
+            }
+            this.w.a(0);
+            this.b();
+            this.d();
+        }
+        
+        public void b(final EntityHuman player) {
+        }
+        
+        protected void a(final EntityHuman player, final IInventory container) {
+        }
+        
+        public int getContainerId() {
+            return this.j;
+        }
+        
+        public String getRenameText() {
+            return this.v;
+        }
+        
+        public void setRenameText(final String text) {
+            final Slot inputLeft = this.b(0);
+            if (inputLeft.f()) {
+                inputLeft.g().a((IChatBaseComponent)IChatBaseComponent.b(text));
+            }
+        }
+        
+        public Inventory getBukkitInventory() {
+            return this.getBukkitView().getTopInventory();
+        }
+    }
+}

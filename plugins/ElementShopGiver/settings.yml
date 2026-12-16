@@ -1,0 +1,1255 @@
+message-this-pickaxe-for-spawner-only: <red>Эта кирка только для ломания спавнеров!
+item-spawner-pickaxe:
+  material: GOLDEN_PICKAXE
+  amount: 1
+  display-name: <bold><red>Острая Кирка
+  lore:
+  - ''
+  - <gold>*<white>Кирка для переноса спавнера.
+  - <white>Ломается после добычи спавнера.
+  - ''
+  flags:
+  - HIDE_ENCHANTS
+  - HIDE_ATTRIBUTES
+  - HIDE_DESTROYS
+  enchantments:
+    ARROW_INFINITE: 1
+potion-stackers:
+  1:
+    max-stack-size: 4
+    item:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <green><bold>Cтакер зелий [1 уровень]
+      lore: []
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0ODJiMmFhNWVlYWUwMGFjNmQzMDkxMTI5YjU1YmIwMzcyODQzZjFlMmMwMjFmNzUxMjU1ZDAzMDU0Y2E0MiJ9fX0=
+    gui:
+      title: <green><bold>Cтакер зелий [1 уровень]
+      rows: 3
+      stack-button-position: 13
+      stack-button:
+        material: PLAYER_HEAD
+        display-name: <gold><bold>СТАКНУТЬ ЗЕЛЬЯ
+        amount: 1
+        lore:
+        - <white>Все зелья находящиеся
+        - '<white>в Вашем инвентаре стакнутся. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwN2M2YjBmYjQzYzI5MzdlMjRmOGRjMzhmOTZkN2RmZjA2ODVkNTUyNWNmOTE2ZjM5MjllNWY5MzQ2MTJlYiJ9fX0=
+      static-items:
+        0:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<green><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 5
+        18:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<green><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 5
+        8:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<green><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 5
+        26:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<green><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 5
+        1:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        9:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        19:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        7:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        25:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+  2:
+    max-stack-size: 8
+    item:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <yellow><bold>Cтакер зелий [2 уровень]
+      lore: []
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ4N2UxM2VhY2Y4ZWNiMTgyNzg0ZmIyNWZkZmQxZjkzN2JmNGVmMTNiNmVjZGExZDQxNGRkOWE0NmRmNzNiZCJ9fX0=
+    gui:
+      title: <yellow><bold>Cтакер зелий [2 уровень]
+      rows: 3
+      stack-button-position: 13
+      stack-button:
+        material: PLAYER_HEAD
+        display-name: <gold><bold>СТАКНУТЬ ЗЕЛЬЯ
+        amount: 1
+        lore:
+        - '<white>Все зелья находящиеся '
+        - '<white>в Вашем инвентаре стакнутся. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwN2M2YjBmYjQzYzI5MzdlMjRmOGRjMzhmOTZkN2RmZjA2ODVkNTUyNWNmOTE2ZjM5MjllNWY5MzQ2MTJlYiJ9fX0=
+      static-items:
+        0:
+          material: YELLOW_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<yellow><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 4
+        18:
+          material: YELLOW_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<yellow><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 4
+        8:
+          material: YELLOW_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<yellow><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 4
+        26:
+          material: YELLOW_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<yellow><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 4
+        1:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        9:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        19:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        7:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        25:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+  3:
+    max-stack-size: 16
+    item:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <red><bold>Cтакер зелий [3 уровень]
+      lore: []
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZhZTk5YzcyMjBhMDQ4Y2I3ZmNhMjNhYmUzMDE3OTU5YzVlYzNjZmJmOWUwZGY1MzY0MTgzZjVmM2Y0NzU3OCJ9fX0=
+    gui:
+      title: <red><bold>Cтакер зелий [3 уровень]
+      rows: 3
+      stack-button-position: 13
+      stack-button:
+        material: PLAYER_HEAD
+        display-name: <gold><bold>СТАКНУТЬ ЗЕЛЬЯ
+        amount: 1
+        lore:
+        - '<white>Все зелья находящиеся '
+        - '<white>в Вашем инвентаре стакнутся. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwN2M2YjBmYjQzYzI5MzdlMjRmOGRjMzhmOTZkN2RmZjA2ODVkNTUyNWNmOTE2ZjM5MjllNWY5MzQ2MTJlYiJ9fX0=
+      static-items:
+        0:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<red><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+        18:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<red><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+        8:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<red><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+        26:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<red><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+        1:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        9:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        19:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        7:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        25:
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><bold> ⚡ '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+scrolls:
+  concurrent-cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ►<white> Вы <red>не
+    можете<white> использовать еще один свиток пока 2 других перезаряжаются.
+  max-concurrent-cooldowns: 999
+  suyuki-apply-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ►<white> Игрок <yellow>%player%<white>
+    использовал на Вас <bold><gold>Свиток Суюки
+  bumi-apply-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ►<white> Игрок <yellow>%player%<white>
+    использовал на Вас <bold><dark_green>Свиток Буми
+  spirit-sovoliki-apply-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ►<white> Игрок
+    <yellow>%player%<white> использовал на Вас <bold><dark_gray>Свиток Духа Соволикий
+  korra:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><blue>Свиток
+      Корры<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><blue>Свиток Корры<reset>
+      <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 0
+    cooldown: 60
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgzODRjYjFiYmEyNWE1NzE5YjQyOTkyMzFhNWI1NDEzZTQzYjU3MDk5YzMyNzk5ZTczYTUxMTM2OTE3YWY4MyJ9fX0=
+      amount: 1
+      display-name: <bold><blue>Свиток Корры
+      lore:
+      - <white>Сбрасывает КД всех способностей. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>1 минута. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><blue>Свиток
+      Корры <reset><white>закончил своё действие.
+  azula:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><red>Свиток Азулы<reset>
+      <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><red>Свиток Азулы<reset>
+      <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 40
+    cooldown: 120
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliNDdhZTk5M2FkM2RlZWExZTFiZmM0Yzk2ZjVlYzgwZDJjMDYxNjNlYzczMjhmMzAxMGYxMzgzMDlmNGIifX19
+      amount: 1
+      display-name: <bold><red>Свиток Азулы
+      lore:
+      - <white>Увеличивает урон всех способностей в 2 раза. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>2 минуты. '
+      - '<yellow>◎ <white>Длительность: <yellow>40 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><red>Свиток
+      Азулы <reset><white>закончил своё действие.
+  roku:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_purple>Свиток
+      Року<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_purple>Свиток
+      Року<reset> <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 40
+    cooldown: 120
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZiNzdkOGQ2YjNmYjc2NmQ2YTAyNWZmNzI2ODMwZjFkZTYwMzEyYzFhZGExOTRkYmZmYzk4OThiYWQwZmExNiJ9fX0=
+      amount: 1
+      display-name: <bold><dark_purple>Свиток Року
+      lore:
+      - <white>Уменьшает входящий урон от способностей в 2 раза. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>2 минуты. '
+      - '<yellow>◎ <white>Длительность: <yellow>40 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_purple>Свиток
+      Року <reset><white>закончил своё действие.
+  appa:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><white>Свиток
+      Аппы<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><white>Свиток
+      Аппы<reset> <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 25
+    cooldown: 120
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNjcxOWEzNGVkNmU2NWNmMjE2Njk2NThkNDUzOTA2MGQ0ZDFhMjM2MmJhZDNjYzJkZTU3M2M5ZWM2ZjIifX19
+      amount: 1
+      display-name: <bold><white>Свиток Аппы
+      lore:
+      - <white>Подкидывает Вас вверх на 35 блоков, <white>
+      - <white>накладывая Левитацию и Невидимость. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>2 минуты. '
+      - '<yellow>◎ <white>Длительность: <yellow>25 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><white>Свиток
+      Аппы <reset><white>закончил своё действие.
+  suyuki:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток
+      Суюки<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток Суюки<reset>
+      <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 15
+    cooldown: 60
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjA2NjliNDYyMjVjNjhiMzZmYTJkOTQ4OTU4YmMzYjQ0MTQyNzViZTFjNjUyZjg3NWM4NTkwNzg1MzIxYjYifX19
+      amount: 1
+      display-name: <bold><gold>Свиток Суюки
+      lore:
+      - <white>Ваш любой следующий удар (в т.ч. и магический)<white>
+      - <white>наложет на противника Слепоту, Медлительность 5 <white>
+      - <white>и Тошноту 3. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>1 минута. '
+      - '<yellow>◎ <white>Длительность: <yellow>15 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток
+      Суюки <reset><white>закончил своё действие.
+  taili:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><light_purple>Свиток
+      Тай Ли<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><light_purple>Свиток
+      Тай Ли<reset> <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 60
+    cooldown: 300
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRlZTFmYzNlYWQwM2VjOGJiYTRlNTUxZDY1YmYzYjhlZDQ4ZGViY2ZmYzA3YTRiMWFjNTM1ZjYxNmUzMTRlNyJ9fX0=
+      amount: 1
+      display-name: <bold><light_purple>Свиток Тай Ли
+      lore:
+      - <white>КД у всех способностей ускоряется на 40%. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>5 минут. '
+      - '<yellow>◎ <white>Длительность: <yellow>1 минута. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><light_purple>Свиток
+      Тай Ли <reset><white>закончил своё действие.
+  gau:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gray>Свиток
+      Гау<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gray>Свиток Гау<reset>
+      <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 0
+    cooldown: 0
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQzNTgwZjg1MWQ2NTc4Y2VhY2JlOTdmODM4NGE1YzgzN2I4NzBlM2UwZTJiNDhkMjc0YjliODk4OTY5In19fQ=
+      amount: 1
+      display-name: <bold><gray>Свиток Гау
+      lore:
+      - <white>Чинит любой Ваш предмет. <white>
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><blue>Свиток
+      Корры <reset><white>закончил своё действие.
+  spirit-sovoliki:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_gray>Свиток
+      Духа Соволикий<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_gray>Свиток
+      Духа Соволикий<reset> <white>можно будет использовать через <yellow>%time%<white>
+      секунд.
+    duration: 20
+    cooldown: 90
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDgzZGY4ZjVhNjg3NmIzNTJiYzU0NzU1MWJiY2JjOGZiNzU0NzMxZTc3MzI2MzY1Mjk5MTY5ZjI0MTJkZTYifX19
+      amount: 1
+      display-name: <bold><dark_gray>Свиток Напасти
+      lore:
+      - <white>Ваш любой следующий удар (в т.ч. и магический) <white>
+      - <white>будет постоянно перемешивать способности противника. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>1 минута 30 секунд. '
+      - '<yellow>◎ <white>Длительность: <yellow>20 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_gray>Свиток
+      Духа Соволикий <reset><white>закончил своё действие.
+  bumi:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_green>Свиток
+      Буми<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_green>Свиток
+      Буми<reset> <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 8
+    cooldown: 0
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNjMDYyNzE1NDkxYjNhNTczYjdlZDEwZWE4ZjliYzE5ZmZlMTljZTliNDk4ZWJiMjRmNmYwOWU0NzNlMWUifX19
+      amount: 1
+      display-name: <bold><dark_green>Свиток Буми
+      lore:
+      - <white>Все игроки в радиусе 10 блоков <white>
+      - <white>от Вас получат Замедление 5 и Слепоту. <white>
+      - ''
+      - '<yellow>◎ <white>Длительность: <yellow>8 секунд. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><dark_green>Свиток
+      Буми <reset><white>закончил своё действие.
+  aang:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><aqua>Свиток
+      Аанга<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><aqua>Свиток Аанга<reset>
+      <white>можно будет использовать через <yellow>%time%<white> секунд.
+    duration: 60
+    cooldown: 300
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkxYjNkM2ZiNzIyNTFmYzY4NmFiNjdiMjEwOWY4YmU3NWM2MjhkYTJhNGQzYTgyNThhMTcxNWY4MmI2ZCJ9fX0
+      amount: 1
+      display-name: <bold><aqua>Свиток Аанга
+      lore:
+      - <white>Любая Ваша способность моментально <white>
+      - <white>снесёт 4 сердца противнику. <white>
+      - ''
+      - '<yellow>◎ <white>КД Свитка: <yellow>5 минут. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><aqua>Свиток
+      Аанга <reset><white>закончил своё действие.
+  save-on-death: false
+  taili-modifier: 0.4
+  crystal-prison:
+    activated-message: <green>Свиток успешно активирован.
+    cooldown-message: <gold>Свиток можно использовать через %time%.
+    duration-end-message: <red>Действие свитка закончено.
+    duration: 60
+    cooldown: 1
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y3YmMyYzFmNzdiM2Y5NTZjNTViZjU0NjY1YjdkYTVkOTYxMTFjY2M3NmY3NTdiN2I5ZmNkNTNlMjgxZjQifX19
+      amount: 1
+      display-name: <bold><red>Свиток Кристальной Ловушки
+      lore:
+      - <white>ПКМ использование
+      - ''
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+  bend-enchant:
+    activated-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток
+      усиления чакр<reset> <white>был <green>успешно <white>активирован.
+    cooldown-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток усиления
+      чакр<reset> <white>можно будет использовать через <yellow>%time%<white>
+    duration-end-message: <yellow>[<bold>СВИТКИ<reset><yellow>] ► <bold><gold>Свиток
+      усиления чакр <reset><white>закончил своё действие.
+    duration: 600
+    cooldown: 60
+    item:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjA2NjliNDYyMjVjNjhiMzZmYTJkOTQ4OTU4YmMzYjQ0MTQyNzViZTFjNjUyZjg3NWM4NTkwNzg1MzIxYjYifX19
+      amount: 1
+      display-name: <bold><gold>Свиток усиления чакр
+      lore:
+      - <white>Усиливает защиту от магии на 15%. <white>
+      - <white>Враг иногда будет получать удар молнией. <white>
+      - ''
+      - '<yellow>◎ <white>Длительность: <yellow>10 минут. '
+      - ''
+      - '<gray>↪ Нажмите ПКМ для активации. '
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_DESTROYS
+      enchantments:
+        ARROW_INFINITE: 1
+unique-items:
+  blind-justice:
+    item:
+      material: BOW
+      amount: 1
+      display-name: <bold><red>Слепое правосудие
+      lore:
+      - '<yellow>Идеальный инструмент для устраивания засад: '
+      - <gray>Парализует и ослепляет на 3 секунды
+      - <gray>при скрытном нападении (попадание стрелой вне боя)
+      - ' '
+      - <gray>Бесконечность
+      - <red>Проклятие утраты
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_DESTROYS
+      - HIDE_ATTRIBUTES
+      enchantments:
+        ARROW_INFINITE: 1
+        VANISHING_CURSE: 1
+  ideal-duelist:
+    item:
+      material: CHAINMAIL_CHESTPLATE
+      amount: 1
+      display-name: <bold><aqua>Идеальный дуэлянт
+      lore:
+      - '<yellow>Способна выдержать один смертельный удар. '
+      - '<yellow>Но в дуэли большего и не надо. '
+      - ' '
+      - '<yellow>При разрушении снимает все '
+      - '<yellow>эффекты контроля и даёт к ним '
+      - <yellow>иммунитет на 7 секунд.
+      - ' '
+      - <gray>Прочность III
+      - <gray>Шипы III
+      - <gray>Работает как тотем бессмертия
+      - <red>Проклятие утраты
+      flags:
+      - HIDE_ENCHANTS
+      - HIDE_DESTROYS
+      - HIDE_ATTRIBUTES
+      enchantments:
+        DURABILITY: 3
+        THORNS: 3
+        VANISHING_CURSE: 1
+exp-bottles:
+  5:
+    material: EXPERIENCE_BOTTLE
+    display-n<me: '&a>Элементарный Пузырёк'
+    lore:
+    - ' '
+    - ' &f| &fПри использовании даёт сразу &65&f уровней &f| '
+    - ' '
+    amount: 1
+    flags: []
+    enchantments: {}
+  15:
+    material: EXPERIENCE_BOTTLE
+    display-n<me: '&d>Духовной Насыщенности Пузырёк'
+    lore:
+    - ' '
+    - ' &f| &fПри использовании даёт сразу &615&f уровней &f| '
+    - ' '
+    amount: 1
+    flags: []
+    enchantments: {}
+  30:
+    material: EXPERIENCE_BOTTLE
+    display-n<me: '&b>Сияние Стихий'
+    lore:
+    - ' '
+    - ' &f| &fПри использовании даёт сразу &630&f уровней &f| '
+    - ' '
+    amount: 1
+    flags: []
+    enchantments: {}
+totems:
+  totems:
+    totem_vlasti:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <obf><#B30000>A <reset>§x§B§3§0§0§0§0§lТ§x§B§8§1§0§0§0§lа§x§B§E§2§0§0§1§lл§x§C§3§3§0§0§1§lи§x§C§9§4§0§0§1§lс§x§C§E§5§0§0§2§lм§x§D§4§6§0§0§2§lа§x§D§9§7§0§0§3§lн
+          §x§E§4§8§F§0§3§lВ§x§E§9§9§F§0§4§lл§x§E§F§A§F§0§4§lа§x§F§4§B§F§0§4§lс§x§F§A§C§F§0§5§lт§x§F§F§D§F§0§5§lи
+          <obf><#FFDF05>A<reset>
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +40% Магический урон
+        - <blue> +2 Твердость брони
+        - <blue> +4 Максимальное здоровье
+        - <blue> +2 Броня
+        - <blue> +3 Урон
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 4.0
+      movement-speed: 0.0
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.4
+      ignore-armor-percent: 0.3
+      damage: 3.0
+      ability-cooldown: 0.0
+    totem_light:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Света <gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +30% Магический урон
+        - <blue> +2 Максимальное здоровье
+        - <blue> +2 Броня
+        - <blue> +2 Урон
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 2.0
+      movement-speed: 0.0
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.3
+      ignore-armor-percent: 0.3
+      damage: 2.0
+      ability-cooldown: 0.0
+    totem_dark:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Тьмы <gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +70% Магический урон
+        - <blue> +5 Урон
+        - <red> -4 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -4.0
+      movement-speed: 0.0
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.7
+      ignore-armor-percent: 0.3
+      damage: 0.5
+      ability-cooldown: 0.0
+    totem_zyko:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Зуко <gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +15% Скорость
+        - <blue> +40% Магический урон
+        - <blue> +3 Урон
+        - <red> -4 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -4.0
+      movement-speed: 0.15
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.4
+      ignore-armor-percent: 0.3
+      damage: 0.3
+      ability-cooldown: 0.0
+    totem_rage:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Ярости <gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +80% Магический урон
+        - <blue> +6 Урон
+        - <red> -2 Твердость брони
+        - <red> -4 Максимальное здоровье
+        - <red> -2 Броня
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -4.0
+      movement-speed: 0.15
+      attack-speed: 0.0
+      armor: -2.0
+      ability-damage: 0.8
+      ignore-armor-percent: -0.2
+      damage: 0.6
+      ability-cooldown: 0.0
+    totem_airo:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Айро <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +10% Скорость атаки
+        - <blue> +25% Скорость КД магии
+        - <blue> +6 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 6.0
+      movement-speed: 0.0
+      attack-speed: 0.1
+      armor: 0.0
+      ability-damage: 0.0
+      ignore-armor-percent: 0.0
+      damage: 0.0
+      ability-cooldown: 0.25
+    totem_ui:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Талисман Юи <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +2 Максимальное здоровье
+        - <blue> +2 Броня
+        - <red> -2 Твердость брони
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 2.0
+      movement-speed: 0.0
+      attack-speed: 1.0
+      armor: 2.0
+      ability-damage: 0.0
+      ignore-armor-percent: -0.2
+      damage: 0.0
+      ability-cooldown: 2.5
+    sphere_ozai:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDZlMGEzY2M2NjU3ZDQyMDU4MThmZmVmNWNjN2I3ZTM2YzM4MWQ0MjY5YjY5MDEwYzcyOTdhNmZhNjhkODNkNyJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Озая <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +10% Скорость
+        - <blue> +25% Урон
+        - <blue> +40% Магический урон
+        - <red> -10% Броня
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 0.0
+      movement-speed: 0.1
+      attack-speed: 0.0
+      armor: 0.0
+      ability-damage: 0.4
+      ignore-armor-percent: -0.1
+      damage: 0.25
+      ability-cooldown: 0.0
+    sphere_katar:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlNWFkOTQ0NWZkN2RhNmU5YzNmN2UyZTE5YWVkNGFiYjI3NmE3YTUyNzNlYmQ5ZjdlMjY5ZmViYzEzOTFjZCJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Катары <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +15% Скорость
+        - <blue> +40% Магический урон
+        - <blue> +2 Броня
+        - <blue> +3 Урон
+        - <red> -4 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -4.0
+      movement-speed: 0.15
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.4
+      ignore-armor-percent: 0.0
+      damage: 0.3
+      ability-cooldown: 0.0
+    sphere_avatar:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I0OWIzNjQyNTM2ZjJmMDBhMjVhMDc0ZTFiZjhjNDA0MTYyZjdmYTVmNTQ5NjBiYmVkZGFiNDdjYjgxZDRmMyJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Сердце Аватара
+          <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +100% Магический урон
+        - <blue> +50% Скорость КД магии
+        - <red> -3 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -3.0
+      movement-speed: 0.0
+      attack-speed: 0.0
+      armor: 0.0
+      ability-damage: 1.0
+      ignore-armor-percent: 0.0
+      damage: 0.0
+      ability-cooldown: 0.5
+    sphere_dragon:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE5MDIxZWEyYzM1OGI4N2FhNzYyMmVmMTU0YzVlNmQ1ZTJkNmRkMzk0YzAzYTVjMDgwYzdhYzgzYzhmMWZkOSJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Дракона <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +50% Магический урон
+        - <blue> +4 Урон
+        - <red> -10% Скорость
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 0.0
+      movement-speed: -0.1
+      attack-speed: 0.0
+      armor: 0.0
+      ability-damage: 0.5
+      ignore-armor-percent: 0.0
+      damage: 0.4
+      ability-cooldown: 0.0
+    sphere_amon:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Амона <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +15% Скорость атаки
+        - <blue> +20% Скорость КД магии
+        - <blue> +30% Магический урон
+        - <blue> +3 Урон
+        - <red> -2 Максимальное здоровье
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: -2.0
+      movement-speed: 0.0
+      attack-speed: 1.5
+      armor: 0.0
+      ability-damage: 0.3
+      ignore-armor-percent: 0.0
+      damage: 0.3
+      ability-cooldown: 2.0
+    sphere_tof:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg0MzgwYWQ0ZGMzODhmNTYxMjU0Yzg0MDlmYTcwNGQ0NDc0N2ViNmU1ZmVhY2JhMzQzZTdjMjQzY2ZhYzZhMSJ9fX0=
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Тоф <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +4 Максимальное здоровье
+        - <blue> +3 Урон
+        - <red> -15% Скорость атаки
+        - <red> -35% К скорости КД магии
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 4.0
+      movement-speed: 0.0
+      attack-speed: -0.15
+      armor: 0.0
+      ability-damage: 0.0
+      ignore-armor-percent: 0.0
+      damage: 0.3
+      ability-cooldown: -0.35
+    sphere_omashi:
+      item:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE0ZDg4YjIyMWQ5MzcwNDBjYmUyOTRlOWY2MjEwMjMxOTMxZjE3ODBlNTUyMWExYjQ2YzE2ZWVmOTk2Y2VkIn19fQ==
+        display-name: <gold>[<yellow><b>※<reset><gold>] <gold>Сфера Омашу <reset><gold>[<yellow><b>※<reset><gold>]
+        lore:
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +3 Твердость брони
+        - <blue> +2 Броня
+        - <red> -15% Скорость
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 0.0
+      movement-speed: -0.15
+      attack-speed: 0.0
+      armor: 2.0
+      ability-damage: 0.0
+      ignore-armor-percent: 0.2
+      damage: 0.0
+      ability-cooldown: 0.0
+    newyear:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>[<red><b>☃<reset><gold>] <yellow>Талисман Нового Года
+          <gold><reset><gold>[<red><b>☃<reset><gold>]
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +25% К магическому урону
+        - <blue> +1 К обычному урону
+        - <blue> +2 Максимальное здоровье
+        - <blue> +15% К скорости КД магии
+        - <blue> +10% К скорости обычной атаки
+        - <blue> +10% К скорости ходьбы
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 2.0
+      movement-speed: 0.1
+      attack-speed: 0.1
+      armor: 0.0
+      ability-damage: 0.25
+      ignore-armor-percent: 0.0
+      damage: 0.1
+      ability-cooldown: 0.15
+    patik:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <gold>Талисман Усиления Чакр
+        lore:
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - <yellow>иммунитет на 3 секунды.
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - <blue> +25% К магическому урону
+        - <blue> +1 К обычному урону
+        - <blue> +2 Максимальное здоровье
+        - <blue> +15% К скорости КД магии
+        - <blue> +10% К скорости обычной атаки
+        - <blue> +10% К скорости ходьбы
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 2.0
+      movement-speed: 0.1
+      attack-speed: 0.1
+      armor: 0.0
+      ability-damage: 1.25
+      ignore-armor-percent: 0.0
+      damage: 1.0
+      ability-cooldown: 0.15
+    halloween24:
+      item:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        display-name: <yellow>[ <red>*</red> ] <red><b>МЯСНОЕ ПУГАЛО</b></red> <yellow>[
+          <red>*</red> ]
+        lore:
+        - ' '
+        - '<yellow>Щит из плоти и палок!  '
+        - ' '
+        - '<yellow>При разрушении снимает все '
+        - '<yellow>эффекты контроля и даёт к ним '
+        - '<yellow>иммунитет на 3 секунды. '
+        - ' '
+        - '<dark_gray>Когда во второй руке: '
+        - ' '
+        - '<blue> +20 Максимальное здоровье '
+        - '<red> -50% К скорости ходьбы '
+        - ' '
+        - '<yellow>Срок годности ограничен! '
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_DESTROYS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          ARROW_INFINITE: 1
+      max-hearts: 10.0
+      movement-speed: -0.5
+      attack-speed: 0.0
+      armor: 0.0
+      ability-damage: 0.0
+      ignore-armor-percent: 0.0
+      damage: 0.0
+      ability-cooldown: 0.0

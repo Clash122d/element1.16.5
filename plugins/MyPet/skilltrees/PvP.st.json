@@ -1,0 +1,112 @@
+{
+  "ID": "PvP",
+  "Order": 2,
+  "Name": "PvP",
+  "Icon": {
+    "Material": "diamond_sword"
+  },
+  "Description": [
+    "- <red><bold>Урон",
+    "- <blue><bold>Спринт",
+    "- <red><bold>Замедление",
+    "- <red><bold>Огонь"
+  ],
+  "MobTypes": [
+    "*"
+  ],
+  "Skills": {
+    "Backpack": {
+      "Upgrades": {
+        "40": {
+          "rows": "+1",
+          "drop": false
+        }
+      }
+    },
+    "Behavior": {
+      "Upgrades": {
+        "7": {
+          "Aggro": false,
+          "Duel": false,
+          "Farm": false,
+          "Friend": true,
+          "Raid": false
+        },
+        "20": {
+          "Aggro": false,
+          "Duel": true,
+          "Farm": false,
+          "Friend": true,
+          "Raid": false
+        }
+      }
+    },
+    "Control": {
+      "Upgrades": {
+        "15": {
+          "Active": true
+        }
+      }
+    },
+    "Damage": {
+      "Upgrades": {
+        "%3>1": {
+          "Damage": "+0.2"
+        }
+      }
+    },
+    "Fire": {
+      "Upgrades": {
+        "10": {
+          "Duration": "+2",
+          "Chance": "+10"
+        },
+        "30": {
+          "Duration": "+1",
+          "Chance": "+10"
+        }
+      }
+    },
+    "Heal": {
+      "Upgrades": {
+        "25": {
+          "Health": "+5",
+          "Timer": "+45"
+        }
+      }
+    },
+    "Life": {
+      "Upgrades": {
+        "%1>1": {
+          "Health": "+0.12"
+        }
+      }
+    },
+    "Knockback": {
+      "Upgrades": {
+        "50": {
+          "Chance": "+100"
+        }
+      }
+    },
+    "Slow": {
+      "Upgrades": {
+        "5": {
+          "Duration": "+2",
+          "Chance": "+10"
+        },
+        "20": {
+          "Duration": "+1",
+          "Chance": "+5"
+        }
+      }
+    },
+    "Sprint": {
+      "Upgrades": {
+        "40": {
+          "Active": true
+        }
+      }
+    }
+  }
+}

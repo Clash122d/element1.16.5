@@ -1,0 +1,1190 @@
+comet-notification-interval: 1800 сек
+debug: false
+blocked-abilities:
+- SpiritBeam
+- EnergyHole
+- AirShield
+- MetalClips
+- IgneousShift
+- EarthTunnelAdm
+- Combustion
+- CombustionAdm
+- Collapse
+blocked-commands:
+- /region claim
+- /rg claim
+damage-dupe-ignoring-abilities:
+- ignored
+messages:
+  on-command-blocked: <red>К сожалению, данная команда недоступна рядом с кометой.
+  on-ability-blocked: <red>К сожалению, данную способность невозможно использовать
+    рядом с кометой.
+  on-region-creation-blocked: <red>К сожалению, Вы не можете приватить рядом с кометой.
+  on-block-place-blocked: <red>К сожалению, Вы не можете ставить блоки рядом с кометой.
+  on-block-break-blocked: <red>К сожалению, Вы не можете ломать блоки рядом с кометой.
+  on-bucket-blocked: <red>К сожалению, Вы не можете использовать ведро рядом с кометой.
+  comet-already-spawned: <gold>[<bold>КОМЕТЫ<reset><gold>] ► <white>Комета уже упала!
+  time-until-next-spawn: '<gold>[<bold>КОМЕТЫ<reset><gold>] ► <white>До падения кометы:
+    <yellow>%duration%'
+  comet-will-spawn-after5m: <gold>[<bold>КОМЕТЫ<reset><gold>] ► <white>До падения
+    кометы остаётся <yellow>5 минут
+  comet-will-spawn-after1m: <gold>[<bold>КОМЕТЫ<reset><gold>] ► <white>Готовьтесь!
+    До падения кометы остается <yellow>1 минута
+  no-permission: <gold>[<bold>КОМЕТЫ<reset><gold>] ► <red>К сожалению, вам недоступна
+    эта команда.
+  on-comet-scanning: <gold>[<bold>КОМЕТЫ</bold></gold><gold>] ► <white>Комета уже
+    летит! Остаётся совсем чуть-чуть...
+  comet-is-spawning: <gold>[<bold>КОМЕТЫ</bold></gold><gold>] ► <white>Комета уже
+    летит! Остаётся совсем чуть-чуть...
+spawn:
+  world: world
+  period: 4800 сек
+  location-x: -2000:2000
+  location-z: -2000:2000
+  player-check-radius: 200
+  region-check-radius: 200
+  messages:
+  - '<newline>  <white>Комета %name%<white> вошла в пространство мира! <newline>  <yellow>Координаты
+    падения: <white><bold>X: <reset><white>%x% <white><bold>Y: <reset><white>%y% <white><bold>Z:
+    <reset><white>%z% <newline>  <reset><green>Успей разрушить комету первым и заполучить
+    ценный шалкер! <newline>'
+  - '<newline>  <white>Комета %name%<white> потерпела крушение! <newline>  <yellow>Координаты
+    падения: <white><bold>X: <reset><white>%x% <white><bold>Y: <reset><white>%y% <white><bold>Z:
+    <reset><white>%z% <newline>  <reset><green>Прекрасная возможность её изучить!
+    <newline>'
+  - '<newline>  <white>Это не фейерверк! Это Комета %name%<white>, что упала прямо
+    сейчас! <newline>  <yellow>Координаты падения: <white><bold>X: <reset><white>%x%
+    <white><bold>Y: <reset><white>%y% <white><bold>Z: <reset><white>%z% <newline>  <reset><green>Успей
+    заполучить драгоценные предметы внутри нее! <newline>'
+  - '<newline>  <white>Весь сервер уже заметил небесное тело! Комета %name%<white>!
+    <newline>  <yellow>Координаты падения: <white><bold>X: <reset><white>%x% <white><bold>Y:
+    <reset><white>%y% <white><bold>Z: <reset><white>%z% <newline>  <reset><green>Она
+    наверняка содержит в себе дорогие вещички! <newline>'
+  - '<newline>  <white>Падение %name%<white> – это возможность разбогатеть! <newline>  <yellow>Координаты
+    падения: <white><bold>X: <reset><white>%x% <white><bold>Y: <reset><white>%y% <white><bold>Z:
+    <reset><white>%z% <newline>  <reset><green>Воспользуйся этим шансом быстрее других!
+    <newline>'
+  - '<newline>  <white>Упавшая Комета %name%<white> оставила огромный кратер! <newline>  <yellow>Координаты
+    падения: <white><bold>X: <reset><white>%x% <white><bold>Y: <reset><white>%y% <white><bold>Z:
+    <reset><white>%z% <newline>  <reset><green>Отправляйтесь туда и проверьте её секреты!
+    <newline>'
+comets:
+- name: <red><bold>Созина <reset><red><underlined>(Огонь)<reset>
+  element: FIRE
+  health: 500
+  bossbar-contents: '<white>Состояние Кометы: <white><bold>%hp_percent%%'
+  hologram-contents:
+  - <gold><bold>АТАКУЙ СПОСОБНОСТЯМИ!
+  - <white>
+  - <white>Комета <red><bold>Созина <reset><red><underlined>(Огонь)<reset>
+  - <yellow>Урон <bold>X2<reset><yellow> по Комете от способностей стихии <red><bold>Огня<reset>
+  schematics:
+    0:0: fire0.schematic
+    '1:25': fire25.schematic
+    '25:50': fire50.schematic
+    50:75: fire75.schematic
+    75:100: fire100.schematic
+  crater:
+    schematic: fireyama
+    regeneration-length: 30
+    regeneration-width: 30
+    regeneration-height: 50
+  loot:
+  - material: MAGMA_CREAM
+    chance: 20
+    amount: '1:16'
+    enchantments: {}
+  - material: OBSIDIAN
+    chance: 12
+    amount: '1:32'
+    enchantments: {}
+  - material: DIAMOND_SWORD
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      LOOT_BONUS_MOBS: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_PICKAXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_PICKAXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      LOOT_BONUS_BLOCKS: 2
+  - material: DIAMOND_PICKAXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_AXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_SHOVEL
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: LEAD
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: NAME_TAG
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: GHAST_TEAR
+    chance: 8
+    amount: '1:4'
+    enchantments: {}
+  - material: BLAZE_ROD
+    chance: 16
+    amount: '1:8'
+    enchantments: {}
+  - material: SLIME_BALL
+    chance: 16
+    amount: '1:16'
+    enchantments: {}
+  - material: GUNPOWDER
+    chance: 40
+    amount: '4:32'
+    enchantments: {}
+  - material: NETHER_STAR
+    chance: 1
+    amount: '1:1'
+    enchantments: {}
+  - material: GOLDEN_CARROT
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: TNT
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: SHULKER_SHELL
+    chance: 15
+    amount: '1:2'
+    enchantments: {}
+  - material: EXPERIENCE_BOTTLE
+    chance: 60
+    amount: 32:128
+    enchantments: {}
+  - material: ENDER_PEARL
+    chance: 40
+    amount: '2:16'
+    enchantments: {}
+  - material: GOLD_INGOT
+    chance: 70
+    amount: '8:40'
+    enchantments: {}
+  - material: IRON_INGOT
+    chance: 80
+    amount: 12:64
+    enchantments: {}
+  - material: DIAMOND
+    chance: 60
+    amount: '4:32'
+    enchantments: {}
+  - material: EMERALD
+    chance: 50
+    amount: '4:32'
+    enchantments: {}
+  - material: GOLDEN_APPLE
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: CACTUS
+    chance: 15
+    amount: '1:1'
+    enchantments: {}
+  - material: DRAGON_BREATH
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: ENDER_EYE
+    chance: 15
+    amount: '1:8'
+    enchantments: {}
+  - material: DIAMOND_HELMET
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_HELMET
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_HELMET
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_HELMET
+    chance: 5
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_CHESTPLATE
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_CHESTPLATE
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_LEGGINGS
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_LEGGINGS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_BOOTS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_BOOTS
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  far-bossbar-contents: '<gold>Координаты кометы – <white><bold>X: <reset><white>%x%
+    <white><bold>Y: <reset><white>%y% <white><bold>Z: <reset><white>%z%'
+- name: <gray><bold>Аппа <reset><gray><underlined>(Воздух)<reset>
+  element: AIR
+  health: 500
+  bossbar-contents: '<white>Состояние Кометы: <white><bold>%hp_percent%%'
+  hologram-contents:
+  - <gold><bold>АТАКУЙ СПОСОБНОСТЯМИ!
+  - <white>
+  - <white>Комета <gray><bold>Аппа <reset><gray><underlined>(Воздух)<reset>
+  - <yellow>Урон <bold>X2<reset><yellow> по Комете от способностей стихии <gray><bold>Воздуха<reset>
+  schematics:
+    0:0: air0.schematic
+    '1:25': air25.schematic
+    '25:50': air50.schematic
+    50:75: air75.schematic
+    75:100: air100.schematic
+  crater:
+    schematic: airyama
+    regeneration-length: 30
+    regeneration-width: 30
+    regeneration-height: 50
+  loot:
+  - material: MAGMA_CREAM
+    chance: 20
+    amount: '1:16'
+    enchantments: {}
+  - material: OBSIDIAN
+    chance: 12
+    amount: '1:32'
+    enchantments: {}
+  - material: DIAMOND_SWORD
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      LOOT_BONUS_MOBS: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_PICKAXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_PICKAXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      LOOT_BONUS_BLOCKS: 2
+  - material: DIAMOND_PICKAXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_AXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_SHOVEL
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: LEAD
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: NAME_TAG
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: GHAST_TEAR
+    chance: 8
+    amount: '1:4'
+    enchantments: {}
+  - material: BLAZE_ROD
+    chance: 16
+    amount: '1:8'
+    enchantments: {}
+  - material: SLIME_BALL
+    chance: 16
+    amount: '1:16'
+    enchantments: {}
+  - material: GUNPOWDER
+    chance: 40
+    amount: '4:32'
+    enchantments: {}
+  - material: NETHER_STAR
+    chance: 1
+    amount: '1:1'
+    enchantments: {}
+  - material: GOLDEN_CARROT
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: TNT
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: SHULKER_SHELL
+    chance: 15
+    amount: '1:2'
+    enchantments: {}
+  - material: EXPERIENCE_BOTTLE
+    chance: 60
+    amount: 32:128
+    enchantments: {}
+  - material: ENDER_PEARL
+    chance: 40
+    amount: '2:16'
+    enchantments: {}
+  - material: GOLD_INGOT
+    chance: 70
+    amount: '8:40'
+    enchantments: {}
+  - material: IRON_INGOT
+    chance: 80
+    amount: 12:64
+    enchantments: {}
+  - material: DIAMOND
+    chance: 60
+    amount: '4:32'
+    enchantments: {}
+  - material: EMERALD
+    chance: 50
+    amount: '4:32'
+    enchantments: {}
+  - material: GOLDEN_APPLE
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: CACTUS
+    chance: 15
+    amount: '1:1'
+    enchantments: {}
+  - material: DRAGON_BREATH
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: ENDER_EYE
+    chance: 15
+    amount: '1:8'
+    enchantments: {}
+  - material: DIAMOND_HELMET
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_HELMET
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_HELMET
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_HELMET
+    chance: 5
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_CHESTPLATE
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_CHESTPLATE
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_LEGGINGS
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_LEGGINGS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_BOOTS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_BOOTS
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  far-bossbar-contents: '<gold>Координаты кометы – <white><bold>X: <reset><white>%x%
+    <white><bold>Y: <reset><white>%y% <white><bold>Z: <reset><white>%z%'
+- name: <blue><bold>Луна <reset><blue><underlined>(Вода)<reset>
+  element: WATER
+  health: 500
+  bossbar-contents: '<white>Состояние Кометы: <white><bold>%hp_percent%%'
+  hologram-contents:
+  - <gold><bold>АТАКУЙ СПОСОБНОСТЯМИ!
+  - <white>
+  - <white>Комета <blue><bold>Луна <reset><blue><underlined>(Вода)<reset>
+  - <yellow>Урон <bold>X2<reset><yellow> по Комете от способностей стихии <blue><bold>Воды<reset>
+  schematics:
+    0:0: water0.schematic
+    '1:25': water25.schematic
+    '25:50': water50.schematic
+    50:75: water75.schematic
+    75:100: water100.schematic
+  crater:
+    schematic: aquayama
+    regeneration-length: 30
+    regeneration-width: 30
+    regeneration-height: 50
+  loot:
+  - material: MAGMA_CREAM
+    chance: 20
+    amount: '1:16'
+    enchantments: {}
+  - material: OBSIDIAN
+    chance: 12
+    amount: '1:32'
+    enchantments: {}
+  - material: DIAMOND_SWORD
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      LOOT_BONUS_MOBS: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_PICKAXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_PICKAXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      LOOT_BONUS_BLOCKS: 2
+  - material: DIAMOND_PICKAXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_AXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_SHOVEL
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: LEAD
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: NAME_TAG
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: GHAST_TEAR
+    chance: 8
+    amount: '1:4'
+    enchantments: {}
+  - material: BLAZE_ROD
+    chance: 16
+    amount: '1:8'
+    enchantments: {}
+  - material: SLIME_BALL
+    chance: 16
+    amount: '1:16'
+    enchantments: {}
+  - material: GUNPOWDER
+    chance: 40
+    amount: '4:32'
+    enchantments: {}
+  - material: NETHER_STAR
+    chance: 1
+    amount: '1:1'
+    enchantments: {}
+  - material: GOLDEN_CARROT
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: TNT
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: SHULKER_SHELL
+    chance: 15
+    amount: '1:2'
+    enchantments: {}
+  - material: EXPERIENCE_BOTTLE
+    chance: 60
+    amount: 32:128
+    enchantments: {}
+  - material: ENDER_PEARL
+    chance: 40
+    amount: '2:16'
+    enchantments: {}
+  - material: GOLD_INGOT
+    chance: 70
+    amount: '8:40'
+    enchantments: {}
+  - material: IRON_INGOT
+    chance: 80
+    amount: 12:64
+    enchantments: {}
+  - material: DIAMOND
+    chance: 60
+    amount: '4:32'
+    enchantments: {}
+  - material: EMERALD
+    chance: 50
+    amount: '4:32'
+    enchantments: {}
+  - material: GOLDEN_APPLE
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: CACTUS
+    chance: 15
+    amount: '1:1'
+    enchantments: {}
+  - material: DRAGON_BREATH
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: ENDER_EYE
+    chance: 15
+    amount: '1:8'
+    enchantments: {}
+  - material: DIAMOND_HELMET
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_HELMET
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_HELMET
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_HELMET
+    chance: 5
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_CHESTPLATE
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_CHESTPLATE
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_LEGGINGS
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_LEGGINGS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_BOOTS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_BOOTS
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  far-bossbar-contents: '<gold>Координаты кометы – <white><bold>X: <reset><white>%x%
+    <white><bold>Y: <reset><white>%y% <white><bold>Z: <reset><white>%z%'
+- name: <green><bold>Омашу <reset><green><underlined>(Земля)<reset>
+  element: EARTH
+  health: 500
+  bossbar-contents: '<white>Состояние Кометы: <white><bold>%hp_percent%%'
+  hologram-contents:
+  - <gold><bold>АТАКУЙ СПОСОБНОСТЯМИ!
+  - <white>
+  - <white>Комета <green><bold>Омашу <reset><green><underlined>(Земля)<reset>
+  - <yellow>Урон <bold>X2<reset><yellow> по Комете от способностей стихии <green><bold>Земли<reset>
+  schematics:
+    0:0: terra0.schematic
+    '1:25': terra25.schematic
+    '25:50': terra50.schematic
+    50:75: terra75.schematic
+    75:100: terra100.schematic
+  crater:
+    schematic: terrayama
+    regeneration-length: 30
+    regeneration-width: 30
+    regeneration-height: 50
+  loot:
+  - material: MAGMA_CREAM
+    chance: 20
+    amount: '1:16'
+    enchantments: {}
+  - material: OBSIDIAN
+    chance: 12
+    amount: '1:32'
+    enchantments: {}
+  - material: DIAMOND_SWORD
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_SWORD
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      LOOT_BONUS_MOBS: 2
+      DAMAGE_ALL: 3
+  - material: DIAMOND_PICKAXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_PICKAXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      LOOT_BONUS_BLOCKS: 2
+  - material: DIAMOND_PICKAXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_AXE
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_AXE
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+  - material: DIAMOND_SHOVEL
+    chance: 2
+    amount: '1:1'
+    enchantments:
+      DURABILITY: 2
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+  - material: DIAMOND_SHOVEL
+    chance: 1
+    amount: '1:1'
+    enchantments:
+      DIG_SPEED: 4
+  - material: LEAD
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: NAME_TAG
+    chance: 3
+    amount: '1:1'
+    enchantments: {}
+  - material: GHAST_TEAR
+    chance: 8
+    amount: '1:4'
+    enchantments: {}
+  - material: BLAZE_ROD
+    chance: 16
+    amount: '1:8'
+    enchantments: {}
+  - material: SLIME_BALL
+    chance: 16
+    amount: '1:16'
+    enchantments: {}
+  - material: GUNPOWDER
+    chance: 40
+    amount: '4:32'
+    enchantments: {}
+  - material: NETHER_STAR
+    chance: 1
+    amount: '1:1'
+    enchantments: {}
+  - material: GOLDEN_CARROT
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: TNT
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: SHULKER_SHELL
+    chance: 15
+    amount: '1:2'
+    enchantments: {}
+  - material: EXPERIENCE_BOTTLE
+    chance: 60
+    amount: 32:128
+    enchantments: {}
+  - material: ENDER_PEARL
+    chance: 40
+    amount: '2:16'
+    enchantments: {}
+  - material: GOLD_INGOT
+    chance: 70
+    amount: '8:40'
+    enchantments: {}
+  - material: IRON_INGOT
+    chance: 80
+    amount: 12:64
+    enchantments: {}
+  - material: DIAMOND
+    chance: 60
+    amount: '4:32'
+    enchantments: {}
+  - material: EMERALD
+    chance: 50
+    amount: '4:32'
+    enchantments: {}
+  - material: GOLDEN_APPLE
+    chance: 70
+    amount: '2:16'
+    enchantments: {}
+  - material: CACTUS
+    chance: 15
+    amount: '1:1'
+    enchantments: {}
+  - material: DRAGON_BREATH
+    chance: 30
+    amount: '1:16'
+    enchantments: {}
+  - material: ENDER_EYE
+    chance: 15
+    amount: '1:8'
+    enchantments: {}
+  - material: DIAMOND_HELMET
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_HELMET
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_HELMET
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_HELMET
+    chance: 5
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_CHESTPLATE
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_CHESTPLATE
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_CHESTPLATE
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 9
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_LEGGINGS
+    chance: 6
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_LEGGINGS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_LEGGINGS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 11
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+  - material: DIAMOND_BOOTS
+    chance: 8
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+  - material: DIAMOND_BOOTS
+    chance: 10
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 3
+      DURABILITY: 2
+  - material: DIAMOND_BOOTS
+    chance: 3
+    amount: '1:1'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+      DURABILITY: 2
+  far-bossbar-contents: '<gold>Координаты кометы – <white><bold>X: <reset><white>%x%
+    <white><bold>Y: <reset><white>%y% <white><bold>Z: <reset><white>%z%'
+perfomance:
+  scan-blocks-per-tick: 5000
+  set-blocks-per-tick: 5000

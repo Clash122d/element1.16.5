@@ -1,0 +1,143 @@
+#This is the main configuration file for FireFreeze!
+
+# Choose the database system:
+#
+# mysql -> The plugin connects to mysql at start (needs to configure)
+# sqlite -> The plugin uses a .db file (No requirements)
+storage_type: sqlite
+
+# Configuration for MySQL
+# Edit these values only if you are using mysql as storage type
+mysql_configuration:
+  host: 127.0.0.1
+  port: 3306
+  user: firefreeze
+  password: isthebest
+  database: firefreeze
+
+command_settings:
+  # If you set this on true, the /freeze will merge with /unfreeze
+  # So, if you need to unfreeze a player, you can do /freeze <player> to unfreeze him
+  # And, yes, the /unfreeze will work as well
+  merge_freeze_with_unfreeeze: true
+
+
+freeze_methods:
+  # If this is set to true, firefreeze will use titles
+  # The frozen player will see a title and a subtitle when he gets frozen and unfrozen
+  titles:
+    enable: true
+    freeze_title: "&c&lВы вызваны на проверку!"
+    freeze_subtitle: "&fОтправьте свой Дискорд в чат."
+    unfreeze_title: "&a&lПроверка закончилась!"
+    unfreeze_subtitle: "&fПриятной игры."
+
+
+  # When a player gets frozen, he will have (by default) 45 seconds to give
+  # his anydesk id to the staff. If not, the plugin will send a message to all the staff
+  anydesk_task:
+    enable: false
+    minutes_to_give: 1
+
+  # If this is set to true, firefreeze will use gui
+  # The frozen player will see a non-closable gui until he gets unfrozen
+  gui:
+    enable: false
+    # Number of rows
+    rows: 1
+    name: "&f&lПроверка"
+    items:
+      information:
+        material: PAPER
+        slot: 4
+        name: "&cYou have been frozen"
+        enable_lore: true
+        lore:
+          - "&7&m-------------------------------------"
+          - "&cYou have been frozen by a staff member"
+          - "&cPlease join ts.server.com to accept the ss"
+          - ""
+          - "&cDo not log out or you will be banned"
+          - "&7&m-------------------------------------"
+
+  # The freeze chat will work as a separate chat from the "global chat"
+  # WARNING: enabling the freeze_chat will force the staff to freeze ONLY 1 player at once
+  # WARNING: You NEED to set 'disable_chat' on false!
+  freeze_chat:
+    enable: false
+    # This will disable the chat for the cheater and the staff member
+    disable_global_chat: true
+    frozen_message: "&c[&c&lПодозреваемый&c] &f{player} &c» &f{message}"
+    staff_message: "&f{player} &c» &f{message}"
+
+  # If this is set to true, firefreeze will use a chat message
+  # The frozen player will see a normal chat message until he gets unfrozen
+  normal_chat:
+    enable: true
+    froze_message:
+      - " "
+      - "  &4▶ &f&lМодератор заморозил вас!"
+      - "  &4▶ &fНапишите свой Дискорд в течение 7 минут."
+      - " "
+      - "  &4▶ &cНе выходите с сервера, иначе вас забанят навсегда!"
+      - " "
+    unfroze_message:
+      - " "
+      - "  &4▶ &f&lМодератор разморозил вас!"
+      - "  &4▶ &fВы снова &aможете играть &fкак раньше."
+      - " "
+
+  # The frozen player and the executor will be teleported to a specified location
+  # /firefreeze setPos to set the positions
+  enable_freeze_teleport: false
+
+  # The server will give glowing effect to the frozen player
+  enable_freeze_glowing: true
+
+  tab_prefix_suffix:
+    enable: false
+    # NAMETAGEDIT is the only available provider
+    # In the future I will add more providers (same as the scoreboard)
+    provider: NAMETAGEDIT
+    prefix: "&4FROZEN "
+    suffix: ""
+
+  # If you set this to true, the server will set an effect when a player gets frozen
+  freeze_effect:
+    enable: true
+    name: BLINDNESS
+    power: 255
+
+freeze_settings:
+  # You can disable movements when a player is frozen
+  # Ex. disable_chat: false will allow the player to chat
+  onFreeze:
+    disable_movements: true
+    disable_chat: false
+    disable_commands: true
+    disable_drop: true
+    disable_interaction: true
+    disable_damage: true
+    #These 2 will be disabled by default if you use the freeze GUI method !!
+    disable_inventory_click: true
+    disable_inventory_open: true
+
+  # When a player gets frozen, the console will execute a command
+  # Use console_freeze_command: [] to disable
+  # If you want to terminate a strikepractice match, type 'sprac cancel {PLAYER} reason'
+  console_freeze_command: []
+
+  # When a player gets unfrozen, the console will execute a command
+  # Use console_unfreeze_command: [] to disable
+  # WARNING: This will not work if the unfreeze is forced (plugin unloaded or /firefreeze unfreezeall)
+  console_unfreeze_command: []
+
+  # When a frozen player left the server, the console will execute a command
+  # Use console_quit_command: [] to disable
+  console_quit_command:
+    - "sync console bungee ban {PLAYER} #читы"
+
+other_settings:
+  enable_autoupdater: false
+  time_set: "yyyy-MM-dd HH:mm"
+

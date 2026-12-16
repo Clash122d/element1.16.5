@@ -1,0 +1,109 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+#Материалы, которые auto_smelt игнорирует
+autoSmeltIgnore:
+- CHORUS_FRUIT
+#Материалы, для который работает auto_plant, и что садится с семя (WHEAT_SEEDS -> WHEAT)
+autoPlantingSeeds:
+  WHEAT_SEEDS: WHEAT
+  CARROT: CARROTS
+  POTATO: POTATOES
+  NETHER_WART: NETHER_WART
+  BEETROOT: BEETROOTS
+  MELON_SEEDS: MELON_STEM
+  PUMPKIN_SEEDS: PUMPKIN_STEM
+  COCOA_BEANS: COCOA
+  SWEET_BERRIES: SWEET_BERRY_BUSH
+  OAK_SAPLING: OAK_SAPLING
+  SPRUCE_SAPLING: SPRUCE_SAPLING
+  BIRCH_SAPLING: BIRCH_SAPLING
+  JUNGLE_SAPLING: JUNGLE_SAPLING
+  ACACIA_SAPLING: ACACIA_SAPLING
+  DARK_OAK_SAPLING: DARK_OAK_SAPLING
+#Эффекты паралича
+paralysisEffects:
+- effect: SLOW
+  duration: 40
+  amplifier: 2
+  ambient: true
+  has-particles: true
+  has-icon: true
+#Шанс паралича
+paralysisEffectsChance: 0.02
+#Шанс дополнительного урона броне при коррозии
+corrosionExtraArmorDamageChance: 0.15
+#Шанс срабатывания extra_unbreaking
+extraUnbreakingChance: 0.1
+#Модификатор урона extra_damage_in_water
+extraDamageInWaterModifier: 1.2
+#Шанс срабатывания save_armor
+saveArmorChance: 0.5
+#Модификатор прочности при работе drill
+drillUnbreakingModifier: 0.3
+#Сколько требуется уровней для слияния зачарований сверх предела
+mergeEnchantLevel: 30
+#Максимальный уровень в наковальне
+maxConsumableLevel: 30
+#Модификатор урона за уровень magic_power
+magicPowerDamageModifierPerLevel: 0.085
+#Шанс critical_damage
+criticalDamageChance: 0.2
+#Модификатор урона critical_damage
+criticalDamageModifier: 0.15
+#Шанс armor_crash
+armorCrashChance: 0.25
+#Шанс protection_chance
+protectionChanceEnchantmentChance: 0.05
+#Модификатор срезания урона protection_chance
+protectionChanceEnchantmentModifier: 0.2
+#Модификатор защиты за уровень magic_protection
+magicProtectionPerLevelModifier: 0.04
+#Модификатор КД fast_casting
+fastCastingReloadModifierPerLevel: 0.15
+#Модификатор experience_bonus за уровень
+experienceBonusModifierPerLevel: 0.1
+#Шанс срабатывания auto_planting за уровень
+autoPlantingChancePerLevel: 0.25
+#Максимальная разница в плотности блоков drill
+drillMaxHardnessDifferent: 30.0
+#Шаг в частичках по X в drill
+drillParticleStepX: 0.2
+#Шаг в частичках по Y в drill
+drillParticleStepY: 0.2
+#Шаг в частичках по Z в drill
+drillParticleStepZ: 0.2
+#Шанс частички в drill
+drillParticleChance: 0.5
+#Тип частички в drill
+drillParticleType: VILLAGER_HAPPY
+#Шанс freezer
+freezerChance: 0.02
+#Длительность freezer
+freezerDurationTicks: 100
+#Сила freezer
+freezerAmplifier: 2
+#Шанс laggy_ender_pearl
+laggyEnderPearlChance: 0.5
+#Шанс speed_caster
+speedCasterChance: 0.05
+#Шанс self_healer
+selfHealerChance: 0.02
+#Шанс experience_eater
+experienceEaterExperienceMultiplier: 0.5
+#Эффекты self_healer
+selfHealerEffects:
+- effect: REGENERATION
+  duration: 40
+  amplifier: 1
+  ambient: true
+  has-particles: true
+  has-icon: true

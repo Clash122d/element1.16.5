@@ -1,0 +1,29 @@
+[21:28:53] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[21:29:12] [Server thread/INFO]: Enabling BAuction v${project.version}
+[21:29:12] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[21:29:12] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[21:29:12] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load db cfg
+[21:29:12] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load cfg
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load lang
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load logger
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load event manager
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load time util
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load econ
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load black list
+[21:29:12] [Server thread/INFO]: [DEBUG] enable load db
+[21:29:12] [Server thread/INFO]: [DEBUG] enable check version
+[21:29:12] [Server thread/INFO]: [DEBUG] enable init commands
+[21:29:12] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 11 предметов за 58 мс.
+[23:50:04] [Server thread/INFO]: Disabling BAuction v${project.version}
+[23:50:04] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[23:50:04] [Server thread/INFO]: [DEBUG] disable disable logger
+[23:50:04] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[23:50:04] [Server thread/INFO]: [DEBUG] disable disable db
+[23:50:04] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

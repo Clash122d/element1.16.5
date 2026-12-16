@@ -1,0 +1,286 @@
+menu_title: '&f&l▸ &f&l&nОРУЖИЕ И ИНСТРУМЕНТЫ'
+size: 53
+items:
+  "sword":
+    material: iron_sword
+    slot: 11
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lМЕЧИ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] weapons_sword'
+  "bow":
+    material: bow
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lЛУКИ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] weapons_bow'
+  "axe":
+    material: iron_axe
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lТОПОРЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] weapons_axe'
+  "pickaxe":
+    material: golden_pickaxe
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lКИРКИ"
+    lore:
+        - " "
+        - "&7▶ &7Вы на этой категории. "
+    left_click_commands:
+      - '[openguimenu] weapons_pickaxe'
+  "spade":
+    material: iron_shovel
+    slot: 15
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lЛОПАТЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] weapons_spade'
+  "diamond_pickaxe1":
+    material: diamond_pickaxe
+    slot: 28
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5✾ &d&lЛотосовое Касание &5✾"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность IV&f "
+        - "&e– Шёлковое Касание "
+        - "&e– Прочность V&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - '[console] give %player_name% diamond_pickaxe 1 name:&5✾_&d&lЛотосовое_Касание_&5✾ DIG_SPEED:4 SILK_TOUCH:1 DURABILITY:5'
+      - '[console] ep add %player_name% Кирка_Лотосовое_Касание'
+  "diamond_pickaxe2":
+    material: diamond_pickaxe
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a☘ &e&lУдачливая Тиенхай &a☘"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность V&f "
+        - "&e– Прочность V&f "
+        - "&e– Удача V&f "
+        - " "
+        - "&d◈ &fЦена: &d949 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 949'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 949'
+      - '[console] give %player_name% diamond_pickaxe 1 name:&a☘_&e&lУдачливая_Тиенхай_&a☘ DIG_SPEED:5 DURABILITY:5 LOOT_BONUS_BLOCKS:5'
+      - '[console] ep add %player_name% Кирка_Удачливая_Тиенхай'
+  "diamond_pickaxe3":
+    material: diamond_pickaxe
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6㊛ &f&lКирка Воздушного Пера &6㊛"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность VII&f "
+        - "&e– Шёлковое Касание "
+        - "&e– Прочность III&f "
+        - " "
+        - "&d◈ &fЦена: &d699 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 699'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 699'
+      - '[console] give %player_name% diamond_pickaxe 1 name:&6㊛_&f&lКирка_Воздушного_Пера_&6㊛ DIG_SPEED:7 SILK_TOUCH:1 DURABILITY:3'
+      - '[console] ep add %player_name% Кирка_Воздушного_Пера'
+  "diamond_pickaxe4":
+    material: diamond_pickaxe
+    slot: 34
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&l⚡ &f&lКирка &b&lАватара &b&l⚡"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность X&f "
+        - "&e– Прочность V&f "
+        - "&e– Удача V&f "
+        - " "
+        - "&d◈ &fЦена: &d1879 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 1879'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 1879'
+      - '[console] give %player_name% diamond_pickaxe 1 name:&b&l⚡_&f&lКирка_&b&lАватара_&b&l⚡ DIG_SPEED:10 DURABILITY:5 LOOT_BONUS_BLOCKS:5'
+      - '[console] ep add %player_name% Кирка_Аватара'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 49
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

@@ -1,0 +1,154 @@
+menu_title: '&f&l▸ &f&l&nПОМОЩЬ ПО СЕРВЕРУ'
+size: 44
+items:
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+    slot: 12
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lО стихиях"
+    lore:
+        - "&b/b&f - открыть меню стихий."
+        - "&b/b bind название способки&f - быстро привязать способку."
+        - " "
+        - "&bНажатие клавиш Shift+F&f - отключить магию."
+        - "&bЛКМ&f - Левая Кнопка Мыши."
+        - "&bПКМ&f - Правая Кнопка Мыши."
+  "elements2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+    slot: 14
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lКак получить новую стихию?"
+    lore:
+        - " &f&o1)&f Заработать монет и купить за них"
+        - " &fпривилегию или кейс на Донат-Бирже - &b/dex "
+        - "&f "
+        - " &f&o2)&f Спросить у Властителей или Великих"
+        - " &fвыдать стихию. Она будет доступна 7 дней. "
+        - "&f "
+        - " &f&o3)&f Купить привилегию, которая"
+        - " &fоткроет сразу много стихий."
+        - "&f "
+        - " &f&o4)&f Если немного денег, попытай удачу в донат-кейсах."
+        - "&fПиши команду – &b/donate&f."
+  "commands":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+    slot: 29
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lОсновные команды"
+    lore:
+        - "&b/menu&f - открыть меню сервера."
+        - "&b/spawn&f - телепортироваться на спавн."
+        - "&b/free&f - бесплатные награды"
+        - "&b/sethome&f - поставить точку дома."
+        - "&b/home&f - телепортироваться на точку дома."
+        - "&b/delhome (название)&f - удалить точку дома."
+        - ""
+        - "&b/rtp&f - рандомная телепортация по миру."
+        - "&b/tpa&f - запрос на телепорт к игроку."
+        - "&b/warplist&f - список варпов."
+        - "&b/kits&f - наборы с ресурсами."
+        - "&b/baltop&f - топ игроков по монетам."
+        - "&b/ah&f - открыть аукцион."
+        - "&b/buyer&f - открыть скупщика."
+        - "&b/clan&f - создать клан."
+        - "&b/shop&f - магазин ценных вещей."
+        - ""
+        - "&b/duel (игрок) (сумма)&f - вызвать на дуэль."
+        - "&b/ignore (ник) &f - игнорировать игрока."
+        - "&b/m (игрок) (сообщение)&f - отправить ЛС."
+        - "&b/skin set (ник)&f - поставить скин."
+        - "&b/rules&f - правила сервера."
+        - ""
+        - "&bЗнак -> ! перед сообщением в чате&f - "
+        - "&fнаписать сообщение в глобальный чат."
+  "money":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+    slot: 31
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lКак зарабатывать монеты?"
+    lore:
+        - ""
+        - "&61) Продажа ресурсов скупщику (/buyer)"
+        - "   &fФармись на автошахте или строй фермы"
+        - "   &fа потом продавай ресурсы скупщику!"
+        - " "
+        - "&62) Торговля на аукционе (/ah)"
+        - "   &fЗанимайся перепродажей, крафти или находи"
+        - "   &fценные вещи а потом продавай их на аукционе"
+        - " "
+        - "&fЭто только малая часть — способов много!"
+        - "&fИщи, спрашивай, выдумывай свой путь к богатству"
+  "private":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+    slot: 33
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lКак приватить дом?"
+    lore:
+        - ""
+        - "&b1) &fДля привата дома возьми деревянный топор."
+        - "   &fЧтобы получить вводи: &b//wand&f."
+        - " "
+        - "&b2) &fОтметь &b2 &fточки вокруг дома топором."
+        - "   &fЛКМ - первая точка, ПКМ - вторая."
+        - " "
+        - "&b3) &fПропиши команды: "
+        - "   &b//expand 20 u &fи &b//expand 20 d"
+        - "   &fЗатем: &b/rg claim (название региона)&f."
+        - " "
+        - "   &eПолезные команды:"
+        - "   &b/rg addmember (регион) (ник) &f- добавить друга в приват."
+        - "   &b/rg remove (название рг) &f- удалить регион."
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 44
+        - 35
+        - 43
+        - 27
+        - 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Помощи"
+    left_click_commands:
+      - '[openguimenu] help'

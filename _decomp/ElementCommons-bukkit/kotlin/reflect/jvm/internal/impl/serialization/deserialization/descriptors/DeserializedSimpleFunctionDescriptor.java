@@ -1,0 +1,106 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors;
+
+import kotlin.reflect.jvm.internal.impl.protobuf.MessageLite;
+import kotlin.reflect.jvm.internal.impl.descriptors.impl.FunctionDescriptorImpl;
+import kotlin.reflect.jvm.internal.impl.descriptors.FunctionDescriptor;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.descriptors.SourceElement;
+import kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor;
+import kotlin.reflect.jvm.internal.impl.name.Name;
+import kotlin.reflect.jvm.internal.impl.descriptors.annotations.Annotations;
+import kotlin.reflect.jvm.internal.impl.descriptors.SimpleFunctionDescriptor;
+import kotlin.reflect.jvm.internal.impl.descriptors.DeclarationDescriptor;
+import org.jetbrains.annotations.Nullable;
+import kotlin.reflect.jvm.internal.impl.metadata.deserialization.VersionRequirementTable;
+import kotlin.reflect.jvm.internal.impl.metadata.deserialization.TypeTable;
+import kotlin.reflect.jvm.internal.impl.metadata.deserialization.NameResolver;
+import org.jetbrains.annotations.NotNull;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf;
+import kotlin.reflect.jvm.internal.impl.descriptors.impl.SimpleFunctionDescriptorImpl;
+
+public final class DeserializedSimpleFunctionDescriptor extends SimpleFunctionDescriptorImpl implements DeserializedCallableMemberDescriptor
+{
+    @NotNull
+    private final ProtoBuf.Function proto;
+    @NotNull
+    private final NameResolver nameResolver;
+    @NotNull
+    private final TypeTable typeTable;
+    @NotNull
+    private final VersionRequirementTable versionRequirementTable;
+    @Nullable
+    private final DeserializedContainerSource containerSource;
+    
+    public DeserializedSimpleFunctionDescriptor(@NotNull final DeclarationDescriptor containingDeclaration, @Nullable final SimpleFunctionDescriptor original, @NotNull final Annotations annotations, @NotNull final Name name, @NotNull final CallableMemberDescriptor.Kind kind, @NotNull final ProtoBuf.Function proto, @NotNull final NameResolver nameResolver, @NotNull final TypeTable typeTable, @NotNull final VersionRequirementTable versionRequirementTable, @Nullable final DeserializedContainerSource containerSource, @Nullable final SourceElement source) {
+        Intrinsics.checkNotNullParameter(containingDeclaration, "containingDeclaration");
+        Intrinsics.checkNotNullParameter(annotations, "annotations");
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(kind, "kind");
+        Intrinsics.checkNotNullParameter(proto, "proto");
+        Intrinsics.checkNotNullParameter(nameResolver, "nameResolver");
+        Intrinsics.checkNotNullParameter(typeTable, "typeTable");
+        Intrinsics.checkNotNullParameter(versionRequirementTable, "versionRequirementTable");
+        SourceElement no_SOURCE = source;
+        if (source == null) {
+            no_SOURCE = SourceElement.NO_SOURCE;
+        }
+        super(containingDeclaration, original, annotations, name, kind, no_SOURCE);
+        this.proto = proto;
+        this.nameResolver = nameResolver;
+        this.typeTable = typeTable;
+        this.versionRequirementTable = versionRequirementTable;
+        this.containerSource = containerSource;
+    }
+    
+    @NotNull
+    @Override
+    public ProtoBuf.Function getProto() {
+        return this.proto;
+    }
+    
+    @NotNull
+    @Override
+    public NameResolver getNameResolver() {
+        return this.nameResolver;
+    }
+    
+    @NotNull
+    @Override
+    public TypeTable getTypeTable() {
+        return this.typeTable;
+    }
+    
+    @NotNull
+    public VersionRequirementTable getVersionRequirementTable() {
+        return this.versionRequirementTable;
+    }
+    
+    @Nullable
+    @Override
+    public DeserializedContainerSource getContainerSource() {
+        return this.containerSource;
+    }
+    
+    @NotNull
+    @Override
+    protected FunctionDescriptorImpl createSubstitutedCopy(@NotNull final DeclarationDescriptor newOwner, @Nullable final FunctionDescriptor original, @NotNull final CallableMemberDescriptor.Kind kind, @Nullable final Name newName, @NotNull final Annotations annotations, @NotNull final SourceElement source) {
+        Intrinsics.checkNotNullParameter(newOwner, "newOwner");
+        Intrinsics.checkNotNullParameter(kind, "kind");
+        Intrinsics.checkNotNullParameter(annotations, "annotations");
+        Intrinsics.checkNotNullParameter(source, "source");
+        final SimpleFunctionDescriptor original2 = (SimpleFunctionDescriptor)original;
+        Name name = newName;
+        if (newName == null) {
+            Intrinsics.checkNotNullExpressionValue(name = this.getName(), "getName(...)");
+        }
+        final DeserializedSimpleFunctionDescriptor it = new DeserializedSimpleFunctionDescriptor(newOwner, original2, annotations, name, kind, this.getProto(), this.getNameResolver(), this.getTypeTable(), this.getVersionRequirementTable(), this.getContainerSource(), source);
+        final int n = 0;
+        it.setHasStableParameterNames(this.hasStableParameterNames());
+        return it;
+    }
+}

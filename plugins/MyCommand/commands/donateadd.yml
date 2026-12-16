@@ -1,0 +1,214 @@
+'donateaddwater':
+  command: /donateaddwater
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set water
+  - /elementlastcmd send thx_prch_none $arg1
+  - /elementtestdonate buy $arg1 water
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Вождь Воды!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddchi':
+  command: /donateaddchi
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set chi
+  - /elementlastcmd send thx_prch_none $arg1
+  - /elementtestdonate buy $arg1 chi
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Циблокер!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+
+'donateaddearth':
+  command: /donateaddearth
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set earth
+  - /elementlastcmd send thx_prch_none $arg1
+  - /elementtestdonate buy $arg1 earth
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Царь Земли!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddair':
+  command: /donateaddair
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set air
+  - /elementlastcmd send thx_prch_none $arg1
+  - /elementtestdonate buy $arg1 air
+  - /sync console bungee elementreferral donate_buy $arg1
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_one elements:250 shulkers:0
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Сенсей Воздуха!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddlava':
+  command: /donateaddlava
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set lava
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_one elements:350 shulkers:0
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 lava
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Маг Лавы и 200 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddlfire':
+  command: /donateaddlfire
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set lfire
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:500 shulkers:3
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 lfire
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Лорд Огня и 350 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddblood':
+  command: /donateaddblood
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set blood
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:700 shulkers:4
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 blood
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Маг Крови и 500 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddavatar':
+  command: /donateaddavatar
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set avatar
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:900 shulkers:5
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 avatar
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Аватар и 650 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddsdux':
+  command: /donateaddsdux
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set sdux
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:1000 shulkers:6
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 sdux
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Дух Света и 800 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddddux':
+  command: /donateaddddux
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set ddux
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:2000 shulkers:7
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 ddux
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Дух Тьмы и 900 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'donateaddgreat':
+  command: /donateaddgreat
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set great
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:3000 shulkers:8
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 great
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Великий и 2000 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+
+'donateaddtheruler':
+  command: /donateaddtheruler
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set theruler
+  - /elementlastcmd sendraw $arg1 elementgift give $arg1 thx_reward_two elements:5000 shulkers:10
+  - /elementlastcmd send thx_prch_gift $arg1
+  - /elementtestdonate buy $arg1 theruler
+  - /sync console bungee elementreferral donate_buy $arg1
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Властитель и 3000 Элементов!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+
+  
+'donateremove':
+  command: /donateremove
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent set default
+  text:
+  - '&aКоманда успешно выполнена! У игрока $arg1 был снят весь донат!'
+  register: true
+  permission-node: donateadd.all
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'

@@ -1,0 +1,61 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_promo
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+promo:
+  promos:
+    aang:
+      magic-damage: 0.1
+      commands:
+      - eco give {PLAYER} 500
+      - elementgrant giverandom {PLAYER} 432000000
+      daily-rewards-count: 1
+      duration: 432000000
+      accepted-message: '<br><yellow>Вы получили <bold>подарок</bold> быстрого развития:
+        <br><white><br>   <white>+</white> <green><bold>X2</bold> ежедневные награды
+        на <bold>5</bold> дней ★ (/reward)<br>   <white>+</white> <red>Доп. случайная
+        стихия на <bold>5</bold> дней ☄<br>   <white>+</white> <aqua><bold>10%</bold>
+        к урону магией на <bold>5</bold> дней ⚡<br>   <white>+</white> <gold><bold>500</bold></gold>
+        <gold>монет ⛀<br>'
+      enabled: false
+    shorts:
+      magic-damage: 0.0
+      commands:
+      - elementgrant giverandom {PLAYER} 604800000
+      - give {PLAYER} DIAMOND_HELMET 1
+      - give {PLAYER} DIAMOND_CHESTPLATE 1
+      - give {PLAYER} DIAMOND_LEGGINGS 1
+      - give {PLAYER} DIAMOND_BOOTS 1
+      daily-rewards-count: 1
+      duration: 432000000
+      accepted-message: '<br><yellow>Вы получили <bold>подарок</bold> быстрого развития:
+        <br><white><br><white>+</white> <red><bold>Доп. случайная стихия</bold></red>
+        на <bold>7</bold> дней ☄<br><white>+</white> <aqua><bold>Сет алмазной брони</bold></aqua>
+        ★<br>'
+      enabled: true
+    stop:
+      magic-damage: 0.3
+      commands:
+      - eco give {PLAYER} 1000
+      daily-rewards-count: 1
+      duration: 432000000
+      accepted-message: '<br><yellow>Вы получили <bold>подарок</bold> быстрого развития:
+        <br><white><br>   <white>+</white> <green><bold>X2</bold> ежедневные награды
+        на <bold>5</bold> дней ★ (/reward)<br>   <white>+</white> <aqua><bold>30%</bold>
+        к урону магией на <bold>5</bold> дней ⚡<br>   <white>+</white> <gold><bold>1000</bold></gold>
+        <gold>монет ⛀<br>'
+      enabled: false
+messages:
+  do-not-have-permissions: <red>У вас недостаточно прав!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  promo-exists: <red>Вы уже использовали этот промокод!
+  promo-is-not-found: <red>Указанный промокод не найден!
+  element-is-not-set: '<br><red>Вам надо выбрать стихию чтобы использовать промокод!
+    <br>Для выбора стихии используйте: /choose<br>'
+  multi-account-detected: <red>Вы уже когда-то использовали этот промокод!

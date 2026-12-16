@@ -1,0 +1,111 @@
+menu_title: '&b&lПривязать способность ElementSphere'
+size: 35
+items:
+  "ElementSphere1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWViZDg1YjdmOWU2MjIyYjM5NTQ1MWFkYjQ2Yjc2YTYyZjdlOTVkYTZmYmY3ZWZlNzE1Yzc4MzQ1NTE0MCJ9fX0=
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 1"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 1 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 1'
+  "ElementSphere2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTAyZWJhODNhNmE5NTM5MTdmMWQ5OTFiYjM3OWIzNmU3ZmYwNGE0OTZkMTdmNTQyNGQwNGFhMTJlZmJhYiJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 2"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 2 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 2'
+  "ElementSphere3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTFmZjUyZDE1ZTdhNzc1OGIwM2M2ZmE4NjFhY2JjZTkzYWU1NjYyZjc1NzgyNjE1NDBiMzkyZGU0MTU3YjI5In19fQ==
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 3"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 3 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 3'
+  "ElementSphere4":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg0YjYzZDg0OGRjYmNmMDYxZTY0MmY2OTdiNDZkNTk5YTk0MmUzNmU3ODUzNDdlZmVjOTUzNGNjNzZkOGE2NiJ9fX0=
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 4"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 4 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 4'
+  "ElementSphere5":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQzYzU0ZTlmMTJjZDk4NDQ5ZGRkYTA2ODliZWMxNzliZDU4ZTM0ZmNmOTFkODU4MDlhOWY5NmM2OGZlIn19fQ==
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 5"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 5 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 5'
+  "ElementSphere6":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk4NGI5MjVjM2NjMzhjZmFjYWZiYTc1M2ViZDFhMzllYTYzZjkyNzMxMGFlZTM4MGUyNzBmZTJjMjgxOCJ9fX0=
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 6"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 6 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 6'
+  "ElementSphere7":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY5YjYzNTYyNDEzNmU0MThhNjM2YjZiZjI4ZTU5ZDE3ZjcxMzc2M2Y4MmRhZjQ1MzY3NjcwNGJlMGU0NjU4MSJ9fX0=
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 7"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 7 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 7'
+  "ElementSphere8":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2M0ODU2ZDRmZTVhOTljNzIzNTM3NWQzYjM1OWViMTkxNDI2ODQzNTU1ZTZkYTQ4OGU5ZmQ1ZjgzN2JlNTVhIn19fQ==
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 8"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 8 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 8'
+  "ElementSphere9":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU4NzFkZDg4MjdlYTc0ODk2YzcxMmYzODI2ZWZkODA2ZmQxZjQ5ZDE0OTI2ZDA2MzVhM2JlNmI5Y2YzYiJ9fX0=
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСЛОТ 9"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 9 "
+    left_click_commands:
+      - '[player] b bind ElementSphere 9'
+  "ElementSphereex":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjQxMzcyMzJhYjE5MTE5OTQ0ODFhNzI5OTZiODRiY2VkOGZhOTI4MjFlNGY3NjNmMTNhMjNjODcwM2NlYSJ9fX0=
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b⋘ Вернуться к выбору способностей"
+    left_click_commands:
+      - '[openguimenu] avatar_magic'

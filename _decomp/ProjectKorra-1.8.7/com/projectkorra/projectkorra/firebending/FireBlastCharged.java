@@ -1,0 +1,469 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.projectkorra.projectkorra.firebending;
+
+import java.util.concurrent.ConcurrentHashMap;
+import org.bukkit.Effect;
+import org.bukkit.Material;
+import java.util.Random;
+import java.util.List;
+import com.projectkorra.projectkorra.util.ParticleEffect;
+import org.bukkit.Sound;
+import org.bukkit.entity.LivingEntity;
+import com.projectkorra.projectkorra.avatar.AvatarState;
+import org.bukkit.block.Block;
+import com.projectkorra.projectkorra.GeneralMethods;
+import com.projectkorra.projectkorra.ability.AirAbility;
+import com.projectkorra.projectkorra.ability.Ability;
+import com.projectkorra.projectkorra.util.DamageHandler;
+import java.util.Iterator;
+import com.projectkorra.projectkorra.ability.ElementalAbility;
+import com.projectkorra.projectkorra.ability.CoreAbility;
+import org.bukkit.entity.Player;
+import org.bukkit.util.Vector;
+import org.bukkit.Location;
+import org.bukkit.entity.TNTPrimed;
+import org.bukkit.entity.Entity;
+import java.util.Map;
+import com.projectkorra.projectkorra.ability.FireAbility;
+
+public class FireBlastCharged extends FireAbility
+{
+    private static final Map<Entity, FireBlastCharged> EXPLOSIONS;
+    private boolean charged;
+    private boolean launched;
+    private boolean canDamageBlocks;
+    private boolean dissipate;
+    private long time;
+    private long chargeTime;
+    private long interval;
+    private double maxDamage;
+    private double range;
+    private double collisionRadius;
+    private double damageRadius;
+    private double explosionRadius;
+    private double innerRadius;
+    private double fireTicks;
+    private TNTPrimed explosion;
+    private Location origin;
+    private Location location;
+    private Vector direction;
+    
+    public FireBlastCharged(final Player player) {
+        super(player);
+        if (!this.bPlayer.canBend(this) || CoreAbility.hasAbility(player, FireBlastCharged.class)) {
+            return;
+        }
+        this.charged = false;
+        this.launched = false;
+        this.canDamageBlocks = CoreAbility.getConfig().getBoolean("Abilities.Fire.FireBlast.Charged.DamageBlocks");
+        this.dissipate = CoreAbility.getConfig().getBoolean("Abilities.Fire.FireBlast.Dissipate");
+        this.chargeTime = CoreAbility.getConfig().getLong("Abilities.Fire.FireBlast.Charged.ChargeTime");
+        this.time = System.currentTimeMillis();
+        this.interval = 25L;
+        this.collisionRadius = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.CollisionRadius");
+        this.maxDamage = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.Damage");
+        this.range = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.Range");
+        this.damageRadius = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.DamageRadius");
+        this.explosionRadius = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.ExplosionRadius");
+        this.fireTicks = CoreAbility.getConfig().getDouble("Abilities.Fire.FireBlast.Charged.FireTicks");
+        this.innerRadius = this.damageRadius / 2.0;
+        if (ElementalAbility.isDay(player.getWorld())) {
+            this.chargeTime /= (long)getDayFactor();
+            this.maxDamage = this.getDayFactor(this.maxDamage);
+            this.range = this.getDayFactor(this.range);
+        }
+        if (this.bPlayer.isAvatarState()) {
+            this.chargeTime = CoreAbility.getConfig().getLong("Abilities.Avatar.AvatarState.Fire.FireBlast.Charged.ChargeTime");
+            this.maxDamage = CoreAbility.getConfig().getDouble("Abilities.Avatar.AvatarState.Fire.FireBlast.Charged.Damage");
+        }
+        if (!player.getEyeLocation().getBlock().isLiquid()) {
+            this.start();
+        }
+    }
+    
+    public static boolean annihilateBlasts(final Location location, final double radius, final Player source) {
+        boolean broke = false;
+        for (final FireBlastCharged chargedBlast : CoreAbility.getAbilities(FireBlastCharged.class)) {
+            if (!chargedBlast.launched) {
+                continue;
+            }
+            final Location fireBlastLocation = chargedBlast.location;
+            if (!location.getWorld().equals(fireBlastLocation.getWorld()) || source.equals(chargedBlast.player) || location.distanceSquared(fireBlastLocation) > radius * radius) {
+                continue;
+            }
+            chargedBlast.explode();
+            broke = true;
+        }
+        return broke;
+    }
+    
+    public static FireBlastCharged getFireball(final Entity entity) {
+        return (entity != null) ? FireBlastCharged.EXPLOSIONS.get(entity) : null;
+    }
+    
+    public static boolean isCharging(final Player player) {
+        for (final FireBlastCharged chargedBlast : CoreAbility.getAbilities(player, FireBlastCharged.class)) {
+            if (!chargedBlast.launched) {
+                return true;
+            }
+        }
+        return false;
+    }
+    
+    public static void removeFireballsAroundPoint(final Location location, final double radius) {
+        for (final FireBlastCharged fireball : CoreAbility.getAbilities(FireBlastCharged.class)) {
+            if (!fireball.launched) {
+                continue;
+            }
+            final Location fireblastlocation = fireball.location;
+            if (!location.getWorld().equals(fireblastlocation.getWorld()) || location.distanceSquared(fireblastlocation) > radius * radius) {
+                continue;
+            }
+            fireball.remove();
+        }
+    }
+    
+    public static Map<Entity, FireBlastCharged> getExplosions() {
+        return FireBlastCharged.EXPLOSIONS;
+    }
+    
+    public void dealDamage(final Entity entity) {
+        if (this.explosion == null) {
+            return;
+        }
+        double distance = 0.0;
+        if (entity.getWorld().equals(this.explosion.getWorld())) {
+            distance = entity.getLocation().distance(this.explosion.getLocation());
+        }
+        if (distance > this.damageRadius) {
+            return;
+        }
+        if (distance < this.innerRadius) {
+            DamageHandler.damageEntity(entity, this.maxDamage, this);
+            return;
+        }
+        final double slope = -(this.maxDamage * 0.5) / (this.damageRadius - this.innerRadius);
+        final double damage = slope * (distance - this.innerRadius) + this.maxDamage;
+        DamageHandler.damageEntity(entity, damage, this);
+        AirAbility.breakBreathbendingHold(entity);
+    }
+    
+    public void explode() {
+        boolean explode = true;
+        for (final Block block : GeneralMethods.getBlocksAroundPoint(this.location, 3.0)) {
+            if (GeneralMethods.isRegionProtectedFromBuild(this, block.getLocation())) {
+                explode = false;
+                break;
+            }
+        }
+        if (explode) {
+            if (this.canDamageBlocks && this.explosionRadius > 0.0 && FireAbility.canFireGrief()) {
+                (this.explosion = (TNTPrimed)this.player.getWorld().spawn(this.location, (Class)TNTPrimed.class)).setFuseTicks(0);
+                double yield = this.explosionRadius;
+                if (!this.bPlayer.isAvatarState()) {
+                    yield = FireAbility.getDayFactor(yield, this.player.getWorld());
+                }
+                else {
+                    yield = AvatarState.getValue(yield);
+                }
+                this.explosion.setYield((float)yield);
+                FireBlastCharged.EXPLOSIONS.put((Entity)this.explosion, this);
+            }
+            else {
+                final List<Entity> entities = GeneralMethods.getEntitiesAroundPoint(this.location, this.damageRadius);
+                for (final Entity entity : entities) {
+                    if (entity instanceof LivingEntity) {
+                        final double slope = -(this.maxDamage * 0.5) / (this.damageRadius - this.innerRadius);
+                        double damage = 0.0;
+                        if (entity.getWorld().equals(this.location.getWorld())) {
+                            damage = slope * (entity.getLocation().distance(this.location) - this.innerRadius) + this.maxDamage;
+                        }
+                        DamageHandler.damageEntity(entity, damage, this);
+                    }
+                }
+                this.location.getWorld().playSound(this.location, Sound.ENTITY_GENERIC_EXPLODE, 5.0f, 1.0f);
+                ParticleEffect.EXPLOSION_HUGE.display(new Vector(0, 0, 0), 0.0f, this.location, 255.0);
+            }
+        }
+        this.ignite(this.location);
+        this.remove();
+    }
+    
+    private void executeFireball() {
+        for (final Block block : GeneralMethods.getBlocksAroundPoint(this.location, this.collisionRadius)) {
+            ParticleEffect.FLAME.display(block.getLocation(), 0.5f, 0.5f, 0.5f, 0.0f, 5);
+            ParticleEffect.SMOKE.display(block.getLocation(), 0.5f, 0.5f, 0.5f, 0.0f, 2);
+            if (new Random().nextInt(4) == 0) {
+                FireAbility.playFirebendingSound(this.location);
+            }
+        }
+        boolean exploded = false;
+        for (final Entity entity : GeneralMethods.getEntitiesAroundPoint(this.location, 2.0 * this.collisionRadius)) {
+            if (entity.getEntityId() != this.player.getEntityId()) {
+                if (GeneralMethods.isRegionProtectedFromBuild(this, entity.getLocation())) {
+                    continue;
+                }
+                entity.setFireTicks((int)(this.fireTicks * 20.0));
+                if (!(entity instanceof LivingEntity)) {
+                    continue;
+                }
+                if (!exploded) {
+                    this.explode();
+                    exploded = true;
+                }
+                this.dealDamage(entity);
+            }
+        }
+    }
+    
+    private void ignite(final Location location) {
+        for (final Block block : GeneralMethods.getBlocksAroundPoint(location, this.collisionRadius)) {
+            if (BlazeArc.isIgnitable(this.player, block) && !GeneralMethods.isRegionProtectedFromBuild(this.player, location)) {
+                if (block.getType() != Material.FIRE) {
+                    BlazeArc.getReplacedBlocks().put(block.getLocation(), block.getState().getData());
+                }
+                block.setType(Material.FIRE);
+                if (!this.dissipate) {
+                    continue;
+                }
+                BlazeArc.getIgnitedBlocks().put(block, this.player);
+                BlazeArc.getIgnitedTimes().put(block, System.currentTimeMillis());
+            }
+        }
+    }
+    
+    @Override
+    public void progress() {
+        if (!this.bPlayer.canBendIgnoreBindsCooldowns(this) && !this.launched) {
+            this.remove();
+            return;
+        }
+        if (!this.bPlayer.canBend(CoreAbility.getAbility("FireBlast")) && !this.launched) {
+            this.remove();
+            return;
+        }
+        if (!this.player.isSneaking() && !this.charged) {
+            this.remove();
+            return;
+        }
+        if (System.currentTimeMillis() > this.getStartTime() + this.chargeTime) {
+            this.charged = true;
+        }
+        if (!this.player.isSneaking() && !this.launched) {
+            this.launched = true;
+            this.location = this.player.getEyeLocation();
+            this.origin = this.location.clone();
+            this.direction = this.location.getDirection().normalize().multiply(this.collisionRadius);
+        }
+        if (System.currentTimeMillis() > this.time + this.interval) {
+            if (this.launched && GeneralMethods.isRegionProtectedFromBuild(this, this.location)) {
+                this.remove();
+                return;
+            }
+            this.time = System.currentTimeMillis();
+            if (!this.launched && !this.charged) {
+                return;
+            }
+            if (!this.launched) {
+                this.player.getWorld().playEffect(this.player.getEyeLocation(), Effect.MOBSPAWNER_FLAMES, 0, 3);
+                return;
+            }
+            if (GeneralMethods.checkDiagonalWall(this.location, this.direction)) {
+                this.explode();
+                return;
+            }
+            this.location = this.location.clone().add(this.direction);
+            if (this.location.distanceSquared(this.origin) > this.range * this.range) {
+                this.remove();
+                return;
+            }
+            if (GeneralMethods.isSolid(this.location.getBlock())) {
+                this.explode();
+                return;
+            }
+            if (this.location.getBlock().isLiquid()) {
+                this.remove();
+                return;
+            }
+            this.executeFireball();
+        }
+    }
+    
+    @Override
+    public String getName() {
+        return "FireBlast";
+    }
+    
+    @Override
+    public Location getLocation() {
+        return (this.location != null) ? this.location : this.origin;
+    }
+    
+    public void setLocation(final Location location) {
+        this.location = location;
+    }
+    
+    @Override
+    public long getCooldown() {
+        return 0L;
+    }
+    
+    @Override
+    public boolean isSneakAbility() {
+        return true;
+    }
+    
+    @Override
+    public boolean isHarmlessAbility() {
+        return false;
+    }
+    
+    @Override
+    public boolean isCollidable() {
+        return this.launched;
+    }
+    
+    @Override
+    public double getCollisionRadius() {
+        return this.collisionRadius;
+    }
+    
+    public void setCollisionRadius(final double collisionRadius) {
+        this.collisionRadius = collisionRadius;
+    }
+    
+    public boolean isCharged() {
+        return this.charged;
+    }
+    
+    public void setCharged(final boolean charged) {
+        this.charged = charged;
+    }
+    
+    public boolean isLaunched() {
+        return this.launched;
+    }
+    
+    public void setLaunched(final boolean launched) {
+        this.launched = launched;
+    }
+    
+    public boolean isCanDamageBlocks() {
+        return this.canDamageBlocks;
+    }
+    
+    public void setCanDamageBlocks(final boolean canDamageBlocks) {
+        this.canDamageBlocks = canDamageBlocks;
+    }
+    
+    public boolean isDissipate() {
+        return this.dissipate;
+    }
+    
+    public void setDissipate(final boolean dissipate) {
+        this.dissipate = dissipate;
+    }
+    
+    public long getTime() {
+        return this.time;
+    }
+    
+    public void setTime(final long time) {
+        this.time = time;
+    }
+    
+    public long getChargeTime() {
+        return this.chargeTime;
+    }
+    
+    public void setChargeTime(final long chargeTime) {
+        this.chargeTime = chargeTime;
+    }
+    
+    public long getInterval() {
+        return this.interval;
+    }
+    
+    public void setInterval(final long interval) {
+        this.interval = interval;
+    }
+    
+    public double getMaxDamage() {
+        return this.maxDamage;
+    }
+    
+    public void setMaxDamage(final double maxDamage) {
+        this.maxDamage = maxDamage;
+    }
+    
+    public double getRange() {
+        return this.range;
+    }
+    
+    public void setRange(final double range) {
+        this.range = range;
+    }
+    
+    public double getDamageRadius() {
+        return this.damageRadius;
+    }
+    
+    public void setDamageRadius(final double damageRadius) {
+        this.damageRadius = damageRadius;
+    }
+    
+    public double getExplosionRadius() {
+        return this.explosionRadius;
+    }
+    
+    public void setExplosionRadius(final double explosionRadius) {
+        this.explosionRadius = explosionRadius;
+    }
+    
+    public double getInnerRadius() {
+        return this.innerRadius;
+    }
+    
+    public void setInnerRadius(final double innerRadius) {
+        this.innerRadius = innerRadius;
+    }
+    
+    public double getFireTicks() {
+        return this.fireTicks;
+    }
+    
+    public void setFireTicks(final double fireTicks) {
+        this.fireTicks = fireTicks;
+    }
+    
+    public TNTPrimed getExplosion() {
+        return this.explosion;
+    }
+    
+    public void setExplosion(final TNTPrimed explosion) {
+        this.explosion = explosion;
+    }
+    
+    public Location getOrigin() {
+        return this.origin;
+    }
+    
+    public void setOrigin(final Location origin) {
+        this.origin = origin;
+    }
+    
+    public Vector getDirection() {
+        return this.direction;
+    }
+    
+    public void setDirection(final Vector direction) {
+        this.direction = direction;
+    }
+    
+    static {
+        EXPLOSIONS = new ConcurrentHashMap<Entity, FireBlastCharged>();
+    }
+}

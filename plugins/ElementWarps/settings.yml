@@ -1,0 +1,42 @@
+admin-warps:
+- case
+- entry_arena
+- pvp
+- skup
+- tops
+message-no-permission: <red>[<bold>ВАРПЫ<reset><red>] ►<red> К сожалению, вам недоступна
+  эта команда.
+message-warp-successfully-set: <red>[<bold>ВАРПЫ<reset><red>] ► <white>Варп <yellow>{name}
+  <green>успешно <white>установлен.
+message-you-cant-delete-another-players-warp: <red>[<bold>ВАРПЫ<reset><red>] ► <white>Вы
+  <red>не можете <white>удалить чужой варп.
+message-warp-successfully-deleted: <red>[<bold>ВАРПЫ<reset><red>] ► <white>Варп <yellow>{warp}
+  <green>успешно <white>удалён.
+message-warp-information: '<red>[<bold>ВАРПЫ<reset><red>] ► <red>Информация о варпе:
+  <yellow>{warp}<br><red> - Местоположение:<white> {world}, {x}, {y}, {z}<br><red>
+  - Владелец:<white> {owner} <br><red> - Дата создания:<white> {creation_date}'
+message-warp-list: '<red>[<bold>ВАРПЫ<reset><red>] ►<white> Список варпов: <yellow>{list}'
+message-already-exists: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Такой варп уже существует.
+message-not-exists: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Такого варпа не существует.
+message-teleported: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Вы телепортируетесь на
+  варп <yellow>{warp}<white>.
+command-usages:
+  delwarp: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Использование:<yellow> /delwarp
+    (варп)
+  setwarp: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Использование:<yellow> /setwarp
+    (варп)
+  warpinfo: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Использование:<yellow> /warpinfo
+    (варп)
+message-invalid-warp-name: <red>[<bold>ВАРПЫ<reset><red>] ►<white> В названии варпа
+  могут быть только <yellow>Русские<white> и <yellow>Английские<white> буквы, <yellow>цифры<white>
+  а также знак <yellow>_<white>.
+message-warp-name-too-long: <red>[<bold>ВАРПЫ</bold></red><red>] ►<white> Название
+  варпа <red>не должно<white> превышать 12 символов.
+max-warps-per-player: 20
+message-warp-limit: <red>[<bold>ВАРПЫ<reset><red>] ►<white> Вы установили <red>максимальное
+  <white>количество варпов! <gray>(Удалите некоторые с помощью /delwarp).
+message-warp-my-list-header: '<red>[<bold>ВАРПЫ<reset><red>] ►<white> Ваши варпы:
+  <gray>(для удаления напишите /delwarp)'
+message-warp-my-list-content: <white> <index>. <yellow><name>
+message-be-in-an-empty-block: <red>[<bold>ВАРПЫ<reset><red>] ►<red> Варп можно поставить
+  только на полноценном блоке!

@@ -1,0 +1,281 @@
+menu_title: '&5&l&nСТИХИЯ ЭНЕРГИИ'
+size: 44
+items:
+  "EnergyDash":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyDash &7/ &5&lРывок Энергии"
+    lore:
+        - "&5Сделайте мощный рывок и станьте "
+        - "&5бессмертным на 2 секунды. "
+        - " "
+        - " &5&l⌛ &fПерезарядка: &510 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyDash'
+  "PowerVines":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lPowerVines &7/ &5&lЛозы Энергии"
+    lore:
+        - "&5Опасные лозы энергии, которые наносят "
+        - "&5постоянный урон и обездвиживают врагов. "
+        - " "
+        - " &5&l☠ &fУрон: &51 &fед."
+        - " &5&l☄ &fДлительность: &56 &fсек."
+        - " &5&l⌛ &fПерезарядка: &58 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PowerVines'
+  "EnergyBlast":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyBlast &7/ &5&lЭнергетический Выстрел"
+    lore:
+        - "&5Высокоскоростной выстрел энергией"
+        - "&5с умеренным уроном и быстрым кулдауном. "
+        - " "
+        - " &5&l☠ &fУрон: &51.3 &fед."
+        - " &5&l⌛ &fПерезарядка: &51 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyBlast'
+  "EnergyTp":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyTp &7/ &5&lЭнерго-ТП"
+    lore:
+        - "&5Случайная телепортация в малом радиусе с"
+        - "&5оставлением дымки энергии, наносящей урон. "
+        - " "
+        - " &5&l☠ &fУрон: &54 &fед."
+        - " &5&l⚡ &fРадиус: &516 &fблок."
+        - " &5&l⌛ &fПерезарядка: &58 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyTp'
+  "EnergyHole":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyHole &7/ &5&lЭнергетическая Дыра"
+    lore:
+        - "&5Захватывающая дух способность! "
+        - "&5Призовите тёмную энергетическую дыру, "
+        - "&5которая засасывает всё вокруг. "
+        - " "
+        - " &5&l☠ &fУрон: &58 &fед."
+        - " &5&l⚡ &fРадиус: &510 &fблок."
+        - " &5&l⌛ &fПерезарядка: &530 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyHole'
+  "EnergyRage":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyRage &7/ &5&lЭнергетическая Ярость"
+    lore:
+        - "&5Создаёт громадный взрыв при касании любой поверхности."
+        - "&5Рекомендуется для «закапывания» врага. "
+        - " "
+        - " &5&l☠ &fУрон: &54 &fед."
+        - " &5&l⚡ &fРадиус: &53-6 &fблок."
+        - " &5&l⌛ &fПерезарядка: &514 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyRage'
+  "EnergySphere":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergySphere &7/ &5&lСфера Защиты"
+    lore:
+        - "&5Одна из лучших защитных способностей. "
+        - "&5Блокирует магические атаки и наносит урон! "
+        - " "
+        - " &5&l☠ &fУрон: &56 &fед."
+        - " &5&l⚡ &fРадиус: &53 &fблок."
+        - " &5&l⌛ &fПерезарядка: &5120 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergySphere'
+  "EnergyFists":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyFists &7/ &5&lКулаки Энергии"
+    lore:
+        - "&5Перенесите энергию в кулаки, и нанесите урон "
+        - "&5накладывая случайный отрицательный эффект. "
+        - "&5Работает только с голыми руками. "
+        - " "
+        - " &5&l★ &fПодготовка: &52 &fсек."
+        - " &5&l☠ &fУрон: &52 &fед."
+        - " &5&l⌛ &fПерезарядка: &530 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyFists'
+  "PowerfulSplash":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lPowerfulSplash &7/ &5&lЭнергетический Выброс"
+    lore:
+        - "&5Сконцентрируйте всю энергию в одну точку и "
+        - "&5выпустите сокрушительный поток силы. "
+        - " "
+        - " &5&l★ &fПодготовка: &52 &fсек."
+        - " &5&l☠ &fУрон: &53.5 &fед."
+        - " &5&l⌛ &fПерезарядка: &510 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PowerfulSplash'
+  "EnergyState":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEnergyState &7/ &5&lЭнергетическое Состояние"
+    lore:
+        - "&5Войдите в энергетическое состояние "
+        - "&5и лишите противника возможности "
+        - "&5использовать способности одним ударом. "
+        - " "
+        - " &5&l★ &fПодготовка: &53 &fсек."
+        - " &5&l☄ &fДлительность: &57 &fсек."
+        - " &5&l⌛ &fПерезарядка: &580 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц "
+        - "&f   перед глазами, далее ударяйте врагов. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] EnergyState'
+  "Escape":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5&lEscape &7/ &5&lПобег"
+    lore:
+        - "&5Превращение в бесплотного, невидимого и "
+        - "&5неуязвимого призрака - это очень эффективное   "
+        - "&5средство для побега. Но цена за спасение "
+        - "&5может быть слишком высока… "
+        - " "
+        - "&5&lВЫ ТЕРЯЕТЕ ВСЮ ЭКИПИРОВКУ "
+        - " "
+        - " &5&l☄ &fДлительность: &510 &fсек."
+        - " &5&l⌛ &fПерезарядка: &5590 &fсек."
+        - " "
+        - " &5Во время перезарядки здоровье "
+        - " не может быть выше &5&l1♥"
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Escape'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE1Njk4ZTgxOTI0ZTNhMjg4OTFkYzZlMTdlNjViZmZhY2Y3ODcyOWRiM2E4OTkzMTJkZGUxZDljODNjNjEifX19
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGMyYzUxMjBlZDg0Y2E1YWZiODFiZDRjOTY3OTdiODY2NTRiM2U3NjllN2ZlNGEwMWFhMDhkMmIxNzJkNzc2NyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_energy'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzA2ZDZiY2UxOTRhN2QwNWI1OTljY2JlMzlhMGUyMWM2ZmViNTYwZGUwMGNmYTYzODdhMzE5ZjlhMzM4OGIzNyJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&5ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

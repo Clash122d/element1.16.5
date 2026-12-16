@@ -1,0 +1,29 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.fastasyncworldedit.core.extent.filter;
+
+import com.fastasyncworldedit.core.extent.filter.block.FilterBlock;
+import java.awt.image.BufferedImage;
+import java.util.concurrent.ThreadLocalRandom;
+import com.fastasyncworldedit.core.queue.FilterBlockMask;
+
+public class ArrayImageMask implements FilterBlockMask
+{
+    private final ThreadLocalRandom random;
+    private final boolean white;
+    private final BufferedImage image;
+    
+    public ArrayImageMask(final BufferedImage image, final boolean white) {
+        this.image = image;
+        this.white = white;
+        this.random = ThreadLocalRandom.current();
+    }
+    
+    @Override
+    public boolean applyBlock(final FilterBlock block) {
+        final int height = this.image.getRGB(block.getX(), block.getZ()) & 0xFF;
+        return height == 255 || (height > 0 && !this.white && this.random.nextInt(256) <= height);
+    }
+}

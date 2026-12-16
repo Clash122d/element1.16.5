@@ -1,0 +1,53 @@
+Settings:
+  #SQLite MySQL MariaDB
+  #MariaDB require DatabaseDrivers
+  storage-type: MySQL
+  #Use connection pool or not
+  #Require 'slf4j' dependencies
+  #At least java version 11 is required
+  usepool: false
+
+
+#SQLite settings
+SQLite:
+  #Address is the folder path
+  path: Default
+
+
+#MySQL settings
+MySQL:
+  host: 185.207.214.148
+  port: 3306
+  user: kmtArbYF
+  pass: gIYlR2p4JJ9w43RF
+  database: basa_xconomy
+  #auto add "_", can use %sign% to indicate Server ID (BungeeCord settings)
+  table-suffix: 'xeco'
+  property:
+    usessl: false
+    encoding: utf8
+    timezone: ''
+    allowPublicKeyRetrieval: false
+
+
+#Connection pool settings
+Pool-Settings:
+  maximum-pool-size: 16
+  minimum-idle: 8
+  maximum-lifetime: 180000
+  idle-timeout: 60000
+
+
+#Redis settings
+Redis:
+  host: 185.207.214.148
+  port: 6379
+  db-index: 1
+  duration: 1000
+  pool-settings:
+    max-total: 32
+    max-idle: 16
+    min-idle: 16
+  auth:
+    user: default
+    pass: QDXS74LlZ1mb54whKdVfQB5w

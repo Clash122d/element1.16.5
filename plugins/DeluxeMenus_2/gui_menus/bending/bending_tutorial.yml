@@ -1,0 +1,81 @@
+menu_title: '&f%img_offset_-46%%img_elements_gui%%img_offset_-190%&0&l▸ &0&l&nСТИХИИ И СПОСОБНОСТИ'
+size: 53
+items:
+  "earth":
+    material: itemsadder-korra_abilities:element__earth
+    slot: 40
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lСТИХИЯ ЗЕМЛИ"
+    lore:
+      - '&fДоступна с привилегии "&2&n[Царь Земли]&f"'
+      - "&fИли после выбора в /choose"
+      - " "
+      - "&8Описание: "
+      - "&7Проста в освоении, имеет средний урон "
+      - "&7и позволяет богатеть на глазах за счет "
+      - "&7быстрого поиска ресурсов под землей! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu earth'
+
+  "water":
+    material: itemsadder-korra_abilities:element__water
+    slot: 38
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lСТИХИЯ ВОДЫ"
+    lore:
+      - '&fДоступна с привилегии "&9&n[Вождь Воды]&f"'
+      - "&fИли после выбора в /choose"
+      - " "
+      - "&8Описание: "
+      - "&7Она предлагает высокий урон, уклонение "
+      - "&7и перенаправление атак, но требует серьёзных "
+      - "&7усилий на освоение, новичкам будет нелегко! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu water'
+
+  "air":
+    material: itemsadder-korra_abilities:element__air
+    slot: 41
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lСТИХИЯ ВОЗДУХА"
+    lore:
+      - '&fДоступна с привилегии "&f&n[Сенсей Воздуха]&f"'
+      - "&fИли после выбора в /choose"
+      - " "
+      - "&8Описание: "
+      - "&7Требует некоторого времени на освоение, "
+      - "&7обладает средне-высоким уроном, позволяет "
+      - "&7легко уклоняться от атак и практически летать! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu air'
+
+  "fire":
+    material: itemsadder-korra_abilities:element__fire
+    slot: 39
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСТИХИЯ ОГНЯ"
+    lore:
+      - '&fДоступен с привилегии "&c&n[Лорд Огня]&f" '
+      - "&fИли после выбора в /choose"
+      - " "
+      - "&8Описание: "
+      - "&7Быстрое освоение и высокий поджигающий урон. "
+      - "&7Вашим врагам точно не поздоровится! "
+      - " "
+      - "&7▶ &7Кликните, чтобы открыть способности. "
+    left_click_commands:
+      - '[player] bmenu fire'

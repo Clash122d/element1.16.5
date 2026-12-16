@@ -1,0 +1,453 @@
+#-------------------------------------------------------------------------------------------------------------------#
+#							  MyCommand Commands config file (last update v5.6.4)									#
+#																													#
+#  Plugin Documentation : https://dev.bukkit.org/projects/mycommand/pages/getstarted    							#
+#  Spigot https://www.spigotmc.org/resources/mycommand.22272/  Bukkit : https://dev.bukkit.org/projects/mycommand/	#
+#																													#																									#
+#	How to make a command :	(See an example command below)															#
+#		First, decide your command name placing it in the first row (no duplicates!)  "mycommand:"					#
+#		Now set the "command:" field. This will trigger the command. Don't forget the '/' before your command.		#
+#		So, now select your command type from a predefined list putting it after "type" line						#
+#	COMMAND TYPE LIST :																								#
+#		TEXT , BROADCAST_TEXT, RAW_TEXT , BROADCAST_RAW_TEXT, ALIAS , RUN_COMMAND , RUN_CONSOLE , RUN_COMMAND_TASK  #
+#       RUN_COMMAND_RANDOM , RUN_CONSOLE_RANDOM , RUN_AS_OPERATOR , ADD_PERMISSION , ADD_COST , WARMUP , COOLDOWN   #
+#       WARMUP_AND_COOLDOWN , BLOCK_PATTERN ,  BAR_API_TEXT , BAR_API_BROADCAST_TEXT , CALL_URL , EXP_BAR			#
+#       ICON_MENU , MERCHANT , SCOREBOARD , BUNGEE_TP , TITLE, BROADCAST_TITLE , ACTION_BAR , BROADCAST_ACTION_BAR	#
+#		HOLOGRAPHIC_TEXT , BROADCAST_HOLOGRAPHIC_TEXT , LIVE_CHAT , BOOK , RAW_BOOK, ANVIL_GUI						#
+#																													#
+#	If your command is "TEXT" type, you can put multiple line of text below this parameter							#
+#	You can do the same thing with the "RUN_COMMAND" type, but instead of text, puts commands in this list			#
+#	For delayed command(s) add $delay$ before the command in runcmd Example : - $delay$/list						#
+#	Set delay time with delaytimer: 5 (5 = seconds) | 																#
+#   If you are using the Vault plugin, you can put the "cost: 123.0" with this line. 								#
+#	You can customize your permission node by placing "permission-node:" field in a command							#
+#	Change the permission error message with "permission-error:" or create a command without permission required	#
+#   with "permission-required: false". Custom error-message for invalid args, use "error-message:"					#
+#   You can use itemcost : 'ID:AMOUNT' for set a cost with items. 													#
+#   Register REAL commands putting "register: true" below the command. Those are recognized from other plugins.    	#
+#   With register commands you can use the "tab_completer: - Hi - Hello!"											#
+#   For Scripts and more features, find more on the bukkitdev page													#
+#-------------------------------------------------------------------------------------------------------------------#
+links:
+  command: /links
+  type: TEXT
+  register: false
+  text:
+  - ''
+  - '&e➥ &fНаши соц.сети'
+  - ''
+  - ' &fТелеграм: &b&nhttps://t.me/element_mc&f '
+  - ' &fГруппа ВК: &b&nhttps://vk.com/mcelement&f '
+  - ''
+  - ' &fСайт доната: &b&nhttps://EcDonate.ru&f '
+  - ''
+  - ''
+  permission-required: false
+ahhelp:
+  command: /ahhelp
+  type: TEXT
+  register: true
+  text:
+  - '&e➥ &fПомощь по Аукциону:'
+  - ''
+  - '&e▌ &fОткрыть аукцион - &a/ah '
+  - '&e▌ &fПродать предмет - &a/ah sell [сумма]'
+  - '&e▌ &fПродать предмет (весь лот) - &a/ah sell [сумма] full'
+  - '&e▌ &fНайти предмет - &a/ah search [название]'
+  - '&e▌ &fНайти товары игрока - &a/ah search [ник]'
+  - ''
+ahsell:
+  command: /ah sell full
+  type: TEXT
+  register: true
+  text:
+  - '&e▶ &fТакой команды не существует. Попробуйте &a/ahhelp'
+bungeecord_example:
+  command: /lobby
+  type: BUNGEE_TP
+  server_name: Lobby
+  permission-required: false
+bungeecord_exampl:
+  command: /hub
+  type: BUNGEE_TP
+  server_name: Lobby
+  permission-required: false
+'block_dura':
+ command: /dura
+ type: ADD_PERMISSION
+ permission-node: ess.dura
+ permission-error: '&cВам недоступна эта команда!'
+'block_rtpver':
+ command: /rtp version
+ type: ADD_PERMISSION
+ permission-node: devb.devbuyer
+ permission-error: 'Unknown command. Type "/help" for help.'
+'block_rtphelp':
+ command: /rtp help
+ type: ADD_PERMISSION
+ permission-node: devb.devbuyer
+ permission-error: 'Unknown command. Type "/help" for help.'
+'pvp':
+ command: /pvp
+ type: RUN_COMMAND
+ runcmd:
+ - /warp pvp
+ permission-required: false
+'reward_for_top':
+  command: /giverewardtop
+  type: RUN_COMMAND
+  runcmd:
+  - /points give %ajlb_lb_elementstatsfortop_ability_usages_1_alltime_name% 2000
+  - /points give %ajlb_lb_elementstatsfortop_ability_usages_2_alltime_name% 1500
+  - /points give %ajlb_lb_elementstatsfortop_ability_usages_3_alltime_name% 1000
+  - /points give %ajlb_lb_vault_eco_balance_fixed_1_alltime_name% 2000
+  - /points give %ajlb_lb_vault_eco_balance_fixed_2_alltime_name% 1500
+  - /points give %ajlb_lb_vault_eco_balance_fixed_3_alltime_name% 1000
+  - /points give %ajlb_lb_elementstatsfortop_kills_1_alltime_name% 2000
+  - /points give %ajlb_lb_elementstatsfortop_kills_2_alltime_name% 1500
+  - /points give %ajlb_lb_elementstatsfortop_kills_3_alltime_name% 1000
+  - $delay$<90>
+  - /ajl reset *
+  - /ajl reset *
+  permission-node: top.giverewardtop
+  permission-error: 'Unknown command. Type "/help" for help.'
+'reward_for_event':
+  command: /rewardevent
+  type: RUN_COMMAND
+  runcmd:
+  - /lp user ffoff permission set moontitles.survivor-global true
+  - /lp user frendban permission set moontitles.survivor-global true
+  - /lp user chockpackchock permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Valhalla_DEF_002 permission set moontitles.survivor-global true
+  - /lp user GriB4352 permission set moontitles.survivor-global true
+  - /lp user zoxcaverr permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user MaG_Of_FiRe permission set moontitles.survivor-global true
+  - /lp user sashka332 permission set moontitles.survivor-global true
+  - /lp user vokkip permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user _werikl_ permission set moontitles.survivor-global true
+  - /lp user Asmentos permission set moontitles.survivor-global true
+  - /lp user Mindy31 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Alisa_PRO999 permission set moontitles.survivor-global true
+  - /lp user beb228 permission set moontitles.survivor-global true
+  - /lp user ABEMMA permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user brayy permission set moontitles.survivor-global true
+  - /lp user God_penguin permission set moontitles.survivor-global true
+  - /lp user IIImortalll permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Artik_ERROR permission set moontitles.survivor-global true
+  - /lp user ViRuS_XX permission set moontitles.survivor-global true
+  - /lp user Attentater1 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user miharad2012 permission set moontitles.survivor-global true
+  - /lp user Bogdan27_GG permission set moontitles.survivor-global true
+  - /lp user egorti permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Cekretkrisa_ permission set moontitles.survivor-global true
+  - /lp user nicko77720 permission set moontitles.survivor-global true
+  - /lp user KLauncher_mlseyh permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user china42 permission set moontitles.survivor-global true
+  - /lp user kakos333 permission set moontitles.survivor-global true
+  - /lp user MVD888 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user zakovor permission set moontitles.survivor-global true
+  - /lp user Predalien4450 permission set moontitles.survivor-global true
+  - /lp user mabrik777 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user memoma permission set moontitles.survivor-global true
+  - /lp user banan4ik_cat permission set moontitles.survivor-global true
+  - /lp user enveel permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user vozdux_xx permission set moontitles.survivor-global true
+  - /lp user Mars11111 permission set moontitles.survivor-global true
+  - /lp user Avatar_egor permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user killerAlastor permission set moontitles.survivor-global true
+  - /lp user 4_Seraphim_13 permission set moontitles.survivor-global true
+  - /lp user CinMiagi228 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Nightkon permission set moontitles.survivor-global true
+  - /lp user pisos_ permission set moontitles.survivor-global true
+  - /lp user ELKA777TOP permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user IGOR778788 permission set moontitles.survivor-global true
+  - /lp user Amoliper permission set moontitles.survivor-global true
+  - /lp user LUKA638414 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user nikitos10 permission set moontitles.survivor-global true
+  - /lp user Klomix456 permission set moontitles.survivor-global true
+  - /lp user hoomlo3 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Robert_Era permission set moontitles.survivor-global true
+  - /lp user arsen220 permission set moontitles.survivor-global true
+  - /lp user _arhangel__ permission set moontitles.survivor-global true
+  - /lp user MatveiMFKxbox permission set moontitles.survivor-global true
+  - /lp user Gregory_1017 permission set moontitles.survivor-global true
+  - /lp user Mersi permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user PSID_BYY permission set moontitles.survivor-global true
+  - /lp user BlojBuster2k58 permission set moontitles.survivor-global true
+  - /lp user _ti_kto_ permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user eldaev permission set moontitles.survivor-global true
+  - /lp user FireShow3 permission set moontitles.survivor-global true
+  - /lp user IndigoDemon permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Stome permission set moontitles.survivor-global true
+  - /lp user MAPKR6446 permission set moontitles.survivor-global true
+  - /lp user TOPTUK_KY permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user awowa123 permission set moontitles.survivor-global true
+  - /lp user PROKAZNICK44 permission set moontitles.survivor-global true
+  - /lp user notikj permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user qwexer2236 permission set moontitles.survivor-global true
+  - /lp user fan_edison2020 permission set moontitles.survivor-global true
+  - /lp user gamer_syp permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Nekoira permission set moontitles.survivor-global true
+  - /lp user dakilka permission set moontitles.survivor-global true
+  - /lp user Nuris776 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user AIRERO permission set moontitles.survivor-global true
+  - /lp user sasuke333 permission set moontitles.survivor-global true
+  - /lp user Maximus3_mg3 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Caesar_1 permission set moontitles.survivor-global true
+  - /lp user Damalt permission set moontitles.survivor-global true
+  - /lp user LeonidVIP permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user gggggg123 permission set moontitles.survivor-global true
+  - /lp user f12_ permission set moontitles.survivor-global true
+  - /lp user worthyskeleton permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Leon1212 permission set moontitles.survivor-global true
+  - /lp user vlad235787 permission set moontitles.survivor-global true
+  - /lp user Highzzy permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user dmefj3bi4g42ug2 permission set moontitles.survivor-global true
+  - /lp user supdop permission set moontitles.survivor-global true
+  - /lp user 12ds permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Ultragamer527 permission set moontitles.survivor-global true
+  - /lp user byt1k permission set moontitles.survivor-global true
+  - /lp user DEDWARDEN permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Semik_vozdym permission set moontitles.survivor-global true
+  - /lp user Valhalla_DEF_001 permission set moontitles.survivor-global true
+  - /lp user papaya228 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user WiaR_VR permission set moontitles.survivor-global true
+  - /lp user Gopniksasun permission set moontitles.survivor-global true
+  - /lp user night69 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user 444moto permission set moontitles.survivor-global true
+  - /lp user Kolay778 permission set moontitles.survivor-global true
+  - /lp user viki_pon permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user ilya354710 permission set moontitles.survivor-global true
+  - /lp user Vorobey_grozovo permission set moontitles.survivor-global true
+  - /lp user Thunderray6 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user pavelppr permission set moontitles.survivor-global true
+  - /lp user ztuhcnik permission set moontitles.survivor-global true
+  - /lp user SINTA permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user gruc permission set moontitles.survivor-global true
+  - /lp user KLauncher_koymqf permission set moontitles.survivor-global true
+  - /lp user twentepups permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user 1_Tanjiro_2 permission set moontitles.survivor-global true
+  - /lp user mr_masha permission set moontitles.survivor-global true
+  - /lp user c_heal_7752 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user DevDark permission set moontitles.survivor-global true
+  - /lp user okCat permission set moontitles.survivor-global true
+  - /lp user BOGOMOL permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user ChaosLeader permission set moontitles.survivor-global true
+  - /lp user netboom_363 permission set moontitles.survivor-global true
+  - /lp user Grifkiri permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Caeser_1 permission set moontitles.survivor-global true
+  - /lp user games1O46 permission set moontitles.survivor-global true
+  - /lp user Free_de_la_hoya_ permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user zeon permission set moontitles.survivor-global true
+  - /lp user Avatar_Fedor permission set moontitles.survivor-global true
+  - /lp user katocik permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Nanachi permission set moontitles.survivor-global true
+  - /lp user _KoFe_LoVe1_ permission set moontitles.survivor-global true
+  - /lp user sedret_retr permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user psid_byy permission set moontitles.survivor-global true
+  - /lp user qwexer2236 permission set moontitles.survivor-global true
+  - /lp user damalt permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user nikitos10 permission set moontitles.survivor-global true
+  - /lp user Nuris776 permission set moontitles.survivor-global true
+  - /lp user f12_ permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user worthyskeleton permission set moontitles.survivor-global true
+  - /lp user Leon1212 permission set moontitles.survivor-global true
+  - /lp user vlad235787 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Highzzy permission set moontitles.survivor-global true
+  - /lp user dmefj3bi4g42ug2 permission set moontitles.survivor-global true
+  - /lp user supdop permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user 12ds permission set moontitles.survivor-global true
+  - /lp user Ultragamer527 permission set moontitles.survivor-global true
+  - /lp user byt1k permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user DEDWARDEN permission set moontitles.survivor-global true
+  - /lp user Semik_vozdym permission set moontitles.survivor-global true
+  - /lp user Valhalla_DEF_001 permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user papaya228 permission set moontitles.survivor-global true
+  - /lp user WiaR_VR permission set moontitles.survivor-global true
+  - /lp user Gopniksasun permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user night69 permission set moontitles.survivor-global true
+  - /lp user Kolay778 permission set moontitles.survivor-global true
+  - /lp user viki_pon permission set moontitles.survivor-global true
+  - $delay$<20>
+  - /lp user Thunderray6 permission set moontitles.survivor-global true
+  - /lp user ztuhcnik permission set moontitles.survivor-global true
+  - /lp user gruc permission set moontitles.survivor-global true
+
+
+
+  permission-node: top.giverewardtop
+  permission-error: 'Unknown command. Type "/help" for help.'
+'reward_for_top_duels':
+  command: /giverewardtopduels
+  type: RUN_COMMAND
+  runcmd:
+  - /points give %ajlb_lb_duels_rating_1_alltime_name% 2000
+  - /points give %ajlb_lb_duels_rating_2_alltime_name% 1500
+  - /points give %ajlb_lb_duels_rating_3_alltime_name% 1000
+  - $delay$<90>
+  - /ajl reset duels_rating
+  - /ajl reset duels_rating
+  permission-node: top.giverewardtop
+  permission-error: 'Unknown command. Type "/help" for help.'
+'randomscrolls':
+  command: /randomscrolls
+  type: RUN_CONSOLE_RANDOM
+  runcmd:
+  - esg give scroll korra $arg1 1
+  - esg give scroll azula $arg1 1
+  - esg give scroll roku $arg1 1
+  - esg give scroll appa $arg1 1
+  - esg give scroll suyuki $arg1 1
+  - esg give scroll taili $arg1 1
+  - esg give scroll gau $arg1 1
+  - esg give scroll spirit_sovoliki $arg1 1
+  - esg give scroll bumi $arg1 1
+  - esg give scroll aang $arg1 1
+  permission-node: reward.randomscrolls
+  permission-error: 'Unknown command. Type "/help" for help.'
+  register: true
+'randomtalismans':
+  command: /randomtalismans
+  type: RUN_CONSOLE_RANDOM
+  runcmd:
+  - esg give totem totem_azulon $arg1 1
+  - esg give totem totem_gippo $arg1 1
+  - esg give totem totem_dzunho $arg1 1
+  - esg give totem totem_aiai $arg1 1
+  - esg give totem totem_dzindzhy $arg1 1
+  - esg give totem totem_giaco $arg1 1
+  - esg give totem totem_ganbat $arg1 1
+  - esg give totem totem_kanyo $arg1 1
+  - esg give totem totem_kai $arg1 1
+  - esg give totem totem_airo $arg1 1
+  permission-node: reward.randomtalismans
+  permission-error: 'Unknown command. Type "/help" for help.'
+  register: true
+'stats_don_menu':
+  command: /stats_don_menu
+  type: TEXT
+  text:
+  - 'Игрок $arg1 зашёл в донат меню привилегий!'
+  register: true
+'stats_elem_menu':
+  command: /stats_elem_menu
+  type: TEXT
+  text:
+  - 'Игрок $arg1 зашёл в меню элементов!'
+  register: true
+
+one_time_command:
+ command: /V3L0m_33%12
+ type: 
+  - RUN_CONSOLE
+  - RUN_COMMAND
+ runcmd:
+ - "$Script$%if%$PlayerData%one_time_command%!=used"
+ - "$text$&aПРОИЗОШЁЛ ВЗЛОМ &c&lПОПЫ!"
+ - /eco give $player 1
+ - "$Script$%PlayerData%one_time_command=used"
+ - "$Script$%else%"
+ - "$text$&cВы уже взламывали попу!"
+ permission-required: false
+ 
+one_time_command2:
+ command: /V3Lom_33%12
+ type: 
+  - RUN_CONSOLE
+  - RUN_COMMAND
+ runcmd:
+ - "$Script$%if%$PlayerData%one_time_command%!=used"
+ - "$text$&aПРОИЗОШЁЛ ВЗЛОМ &c&lПОПЫ!"
+ - /eco give $player 1
+ - "$Script$%PlayerData%one_time_command=used"
+ - "$Script$%else%"
+ - "$text$&cВы уже взламывали попу!"
+ permission-required: false
+'christmas_magic':
+  command: /christmas_magic
+  type: RUN_CONSOLE
+  runcmd:
+  - /b add Christmas $player
+  permission-node: b.add.christmas_magic
+  permission-error: '&eДля открытия этой стихии тебе нужно пройти квест на /warp newyear!'
+  
+'buggive':
+  command: /buggive
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - elementlastcmd sendraw $arg1 elementgift give $arg1 thx_bug_reward elements:$arg2 shulkers:0
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 выдано $arg2 элементов!'
+  permission-node: command.buggive
+  permission-error: 'Unknown command. Type "/help" for help.'
+  register: true
+  
+#gift_aang:
+# command: /aang
+# type: 
+#  - RUN_CONSOLE
+#  - RUN_COMMAND
+# runcmd:
+# - "$Script$%if%$PlayerData%gift_aang%!=used"
+# - "$text$&eПодарок от Стихийного вам выдан!"
+# - "$text$&f"
+# - "$text$Вы получили выделяющийся титул (/titles) &bСтихийный &f+ &d25 ❖ &f+ &6500 монет &f+ &eКит Мага Лавы"
+# - /lp user $player permission set moontitles.aangstih-global true
+# - /p give $player 25
+# - /eco give $player 500
+# - /kit lava $player
+# - "$Script$%PlayerData%gift_aang=used"
+# - "$Script$%else%"
+# - "$text$&cВы уже получали подарок!"
+# permission-required: false

@@ -1,0 +1,30 @@
+Commands:
+  Reload:
+    Description: Reloads the plugin and its configuration.
+  Clear:
+    Description: Clears the chat.
+    Console: CONSOLE
+    Unknown: UNKNOWN
+Messages:
+  Commands:
+    Reload:
+      Success: '&aConfig was reloaded.'
+    Clear:
+      Success: '&aЧат очищен '
+  Chat:
+    AdDetected: '&cРеклама запрещена!'
+    BlockedWord: '&сПлохие слова запрещены!'
+    AdNotify: "&c%player tried to write an ad in chat. He wrote: \n&a %message"
+    NoOneListens: '&cNo players are near you to hear you talking! Use the ranged mode
+      to chat.'
+  CommandResult:
+    NoPermission: '&4[ERROR] &7You don''t have permission for this! &c(%perm)'
+    WrongUsage: '&c[ERROR] &7Wrong usage! Please type &6%cmd help&7!'
+  AntiSpam:
+    Denied: '&cПодождите %time% сек. прежде чем снова отправлять сообщение.'
+  Player:
+    Join: '%prefix%displayname%suffix &ejoined the game!'
+    Kick: '%prefix%displayname%suffix &ewas kicked from the game!'
+    Quit: '%prefix%displayname%suffix &eleft the game!'
+  UpdateFound: '&a[ChatEx]&7 A new update has been found on SpigotMC. Current version:
+    %oldversion New version: %newversion'

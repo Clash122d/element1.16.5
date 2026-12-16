@@ -1,0 +1,278 @@
+# Сообщения из инвентаря
+confirmation-inventory:
+  title: '&f&l▸ &f&l&nПОДТВЕРЖДЕНИЕ'
+  item_yes:
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTc5YTVjOTVlZTE3YWJmZWY0NWM4ZGMyMjQxODk5NjQ5NDRkNTYwZjE5YTQ0ZjE5ZjhhNDZhZWYzZmVlNDc1NiJ9fX0='
+    name: '&a&lПОДТВЕРДИТЬ'
+    lore:
+      - ''
+      - '&7▶ Кликните, для подтверждения покупки титула. '
+  item_no:
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0='
+    name: '&c&lОТМЕНИТЬ'
+    lore:
+      - ''
+      - '&7▶ Кликните, для отмены покупки титула. '
+inventory-my-titles-title: '&f&l▸ &f&l&nВАШИ ТИТУЛЫ&f&l | Страница {page}'
+inventory-my-titles-item-select:
+  name: '{name}'
+  lore:
+    - ''
+    - ' &fПример: &7{playerName} &r{title} '
+    - ' &fРедкость: &r{rarity}'
+    - ' &fКатегория: &r{category}'
+    - ''
+    - '&7▶ Кликните, чтобы надеть титул. '
+inventory-my-titles-null:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2YTYwZTU3OTlmNGVkYjFiZjUyZGY0OTQ3NGQ3YjQyOGM5NjRlNGE5NDEzMjhlMjQxYTFlYWI5NjAyNTg2OSJ9fX0='
+  name: '&b&lВАШИ ТИТУЛЫ'
+  lore:
+    - " "
+    - "&b▪ &fЗдесь Вы можете выбрать любые "
+    - "&b▪ &fтитулы, которые у Вас имеются. "
+    - ''
+    - '&c✕ Извините, но у Вас нету титулов. '
+inventory-my-titles:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2YTYwZTU3OTlmNGVkYjFiZjUyZGY0OTQ3NGQ3YjQyOGM5NjRlNGE5NDEzMjhlMjQxYTFlYWI5NjAyNTg2OSJ9fX0='
+  name: '&b&lВАШИ ТИТУЛЫ'
+  lore:
+    - " "
+    - "&b▪ &fЗдесь Вы можете выбрать любые "
+    - "&b▪ &fтитулы, которые у Вас имеются. "
+    - ''
+    - "&7▶ &7Кликните, чтобы открыть. "
+inventory-my-titles-item-close:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE2ZWEzNGE2YTZlYzVjMDUxZTY5MzJmMWM0NzFiNzAxMmIyOThkMzhkMTc5ZjFiNDg3YzQxM2Y1MTk1OWNkNCJ9fX0='
+  name: " "
+  lore:
+    - '&c⋘ Вернуться в Меню Титулов '
+    - ''
+inventory-my-titles-item-selected:
+  type:
+  name: '{name}'
+  lore:
+    - ''
+    - ' &fПример: &7{playerName} &r{title} '
+    - ' &fРедкость: &r{rarity}'
+    - ' &fКатегория: &r{category} '
+    - ''
+    - '&7✔ Титул уже надет. '
+inventory-my-titles-item-info:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFkZDRmZTRhNDI5YWJkNjY1ZGZkYjNlMjEzMjFkNmVmYTZhNmI1ZTdiOTU2ZGI5YzVkNTljOWVmYWIyNSJ9fX0'
+  name: '&b&lИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '  &fВсего у Вас &b{count} &fтитул(ов).  '
+    - ''
+inventory-shop-title: '&f&l▸ &f&l&nПОКУПКА&f&l | Страница {page}'
+item-info-shop-inventory:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFkZDRmZTRhNDI5YWJkNjY1ZGZkYjNlMjEzMjFkNmVmYTZhNmI1ZTdiOTU2ZGI5YzVkNTljOWVmYWIyNSJ9fX0'
+  name: '&b&lИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '  &fВаш баланс Элементов: &d{balance} ❖ '
+    - ''
+    - '&b&l➥ &fПокупка на сайте - &b&lEcDonate.ru'
+
+
+inventory-common-close-command: "dm open menu %player%"
+inventory-common-close-item:
+  type: GRAY_STAINED_GLASS_PANE
+  data: 7
+  name: ' '
+  lore:
+    - '&c⋘ Вернуться в Главное Меню '
+    - ''
+
+inventory-shop-item-close:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE2ZWEzNGE2YTZlYzVjMDUxZTY5MzJmMWM0NzFiNzAxMmIyOThkMzhkMTc5ZjFiNDg3YzQxM2Y1MTk1OWNkNCJ9fX0='
+  name: ' '
+  lore:
+    - '&c⋘ Вернуться в Меню Титулов '
+    - ''
+inventory-item-buy:
+  name: '{name}'
+  lore:
+    - ''
+    - ' &fПример: &7{playerName} &r{title} '
+    - ' &fРедкость: &r{rarity}'
+    - ' &fКатегория: &r{category}'
+    - ' &fСтоимость: &d{price} ❖'
+    - ''
+    - '&7▶ Кликните, чтобы купить титул. '
+inventory-item-buy-global:
+  name: '{name}'
+  lore:
+    - ''
+    - '&fПример: &7{playerName} &r{title}'
+    - '&fРедкость: &r{rarity}'
+    - '&fКатегория: &r{category}'
+    - ''
+inventory-item-buy-not-money:
+  name: '{name}'
+  lore:
+    - ''
+    - ' &fПример: &7{playerName} &r{title}'
+    - ' &fРедкость: &r{rarity}'
+    - ' &fКатегория: &r{category}'
+    - ' &fСтоимость: &d{price} ❖'
+    - ''
+    - '&c✕ Извините, но у Вас не хватает ❖ для покупки. '
+inventory-item-bought:
+  name: '{name}'
+  lore:
+    - ''
+    - '&fПример: &7{playerName} &r{title} '
+    - '&fРедкость: &r{rarity}'
+    - '&fКатегория: &r{category}'
+    - ''
+    - '&aКУПЛЕНО'
+    - ''
+    - '&7▶ Кликните, чтобы надеть титул. '
+inventory-item-selected:
+  name: '{name}'
+  lore:
+    - ''
+    - '&fПример: &7{playerName} &r{title} '
+    - '&fРедкость: &r{rarity}'
+    - '&fКатегория: &r{category} '
+    - ''
+    - '&aКУПЛЕНО'
+    - ''
+    - '&7✔ Титул уже надет. '
+inventory-back-item:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmQ2OWUwNmU1ZGFkZmQ4NGU1ZjNkMWMyMTA2M2YyNTUzYjJmYTk0NWVlMWQ0ZDcxNTJmZGM1NDI1YmMxMmE5In19fQ=='
+  name: '&b&lПРЕДЫДУЩАЯ СТРАНИЦА'
+  lore:
+    - '&fНажмите для перехода'
+    - '&fна {page} страницу.'
+inventory-next-item:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTliZjMyOTJlMTI2YTEwNWI1NGViYTcxM2FhMWIxNTJkNTQxYTFkODkzODgyOWM1NjM2NGQxNzhlZDIyYmYifX19'
+  name: '&b&lСЛЕДУЮЩАЯ СТРАНИЦА'
+  lore:
+    - '&fНажмите для перехода'
+    - '&fна {page} страницу.'
+inventory-common-title: '&f&l▸ &f&l&nТИТУЛЫ'
+inventory-common-shop-item:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiZTRiNWI1OTJmZWUyMWE2NWUwZjkwMzAzOGM1MzMzYmUzODgyMzRhNDM3MzFkNGFkZmU1ZDU3ZDM2NDRlNSJ9fX0='
+  name: '&b&lМАГАЗИН'
+  lore:
+    - ''
+    - '&b▪ &fВ данном разделе Вы'
+    - '&b▪ &fсможете приобрести титул '
+    - '&b▪ &fпо душе и вкусу.'
+    - ''
+    - '&7▶ Кликните, чтобы открыть. '
+inventory-common-shop-item-full:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiZTRiNWI1OTJmZWUyMWE2NWUwZjkwMzAzOGM1MzMzYmUzODgyMzRhNDM3MzFkNGFkZmU1ZDU3ZDM2NDRlNSJ9fX0='
+  name: '&b&lМАГАЗИН'
+  lore:
+    - ''
+    - '&b▪ &fВ данном разделе Вы'
+    - '&b▪ &fсможете приобрести титул '
+    - '&b▪ &fпо душе и вкусу!'
+    - ''
+    - '&7✔ У Вас куплены все титулы. '
+inventory-common-item-clear:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU4ZmZiZmQ3ODkwZGZiYTg4NDExNjZkNjg4YzkzYTg4YjZlOGNhYzRkMDI2MDY0NGNhYzlmM2FmZDU3YzYzZSJ9fX0='
+  name: '&b&lУБРАТЬ ТИТУЛ'
+  lore:
+    - ''
+    - '&b▪ &fКликнув сюда, Вы уберёте'
+    - '&b▪ &fс себя установленный титул.'
+    - ''
+    - '&7▶ Кликните, чтобы убрать титул. '
+inventory-item-buy-not-permission:
+  name: '{name}'
+  lore:
+    - ''
+    - '&fПример: &7{playerName} &r{title} '
+    - '&fРедкость: &r{rarity}'
+    - '&fКатегория: &r{category}'
+    - '&fСтоимость: &d{price} ❖'
+    - ''
+    - '&c✕ Извините, недоступно для покупки. '
+inventory-common-item-clear-null:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU4ZmZiZmQ3ODkwZGZiYTg4NDExNjZkNjg4YzkzYTg4YjZlOGNhYzRkMDI2MDY0NGNhYzlmM2FmZDU3YzYzZSJ9fX0='
+  name: '&b&lУБРАТЬ ТИТУЛ'
+  lore:
+    - ''
+    - '&b▪ &fКликнув сюда, Вы уберёте'
+    - '&b▪ &fс себя установленный титул.'
+    - ''
+    - '&c✕ Извините, но у вас не установлен титул. '
+inventory-common-item-my-info:
+  type: CHEST
+  name: '&6&lВАША ИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '&6▪ &fУстановленный титул: &r{title} '
+    - '&6▪ &fРедкость: &r{rarity}'
+    - '&6▪ &fКатегория: &r{category}'
+    - ''
+    - '&6▪ &fВ данный момент вы выглядите так: '
+    - '  &7{playerName} &r{title}'
+    - ''
+inventory-common-item-my-info-null:
+  type: CHEST
+  name: '&6&lВАША ИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '&6▪ &fУстановленный титул: &cТитулов нет.'
+    - ''
+    - '&6▪ &fВ данный момент вы выглядите так: '
+    - '  &7{playerName}'
+    - ''
+inventory-common-item-my-info-not-select:
+  type: CHEST
+  name: '&6&lВАША ИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '&6▪ &fУстановленный титул: &cНе выбран.'
+    - ''
+    - '&6▪ &fВ данный момент вы выглядите так: '
+    - '  &7{playerName}'
+    - ''
+
+inventory-shop-categories-title: "&f&l▸ &f&l&nКАТЕГОРИИ ТИТУЛОВ&f&l | Страница {page}"
+inventory-shop-categories-close:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE2ZWEzNGE2YTZlYzVjMDUxZTY5MzJmMWM0NzFiNzAxMmIyOThkMzhkMTc5ZjFiNDg3YzQxM2Y1MTk1OWNkNCJ9fX0='
+  name: ' '
+  lore:
+    - '&c⋘ Вернуться в Меню Титулов '
+    - ''
+item-categories-shop-inventory:
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFkZDRmZTRhNDI5YWJkNjY1ZGZkYjNlMjEzMjFkNmVmYTZhNmI1ZTdiOTU2ZGI5YzVkNTljOWVmYWIyNSJ9fX0'
+  name: '&b&lИНФОРМАЦИЯ'
+  lore:
+    - ''
+    - '  &fВаш баланс Элементов: &d{balance} ❖ '
+    - ''
+    - '&b&l➥ &fПокупка на сайте - &b&lEcDonate.ru'
+inventory-item-category:
+  name: '{name}'
+  lore:
+    - ''
+    - '&7▶ Кликните, чтобы открыть категорию. '
+
+glass-item:
+  type: LIGHT_BLUE_STAINED_GLASS_PANE
+  data: 3
+  name: " &b&l⚡ "
+glass-item-confirm:
+  type: WHITE_STAINED_GLASS_PANE
+  data: 0
+  name: " &b&l⚡ "
+
+inventory-common-command-item:
+  enabled: false
+  skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlNWFkOTQ0NWZkN2RhNmU5YzNmN2UyZTE5YWVkNGFiYjI3NmE3YTUyNzNlYmQ5ZjdlMjY5ZmViYzEzOTFjZCJ9fX0='
+  name: "&b&lЗАДАНИЯ"
+  lore:
+    - " "
+    - "&b▪ &fВыполняй задания и получай "
+    - "&b▪ &fкейсы открывая новые титулы! "
+    - "&b▪ &fБыстрая команда — &b&l/tasks "
+    - " "
+    - "&7▶ &7Кликните, чтобы открыть. "
+  command: "tasks open %name%"

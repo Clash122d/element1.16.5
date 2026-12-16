@@ -1,0 +1,4 @@
+blacklisted-entities:
+- ENDER_DRAGON
+- PLAYER
+hologram-update-rate: 20 мсек

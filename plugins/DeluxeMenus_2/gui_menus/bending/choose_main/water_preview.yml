@@ -1,0 +1,477 @@
+menu_title: '&9&l&nПРЕДПРОСМОТР СПОСОБНОСТЕЙ ВОДЫ'
+size: 44
+items:
+  "FrostBreath":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lFrostBreath &7/ &9&lЛедяное Дыхание "
+    lore:
+        - "&9Эта способность позволит Вам замораживать"
+        - "&9Ваших врагов в льдинки и покрывать "
+        - "&9всё вокруг снегом."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "Drain":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lDrain &7/ &9&lУтечка "
+    lore:
+        - "&9Вы получаете влагу из растений, с помощью "
+        - "&9которой можете атаковать, или наполнять"
+        - "&9вёдра и бутылки."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Вы можете нажать ЛКМ после получения влаги "
+        - "&f&o   для атаки или положить пустое ведро"
+        - "&f&o   в инвентарь, чтобы наполнить его."
+  "WakeFishing":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWakeFishing &7/ &9&lБодрая Рыбалка "
+    lore:
+        - "&9Вы очень легко можете ловить рыбу. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на воду. "
+  "IceWall":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceWall &7/ &9&lЛедяная Стена "
+    lore:
+        - "&9Благодаря этой способности, вы обладаете "
+        - "&9возможностью возводить большие"
+        - "&9защитные стены из льда."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на воду или снег. "
+        - "&f&o   Сломать стену можно просто "
+        - "&f&o   нажав на неё Shift. "
+  "IceClaws":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceClaws &7/ &9&lЛедяной Коготь "
+    lore:
+        - "&9С помощью этой способности, Вы можете "
+        - "&9вытягивать воду прямо из воздуха и "
+        - "&9атаковать врагов маленьким когтём!"
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift и далее нажмите ЛКМ. "
+  "IceBlast":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceBlast &7/ &9&lЛедяной Выстрел"
+    lore:
+        - "&9Используя эту способность, Вы можете"
+        - "&9бросить кусок льда в вашего противника."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на лёд и далее нажмите ЛКМ. "
+  "FrostTrap":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lFrostTrap &7/ &9&lМорозная Ловшука "
+    lore:
+        - "&9Создает вокруг Вас ледяную ловушку, которая ранит "
+        - "&9и замедляет врагов пытающихся подойти к Вам."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на воду нажмите ЛКМ, затем нажмите Shift. "
+  "FrostCuffs":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lFrostCuffs &7/ &9&lЛедяные Наручники "
+    lore:
+        - "&9Благодаря этой способности, Вы можете ослабить "
+        - "&9своих врагов запуская в них ледяные наручники!"
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на источник воды нажмите "
+        - "&f   Shift, затем нажмите ЛКМ. "
+  "WaterManipulation":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterManipulation &7/ &9&lВодничёк "
+    lore:
+        - "&9Вы создаете маленький и проворливый водничёк  "
+        - "&9который нанесёт урон вашему противнику."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на источник воды и далее "
+        - "&f   нажмите ЛКМ. "
+        - "&f&o   Кроме того, направлением потока "
+        - "&f&o   можно управлять, просто нажимая ЛКМ"
+        - "&f&o   в нужную сторону во время его полёта. "
+  "OctopusForm":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lOctopusForm &7/ &9&lВодяной Осьминог"
+    lore:
+        - "&9Вы создаете водяную форму осьминога с его "
+        - "&9опасными щупальцами, которые наносят урон. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ на источник воды и далее "
+        - "&f   зажмите Shift. "
+        - "&f&o   Во время формы осьминога, вы можете "
+        - "&f&o   атаковать противников которые находятся "
+        - "&f&o   в близи с вашими щупальцами, просто "
+        - "&f&o   нажимая ЛКМ по ним."
+  "Surge":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lSurge &7/ &9&lВсплеск"
+    lore:
+        - "&9Эта способность создаёт большую волну "
+        - "&9воды, которая отталкивает противников"
+        - "&9и может даже заморозить их."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на источник воды и далее "
+        - "&f   нажмите ЛКМ. "
+        - "&f&o   Во время того как волна летит рядом с "
+        - "&f&o   противником, Вы можете заморозить её, "
+        - "&f&o   просто нажав Shift когда волна будет "
+        - "&f&o   рядом с врагом."
+  "PhaseChange":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lPhaseChange &7/ &9&lФазовый Переход"
+    lore:
+        - "&9Благодаря этой способности Вы можете"
+        - "&9замораживать воду и размораживать лёд."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ на воду. "
+        - " "
+        - "&f2) Зажмите Shift на лёд. "
+  "WaterBubble":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterBubble &7/ &9&lВоздушный Пузырь"
+    lore:
+        - "&9Эта способность позволит вам создавать воздушный "
+        - "&9пузырь, убирая воду, которая находится рядом с вами! "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите Shift в воде."
+        - " "
+        - "&f2) Нажмите ЛКМ в воде."
+  "HealingWaters":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lHealingWaters &7/ &9&lЦелительные Воды"
+    lore:
+        - "&9Позволяет вылечить себя или другого"
+        - "&9игрока, если Вы находитесь в воде."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Находясь в воде зажмите Shift."
+        - ""
+        - "&f2) Находясь в воде зажмите Shift и "
+        - "&f   нажмите ПКМ по игроку. "
+  "IceSpike":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceSpike &7/ &9&lЛедяной Шип"
+    lore:
+        - "&9Используя эту способность, Вы можете"
+        - "&9метать ледяные шипы, и возводить их на льду. "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите Shift на источник воды и далее "
+        - "&f   нажмите ЛКМ. "
+        - "&f&o   Кроме того, направлением шипа можно "
+        - "&f&o   управлять просто нажимая ЛКМ в нужную "
+        - "&f&o   сторону во время его полёта. "
+        - " "
+        - "&f2) Рядом со льдом нажмите Shift, несмотря "
+        - "&f   на воду или лёд.  "
+        - "&f&o   Также Вы можете нажать ЛКМ на лёд, чтобы  "
+        - "&f&o   возвести шип.  "
+  "HydroTherapy":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lHydroTherapy &7/ &9&lГидро-Терапия "
+    lore:
+        - "&9Позволяет Вам провести водные процедуры, "
+        - "&9излечив самого себя или Вашего союзника."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Смотря на воду нажмите ЛКМ, "
+        - "&f   а затем зажмите Shift."
+        - " "
+        - "&f2) Смотря на воду нажмите ЛКМ, а затем"
+        - "&f   посмотрите на союзника и зажмите Shift. "
+  "WaterSpout":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterSpout &7/ &9&lВодный Стояк "
+    lore:
+        - "&9Очень полезная способность"
+        - "&9для передвижения по воде."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Находясь в воде нажмите ЛКМ в любом "
+        - "&f   направлении кроме воды. "
+        - "&f&o   Нажимайте пробел для того чтобы подняться "
+        - "&f&o   выше, а Shift для того чтобы опуститься. "
+        - " "
+        - "&f2) Нажмите ЛКМ на источник воды, и потом "
+        - "&f   зажмите Shift, после чего отпустите Shift. "
+  "Torrent":
+    material: paper
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lTorrent &7/ &9&lПоток"
+    lore:
+        - "&9Благодаря этой способности Вы можете "
+        - "&9замораживать, далеко отталкивать и "
+        - "&9наносить урон."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ на источник воды, и потом "
+        - "&f   зажмите Shift, после чего нажмите ЛКМ "
+        - "&f   в нужное направление. "
+        - "&f&o   Кроме того, вы можете заморозить летящую"
+        - "&f&o   воду, просто нажав ЛКМ, когда она будет "
+        - "&f&o   около вашей цели."
+        - " "
+        - "&f2) Нажмите ЛКМ на источник воды, и потом "
+        - "&f   зажмите Shift, после чего отпустите Shift. "
+  "WaterArms":
+    material: paper
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterArms &7/ &9&lВодяные Руки"
+    lore:
+        - "&9Используя эту способность, Вы создаёте самые "
+        - "&9настоящие водяные руки, которые имитируют "
+        - "&9обычные, позволяя делать полезные приёмы! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift смотря на источник воды."
+        - " "
+        - "&7Описание способностей:"
+        - "&f Pull – притянуть врага. &8Нажмите ЛКМ для "
+        - "&f Punch – ударить врага. &8Нажмите ЛКМ для активации."
+        - "&f Grapple – притягивет вас. &8Нажмите ЛКМ. "
+        - "&f Grab – захватывает врага в руки. &8Нажмите ЛКМ для "
+        - "&f                                  &8захвата, и после "
+        - "&f                                  &8захвата, еще раз "
+        - "&f                                  &8нажмите ЛКМ чтобы "
+        - "&f                                  &8отпустить врага. "
+        - "&f Freeze – стреляйте льдом из рук. &8Нажмите ЛКМ "
+        - "&f                                  &8для выстрела. "
+        - "&f Spear – ледяное копье. &8Нажмите ЛКМ для выстрела. "
+  "IceWave":
+    material: map
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceWave &7/ &9&lЛедяная Волна &dCOMBO"
+    lore:
+        - "&9Вы замораживаете обычную волну и превращаете её в"
+        - "&9ледяную, которая замораживает врагов и наносит им урон! "
+        - " "
+        - "&7Использование:"
+        - "&fСделайте с помощью WaterSpout волну > PhaseChange (Нажмите ЛКМ) "
+  "Maelstrom":
+    material: map
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lMaelstrom &7/ &9&lВодоворот &dCOMBO"
+    lore:
+        - "&9Благодаря этому комбо, Вы можете создать водоворот"
+        - "&9который будет утягивать к себе любого игрока или моба. "
+        - " "
+        - "&7Использование:"
+        - "&fWaterBubble (Погрузитесь в воду и зажмите Shift) > "        
+        - "&fTorrent (Нажмите ЛКМ 2 раза) "
+  "WaterBlock":
+    material: map
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterBlock &7/ &9&lВодяной Блок &dCOMBO"
+    lore:
+        - "&9Благодаря этому комбо, Вы можете"
+        - "&9заблокировать летящую на вас атаку водой. "
+        - " "
+        - "&7Использование:"
+        - "&fКогда вас атакуют с помощью воды используйте: "
+        - "&fPhaseChange (Зажмите Shift) > PhaseChange (Нажмите ЛКМ) "
+  "IceCatapult":
+    material: map
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceCatapult &7/ &9&lЛедяная Катапульта &dCOMBO"
+    lore:
+        - "&9Ледяная Катапульта толкает вас вверх, а враги получают шипы! "
+        - " "
+        - "&7Использование:"
+        - "&fВстаньте на лёд > WaterSpout (Нажмите Shift) >"
+        - "&fIceSpike (Нажмите Shift) "
+  "Mist":
+    material: map
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lMist &7/ &9&lЛедяной Туман &dCOMBO"
+    lore:
+        - "&9Вы исчезаете в ледяном тумане, и невидимы для игроков."
+        - " "
+        - "&7Использование:"
+        - "&fPhaseChange (Нажмите Shift) > PhaseChange (Зажмите Shift) > "
+        - "&fTorrent (Нажмите ЛКМ)"
+  "Shatter":
+    material: map
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lShatter &7/ &9&lРаздробление &dCOMBO"
+    lore:
+        - "&9Вы создаёте сферу из льда, а затем разбиваете"
+        - "&9её, разбрасывая куски вокруг. "
+        - " "
+        - "&7Использование:"
+        - "&fPhaseChange (Нажмите ЛКМ) > Torrent (Зажмите Shift) > "
+        - "&fIceSpike (Отпустите Shift) "
+  "WaterGimbal":
+    material: map
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterGimbal &7/ &9&lВодный Кардан &dCOMBO"
+    lore:
+        - "&9Благодаря этому комбо, вы создате 2 опасных водных потока."
+        - " "
+        - "&7Использование:"
+        - "&fTorrent (Нажмите Shift 2 раза) > OctopusForm (Зажмите Shift) >"
+        - "&fOctopusForm (Кликайте ЛКМ) "
+  "IceBullet":
+    material: map
+    slot: 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lIceBullet &7/ &9&lЛедяная Пушка &dCOMBO"
+    lore:
+        - "&9Вы создаёте большой ледяной защитный купол, "
+        - "&9из которого можете стрелять по врагам!"
+        - " "
+        - "&7Использование:"
+        - "&fWaterBubble (Нажмите Shift) > IceBlast (Зажмите Shift) > "
+        - "&fДождитесь формирования льда > Затем кликайте ЛКМ и ПКМ "
+  "WaterFlow":
+    material: map
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lWaterFlow &7/ &9&lВодный Поток &dCOMBO"
+    lore:
+        - "&9Опытные маги воды изобрели более мощные потоки воды,"
+        - "&9благодаря которым они увеличивают свою скорость! "
+        - " "
+        - "&7Использование:"
+        - "&fWaterManipulation (Нажмите Shift) > Torrent (Нажмите Shift) > "
+        - "&fTorrent (Зажмите Shift) > WaterManipulation (Отпустите Shift) "
+  "Skate":
+    material: map
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lSkate &7/ &9&lХолодный Бег &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fЭта способность даёт возможность "
+        - "&fочень быстро бегать по льду."
+  "FastSwim":
+    material: map
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lFastSwim &7/ &9&lПлавун &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fБлагодаря этой способности вы можете быстро плавать, "
+        - "&fпросто зажмите Shift в воде."
+  "exit":
+    material: cyan_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в меню Выбора Стихии"
+    left_click_commands:
+      - '[openguimenu] choose_menu'

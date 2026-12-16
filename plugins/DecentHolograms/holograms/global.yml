@@ -1,0 +1,44 @@
+location: spawn:227.5:53.5:208.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&bПолезные команды:'
+    height: 0.33
+  - content: ''
+    height: 0.25
+  - content: Меню сервера - &e&l/menu
+    height: 0.25
+  - content: Бесплатные награды – &e&l/free
+    height: 0.25
+  - content: Помощь по серверу – &e&l/help
+    height: 0.25
+  - content: Путеводитель – &e&l/gps
+    height: 0.33
+  - content: Выход со спавна – &e&l/rtp
+    height: 0.25
+  - content: Запрос на телепорт к игроку – &e&l/tpa ник
+    height: 0.33
+  - content: Вызвать игрока на дуэль – &e&l/duel ник
+    height: 0.25
+  - content: Открыть меню стихий – &e&l/b
+    height: 0.25
+  - content: Открыть меню кланов – &e&l/clan
+    height: 0.33
+  - content: Скупщик ресурсов – &e&l/buyer
+    height: 0.25
+  - content: Торговая площадка – &e&l/ah
+    height: 0.25
+  - content: Магазин ценных предметов – &e&l/shop
+    height: 0.33
+  - content: Ознакомиться с донатом – &e&l/don
+    height: 0.25
+  - content: Наши соц.сети – &e&l/links
+    height: 0.33
+  - content: '#ICON: DIAMOND'
+    height: 0.25
+  actions: {}

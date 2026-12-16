@@ -1,0 +1,653 @@
+menu_title: '&c&l&nСТИХИЯ ОГНЯ'
+open_command: bf
+size: 44
+items:
+  "Explode":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lExplode &7/ &c&lВзрывок"
+    lore:
+        - "&cВызовите взрыв там, куда смотрите "
+        - "&cБольшой бум! "
+        - " "
+        - " &c&l☠ &fУрон: &c2 &fед."
+        - " &c&l⚡ &fРадиус: &c2.4 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c4.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] Explode"
+  "Illumination":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lIllumination &7/ &c&lИллюминация"
+    lore:
+        - "&cВключает и отключает факел под ногами. "
+        - " "
+        - " &c&l⌛ &fПерезарядка: &c0.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] Illumination"
+  "FireJet":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireJet &7/ &c&lОгненный Полёт "
+    lore:
+        - "&cВыпускайте огонь позади, чтобы летать."
+        - " "
+        - " &c&l☄ &fДлительность: &c2 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c7 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireJet"
+  "FireBreath":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBreath &7/ &c&lОгненное Дыхание"
+    lore:
+        - "&cПодожгите врагов дыханием огня."
+        - " "
+        - " &c&l☠ &fУрон: &c1-2 &fед."
+        - " &c&l☄ &fДлительность: &c3 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireBreath"
+  "FireBall":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBall &7/ &c&lОгненный Шарик"
+    lore:
+        - "&cЗапустите маленький огненный шар."
+        - " "
+        - " &c&l☠ &fУрон: &c3 &fед."
+        - " &c&l⌛ &fПерезарядка: &c3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireBall"
+  "FireDisc":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireDisc &7/ &c&lОгненный Диск"
+    lore:
+        - "&cБросьте вращающийся огненный диск во врага. "
+        - " "
+        - " &c&l☠ &fУрон: &c1.5 &fед."
+        - " &c&l⌛ &fПерезарядка: &c1.7 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Направляйте диск взглядом."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireDisc"
+  "FireVortex":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireVortex &7/ &c&lОгненный Вихрь"
+    lore:
+        - "&cВраги получат поджигающий отпор! "
+        - " "
+        - " &c&l☠ &fУрон: &c0.5 &fед."
+        - " &c&l⚡ &fРадиус: &c6 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c20 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireVortex"
+  "WallOfFire":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lWallOfFire &7/ &c&lОгненная Стена"
+    lore:
+        - "&cСоздайте огненную стену для атаки или защиты. "
+        - " "
+        - " &c&l☠ &fУрон: &c1 &fед."
+        - " &c&l☄ &fДлительность: &c5 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c11 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] WallOfFire"
+  "FireComet":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireComet &7/ &c&lОгненная Комета"
+    lore:
+        - "&cСоздайте взрывную комету, сносящую всё на пути. "
+        - " "
+        - " &c&l★ &fПодготовка: &c5 &fсек."
+        - " &c&l☠ &fУрон: &c12 &fед."
+        - " &c&l⚡ &fРадиус: &c5 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c30 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Направляйте комету взглядом. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireComet"
+  "Combustion":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lCombustion &7/ &c&lОгненная Ракета"
+    lore:
+        - "&cВзрывоопасня дальнобойная ракета. "
+        - " "
+        - " &c&l★ &fПодготовка: &c1.5 &fсек."
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l⚡ &fРадиус: &c3 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Направляйте ракету взглядом."
+        - "&f&o   ЛКМ взрывает её.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] Combustion"
+  "FireSpear":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireSpear &7/ &c&lОгненное копьё"
+    lore:
+        - "&cВы создаёте копье из огня и пронзаете им врагов. "
+        - " "
+        - " &c&l☠ &fУрон: &c7 &fед."
+        - " &c&l⌛ &fПерезарядка: &c15 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireSpear"
+  "FireShots":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireShots &7/ &c&lПули Огня"
+    lore:
+        - "&cАтакуйте огненными пулями из своих рук! "
+        - " "
+        - " &c&l☠ &fУрон: &c1.5 &fед."
+        - " &c&l⌛ &fПерезарядка: &c4 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift, а после нажимайте ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireShots"
+  "DragonsBreath":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonsBreath &7/ &c&lДыхание Дракона"
+    lore:
+        - "&cОпасное драконье дыхание с большим радиусом. "
+        - " "
+        - " &c&l☠ &fУрон: &c0.8 &fед."
+        - " &c&l⚡ &fРадиус: &c6 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c12 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, а после нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DragonsBreath"
+  "DragonsComet":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonsComet &7/ &c&lКомета Дракона"
+    lore:
+        - "&cСоздайте разрушительную огненную комету."
+        - " "
+        - " &c&l★ &fПодготовка: &c4 &fсек."
+        - " &c&l☠ &fУрон: &c7 &fед."
+        - " &c&l⚡ &fРадиус: &c3-5 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c75 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, после появления кометы ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DragonsComet"
+  "DragonsScales":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonsScales &7/ &c&lЧешуйка Дракона"
+    lore:
+        - "&cЗащититесь от врагов и откиньте их назад. "
+        - " "
+        - " &c&l☠ &fУрон: &c1-3 &fед."
+        - " &c&l⌛ &fПерезарядка: &c8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ, а потом если хотите, Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DragonsScales"
+  "DragonFire":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonFire &7/ &c&lОгонь Дракона"
+    lore:
+        - "&cПодпитывая силы драконов, Вы стреляете "
+        - "&cмаленькой, но мощной частичкой огня дракона! "
+        - " "
+        - " &c&l★ &fПодготовка: &c3 &fсек."
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l⌛ &fПерезарядка: &c8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления разноцветных "
+        - "&f   частиц, а после нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DragonFire"
+  "Blaze":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lBlaze &7/ &c&lПламя"
+    lore:
+        - "&cВыпустите огонь в одном направлении или вокруг."
+        - " "
+        - " &c&l⌛ &fПерезарядка: &c0.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] Blaze"
+  "FireShield":
+    material: paper
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireShield &7/ &c&lОгненный Щит "
+    lore:
+        - "&cБлокируйте снаряды и магические способности. "
+        - " "
+        - " &c&l⚡ &fРадиус: &c1.5 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c0.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireShield"
+  "FireBlast":
+    material: paper
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBlast &7/ &c&lОгненный Выстрел"
+    lore:
+        - "&cВыстрелите обычным или мощным огнём."
+        - " "
+        - " &c&l★ &fПодготовка: &c3 &fсек."
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l⚡ &fРадиус: &c4 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c1.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireBlast"
+  "FireBurst":
+    material: paper
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireBurst &7/ &c&lОгненный Взрыв"
+    lore:
+        - "&cЭто очень мощная способность."
+        - "&cСоздайте взрыв и охватите всё вокруг огнём! "
+        - " "
+        - " &c&l★ &fПодготовка: &c3.5 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c0 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift до появления частиц, "
+        - "&f   после нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] FireBurst"
+  "HeatControl":
+    material: paper
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lHeatControl &7/ &c&lТемпературный Контроль "
+    lore:
+        - "&cКонтролируйте температуру для разных целей. "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ смотря на лёд. "
+        - " "
+        - "&f2) Нажмите Shift рядом с огнём. "
+        - " "
+        - "&f3) Зажмите Shift с едой в руках. "
+        - " "
+        - "&f4) Когда горите, переключитесь на способку. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] HeatControl"
+  "DragonSpin":
+    material: paper
+    slot: 21
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lSECRET ABILITY"
+    lore:
+        - "&c&kdasdasdasd"
+        - " "
+        - " &c&l☠ &fУрон: &c2 &fед."
+        - " &c&l⚡ &fРадиус: &c6 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c40 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DragonSpin"
+  "DragonsSlam":
+    material: map
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonsSlam &7/ &c&lДраконий Бой &dCOMBO"
+    lore:
+        - "&cВыпустите мощный круговой удар. "
+        - " "
+        - " &c&l☠ &fУрон: &c4.5 &fед."
+        - " &c&l⚡ &fРадиус: &c<15 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fDragonsComet (Нажмите ПКМ по блоку) > DragonsScales (Нажмите Shift) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "FireSwirl":
+    material: map
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireSwirl &7/ &c&lОгненное Сверло &dCOMBO"
+    lore:
+        - "&cЗапустите сверло во врагов и нанесите урон."
+        - " "
+        - " &c&l☠ &fУрон: &c5 &fед."
+        - " &c&l⌛ &fПерезарядка: &c2 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Зажмите Shift) > FireShots (Нажмите ЛКМ 2 раза) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "FireSpin":
+    material: map
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireSpin &7/ &c&lОгненный Спин &dCOMBO"
+    lore:
+        - "&cНанесите урон и оттолкните врагов. "
+        - " "
+        - " &c&l☠ &fУрон: &c3 &fед."
+        - " &c&l⚡ &fРадиус: &c3 &fблок."
+        - " &c&l⌛ &fПерезарядка: &c5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите ЛКМ 2 раза) > FireShield (Нажмите ЛКМ и сразу Shift)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Boil":
+    material: map
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lBoil &7/ &c&lКипячение Воды &dCOMBO"
+    lore:
+        - "&cПодойдя к воде, вы можете вскипятить её до "
+        - "&cвысокой температуры, нанося урон, кто в ней есть. "
+        - " "
+        - " &c&l☠ &fУрон: &c1 &fед."
+        - " &c&l⌛ &fПерезарядка: &c8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите Shift) > FireBlast (Зажмите Shift) > "
+        - "&fHeatControl (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "JetBlast":
+    material: map
+    slot: 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lJetBlast &7/ &c&lДолговременный Полёт &dCOMBO"
+    lore:
+        - "&cУлучшенный FireJet, работает быстрее и дольше."
+        - " "
+        - " &c&l☄ &fДлительность: &c5 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c12 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireJet (Нажмите Shift 2 раза) > FireShield (Нажмите Shift) > "
+        - "&fFireJet (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "FireKick":
+    material: map
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireKick &7/ &c&lДуга Огня &dCOMBO"
+    lore:
+        - "&cКороткая дуга огня, которая вылетает из ваших ног! "
+        - " "
+        - " &c&l☠ &fУрон: &c3 &fед."
+        - " &c&l⌛ &fПерезарядка: &c6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireBlast (Нажмите ЛКМ 2 раза) > FireBlast (Зажмите Shift) > "
+        - "&fFireBlast (Нажмите ЛКМ) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "JetBlaze":
+    material: map
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lJetBlaze &7/ &c&lРеактивный Полёт &dCOMBO"
+    lore:
+        - "&cЭто комбо не только дольше позволит "
+        - "&cлетать, но и нанесёт урон врагам!"
+        - " "
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l☄ &fДлительность: &c5 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireJet (Нажмите Shift 2 раза) > Blaze (Нажмите Shift) > "
+        - "&fFireJet (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "FireWheel":
+    material: map
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lFireWheel &7/ &c&lКолесо Огня &dCOMBO"
+    lore:
+        - "&cМощная версия огненного колеса, движущаяся по земле"
+        - "&cна большие расстояния и наносящая значительный урон! "
+        - " "
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l⌛ &fПерезарядка: &c6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fFireShield (Зажмите Shift) > Дальше кликните 2 раза ПКМ"
+        - "&fна блок перед собой > Blaze (Отпустите Shift)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzQ5ZDI3MWM1ZGY4NGY4YTNjOGFhNWQxNTQyN2Y2MjgzOTM0MWRhYjUyYzYxOWE1OTg3ZDM4ZmJlMThlNDY0In19fQ==
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJkOTFiNGEwNTI3ZjJmYmNmYWEzNGI1OTlhYzY5YzJjZGExZWYyY2U5YzdmOGJjZjlmNzRiMmIxOTNmMWFjNyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&cОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_fire'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmJlYjI1NDY1NjRhZjRkZjdmN2Y1ODk0MjNmNjgxMDJkZWE2OWNkNDQ2NmIwNTgzYzQ3NGU1YWM2OTNiMmI5OSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&cВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

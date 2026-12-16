@@ -1,0 +1,392 @@
+menu_title: '&f&l▸ &f&l&nИНСТРУМЕНТЫ'
+size: 53
+items:
+  "netherite_pickaxe1":
+    material: netherite_pickaxe
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lК&#CC1000&lи&#D12000&lр&#D62F00&lк&#DB3F00&lа &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность X&f "
+        - "&e– Удача V "
+        - "&e– Починка&f "
+        - "&e– Прочность V&f "
+        - "&e– Автоплака I&f "
+        - "&e– Притяжение I&f "
+        - "&e– Фильтрация I&f "
+        - "&e– Неразрушимость I&f "
+        - "&e– Бонус опыт III&f "
+        - "&e– Бур II&f "
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - "[console] give %player_name% netherite_pickaxe 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"v:5\":0,\"k:0\":\"tool_save\",\"v:2\":2,\"v:1\":4,\"v:3\":1,\"v:4\":5,\"v:0\":3,\"k:1\":\"experience_bonus\",\"k:3\":\"magnetize\",\"k:2\":\"drop_filter\",\"k:4\":\"drill\",\"k:s\":6,\"k:5\":\"autosmelt\"},\"customenchantments:autosmelt\":1,\"customenchantments:drop_filter\":1,\"customenchantments:magnetize\":1,\"customenchantments:experience_bonus\":3,\"customenchantments:tool_save\":1,\"ces:custom_enchantments\":{\"v:5\":1,\"k:0\":\"tool_save\",\"v:2\":1,\"v:1\":3,\"v:3\":1,\"v:4\":2,\"v:0\":1,\"k:1\":\"experience_bonus\",\"k:3\":\"magnetize\",\"k:2\":\"drop_filter\",\"k:4\":\"drill\",\"k:s\":6,\"k:5\":\"autosmelt\"},\"customenchantments:drill\":2},Enchantments:[{id:\"minecraft:efficiency\",lvl:10s},{id:\"minecraft:fortune\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:5s}],display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"К\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CC1000\",\"text\":\"и\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D12000\",\"text\":\"р\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D62F00\",\"text\":\"к\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DB3F00\",\"text\":\"а \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E65F01\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EB6F01\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F07F01\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F58E01\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FA9E01\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Автоплавка I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Притяжение I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Фильтрация I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Неразрушимость I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Бонус опыт III\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Бур II\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Кирка_Власти'
+  "netherite_pickaxe2":
+    material: netherite_pickaxe
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lКирка &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность VII&f "
+        - "&e– Удача IV&f "
+        - "&e– Прочность IV&f "
+        - "&e– Починка&f "
+        - "&e– Автоплавка I&f "
+        - "&e– Бур I&f "
+        - "&e– Неразрушимость I&f "
+        - "&e– Бонус опыт III&f "
+        - " "
+        - "&d◈ &fЦена: &d449 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 449'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 449'
+      - "[console] give %player_name% netherite_pickaxe 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"v:0\":2,\"k:1\":\"experience_bonus\",\"k:0\":\"tool_save\",\"v:2\":3,\"v:3\":1,\"k:2\":\"drill\",\"k:3\":\"autosmelt\",\"v:1\":0,\"k:s\":4},\"customenchantments:autosmelt\":1,\"customenchantments:tool_save\":1,\"ces:custom_enchantments\":{\"v:0\":1,\"k:1\":\"experience_bonus\",\"k:0\":\"tool_save\",\"v:2\":1,\"v:3\":1,\"k:2\":\"drill\",\"k:3\":\"autosmelt\",\"v:1\":3,\"k:s\":4},\"customenchantments:experience_bonus\":3,\"customenchantments:drill\":1},Enchantments:[{id:\"minecraft:efficiency\",lvl:7s},{id:\"minecraft:fortune\",lvl:4s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:4s}],Damage:0,display:{Name:'{\"extra\":[{\"italic\":false,\"color\":\"aqua\",\"text\":\"☄ \"},{\"bold\":true,\"italic\":false,\"color\":\"white\",\"text\":\"Кирка \"},{\"bold\":true,\"italic\":false,\"color\":\"aqua\",\"text\":\"Аватара \"},{\"bold\":false,\"italic\":false,\"color\":\"aqua\",\"text\":\"☄\"}],\"text\":\"\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Бонус опыт III\"}','{\"italic\":false,\"color\":\"gray\",\"text\":\"Автоплавка I\"}','{\"italic\":false,\"color\":\"gray\",\"text\":\"Неразрушимость I\"}','{\"italic\":false,\"color\":\"gray\",\"text\":\"Бур I\"}']}}"
+      - '[console] ep add %player_name% Кирка_Аватара'
+  "netherite_pickaxe3":
+    material: netherite_pickaxe
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&aКирка Земли"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность VI&f "
+        - "&e– Удача III "
+        - "&e– Прочность IV&f "
+        - "&e– Починка&f "
+        - "&e– Автоплавка I&f "
+        - "&e– Бонус опыт II&f "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - "[console] give %player_name% netherite_pickaxe 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"experience_bonus\",\"v:0\":0,\"k:1\":\"autosmelt\",\"v:1\":1,\"k:s\":2},\"customenchantments:autosmelt\":1,\"ces:custom_enchantments\":{\"k:0\":\"experience_bonus\",\"v:0\":2,\"k:1\":\"autosmelt\",\"v:1\":1,\"k:s\":2},\"customenchantments:experience_bonus\":2},Enchantments:[{id:\"minecraft:efficiency\",lvl:6s},{id:\"minecraft:fortune\",lvl:3s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:4s}],Damage:0,display:{Name:'{\"extra\":[{\"italic\":false,\"color\":\"green\",\"text\":\"Кирка Земли\"}],\"text\":\"\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Бонус опыт II\"}','{\"italic\":false,\"color\":\"gray\",\"text\":\"Автоплавка I\"}']}}"
+      - '[console] ep add %player_name% Кирка_Земли'
+  "netherite_pickaxe4":
+    material: netherite_pickaxe
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&dШелкокос"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность VII&f "
+        - "&e– Шелковое касание&f "
+        - "&e– Прочность III&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - "[console] give %player_name% netherite_pickaxe 1 0 {Enchantments:[{id:\"minecraft:efficiency\",lvl:7s},{id:\"minecraft:silk_touch\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:3s}],display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"color\":\"light_purple\",\"text\":\"Шелкокос\"}],\"text\":\"\"}'}}"
+      - '[console] ep add %player_name% Кирка_Шелкокос'
+  "netherite_pickaxe5":
+    material: netherite_pickaxe
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bНерушимая Кирка"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Прочность X&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - "[console] give %player_name% netherite_pickaxe 1 0 {Enchantments:[{id:\"minecraft:unbreaking\",lvl:10s}],HideFlags:1,display:{Name:'{\"extra\":[{\"bold\":false,\"italic\":false,\"color\":\"aqua\",\"text\":\"Нерушимая Кирка\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Прочность X\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Кирка_Неразрушимая'
+  "gold_pickaxe1":
+    material: golden_pickaxe
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&cОстрая Кирка"
+    lore:
+        - " "
+        - "&6*&f Кирка для переноса спавнера."
+        - "  &fЛомается после добычи спавнера. "
+        - " "
+        - "&d◈ &fЦена: &d199 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 199'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 199'
+      - '[console] esg give spawner_pickaxe %player_name%'
+      - '[console] ep add %player_name% Кирка_для_Спавнера'
+  "netherite_pickaxe7":
+    material: netherite_shovel
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lЛ&#CC0F00&lо&#D01D00&lп&#D52C00&lа&#DA3A00&lт&#DE4900&lа &#E86601&lВ&#EC7401&lл&#F18301&lа&#F69101&lс&#FAA001&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность V&f "
+        - "&e– Прочность V&f "
+        - "&e– Удача V&f "
+        - "&e– Починка&f "
+        - "&e– Бур II&f "
+        - "&e– Неразрушимость I&f "
+        - "&e– Бонус опыт III&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - "[console] give %player_name% netherite_shovel 1 0 {PublicBukkitValues:{\"customenchantments:drill\":2,\"ces:custom_enchantments_lore\":{\"v:0\":1,\"k:1\":\"experience_bonus\",\"k:0\":\"tool_save\",\"k:2\":\"drill\",\"v:2\":0,\"v:1\":2,\"k:s\":3},\"customenchantments:tool_save\":1,\"ces:custom_enchantments\":{\"v:0\":1,\"k:1\":\"experience_bonus\",\"k:0\":\"tool_save\",\"k:2\":\"drill\",\"v:2\":2,\"v:1\":3,\"k:s\":3},\"customenchantments:experience_bonus\":3},Enchantments:[{id:\"minecraft:efficiency\",lvl:5s},{id:\"minecraft:fortune\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:5s}],display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"Л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CC0F00\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D01D00\",\"text\":\"п\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D52C00\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DA3A00\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DE4900\",\"text\":\"а \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E86601\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EC7401\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F18301\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F69101\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FAA001\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Бур II\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Неразрушимость I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Бонус опыт III\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Лопата_Власти'
+  "netherite_pickaxe8":
+    material: netherite_axe
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lТ&#CC1000&lо&#D12000&lп&#D62F00&lо&#DB3F00&lр &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Эффективность V&f "
+        - "&e– Прочность V&f "
+        - "&e– Удача V&f "
+        - "&e– Починка&f "
+        - "&e– Неразрушимость I&f "
+        - "&e– Бонус опыт III&f "
+        - " "
+        - "&d◈ &fЦена: &d249 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 249'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 249'
+      - "[console] give %player_name% netherite_axe 1 0 {PublicBukkitValues:{\"customenchantments:experience_bonus\":3,\"ces:custom_enchantments_lore\":{\"k:0\":\"tool_save\",\"v:0\":0,\"k:1\":\"experience_bonus\",\"v:1\":1,\"k:s\":2},\"customenchantments:tool_save\":1,\"ces:custom_enchantments\":{\"k:0\":\"tool_save\",\"v:0\":1,\"k:1\":\"experience_bonus\",\"v:1\":3,\"k:s\":2}},Enchantments:[{id:\"minecraft:efficiency\",lvl:5s},{id:\"minecraft:fortune\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:5s}],display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"Т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CC1000\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D12000\",\"text\":\"п\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D62F00\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DB3F00\",\"text\":\"р \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E65F01\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EB6F01\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F07F01\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F58E01\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FA9E01\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Неразрушимость I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Бонус опыт III\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Топор_Власти'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 49
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

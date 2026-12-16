@@ -1,0 +1,520 @@
+Properties:
+  BendingBoard:
+    Enabled: false
+    Title: Binds
+    EmptySlot: '&o~ Slot %d ~'
+    IndicatorMode: bold
+  MetallicBlocks:
+  - GOLD_BLOCK
+  - IRON_BLOCK
+Abilities:
+  Avatar:
+    EnergyBeam:
+      Enabled: true
+      Cooldown: 40000
+      Duration: 7000
+      Damage: 3
+      Range: 40
+      EasterEgg: true
+    AbilityControl:
+      Cooldown: 90000
+      Duration: 12000
+  Air:
+    Deafen:
+      Enabled: false
+      Cooldown: 10000
+      Duration: 6000
+    GaleGust:
+      Enabled: true
+      Cooldown: 9000
+      Damage: 4
+      Radius: 1
+      Range: 18
+      Knockback: 0.67
+      RedParticlesChance: 0
+      Speed: 1
+      StopOnHitTime: 0
+      StopOnHit: false
+    GaleGustAdm:
+      Enabled: true
+      Cooldown: 11000
+      Damage: 10
+      Radius: 1.7
+      Range: 18
+      Knockback: 0.67
+      RedParticlesChance: 25
+      Speed: 2.2
+      StopOnHitTime: 2
+      StopOnHit: true
+    SonicWave:
+      Enabled: false
+      Cooldown: 4000
+      Range: 25
+      Width: 10
+      Nausea:
+        Duration: 120
+        Power: 2
+    VocalMimicry:
+      Enabled: false
+      Volume: 0.7
+      Pitch: 1
+      SoundBlacklist:
+      - SOUND_NAME_HERE
+    Zephyr:
+      Enabled: true
+      Cooldown: 1000
+      Radius: 4
+    AirSaws:
+      Cooldown: 12000
+      Radius: 20
+      HitBox: 0.8
+      Damage: 5
+      Speed: 1.2
+      SawDistance: 1.6
+      SawRadius: 0.6
+      SawAngleIncrement: 30
+      SawKnockback: 2
+    SoundTherapy:
+      Enabled: true
+      Cooldown: 20000
+      Duration: 6000
+      Radius: 1.5
+      Health: 1
+    HypersonicBeam:
+      Enabled: true
+      Cooldown: 12000
+      ActivationDuration: 1500
+      Duration: 4000
+      Distance: 20
+      HitBox: 1.5
+      Damage: 1.2
+    DiaphragmRoar:
+      Enabled: true
+      Cooldown: 23000
+      Duration: 13000
+      Distance: 12
+      HitBox: 2
+      Damage: 5.5
+      Speed: 1.5
+      KnockBack: 12
+    SoundTrap:
+      Enabled: true
+      Cooldown: 3000
+      Duration: 60000
+      Damage: 6
+    DissonanceTrap:
+      Enabled: true
+      Cooldown: 11000
+      Duration: 60000
+      Damage: 3
+    NoiseBlast:
+      Enabled: true
+      Duration: 15000
+      Cooldown: 10000
+      Radius: 0.5
+      Explosion: 3
+      HitBox: 3
+      Damage: 5
+      Distance: 25
+      Speed: 1
+      Revert: 15000
+    AcousticImpact:
+      Enabled: true
+      Duration: 30000
+      Cooldown: 6000
+      KnockBack: 8
+    BurstBeam:
+      Enabled: true
+      Duration: 14000
+      ActivationDuration: 5000
+      Cooldown: 32000
+      Distance: 10
+      HitBox: 2
+      ExplosionDamage: 3
+      BeamDamage: 0.5
+      Explosion: 2
+      Revert: 15000
+    SonicVortex:
+      Enabled: true
+      Duration: 3500
+      Cooldown: 20000
+      Damage: 0.5
+      Radius: 1.5
+      Range: 10
+      Height: 3
+      Distance: 7
+    Dissonance:
+      Enabled: true
+      Duration: 15000
+      Cooldown: 18000
+      HitBox: 2
+      Distance: 25
+      Speed: 0.8
+      Range: 50
+      ProjectilesCount: 8
+    SoundBlock:
+      Enabled: true
+      Duration: 6000
+      Cooldown: 20000
+      Radius: 2
+      Damage: 0.5
+      MaxHealth: 13
+  Earth:
+    Accretion:
+      Enabled: true
+      Cooldown: 10000
+      Damage: 1
+      Blocks: 8
+      SelectRange: 6
+      RevertTime: 20000
+      ThrowSpeed: 1.6
+    Bulwark:
+      Enabled: true
+      Cooldown: 6000
+      Damage: 1
+      ThrowSpeed: 0.94
+    Crumble:
+      Enabled: true
+      Cooldown: 3000
+      Radius: 6
+      SelectRange: 9
+      RevertTime: 60
+    Dig:
+      Enabled: true
+      Cooldown: 3000
+      Duration: 9999
+      RevertTime: 3500
+      Speed: 0.51
+    EarthKick:
+      Enabled: false
+      Cooldown: 4000
+      Damage: 0.5
+      MaxBlocks: 9
+      LavaMultiplier: 1.5
+    LavaSurge:
+      Enabled: false
+      Cooldown: 4000
+      Damage: 0.5
+      Speed: 1.14
+      SelectRange: 5
+      SourceRadius: 3
+      MaxBlocks: 10
+      Burn:
+        Enabled: true
+        Duration: 3000
+    MagmaSlap:
+      Enabled: true
+      Cooldown: 4000
+      Offset: 1.5
+      Damage: 2
+      Length: 13
+      Width: 1
+      RevertTime: 7000
+    QuickWeld:
+      Enabled: false
+      Cooldown: 1000
+      RepairAmount: 25
+      RepairInterval: 1250
+    Shrapnel:
+      Enabled: false
+      Shot:
+        Cooldown: 2000
+        Damage: 2
+        Speed: 2.3
+      Blast:
+        Cooldown: 8000
+        Shots: 9
+        Spread: 24
+        Speed: 1.7
+    EarthSense:
+      Cooldown: 60000
+      ChargeTime: 4000
+      Duration: 10000
+      Radius: 50
+    Miner:
+      Cooldown: 8000
+      MaxX: 8
+      MaxY: 8
+      MaxZ: 8
+    GoldDigger:
+      Cooldown: 8000
+      MaxX: 8
+      MaxY: 8
+      MaxZ: 8
+    QuickSand:
+      Cooldown: 30000
+      Radius: 12
+      Duration: 12500
+      MaxPlayerDistance: 20
+  Fire:
+    ArcSpark:
+      Enabled: true
+      Speed: 6
+      Length: 7
+      Damage: 1
+      Cooldown: 6500
+      Duration: 4000
+      ChargeTime: 500
+    CombustBeam:
+      Enabled: false
+      Range: 50
+      Cooldown: 3750
+      Minimum:
+        Power: 0.5
+        Angle: 1
+        ChargeTime: 1000
+      Maximum:
+        Power: 2.2
+        Angle: 70
+        ChargeTime: 5000
+      InterruptedDamage: 10
+      RevertTime: 13000
+    ChargeBolt:
+      Enabled: false
+      Damage: 2
+      Cooldown: 8000
+      Speed: 6
+      ChargeTime: 3000
+      BoltRange: 26
+      BlastRadius: 13
+      DischargeBoltCount: 6
+    Electrify:
+      Enabled: false
+      Cooldown: 4000
+      Duration: 7000
+      DamageInWater: 2
+      Slowness: 2
+      Weakness: 1
+    Explode:
+      Enabled: true
+      Cooldown: 4500
+      Damage: 2
+      Radius: 2.4
+      Knockback: 1.94
+      Range: 7.4
+    FireDisc:
+      Enabled: true
+      Cooldown: 1700
+      Damage: 1.5
+      Range: 32
+      Knockback: 0.84
+      Controllable: true
+      RevertCutBlocks: true
+      DropCutBlocks: false
+      CuttableBlocks:
+      - ACACIA_LOG
+      - OAK_LOG
+      - JUNGLE_LOG
+      - BIRCH_LOG
+      - DARK_OAK_LOG
+      - SPRUCE_LOG
+    FireSpear:
+      Cooldown: 15000
+      Radius: 10
+      HitBox: 1.6
+      Damage: 7
+      Speed: 2.5
+    Jets:
+      Enabled: false
+      Cooldown: 8000
+      Duration: 20000
+      FlySpeed: 0.65
+      HoverSpeed: 0.065
+      SpeedThreshold: 2.4
+      DamageThreshold: 4
+      MaxHeight: -1
+  Water:
+    RazorLeaf:
+      Enabled: true
+      Cooldown: 3000
+      Damage: 5
+      Radius: 0.7
+      Range: 24
+      Particles: 300
+    PlantArmor:
+      Enabled: true
+      Cooldown: 10000
+      Duration: -1
+      Durability: 2300
+      SelectRange: 9
+      RequiredPlants: 14
+      Boost:
+        Swim: 3
+        Speed: 2
+        Jump: 2
+      SubAbilities:
+        VineWhip:
+          Cost: 50
+          Cooldown: 1000
+          Damage: 3
+          Range: 18
+        RazorLeaf:
+          Cost: 150
+        LeafShield:
+          Cost: 100
+          Cooldown: 1500
+          Radius: 2
+        Tangle:
+          Cost: 200
+          Cooldown: 7000
+          Radius: 0.45
+          Duration: 3000
+          Range: 18
+        Leap:
+          Cost: 100
+          Cooldown: 1500
+          Power: 1.8
+        Grapple:
+          Cost: 100
+          Cooldown: 2000
+          Range: 30
+          Speed: 2
+        LeafDome:
+          Cost: 400
+          Cooldown: 5000
+          Radius: 6
+        Regenerate:
+          Cooldown: 10000
+          RegenAmount: 200
+    Lumberjack:
+      Cooldown: 8000
+      MaxX: 3
+      MaxY: 10
+      MaxZ: 3
+    Ravager:
+      Cooldown: 8000
+      MaxX: 10
+      MaxY: 10
+      MaxZ: 10
+    RapidGrowth:
+      Cooldown: 8000
+      Radius: 4
+      Delay: 40
+    ExplosiveGrowthAdm:
+      Cooldown: 8000
+      Radius: 10
+      Duration: 10000
+      Prepare: 3000
+    AquaFit:
+      Cooldown: 20000
+      Duration: 3000
+      Radius: 3
+      Knockback: 0.5
+      DamageProtection: 0.5
+  Chi:
+    Jab:
+      Enabled: true
+      Cooldown: 3000
+      MaxUses: 4
+    NinjaStance:
+      Enabled: true
+      Cooldown: 0
+      Stealth:
+        Duration: 5000
+        ChargeTime: 5000
+      SpeedAmplifier: 5
+      JumpAmplifier: 5
+      DamageModifier: 0.75
+  Ice:
+    IceSpit:
+      Cooldown: 15000
+      ChargeTime: 1500
+      Duration: 30000
+      MaxShots: 3
+      Radius: 20
+      Damage: 2
+      Hitbox: 1.6
+      Speed: 1.2
+Passives:
+  Air:
+    Flying:
+      Enabled: false
+      FlySpeed: 0.05
+      Glide:
+        StartSpeed: 0.8
+        MaxSpeed: 1.6
+      Acceleration: 0.001
+      AbilityBlacklist:
+      - Tornado
+      - EarthSmash
+      - Surge
+      - Lightning
+  Earth:
+    LandLaunch:
+      Enabled: true
+      Power: 2
+  Water:
+    Hydrojet:
+      Enabled: false
+      Speed: 8
+  Chi:
+    Dodging:
+      Enabled: true
+      Chance: 8
+    Camouflage:
+      Enabled: true
+Combos:
+  Air:
+    Tailwind:
+      Enabled: true
+      Cooldown: 7000
+      Duration: 10000
+      Speed: 9
+  Earth:
+    RockSlide:
+      Enabled: true
+      Cooldown: 7000
+      Damage: 1
+      Knockback: 0.9
+      Knockup: 0.4
+      Speed: 1.1
+      RequiredRockCount: 6
+      TurningSpeed: 0.086
+      Duration: -1
+  Fire:
+    FlameBreath:
+      Enabled: false
+      Cooldown: 8000
+      Damage: 1.25
+      FireTick: 30
+      Range: 5
+      Duration: 4000
+      Knockback: 0.3
+      Burn:
+        Ground: true
+        Entities: true
+      Rainbow: true
+    TurboJet:
+      Enabled: false
+      Cooldown: 12000
+      Speed: 1.95
+  Water:
+    LeafStorm:
+      Enabled: true
+      Cooldown: 7000
+      PlantArmorCost: 800
+      LeafCount: 10
+      LeafSpeed: 14
+      Damage: 0.5
+      Radius: 6
+    MistShards:
+      Enabled: false
+      Cooldown: 7000
+      Damage: 1
+      Range: 20
+      IcicleCount: 8
+  Chi:
+    ChiblockJab:
+      Enabled: false
+      Cooldown: 5000
+      Duration: 2000
+    FlyingKick:
+      Enabled: true
+      Cooldown: 4000
+      Damage: 2.0
+      LaunchPower: 1.85
+    WeakeningJab:
+      Enabled: false
+      Cooldown: 6000
+      Duration: 4000
+      Modifier: 1.5

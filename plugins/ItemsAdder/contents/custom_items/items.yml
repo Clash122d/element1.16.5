@@ -1,0 +1,237 @@
+info:
+  namespace: custom_items
+items:
+  mending_item:
+    display_name: "&aПузырь кузнеца"
+    lore:
+    - ''
+    - '&fПри нажатии ПКМ полностью ремонтирует'
+    - '&fнадетую броню с зачарованием починка'
+    - ''
+    resource:
+      material: EXPERIENCE_BOTTLE
+      generate: false
+      model_path: minecraft:block/experience_bottle
+  custom_furnace:
+    display_name: "&dСкоропечь"
+    lore:
+    - ''
+    - '&fЭта печь в 3 раза быстрее чем обычная печь.'
+    - ''
+    enchants:
+      - ARROW_FIRE:1
+    item_flags:
+      - HIDE_ENCHANTS
+    resource:
+      material: FURNACE
+      generate: false
+      model_path: minecraft:block/furnace
+  unbreakable_anvil:
+    display_name: "&cНерушимая наковальня"
+    lore:
+    - ''
+    - '&fЭта наковальня не разрушается от использования.'
+    - ''
+    enchants:
+      - ARROW_FIRE:1
+    item_flags:
+      - HIDE_ENCHANTS
+    resource:
+      material: ANVIL
+      generate: false
+      model_path: minecraft:block/anvil
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: ITEM
+  durman:
+    display_name: "&5Дурман"
+    lore:
+    - '&7• Радиус: 10 блоков'
+    - ' '
+    - '&6Дает эффекты противникам:'
+    - '&c— Иссушение III (10сек)'
+    - '&c— Замедление V (5сек)'
+    - '&c— Утомление V (5сек)'
+    - '&c— Слепота (3сек)'
+    - '&c— Тошнота (3сек)'
+    - ' '
+    - '&7Чем ближе цель, тем дольше'
+    - '&7длительность эффектов'
+    resource:
+      material: BLACK_DYE
+      generate: true
+      textures: 
+      - minecraft:item/black_dye.png
+  svetlyachok:
+    display_name: "&eСветлячок"
+    lore:
+    - '&7• Радиус: 10 блоков'
+    - ' '
+    - '&6Дает эффекты противникам:'
+    - '&c— Свечение (30сек)'
+    - '&c— Слепота (1сек)'
+    - ' '
+    - '&7Чем ближе цель, тем дольше'
+    - '&7длительность эффектов'
+    resource:
+      material: GLOWSTONE_DUST
+      generate: true
+      textures: 
+      - minecraft:item/glowstone_dust.png
+  trapka:
+    display_name: "&8Трапка"
+    lore:
+    - ' '
+    - '&cСоздает на время нерушимый куб из'
+    - '&cкоторого невозможно выбраться.'
+    resource:
+      material: POPPED_CHORUS_FRUIT
+      generate: true
+      textures: 
+      - minecraft:item/popped_chorus_fruit.png
+  antimag:
+    display_name: "&dАнтимаг"
+    lore:
+    - '&7• Радиус: 10 блоков'
+    - '&7• Длительность: 30 секунд'
+    - ' '
+    - '&cОтключает полностью магию'
+    - '&cигрокам попавшим под радиус'
+    - '&cпредмета'
+    - ' '
+    - '&7Чем ближе цель, тем дольше'
+    - '&7длительность эффекта'
+    resource:
+      material: END_CRYSTAL
+      generate: true
+      textures: 
+      - minecraft:item/end_crystal.png
+  chronos:
+    display_name: "&6Хронос"
+    lore:
+    - '&7• Радиус: 10 блоков'
+    - '&7• Длительность: 60 секунд'
+    - ' '
+    - '&cУвеличивает задержку всех'
+    - '&cспособностей противника в 2 раза.'
+    - ''
+    - '&7Чем ближе цель, тем дольше'
+    - '&7длительность эффекта'
+    resource:
+      material: PHANTOM_MEMBRANE
+      generate: true
+      textures: 
+      - minecraft:item/phantom_membrane.png
+  tnt_plus:
+    display_name: "&cДинамит+"
+    lore:
+    - ' '
+    - '&fИмеет в 3 раза больший радиус взрыва'
+    resource:
+      material: TNT
+      generate: true
+      textures:
+      - minecraft:block/tnt_bottom.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_top.png
+      - minecraft:block/tnt_side.png
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_NOTE
+          break_particles: ITEM
+  tnt_plus_plus:
+    display_name: "&4Динамит++"
+    lore:
+    - ' '
+    - '&fИмеет в 10 раз больший радиус взрыва'
+    resource:
+      material: TNT
+      generate: true
+      textures:
+      - minecraft:block/tnt_bottom.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_top.png
+      - minecraft:block/tnt_side.png
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_NOTE
+          break_particles: ITEM
+  razrushitel:
+    display_name: "&eРазрушитель"
+    lore:
+    - ' '
+    - '&fРазрушает блок незеритового привата'
+    - '&fи взрывает блоки обсидиана'
+    resource:
+      material: TNT
+      generate: true
+      textures:
+      - minecraft:block/tnt_bottom.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_top.png
+      - minecraft:block/tnt_side.png
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_NOTE
+          break_particles: ITEM
+
+  yaderka:
+    display_name: "&bЯдерка"
+    lore:
+    - ' '
+    - '&fВзрывает блоки в воде, разрушает блоки'
+    - '&fнезеритового привата и обсидиана.'
+    resource:
+      material: TNT
+      generate: true
+      textures:
+      - minecraft:block/tnt_bottom.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_top.png
+      - minecraft:block/tnt_side.png
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_NOTE
+          break_particles: ITEM
+
+  spawnokrad:
+    display_name: "&dСпавнокрад"
+    lore:
+    - ' '
+    - '&fПри взрыве спавнера этим динамитом'
+    - '&fспавнер выпадет с шансом 75%.'
+    resource:
+      material: TNT
+      generate: true
+      textures:
+      - minecraft:block/tnt_bottom.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_side.png
+      - minecraft:block/tnt_top.png
+      - minecraft:block/tnt_side.png
+    specific_properties:
+      block:
+        drop_when_mined: true
+        placed_model:
+          type: REAL_NOTE
+          break_particles: ITEM

@@ -1,0 +1,94 @@
+{
+  "ID": "Combat",
+  "Order": 0,
+  "Name": "Боец",
+  "Icon": {
+    "Material": "stone_axe"
+  },
+  "Description": [
+    "- <red><bold>Урон",
+    "- <green><bold>Регенерация",
+    "- <red><bold>Шипы",
+    "- <blue><bold>Откидывание"
+  ],
+  "MobTypes": [
+    "*"
+  ],
+  "Skills": {
+    "Backpack": {
+      "Upgrades": {
+        "13": {
+          "rows": "+1",
+          "drop": false
+        }
+      }
+    },
+    "Behavior": {
+      "Upgrades": {
+        "7": {
+          "Aggro": false,
+          "Duel": true,
+          "Farm": false,
+          "Friend": false,
+          "Raid": false
+        },
+        "25": {
+          "Aggro": true,
+          "Duel": true,
+          "Farm": false,
+          "Friend": true,
+          "Raid": false
+        }
+      }
+    },
+    "Control": {
+      "Upgrades": {
+        "10": {
+          "Active": true
+        }
+      }
+    },
+    "Damage": {
+      "Upgrades": {
+        "%3>1": {
+          "Damage": "+0.2"
+        }
+      }
+    },
+    "Heal": {
+      "Upgrades": {
+        "27": {
+          "Health": "+1"
+        }
+      }
+    },
+    "Life": {
+      "Upgrades": {
+        "%1>1": {
+          "Health": "+0.12"
+        }
+      }
+    },
+    "Knockback": {
+      "Upgrades": {
+        "10": {
+          "Chance": "+10"
+        },
+        "25": {
+          "Chance": "+20"
+        }
+      }
+    },
+    "Thorns": {
+      "Upgrades": {
+        "20": {
+          "Reflection": "+15",
+          "Chance": "+10"
+        },
+        "35": {
+          "Chance": "+8"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+menu_title: '&c&l&nСТИХИЯ МОЛНИИ'
+size: 44
+items:
+  "Discharge":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDischarge &7/ &c&lРазряд"
+    lore:
+        - "&cВыпустите молниеносные разаряды! "
+        - " "
+        - " &c&l☠ &fУрон: &c3 &fед."
+        - " &c&l⌛ &fПерезарядка: &c5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Discharge'
+  "DragonsBolt":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lDragonsBolt &7/ &c&lМолния Дракона"
+    lore:
+        - "&cБыстрый и мощный удар молнией! "
+        - " "
+        - " &c&l☠ &fУрон: &c8.5 &fед."
+        - " &c&l⌛ &fПерезарядка: &c6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] DragonsBolt'
+  "Redirect":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lRedirect &7/ &c&lМаксимальное Напряжение"
+    lore:
+        - "&cПризовите молнию, зарядитесь "
+        - "&cэнергией и выпустите её наружу. "
+        - " "
+        - " &c&l★ &fПодготовка: &c3 &fсек."
+        - " &c&l☠ &fУрон: &c1 &fед."
+        - " &c&l⚡ &fРадиус: &c4 &fблок."
+        - " &c&l☄ &fДлительность: &c8 &fсек."
+        - " &c&l⌛ &fПерезарядка: &c14 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Не двигайтесь, пока в вас летят "
+        - "&f&o   молнии, иначе получите урон. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Redirect'
+  "LightingBurst":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lLightningBurst &7/ &c&lВзрыв Молний"
+    lore:
+        - "&cСоздайте взрыв молний, "
+        - "&cпоражающий ближайших врагов."
+        - " "
+        - " &c&l★ &fПодготовка: &c4 &fсек."
+        - " &c&l☠ &fУрон: &c9 &fед."
+        - " &c&l⌛ &fПерезарядка: &c25 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LightingBurst'
+  "Lighting":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lLightning &7/ &c&lМолния"
+    lore:
+        - "&cНаносите урон врагам и оглушайте "
+        - "&cих с некоторым шансом."
+        - " "
+        - " &c&l★ &fПодготовка: &c2.5 &fсек."
+        - " &c&l☠ &fУрон: &c4 &fед."
+        - " &c&l⌛ &fПерезарядка: &c0.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Если в вас стреляют молнией, зажмите "
+        - "&f&o   Shift для перенаправления её в врага. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Lighting'
+  "ArcSpark":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lArcSpark &7/ &c&lМолнеиносные Искры"
+    lore:
+        - "&cСтреляйте электрическими искрами, "
+        - "&cнанося урон противникам. "
+        - " "
+        - " &c&l★ &fПодготовка: &c0.5 &fсек."
+        - " &c&l☠ &fУрон: &c1 &fед."
+        - " &c&l⌛ &fПерезарядка: &c6.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до частиц, затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] ArcSpark'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzQ5ZDI3MWM1ZGY4NGY4YTNjOGFhNWQxNTQyN2Y2MjgzOTM0MWRhYjUyYzYxOWE1OTg3ZDM4ZmJlMThlNDY0In19fQ==
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJkOTFiNGEwNTI3ZjJmYmNmYWEzNGI1OTlhYzY5YzJjZGExZWYyY2U5YzdmOGJjZjlmNzRiMmIxOTNmMWFjNyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&cОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_molny'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmJlYjI1NDY1NjRhZjRkZjdmN2Y1ODk0MjNmNjgxMDJkZWE2OWNkNDQ2NmIwNTgzYzQ3NGU1YWM2OTNiMmI5OSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&cВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

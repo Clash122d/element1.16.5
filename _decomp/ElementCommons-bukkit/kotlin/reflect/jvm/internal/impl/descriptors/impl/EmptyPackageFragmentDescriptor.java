@@ -1,0 +1,26 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package kotlin.reflect.jvm.internal.impl.descriptors.impl;
+
+import kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.name.FqName;
+import org.jetbrains.annotations.NotNull;
+import kotlin.reflect.jvm.internal.impl.descriptors.ModuleDescriptor;
+
+public final class EmptyPackageFragmentDescriptor extends PackageFragmentDescriptorImpl
+{
+    public EmptyPackageFragmentDescriptor(@NotNull final ModuleDescriptor module, @NotNull final FqName fqName) {
+        Intrinsics.checkNotNullParameter(module, "module");
+        Intrinsics.checkNotNullParameter(fqName, "fqName");
+        super(module, fqName);
+    }
+    
+    @NotNull
+    @Override
+    public MemberScope.Empty getMemberScope() {
+        return MemberScope.Empty.INSTANCE;
+    }
+}

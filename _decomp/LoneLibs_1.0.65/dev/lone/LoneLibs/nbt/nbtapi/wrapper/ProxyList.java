@@ -1,0 +1,18 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package dev.lone.LoneLibs.nbt.nbtapi.wrapper;
+
+public interface ProxyList<T extends NBTProxy> extends Iterable<T>
+{
+    T addCompound();
+    
+    int size();
+    
+    boolean isEmpty();
+    
+    T get(final int p0);
+    
+    void remove(final int p0);
+}

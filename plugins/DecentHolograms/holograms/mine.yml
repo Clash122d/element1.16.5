@@ -1,0 +1,22 @@
+location: spawn:144.501:34.488:205.557
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fПокупай в &6/donshop'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&eЭффективность X'
+    height: 0.3
+  - content: '&eПрочность V'
+    height: 0.3
+  - content: '&eУдача V'
+    height: 0.3
+  - content: '#ICON: DIAMOND_PICKAXE'
+    height: 0.3
+  actions: {}

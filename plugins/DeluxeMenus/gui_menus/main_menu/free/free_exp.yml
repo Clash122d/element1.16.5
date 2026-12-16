@@ -1,0 +1,851 @@
+menu_title: '&f&l▸ &f&l&nБЕСПЛАТНЫЙ ОПЫТ'
+open_command: free_exp
+size: 27
+items:
+  "1":
+    material: EXPERIENCE_BOTTLE
+    slot: 2
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.default
+    display_name: "&fОпыт - &7[Игрок]"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b5 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b5 УРОВНЕЙ'
+      - '[console] exp give %player_name% 5l'
+      - '[console] lp user %player_name% permission settemp freexp.default false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.defaultcooldown false 1h'
+  "2":
+    material: EXPERIENCE_BOTTLE
+    slot: 3
+    priority: 1
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.water
+    display_name: "&fОпыт - &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b10 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b10 УРОВНЕЙ'
+      - '[console] exp give %player_name% 10l'
+      - '[console] lp user %player_name% permission settemp freexp.water false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.watercooldown false 1h'
+  "3":
+    material: EXPERIENCE_BOTTLE
+    slot: 4
+    priority: 1
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.chi
+    display_name: "&fОпыт - &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b15 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b15 УРОВНЕЙ'
+      - '[console] exp give %player_name% 15l'
+      - '[console] lp user %player_name% permission settemp freexp.chi false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.chicooldown false 1h'
+  "4":
+    material: EXPERIENCE_BOTTLE
+    slot: 5
+    priority: 1
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.earth
+    display_name: "&fОпыт - &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b20 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b20 УРОВНЕЙ'
+      - '[console] exp give %player_name% 20l'
+      - '[console] lp user %player_name% permission settemp freexp.earth false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.earthcooldown false 1h'
+  "5":
+    material: EXPERIENCE_BOTTLE
+    slot: 6
+    priority: 1
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.air
+    display_name: "&fОпыт - &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b25 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b25 УРОВНЕЙ'
+      - '[console] exp give %player_name% 25l'
+      - '[console] lp user %player_name% permission settemp freexp.air false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.aircooldown false 1h'
+  "6":
+    material: EXPERIENCE_BOTTLE
+    slot: 11
+    priority: 1
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.lava
+    display_name: "&fОпыт - &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b30 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b30 УРОВНЕЙ'
+      - '[console] exp give %player_name% 30l'
+      - '[console] lp user %player_name% permission settemp freexp.lava false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.lavacooldown false 1h'
+  "7":
+    material: EXPERIENCE_BOTTLE
+    slot: 12
+    priority: 1
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.lfire
+    display_name: "&fОпыт - &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b35 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b35 УРОВНЕЙ'
+      - '[console] exp give %player_name% 35l'
+      - '[console] lp user %player_name% permission settemp freexp.lfire false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.lfirecooldown false 1h'
+  "8":
+    material: EXPERIENCE_BOTTLE
+    slot: 13
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.blood
+    display_name: "&fОпыт - &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b40 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b40 УРОВНЕЙ'
+      - '[console] exp give %player_name% 40l'
+      - '[console] lp user %player_name% permission settemp freexp.blood false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.bloodcooldown false 1h'
+  "9":
+    material: EXPERIENCE_BOTTLE
+    slot: 14
+    priority: 1
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.avatar
+    display_name: "&fОпыт - &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b45 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b45 УРОВНЕЙ'
+      - '[console] exp give %player_name% 45l'
+      - '[console] lp user %player_name% permission settemp freexp.avatar false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.avatarcooldown false 1h'
+  "10":
+    material: EXPERIENCE_BOTTLE
+    slot: 15
+    priority: 1
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.sdux
+    display_name: "&fОпыт - &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b50 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b50 УРОВНЕЙ'
+      - '[console] exp give %player_name% 50l'
+      - '[console] lp user %player_name% permission settemp freexp.sdux false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.sduxcooldown false 1h'
+  "11":
+    material: EXPERIENCE_BOTTLE
+    slot: 21
+    priority: 1
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.ddux
+    display_name: "&fОпыт - &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b55 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b55 УРОВНЕЙ'
+      - '[console] exp give %player_name% 55l'
+      - '[console] lp user %player_name% permission settemp freexp.ddux false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.dduxcooldown false 1h'
+  "12":
+    material: EXPERIENCE_BOTTLE
+    slot: 22
+    priority: 1
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.great
+    display_name: "&fОпыт - &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b60 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b60 УРОВНЕЙ'
+      - '[console] exp give %player_name% 60l'
+      - '[console] lp user %player_name% permission settemp freexp.great false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.greatcooldown false 1h'
+  "13":
+    material: EXPERIENCE_BOTTLE
+    slot: 23
+    priority: 1
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.theruler
+    display_name: "&fОпыт - &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b70 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&7▶ &7Кликните, чтобы забрать. "
+    left_click_commands:
+      - '[refresh]'
+      - '[message] &fВы успешно забрали опыт в размере &b70 УРОВНЕЙ'
+      - '[console] exp give %player_name% 70l'
+      - '[console] lp user %player_name% permission settemp freexp.theruler false 1h'
+      - '[console] lp user %player_name% permission settemp freexp.therulercooldown false 1h'
+##########################################################################
+  "1_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 2
+    priority: 2
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &7[Игрок]"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b5 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "2_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 3
+    priority: 2
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b10 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "3_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 4
+    priority: 2
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b15 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "4_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 5
+    priority: 2
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b20 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "5_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 6
+    priority: 2
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b25 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "6_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 11
+    priority: 2
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b30 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "7_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 12
+    priority: 2
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b35 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "8_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 13
+    priority: 2
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b40 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "9_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 14
+    priority: 2
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b45 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "10_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 15
+    priority: 2
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b50 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "11_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 21
+    priority: 2
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b55 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "12_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 22
+    priority: 2
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b60 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "13_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 23
+    priority: 2
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fОпыт - &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b70 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&c▶ &cЗарплата недоступна. Улучшите вашу привилегию чтобы забрать!"
+  "1_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 2
+    priority: 2
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.defaultcooldown
+    display_name: "&fОпыт - &7[Игрок]"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b5 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.default%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "2_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 3
+    priority: 3
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.watercooldown
+    display_name: "&fОпыт - &9&n[Вождь Воды]&3"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b10 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.water%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "3_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 4
+    priority: 3
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.chicooldown
+    display_name: "&fОпыт - &b&n[Циблокер]&9"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b15 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.chi%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "4_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 5
+    priority: 3
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.earthcooldown
+    display_name: "&fОпыт - &2&n[Царь Земли]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b20 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.earth%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "5_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 6
+    priority: 3
+    amount: 5
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.aircooldown
+    display_name: "&fОпыт - &f&n[Сенсей Воздуха]&7"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b25 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.air%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "6_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 11
+    priority: 3
+    amount: 6
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.lavacooldown
+    display_name: "&fОпыт - &6&n[Маг Лавы]&a"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b30 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.lava%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "7_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 12
+    priority: 3
+    amount: 7
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.lfirecooldown
+    display_name: "&fОпыт - &c&n[Лорд Огня]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b35 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.lfire%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "8_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 13
+    priority: 3
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.bloodcooldown
+    display_name: "&fОпыт - &4&n[Маг Крови]&c"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b40 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.blood%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "9_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 14
+    priority: 3
+    amount: 9
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.avatarcooldown
+    display_name: "&fОпыт - &b&n[Аватар]&6"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b45 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.avatar%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "10_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 15
+    priority: 3
+    amount: 10
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.sduxcooldown
+    display_name: "&fОпыт - &a&n[Дух Света]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b50 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.sdux%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "11_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 21
+    priority: 3
+    amount: 11
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.dduxcooldown
+    display_name: "&fОпыт - &8&n[Дух Тьмы]&8"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b55 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.ddux%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "12_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 22
+    priority: 3
+    amount: 12
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.greatcooldown
+    display_name: "&fОпыт - &c&n[Великий]&b"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b60 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.great%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "13_no_no":
+    material: EXPERIENCE_BOTTLE
+    slot: 23
+    priority: 3
+    amount: 13
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freexp.therulercooldown
+    display_name: "&fОпыт - &4&n[Властитель]&e"
+    lore:
+        - " "
+        - "&b▪ &fПолучаемый опыт - &b70 УРОВНЕЙ"
+        - "&b▪ &fЗадержка на получение - &b1 час"
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freexp.theruler%"
+        - " "
+        - "&c▶ &cОпыт недоступен. Подождите окончания задержки!"
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 7
+        - 8
+        - 9
+        - 17
+        - 19
+        - 25
+        - 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Бесплатные подарки"
+    left_click_commands:
+      - '[openguimenu] free_menu'

@@ -1,0 +1,100 @@
+[05:01:32] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[05:02:03] [Server thread/INFO]: Enabling BAuction v${project.version}
+[05:02:03] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[05:02:03] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[05:02:03] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load db cfg
+[05:02:03] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load cfg
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load lang
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load logger
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load event manager
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load time util
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load econ
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load black list
+[05:02:03] [Server thread/INFO]: [DEBUG] enable load db
+[05:02:03] [Server thread/INFO]: [DEBUG] enable check version
+[05:02:03] [Server thread/INFO]: [DEBUG] enable init commands
+[05:02:04] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 986 предметов за 1016 мс.
+[05:07:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AgnesGodFlame} use command ah 
+[05:09:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AgnesGodFlame} use command ah 
+[06:57:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AgnesGodFlame} use command ah 
+[08:37:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ZxcSen1ch} use command ah 
+[10:59:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Ucspam} use command ah 
+[11:17:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AgnesGodFlame} use command ah 
+[11:37:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=apollon567} use command ah 
+[11:55:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_wthpzx} use command ah 
+[12:20:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=govno348} use command ah 
+[12:21:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=govno348} use command ah 
+[12:37:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah sell 1000000000
+[12:37:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah 
+[12:46:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=govno348} use command ah 
+[12:55:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=artemka3071} use command ah 
+[12:55:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_wthpzx} use command ah 
+[13:01:35] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah 
+[13:05:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:12:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah 
+[13:12:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah sell 100000
+[13:12:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah sell 100000
+[13:12:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah sell 100000
+[13:13:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah 
+[13:15:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah 
+[13:18:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=fhdjfhjddhdhdhd} use command ah 
+[13:20:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mobstar736} use command ah 
+[13:33:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:33:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[13:34:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:51:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:53:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:53:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[13:58:35] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[14:02:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[14:03:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[15:53:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ZxcSen1ch} use command ah 
+[18:58:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[19:14:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah sell 1000000000000 1
+[19:14:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah sell 1000000000 1
+[19:32:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=BladimirNyashka} use command ah 
+[19:56:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=BladimirNyashka} use command ah 
+[19:59:21] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kristallik_631} use command ah 
+[20:00:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kristallik_631} use command ah 
+[20:02:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kristallik_631} use command ah 
+[20:11:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[20:38:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=secret_tokito} use command ah 
+[20:40:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[22:03:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[22:06:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[22:07:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sel 1500
+[22:40:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 1500
+[22:41:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sell 1500
+[22:42:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[22:45:08] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sel 3000
+[22:45:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sell 3000
+[22:45:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah 
+[22:46:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sell 30000
+[22:47:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=R_HYB1245} use command ah sell 30000
+[23:06:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Qlhboulfqdehzy} use command ah sell 999999999
+[23:06:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Qlhboulfqdehzy} use command ah sell 555555555
+[23:15:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=minlinejej3387} use command ah 
+[23:19:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=minlinejej3387} use command ah 
+[23:26:21] [Server thread/INFO]: [DEBUG] CraftPlayer{name=cola_prikola} use command ah 
+[23:30:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[23:38:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=cola_prikola} use command ah 
+[23:42:22] [Server thread/INFO]: [DEBUG] CraftPlayer{name=minlinejej3387} use command ah 
+[23:42:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=minlinejej3387} use command ah 
+[00:08:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[00:09:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[00:10:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[00:12:16] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[00:20:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[05:01:13] [Server thread/INFO]: Disabling BAuction v${project.version}
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable logger
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[05:01:13] [Server thread/INFO]: [DEBUG] disable disable db
+[05:01:13] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

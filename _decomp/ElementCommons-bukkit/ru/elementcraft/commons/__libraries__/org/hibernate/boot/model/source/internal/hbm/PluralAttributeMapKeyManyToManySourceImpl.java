@@ -1,0 +1,137 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.internal.hbm;
+
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.spi.PluralAttributeMapKeySource;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.spi.PluralAttributeIndexNature;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.jaxb.hbm.spi.JaxbHbmIndexManyToManyType;
+import ru.elementcraft.commons.__libraries__.org.hibernate.internal.util.StringHelper;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.jaxb.hbm.spi.JaxbHbmMapKeyManyToManyType;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.spi.RelationalValueSource;
+import java.util.List;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.spi.HibernateTypeSource;
+import ru.elementcraft.commons.__libraries__.org.hibernate.boot.model.source.spi.PluralAttributeMapKeyManyToManySource;
+
+public class PluralAttributeMapKeyManyToManySourceImpl implements PluralAttributeMapKeyManyToManySource
+{
+    private final String referencedEntityName;
+    private final String fkName;
+    private final HibernateTypeSource hibernateTypeSource;
+    private final List<RelationalValueSource> relationalValueSources;
+    
+    public PluralAttributeMapKeyManyToManySourceImpl(final MappingDocument mappingDocument, final PluralAttributeSourceMapImpl pluralAttributeSourceMap, final JaxbHbmMapKeyManyToManyType jaxbMapKeyManyToManyMapping) {
+        this.referencedEntityName = (StringHelper.isNotEmpty(jaxbMapKeyManyToManyMapping.getEntityName()) ? jaxbMapKeyManyToManyMapping.getEntityName() : mappingDocument.qualifyClassName(jaxbMapKeyManyToManyMapping.getClazz()));
+        this.fkName = jaxbMapKeyManyToManyMapping.getForeignKey();
+        this.hibernateTypeSource = new HibernateTypeSourceImpl(jaxbMapKeyManyToManyMapping.getEntityName());
+        this.relationalValueSources = RelationalValueSourceHelper.buildValueSources(mappingDocument, null, new RelationalValueSourceHelper.AbstractColumnsAndFormulasSource() {
+            @Override
+            public XmlElementMetadata getSourceType() {
+                return XmlElementMetadata.MAP_KEY_MANY_TO_MANY;
+            }
+            
+            @Override
+            public String getSourceName() {
+                return null;
+            }
+            
+            @Override
+            public String getFormulaAttribute() {
+                return jaxbMapKeyManyToManyMapping.getFormulaAttribute();
+            }
+            
+            @Override
+            public String getColumnAttribute() {
+                return jaxbMapKeyManyToManyMapping.getColumnAttribute();
+            }
+            
+            @Override
+            public List getColumnOrFormulaElements() {
+                return jaxbMapKeyManyToManyMapping.getColumnOrFormula();
+            }
+        });
+    }
+    
+    public PluralAttributeMapKeyManyToManySourceImpl(final MappingDocument mappingDocument, final PluralAttributeSourceMapImpl pluralAttributeSourceMap, final JaxbHbmIndexManyToManyType jaxbIndexManyToManyMapping) {
+        this.referencedEntityName = (StringHelper.isNotEmpty(jaxbIndexManyToManyMapping.getEntityName()) ? jaxbIndexManyToManyMapping.getEntityName() : mappingDocument.qualifyClassName(jaxbIndexManyToManyMapping.getClazz()));
+        this.fkName = jaxbIndexManyToManyMapping.getForeignKey();
+        this.hibernateTypeSource = new HibernateTypeSourceImpl(jaxbIndexManyToManyMapping.getEntityName());
+        this.relationalValueSources = RelationalValueSourceHelper.buildValueSources(mappingDocument, null, new RelationalValueSourceHelper.AbstractColumnsAndFormulasSource() {
+            @Override
+            public XmlElementMetadata getSourceType() {
+                return XmlElementMetadata.INDEX_MANY_TO_MANY;
+            }
+            
+            @Override
+            public String getSourceName() {
+                return null;
+            }
+            
+            @Override
+            public String getColumnAttribute() {
+                return jaxbIndexManyToManyMapping.getColumnAttribute();
+            }
+            
+            @Override
+            public List getColumnOrFormulaElements() {
+                return jaxbIndexManyToManyMapping.getColumn();
+            }
+        });
+    }
+    
+    @Override
+    public String getReferencedEntityName() {
+        return this.referencedEntityName;
+    }
+    
+    @Override
+    public String getExplicitForeignKeyName() {
+        return this.fkName;
+    }
+    
+    @Override
+    public PluralAttributeIndexNature getNature() {
+        return PluralAttributeIndexNature.MANY_TO_MANY;
+    }
+    
+    @Override
+    public HibernateTypeSource getTypeInformation() {
+        return this.hibernateTypeSource;
+    }
+    
+    @Override
+    public String getXmlNodeName() {
+        return null;
+    }
+    
+    @Override
+    public PluralAttributeMapKeySource.Nature getMapKeyNature() {
+        return PluralAttributeMapKeySource.Nature.MANY_TO_MANY;
+    }
+    
+    @Override
+    public boolean isReferencedEntityAttribute() {
+        return true;
+    }
+    
+    @Override
+    public List<RelationalValueSource> getRelationalValueSources() {
+        return this.relationalValueSources;
+    }
+    
+    @Override
+    public boolean areValuesIncludedInInsertByDefault() {
+        return true;
+    }
+    
+    @Override
+    public boolean areValuesIncludedInUpdateByDefault() {
+        return true;
+    }
+    
+    @Override
+    public boolean areValuesNullableByDefault() {
+        return false;
+    }
+}

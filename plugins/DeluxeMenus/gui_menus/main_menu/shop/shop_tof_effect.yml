@@ -1,0 +1,677 @@
+menu_title: '&f&l▸ &f&l&nЭФФЕКТЫ'
+size: 53
+items:
+  "tof1":
+    material: SCUTE
+    slot: 11
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bЭкспоед"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре,"
+        - "&fты забираешь 50% опыта убитого игрока."
+        - " "
+        - "&a◈ &fЦена: &a100 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 26650
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 26650'
+      - "[console] minecraft:give %player_name% minecraft:scute{PublicBukkitValues:{\"ces:custom_enchantments\":{\"k:0\":\"experience_eater\",\"k:s\":1,\"v:0\":1},\"ces:custom_enchantments_lore\":{\"k:0\":\"experience_eater\",\"k:s\":1,\"v:0\":0},\"customenchantments:experience_eater\":1},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Экспоед\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"ты забираешь 50% опыта убитого игрока.\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]} 1"
+      - '[console] ep add %player_name% Экспоед'
+  "tof2":
+    material: BLUE_ICE
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bМорозилка"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре, "
+        - "&fесть шанс 2% замедлить врага на 5 сек "
+        - "&fпри ударе (магией или чем угодно)."
+        - " "
+        - "&a◈ &fЦена: &a110 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 33055
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 33055'
+      - "[console] give %player_name% blue_ice 1 0 {PublicBukkitValues:{\"ces:custom_enchantments\":{\"k:0\":\"freezer\",\"k:s\":1,\"v:0\":1},\"ces:custom_enchantments_lore\":{\"k:0\":\"freezer\",\"k:s\":1,\"v:0\":0},\"customenchantments:freezer\":1},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Морозилка\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"есть шанс 2% замедлить врага на 5 сек\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"при ударе (магией или чем угодно).\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+      - '[console] ep add %player_name% Морозилка'
+  "tof3":
+    material: ENDER_EYE
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bБагованное око"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре, "
+        - "&fс шансом 50% не потратится Эндер-Жемчуг."
+        - " "
+        - "&a◈ &fЦена: &a125 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 43975
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 43975'
+      - "[console] give %player_name% ender_eye 1 0 {PublicBukkitValues:{\"ces:custom_enchantments\":{\"k:0\":\"laggy_ender_eye\",\"k:s\":1,\"v:0\":1},\"ces:custom_enchantments_lore\":{\"k:0\":\"laggy_ender_eye\",\"k:s\":1,\"v:0\":0},\"customenchantments:laggy_ender_eye\":1},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Багованное око\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"с шансом 50% не потратится Эндер-Жемчуг.\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+      - '[console] ep add %player_name% Багованное_око'
+  "tof4":
+    material: RABBIT_HIDE
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bПалач Фантомов"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре, "
+        - "&fфантомы умирают, если попытаются тебя ударить."
+        - " "
+        - "&a◈ &fЦена: &a125 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 43975
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 43975'
+      - "[console] give %player_name% rabbit_hide 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"phantom_executioner\",\"k:s\":1,\"v:0\":0},\"customenchantments:phantom_executioner\":1,\"ces:custom_enchantments\":{\"k:0\":\"phantom_executioner\",\"k:s\":1,\"v:0\":1}},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Палач Фантомов\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"фантомы умирают, если попытаются тебя ударить.\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+      - '[console] ep add %player_name% Палач_Фантомов'
+  "tof5":
+    material: HEART_OF_THE_SEA
+    slot: 15
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bСкорострел"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре, "
+        - "&fесть шанс 5%, что при активации любой способности"
+        - "&Fв следующий раз у нее не будет задержки"
+        - " "
+        - "&a◈ &fЦена: &a125 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 43975
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 43975'
+      - "[console] give %player_name% heart_of_the_sea 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"speed_caster\",\"k:s\":1,\"v:0\":0},\"customenchantments:speed_caster\":1,\"ces:custom_enchantments\":{\"k:0\":\"speed_caster\",\"k:s\":1,\"v:0\":1}},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Скорострел\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"есть шанс 5%, что при активации любой способности\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"в следующий раз у нее не будет задержки\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+      - '[console] ep add %player_name% Скорострел'
+  "tof6":
+    material: HONEYCOMB
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bОтхильник"
+    lore:
+        - ""
+        - "&6Особенности:"
+        - "&fКогда предмет в инвентаре, "
+        - "&fесть шанс 2% получить Регенерацию II"
+        - "&Fпри ударе (магией или чем угодно)."
+        - " "
+        - "&a◈ &fЦена: &a175 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 91750
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 91750'
+      - "[console] give %player_name% honeycomb 1 0 {PublicBukkitValues:{\"ces:custom_enchantments\":{\"k:0\":\"self_healer\",\"k:s\":1,\"v:0\":1},\"ces:custom_enchantments_lore\":{\"k:0\":\"self_healer\",\"k:s\":1,\"v:0\":0},\"customenchantments:self_healer\":1},display:{Name:\"{\\\"extra\\\":[{\\\"italic\\\":false,\\\"color\\\":\\\"aqua\\\",\\\"text\\\":\\\"Отхильник\\\"}],\\\"text\\\":\\\"\\\"}\",Lore:[\"{\\\"italic\\\":false,\\\"color\\\":\\\"gray\\\",\\\"text\\\":\\\"\\\"}\",\"{\\\"italic\\\":false,\\\"color\\\":\\\"gold\\\",\\\"text\\\":\\\"Особенности:\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"Когда предмет в инвентаре,\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"есть шанс 2% получить Регенерацию II\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":false,\\\"italic\\\":false,\\\"underlined\\\":false,\\\"strikethrough\\\":false,\\\"obfuscated\\\":false,\\\"color\\\":\\\"white\\\",\\\"text\\\":\\\"при ударе (магией или чем угодно).\\\"}],\\\"text\\\":\\\"\\\"}\"]},HideFlags:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+      - '[console] ep add %player_name% Скорострел'
+  "tof7":
+    material: POTION
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 46, 82, 153
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bВодное дыхание"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Водное дыхание» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_WATER_BREATHING%"
+        - " "
+        - "&a◈ &fЦена: &a100 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 26650
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 26650'
+      - '[console] elementutilities addTempEffect %player_name% WATER_BREATHING 0 24h'
+      - '[console] ep add %player_name% Водное_дыхание'
+  "tof8":
+    material: POTION
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 31, 31, 161
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bНочное зрение"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Ночное зрение» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_NIGHT_VISION%"
+        - " "
+        - "&a◈ &fЦена: &a100 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 26650
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 26650'
+      - '[console] elementutilities addTempEffect %player_name% NIGHT_VISION 0 24h'
+      - '[console] ep add %player_name% Ночное_зрение'
+  "tof9":
+    material: POTION
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 248, 36, 35
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bСытость"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Сытость» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_SATURATION%"
+        - " "
+        - "&a◈ &fЦена: &a100 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 26650
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 26650'
+      - '[console] elementutilities addTempEffect %player_name% SATURATION 0 24h'
+      - '[console] ep add %player_name% Сытость'
+  "tof10":
+    material: POTION
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 228, 154, 58
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bОгнестойкость"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Огнестойкость» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_FIRE_RESISTANCE%"
+        - " "
+        - "&a◈ &fЦена: &a100 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 26650
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 26650'
+      - '[console] elementutilities addTempEffect %player_name% FIRE_RESISTANCE 0 24h'
+      - '[console] ep add %player_name% Огнестойкость'
+  "tof11":
+    material: POTION
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 217, 192, 67
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bСпешка"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Спешка» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_FAST_DIGGING%"
+        - " "
+        - "&a◈ &fЦена: &a125 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 43975
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 43975'
+      - '[console] elementutilities addTempEffect %player_name% FAST_DIGGING 0 24h'
+      - '[console] ep add %player_name% Спешка'
+  "tof12":
+    material: POTION
+    slot: 38
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 124, 175, 198
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bСкорость IV"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Скорость IV» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_SPEED%"
+        - " "
+        - "&a◈ &fЦена: &a150 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 65675
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 65675'
+      - '[console] elementutilities addTempEffect %player_name% SPEED 3 24h'
+      - '[console] ep add %player_name% Скорость_4'
+  "tof13":
+    material: POTION
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 205, 92, 171
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bРегенерация"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Регенерация» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_REGENERATION%"
+        - " "
+        - "&a◈ &fЦена: &a175 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 91750
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 91750'
+      - '[console] elementutilities addTempEffect %player_name% REGENERATION 0 24h'
+      - '[console] ep add %player_name% Регенерация'
+  "tof14":
+    material: POTION
+    slot: 41
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 153, 69, 58
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bСопротивление"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Сопротивление» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_DAMAGE_RESISTANCE%"
+        - " "
+        - "&a◈ &fЦена: &a175 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 91750
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 91750'
+      - '[console] elementutilities addTempEffect %player_name% DAMAGE_RESISTANCE 0 24h'
+      - '[console] ep add %player_name% Сопротивление'
+  "tof15":
+    material: POTION
+    slot: 42
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 248, 125, 35
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bПрилив здоровья"
+    lore:
+        - ""
+        - "&fПосле покупки на тебя наложится"
+        - "&fэффект «Прилив здоровья» на 24 часа"
+        - ""
+        - "&fТекущий эффект: &6%tempeffect_HEALTH_BOOST%"
+        - " "
+        - "&a◈ &fЦена: &a200 ур. опыта"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: has exp
+          amount: 122200
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &aУровней Опыта&f для покупки.'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] xp take %player_name% 122200'
+      - '[console] elementutilities addTempEffect %player_name% HEALTH_BOOST 0 24h'
+      - '[console] ep add %player_name% Прилив_здоровья'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+        - 27
+        - 35
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Опытная Тоф"
+    left_click_commands:
+      - '[openguimenu] tof'

@@ -1,0 +1,477 @@
+menu_title: '&f&l▸ &f&l&nСВИТКИ'
+size: 53
+items:
+  "scrolls1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgzODRjYjFiYmEyNWE1NzE5YjQyOTkyMzFhNWI1NDEzZTQzYjU3MDk5YzMyNzk5ZTczYTUxMTM2OTE3YWY4MyJ9fX0=
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&9&lСвиток Корры"
+    lore:
+        - "&fСбрасывает КД всех способностей. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e1 минута. "
+        - " "
+        - "&d◈ &fЦена: &d25 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 25'
+      - '[console] esg give scroll korra %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Корры'
+  "scrolls2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliNDdhZTk5M2FkM2RlZWExZTFiZmM0Yzk2ZjVlYzgwZDJjMDYxNjNlYzczMjhmMzAxMGYxMzgzMDlmNGIifX19
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lСвиток Азулы"
+    lore:
+        - "&fУвеличивает урон всех способностей в 2 раза. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e2 минуты. "
+        - "&f&e◎ &fДлительность: &e40 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d30 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 30'
+      - '[console] esg give scroll azula %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Азулы'
+  "scrolls3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZiNzdkOGQ2YjNmYjc2NmQ2YTAyNWZmNzI2ODMwZjFkZTYwMzEyYzFhZGExOTRkYmZmYzk4OThiYWQwZmExNiJ9fX0=
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lСвиток Року"
+    lore:
+        - "&fУменьшает входящий урон от способностей в 2 раза. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e2 минуты. "
+        - "&f&e◎ &fДлительность: &e40 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d30 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 30'
+      - '[console] esg give scroll roku %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Року'
+  "scrolls4":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNjcxOWEzNGVkNmU2NWNmMjE2Njk2NThkNDUzOTA2MGQ0ZDFhMjM2MmJhZDNjYzJkZTU3M2M5ZWM2ZjIifX19
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lСвиток Аппы"
+    lore:
+        - "&fПодкидывает Вас вверх на 35 блоков, "
+        - "&fнакладывая Левитацию и Невидимость. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e2 минуты. "
+        - "&f&e◎ &fДлительность: &e25 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d30 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 30'
+      - '[console] esg give scroll appa %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Аппы'
+  "scrolls5":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjA2NjliNDYyMjVjNjhiMzZmYTJkOTQ4OTU4YmMzYjQ0MTQyNzViZTFjNjUyZjg3NWM4NTkwNzg1MzIxYjYifX19
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lСвиток Суюки"
+    lore:
+        - "&fВаш любой следующий удар (в т.ч. и магический) "
+        - "&fналожет на противника Слепоту, Медлительность 5 "
+        - "&fи Тошноту 3. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e1 минута. "
+        - "&f&e◎ &fДлительность: &e15 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d20 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 20'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 20'
+      - '[console] esg give scroll suyuki %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Суюки'
+  "scrolls6":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRlZTFmYzNlYWQwM2VjOGJiYTRlNTUxZDY1YmYzYjhlZDQ4ZGViY2ZmYzA3YTRiMWFjNTM1ZjYxNmUzMTRlNyJ9fX0=
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&d&lСвиток Тай Ли"
+    lore:
+        - "&fКД у всех способностей ускоряется на 40%. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e5 минут. "
+        - "&f&e◎ &fДлительность: &e1 минута. "
+        - " "
+        - "&d◈ &fЦена: &d15 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 15'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 15'
+      - '[console] esg give scroll taili %player_name% 1'
+      - '[console] ep add %player_name% Свиток_ТайЛи'
+  "scrolls7":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQzNTgwZjg1MWQ2NTc4Y2VhY2JlOTdmODM4NGE1YzgzN2I4NzBlM2UwZTJiNDhkMjc0YjliODk4OTY5In19fQ==
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&7&lСвиток Гау"
+    lore:
+        - "&fЧинит любой Ваш предмет. "
+        - " "
+        - "&d◈ &fЦена: &d70 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 70'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 70'
+      - '[console] esg give scroll gau %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Гау'
+  "scrolls8":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDgzZGY4ZjVhNjg3NmIzNTJiYzU0NzU1MWJiY2JjOGZiNzU0NzMxZTc3MzI2MzY1Mjk5MTY5ZjI0MTJkZTYifX19
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&8&lСвиток Духа Соволикий"
+    lore:
+        - "&fВаш любой следующий удар (в т.ч. и магический) "
+        - "&fвременно перемешает привязанные способности противника. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e1 минута 30 секунд. "
+        - "&f&e◎ &fДлительность: &e20 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d25 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 25'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 25'
+      - '[console] esg give scroll spirit_sovoliki %player_name% 1'
+      - '[console] ep add %player_name% Свиток_ДухСоволикий'
+  "scrolls9":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNjMDYyNzE1NDkxYjNhNTczYjdlZDEwZWE4ZjliYzE5ZmZlMTljZTliNDk4ZWJiMjRmNmYwOWU0NzNlMWUifX19
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&2&lСвиток Буми"
+    lore:
+        - "&fВсе игроки в радиусе 10 блоков "
+        - "&fот Вас получат Замедление 5 и Слепоту. "
+        - " "
+        - "&f&e◎ &fДлительность: &e8 секунд. "
+        - " "
+        - "&d◈ &fЦена: &d30 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 30'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 30'
+      - '[console] esg give scroll bumi %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Буми'
+  "scrolls10":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkxYjNkM2ZiNzIyNTFmYzY4NmFiNjdiMjEwOWY4YmU3NWM2MjhkYTJhNGQzYTgyNThhMTcxNWY4MmI2ZCJ9fX0=
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lСвиток Аанга"
+    lore:
+        - "&fЛюбая Ваша способность моментально "
+        - "&fснесёт 4 сердца противнику. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e5 минут. "
+        - " "
+        - "&d◈ &fЦена: &d40 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 40'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 40'
+      - '[console] esg give scroll aang %player_name% 1'
+      - '[console] ep add %player_name% Свиток_Аанга'
+  "scrolls11":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y3YmMyYzFmNzdiM2Y5NTZjNTViZjU0NjY1YjdkYTVkOTYxMTFjY2M3NmY3NTdiN2I5ZmNkNTNlMjgxZjQifX19
+    slot: 40
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lСвиток Изумрудной Ловушки"
+    lore:
+        - "&fПолностью закрытая изумрудная ловушка. "
+        - "&fТоже самое что и способность Властителя - CrystalPrisonAdm. "
+        - " "
+        - "&f&e◎ &fКД Свитка: &e20 минут. "
+        - " "
+        - "&d◈ &fЦена: &d2500 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 2500'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 2500'
+      - '[console] esg give scroll crystal_prison %player_name% 1'
+      - '[console] ep add %player_name% Свиток_ИзумЛовушки'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjZiMjg0ZTc3YTVlMDMyMzRmMDQ4NWM5NTU5NDI4NTAyYzlmZDM4MzUzNDEzYzlhMDI3YTJjYmY3YzhjMiJ9fX0=
+    slot: 4
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lИНФОРМАЦИЯ"
+    lore:
+        - " "
+        - "&8 — &fИспользование всех свитков на &eПКМ&f."
+        - "&8 — &fНельзя использовать &eболее 2-ух&f свитков что имеют КД. "
+        - "&8 — &fМожно &eсовмещать&f и &eиспользовать&f с талисманами! Баффает как надо :) "
+        - " "
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+        - 27
+        - 35
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] shop'

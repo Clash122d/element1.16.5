@@ -1,0 +1,33 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.iterators;
+
+import java.util.Iterator;
+
+public abstract class AbstractUntypedIteratorDecorator<I, O> implements Iterator<O>
+{
+    private final Iterator<I> iterator;
+    
+    protected AbstractUntypedIteratorDecorator(final Iterator<I> iterator) {
+        if (iterator == null) {
+            throw new NullPointerException("Iterator must not be null");
+        }
+        this.iterator = iterator;
+    }
+    
+    protected Iterator<I> getIterator() {
+        return this.iterator;
+    }
+    
+    @Override
+    public boolean hasNext() {
+        return this.iterator.hasNext();
+    }
+    
+    @Override
+    public void remove() {
+        this.iterator.remove();
+    }
+}

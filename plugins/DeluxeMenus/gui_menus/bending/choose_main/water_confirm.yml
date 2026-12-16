@@ -1,0 +1,43 @@
+menu_title: '&f%img_offset_-46%%img_choose_gui%%img_offset_-190%&l&0▸ &0&l&nВЫБОР СТИХИИ ВОДЫ'
+size: 54
+items:
+  "confirm2":
+    material: itemsadder-korra_abilities:accept_button
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&lПОДТВЕРДИТЬ"
+    lore:
+        - " "
+        - " &fПодтвердить выбор стихии &9Воды  "
+        - " "
+    left_click_commands:
+      - '[player] b choose water'
+      - '[close]'
+      - '[message] '
+      - '[message] &7╔'
+      - '[message] &7║               &fТы выбрал &9Стихию Воды'
+      - '[message] &7║ &fОткрывай &bКнигу Стихий &fв инвентаре и привязывай'
+      - '[message] &7║ &f                    способности!'
+      - '[message] &7╚'
+      - '[message]'
+  "cancel2":
+    material: itemsadder-korra_abilities:decline_button
+    slot: 33
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&lОТМЕНИТЬ"
+    lore:
+        - " "
+        - " &fОтменить выбор стихии &9Воды  "
+        - " "
+    left_click_commands:
+      - '[openguimenu] choose_menu'

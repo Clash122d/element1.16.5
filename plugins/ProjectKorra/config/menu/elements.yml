@@ -1,0 +1,497 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+elements:
+  # Ряд 1: Улучшенные способности (центр)
+  - !<OldElementIngredient>
+    name: adv
+    check-element: false
+    permission: "group.theruler"
+    item:
+      material: PAPER
+      name: "<yellow><bold>УЛУЧШЕННЫЕ СПОСОБНОСТИ"
+      description:
+        - "<white>Доступно ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Властители усиливают способности в разы."
+        - "<gray>Обычные умения становятся смертоносными."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10012
+    item-if-has-not-element:
+      material: PAPER
+      name: "<yellow><bold>УЛУЧШЕННЫЕ СПОСОБНОСТИ"
+      description:
+        - "<white>Доступно ли тебе: <red>✖"
+        - "<white>Открывается с ранга <dark_red><u>[Властитель]"
+        - "<white>"
+        - "<gray>Властители усиливают способности в разы."
+        - "<gray>Обычные умения становятся смертоносными."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10030
+    menu-char: A
+
+  # Ряд 2: Дух Света - Дух Тьмы - Энергия
+  - !<OldElementIngredient>
+    name: lightspirit
+    check-element: false
+    permission: "group.sdux"
+    item:
+      material: PAPER
+      name: "<white><bold>СПОСОБНОСТИ ДУХА СВЕТА"
+      description:
+        - "<white>Доступно ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Лекарство и защита."
+        - "<gray>Исцеляет и защищает в мгновение. "
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10015
+    item-if-has-not-element:
+      material: PAPER
+      name: "<white><bold>СПОСОБНОСТИ ДУХА СВЕТА"
+      description:
+        - "<white>Доступно ли тебе: <red>✖"
+        - "<white>Открывается с ранга <green><u>[Дух Света]"
+        - "<white>"
+        - "<gray>Лекарство и защита."
+        - "<gray>Исцеляет и защищает в мгновение. "
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10033
+    menu-char: B
+
+  - !<OldElementIngredient>
+    name: darkspirit
+    check-element: false
+    permission: "group.ddux"
+    item:
+      material: PAPER
+      name: "<dark_gray><bold>СПОСОБНОСТИ ДУХА ТЬМЫ"
+      description:
+        - "<white>Доступно ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Отравление, иссушение, ловушки."
+        - "<gray>Дарит ловкость и могущество."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10004
+    item-if-has-not-element:
+      material: PAPER
+      name: "<dark_gray><bold>СПОСОБНОСТИ ДУХА ТЬМЫ"
+      description:
+        - "<white>Доступно ли тебе: <red>✖"
+        - "<white>Открывается с ранга <dark_gray><u>[Дух Тьмы]"
+        - "<white>"
+        - "<gray>Отравление, иссушение, ловушки."
+        - "<gray>Дарит ловкость и могущество."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10022
+    menu-char: C
+
+  - !<OldElementIngredient>
+    name: energy
+    check-element: false
+    permission: "group.great"
+    item:
+      material: PAPER
+      name: "<dark_purple><bold>СТИХИЯ ЭНЕРГИИ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Отбирай силу врагов, взрывай и телепортируйся."
+        - "<gray>Только для мудрых и сильных."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10007
+    item-if-has-not-element:
+      material: PAPER
+      name: "<dark_purple><bold>СТИХИЯ ЭНЕРГИИ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <red><u>[Великий]</red>"
+        - "<white>"
+        - "<gray>Отбирай силу врагов, взрывай и телепортируйся."
+        - "<gray>Только для мудрых и сильных."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10025
+    menu-char: D
+
+  # Ряд 3: Лорд Огня - Кровь - Аватар
+  - !<OldElementIngredient>
+    name: lightning
+    check-element: false
+    permission: "group.lfire"
+    item:
+      material: PAPER
+      name: "<red><bold>ЛОРД ОГНЯ"
+      description:
+        - "<white>Доступно ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Властвует над пламенем и молниями."
+        - "<gray>Создавай ад с огнём и электричеством!"
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10006
+    item-if-has-not-element:
+      material: PAPER
+      name: "<red><bold>ЛОРД ОГНЯ"
+      description:
+        - "<white>Доступно ли тебе: <red>✖"
+        - "<white>Открывается с ранга <red><u>[Лорд огня]</red>"
+        - "<white>"
+        - "<gray>Властвует над пламенем и молниями."
+        - "<gray>Создавай ад с огнём и электричеством!"
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10024
+    menu-char: E
+
+  - !<OldElementIngredient>
+    name: blood
+    check-element: false
+    permission: "group.blood"
+    item:
+      material: PAPER
+      name: "<red><bold>СТИХИЯ КРОВИ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Кровь — источник силы."
+        - "<gray>Сверхсильные атаки и лечение."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10002
+    item-if-has-not-element:
+      material: PAPER
+      name: "<red><bold>СТИХИЯ КРОВИ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <red><u>[Маг Крови]</red>"
+        - "<white>"
+        - "<gray>Кровь — источник силы."
+        - "<gray>Сверхсильные атаки и лечение."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10020
+    menu-char: F
+
+  - !<OldElementIngredient>
+    name: avatar
+    check-element: false
+    permission: "group.avatar"
+    item:
+      material: PAPER
+      name: "<aqua><bold>СПОСОБНОСТИ АВАТАРА"
+      description:
+        - "<white>Доступно ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Абсолютная мощь."
+        - "<gray>Любая способность — кошмар для врагов."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10001
+    item-if-has-not-element:
+      material: PAPER
+      name: "<aqua><bold>СПОСОБНОСТИ АВАТАРА"
+      description:
+        - "<white>Доступно ли тебе: <red>✖"
+        - "<white>Открывается с ранга <aqua><u>[Аватар]</aqua>"
+        - "<white>"
+        - "<gray>Абсолютная мощь."
+        - "<gray>Любая способность — кошмар для врагов."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10019
+    menu-char: G
+
+  # Ряд 4: Растения - Ци - Металл - Звук - Лава
+  - !<OldElementIngredient>
+    name: plant
+    check-element: false
+    permission: "group.water"
+    item:
+      material: PAPER
+      name: "<blue><bold>СТИХИЯ РАСТЕНИЙ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Природа сражается на твоей стороне."
+        - "<gray>Для тактичных магов."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10011
+    item-if-has-not-element:
+      material: PAPER
+      name: "<blue><bold>СТИХИЯ РАСТЕНИЙ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <blue><u>[Вождь Воды]</blue>"
+        - "<white>"
+        - "<gray>Природа сражается на твоей стороне."
+        - "<gray>Для тактичных магов."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10029
+    menu-char: H
+
+  - !<OldElementIngredient>
+    name: chi
+    check-element: false
+    permission: "group.chi"
+    item:
+      material: PAPER
+      name: "<aqua><bold>СТИХИЯ ЦИ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Ближний бой, скорость и контроль врагов."
+        - "<gray>Их опасаются все маги."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10003
+    item-if-has-not-element:
+      material: PAPER
+      name: "<aqua><bold>СТИХИЯ ЦИ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <aqua><u>[Циблокер]"
+        - "<white>"
+        - "<gray>Ближний бой, скорость и контроль врагов."
+        - "<gray>Их опасаются все маги."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10021
+    menu-char: J
+
+  - !<OldElementIngredient>
+    name: metal
+    check-element: false
+    permission: "group.earth"
+    item:
+      material: PAPER
+      name: "<dark_green><bold>СТИХИЯ МЕТАЛЛА"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Управляет металлами."
+        - "<gray>Крайне полезна в добыче ресурсов."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10010
+    item-if-has-not-element:
+      material: PAPER
+      name: "<dark_green><bold>СТИХИЯ МЕТАЛЛА"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <dark_green><u>[Царь Земли]"
+        - "<white>"
+        - "<gray>Управляет металлами."
+        - "<gray>Крайне полезна в добыче ресурсов."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10028
+    menu-char: K
+
+  - !<OldElementIngredient>
+    name: sound
+    check-element: false
+    permission: "group.air"
+    item:
+      material: PAPER
+      name: "<gray><bold>СТИХИЯ ЗВУКА"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Лечение, атаки, лучи и ловушки — всё звуком."
+        - "<gray>Стихия для тех, кто думает нестандартно."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10014
+    item-if-has-not-element:
+      material: PAPER
+      name: "<gray><bold>СТИХИЯ ЗВУКА"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <u>[Сенсей Воздуха]"
+        - "<white>"
+        - "<gray>Лечение, атаки, лучи и ловушки — всё звуком."
+        - "<gray>Стихия для тех, кто думает нестандартно."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10032
+    menu-char: L
+
+  - !<OldElementIngredient>
+    name: lava
+    check-element: false
+    permission: "group.lava"
+    item:
+      material: PAPER
+      name: "<gold><bold>СТИХИЯ ЛАВЫ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Поджигает и удерживает врага в лаве."
+        - "<gray>Сильная стихия для агрессивной игры."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10009
+    item-if-has-not-element:
+      material: PAPER
+      name: "<gold><bold>СТИХИЯ ЛАВЫ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <gold><u>[Маг Лавы]"
+        - "<white>"
+        - "<gray>Поджигает и удерживает врага в лаве."
+        - "<gray>Сильная стихия для агрессивной игры."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10027
+    menu-char: M
+
+  # Ряд 5: Вода - Огонь - Земля - Воздух (основные стихии)
+  - !<OldElementIngredient>
+    name: water
+    check-element: true
+    permission: ""
+    item:
+      material: PAPER
+      name: "<blue><bold>СТИХИЯ ВОДЫ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<gray>Урон, уклон, контратаки."
+        - "<gray>Сложна, но сильна в умелых руках."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10016
+    item-if-has-not-element:
+      material: PAPER
+      name: "<blue><bold>СТИХИЯ ВОДЫ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <blue><u>[Вождь Воды]</blue>"
+        - "<white>"
+        - "<gray>Урон, уклон, контратаки."
+        - "<gray>Сложна, но сильна в умелых руках."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10034
+    menu-char: N
+
+  - !<OldElementIngredient>
+    name: fire
+    check-element: true
+    permission: ""
+    item:
+      material: PAPER
+      name: "<red><bold>СТИХИЯ ОГНЯ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<dark_gray>Характер:"
+        - "<gray>Высокий урон и поджог врагов."
+        - "<gray>Для любителей мощи."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10008
+    item-if-has-not-element:
+      material: PAPER
+      name: "<red><bold>СТИХИЯ ОГНЯ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <red><u>[Лорд огня]</red>"
+        - "<white>"
+        - "<gray>Высокий урон и поджог врагов."
+        - "<gray>Для любителей мощи."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10026
+    menu-char: O
+
+  - !<OldElementIngredient>
+    name: earth
+    check-element: true
+    permission: ""
+    item:
+      material: PAPER
+      name: "<green><bold>СТИХИЯ ЗЕМЛИ"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<dark_gray>Характер:"
+        - "<gray>Проста в освоении. Средний урон."
+        - "<gray>Для тех, кто любит лёгкость."
+        - "<white>"
+        - "<yellow>▶ Кликни для открытия способностей."
+      customModelData: 10005
+    item-if-has-not-element:
+      material: PAPER
+      name: "<green><bold>СТИХИЯ ЗЕМЛИ"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <dark_green><u>[Царь Земли]"
+        - "<white>"
+        - "<gray>Проста в освоении. Средний урон."
+        - "<gray>Для тех, кто любит лёгкость."
+        - "<white>"
+        - "<dark_gray>▶ Кликни для открытия способностей."
+      customModelData: 10023
+    menu-char: P
+
+  - !<OldElementIngredient>
+    name: air
+    check-element: true
+    permission: ""
+    item:
+      material: PAPER
+      name: "<white><bold>СТИХИЯ ВОЗДУХА"
+      description:
+        - "<white>Доступна ли тебе: <green>✔"
+        - "<white>"
+        - "<dark_gray>Характер:"
+        - "<gray>Средне-высокий урон и уклоны."
+        - "<gray>Для фанатов скорости."
+        - "<white>"
+        - "<yellow>▶ Кликните, чтобы открыть способности."
+      customModelData: 10000
+    item-if-has-not-element:
+      material: PAPER
+      name: "<white><bold>СТИХИЯ ВОЗДУХА"
+      description:
+        - "<white>Доступна ли тебе: <red>✖"
+        - "<white>Открывается с ранга <u>[Сенсей Воздуха]"
+        - "<white>"
+        - "<gray>Средне-высокий урон и уклоны."
+        - "<gray>Для фанатов скорости."
+        - "<white>"
+        - "<dark_gray>▶ Кликните, чтобы открыть способности."
+      customModelData: 10018
+    menu-char: Q
+
+command-pattern: bmenu <element>
+menu-shape:
+  type: !<chest>
+    size: 54
+  name: <white>%img_offset_-46%%img_elements_gui%%img_offset_-190%<black><bold>▸ <black><bold>СТИХИИ И СПОСОБНОСТИ
+  shape:
+    - "####A####"
+    - "###BCD###"
+    - "###EFG###"
+    - "##HJKLM##"
+    - "##NOPQ###"
+    - "#########"
+  ingredientMap: { }

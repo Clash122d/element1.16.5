@@ -1,0 +1,34 @@
+Settings:
+  Enabled: true
+  TickUpdate: true
+  UpdatePeriod: 20
+  DisplayCooldowns: true
+  Title: ＥｌｅｍｅｎｔＣｒａｆｔ &b&lＧＲＩＥＦ
+  AlternativeTitle: '&lElementCraft &b&lＧＲＩＥＦ'
+  EmptySlot: '&7Пустой слот №%'
+  Combos: '&fКомбо:'
+  Toggle:
+    'Off': '&7You have hidden the bending board.'
+    'On': '&7You have toggled the bending board on.'
+  Display:
+    DisabledWorlds: true
+  OtherCooldowns:
+    WallRun:
+      Color: GOLD
+      Enabled: false
+    TorrentWave:
+      Color: AQUA
+      Enabled: false
+    SurgeWave:
+      Color: AQUA
+      Enabled: false
+    SurgeWall:
+      Color: AQUA
+      Enabled: false
+    RaiseEarthPillar:
+      Color: GREEN
+      Enabled: false
+    RaiseEarthWall:
+      Color: GREEN
+      Enabled: false
+  Others: '&fПрочее:'

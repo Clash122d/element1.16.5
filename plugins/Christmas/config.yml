@@ -1,0 +1,136 @@
+Christmas:
+  ChristmasSpirit:
+    enabled: false
+    JumpPower: 1
+    SpeedPower: 1
+  Santa:
+    BaubleBlast:
+      enabled: false
+      Cooldown: 1000
+      Damage: 2.0
+      Range: 20.0
+      HitboxRadius: 1.0
+      Speed: 1.0
+      Shots: 3
+    Rudolph:
+      enabled: false
+      Speed: 1.0
+      Cooldown: 1000
+      Duration: 5000
+    CookieDisc:
+      enabled: true
+      Cooldown: 3000
+      Damage: 2.0
+      Range: 20.0
+      HitboxRadius: 1.0
+      FireSpeed: 1.0
+      ReturnSpeed: 1.0
+      KnockBack: 1.0
+      ChocolateChips: 5
+    CandyDash:
+      enabled: true
+      Speed: 3.0
+      Cooldown: 2000
+      Duration: 2000
+    CandyCannon:
+      enabled: true
+      Cooldown: 10000
+      Duration: 20000
+      CandyBurst:
+        Uses: 5
+        BurstAmount: 3
+        Damage: 2.0
+        Range: 20.0
+        HitboxRadius: 1.2
+        Speed: 1.5
+      CandySniper:
+        Damage: 2.0
+        Range: 20.0
+        HitboxRadius: 1.0
+        Speed: 1.0
+        Uses: 6
+    HoHoHo:
+      enabled: false
+      Cooldown: 1000
+      Damage: 2.0
+      Range: 30.0
+      HitboxRadius: 1.0
+      Speed: 2.0
+      Missiles: 3
+    SantasHelpers:
+      enabled: true
+      Cooldown: 3000
+      Damage: 2.0
+      Range: 30.0
+      HitboxRadius: 2.0
+      Speed: 1.0
+      Elves: 5
+  Snowman:
+    SnowGlobe:
+      enabled: true
+      Cooldown: 1000
+      Duration: 30000
+      ChargeTime: 2000
+      Radius: 5.0
+      Slowness: 2.0
+    SnowBall:
+      enabled: true
+      Cooldown: 5000
+      Damage: 3.5
+      Range: 30.0
+      Speed: 1.0
+      KnockBack: 2.0
+      HitboxRadius: 3.0
+      ChargeTime: 3000
+    SnowStorm:
+      enabled: true
+      Cooldown: 1000
+      Duration: 20000
+      Radius: 10.0
+      Slowness: 1.0
+      SnowBreath:
+        Hitbox: 1.0
+        Range: 7.0
+        Slowness: 1
+      Blizzard:
+        Radius: 10.0
+      Sleigh:
+        Speed: 1.0
+    BlackIce:
+      enabled: true
+      Cooldown: 10000
+      Duration: 10000
+      HitboxRadius: 2.0
+      SlowDuration: 2000
+      DamagePerHit: 0.5
+      StartRange: 3.0
+      Range: 10.0
+      Speed: 1.0
+      KnockBack: 1.0
+      ChargeTime: 2000
+      IceRadius: 3.0
+    ArcticArmor:
+      enabled: true
+      Cooldown: 1000
+      Duration: 10000
+      Radius: 10.0
+      GoldenHearts: 2.0
+    FrostBlast:
+      enabled: true
+      Cooldown: 4000
+      Damage: 3.0
+      Range: 20.0
+      Speed: 1.0
+      HitboxRadius: 1.0
+      SnowRadius: 3.0
+    SnowProblem:
+      enabled: false
+      Cooldown: 1000
+      Damage: 2.0
+      Range: 20.0
+      Speed: 1.0
+      HitboxRadius: 2.0
+      KnockBack: 1.0
+      ClimbHeight: 4.0
+      SpikeRange: 8.0
+      SpikeFrequencyBlocks: 3.0

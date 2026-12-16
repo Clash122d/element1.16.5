@@ -1,0 +1,29 @@
+{
+  "type": "com.loohp.imageframe.objectholders.URLStaticImageMap",
+  "index": 14,
+  "name": "forge",
+  "url": "https://i.ibb.co/ymKh4DXx/forge-noise.png",
+  "width": 3,
+  "height": 1,
+  "ditheringType": "nearest-color",
+  "creator": "78a1760e-3314-3c31-bc8c-630bab3b09b1",
+  "hasAccess": {},
+  "creationTime": 1741640865159,
+  "mapdata": [
+    {
+      "mapid": 272,
+      "image": "0.png",
+      "markers": []
+    },
+    {
+      "mapid": 273,
+      "image": "1.png",
+      "markers": []
+    },
+    {
+      "mapid": 274,
+      "image": "2.png",
+      "markers": []
+    }
+  ]
+}

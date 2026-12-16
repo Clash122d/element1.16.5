@@ -1,0 +1,17 @@
+args:
+  name:
+  - tutorialleave2
+  triggerblock:
+  - END_PORTAL
+  command:
+  - tutorialleave
+maxLoc:
+  posX: -44
+  posY: 32
+  posZ: -37
+  worldName: tutorial2
+minLoc:
+  posX: -48
+  posY: 32
+  posZ: -41
+  worldName: tutorial2

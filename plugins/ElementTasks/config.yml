@@ -1,0 +1,330 @@
+ignored-abilities:
+- WallRun
+- AirBurst
+- FireBurst
+- TremorSense
+- Illumination
+- EarthSurf
+- Strike
+- WaterSpout
+- Agility
+tasks:
+  tasks:
+    PLAY_TIME:
+      display-name: '&b&lМечтатель'
+      max-progress: 72000
+      icon:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: '&b&lМечтатель'
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2E1MTZmYmFlMTYwNThmMjUxYWVmOWE2OGQzMDc4NTQ5ZjQ4ZjZkNWI2ODNmMTljZjVhMTc0NTIxN2Q3MmNjIn19fQ==
+        lore:
+        - '&fЧем больше играешь, тем больше получаешь!'
+        - '&fПросто приятно проводи время в игре и получай кейсы!'
+        - ' '
+        - '&fНаиграно: &e{PROGRESS} &fиз &e{MAX} &fчасов'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      icon-completed:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjk0OWRmMzZhMWEzZjdjYjRjNjcwNjVhOWQ1MzUwMjU4YTNjNTFiMDJhMWEzNzdiODRhODI4NzZkNzdiIn19fQ==
+        amount: 1
+        display-name: '&b&lМечтатель'
+        lore:
+        - '&fЧем больше играешь, тем больше получаешь!'
+        - '&fПросто приятно проводи время в игре и получай кейсы!'
+        - ' '
+        - '&fНаиграно: &e{PROGRESS} &fиз &e{MAX} &fчасов'
+        - ' '
+        - '&7▶ &6Кликните&7, чтобы забрать награду. '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+    BUYER_SELL:
+      display-name: '&b&lТорговец'
+      max-progress: 30000
+      icon:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: '&b&lТорговец'
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJhM2Q1Mzg5ODE0MWM1OGQ1YWNiY2ZjODc0NjlhODdkNDhjNWMxZmM4MmZiNGU3MmY3MDE1YTM2NDgwNTgifX19
+        lore:
+        - '&fПокупай, продавай, торгуй… Что может быть лучше,'
+        - '&fчем деньги? Конечно же ещё больше денег!'
+        - ' '
+        - '&fПродано: &e{PROGRESS} &fиз &e{MAX} &fтоваров'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      icon-completed:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWYyZDI2MDFmOWMxYWNlZmZjYzgyMzY1N2UyMjU5ZDM1OGJiNTJiZDQ2MzEyYmYxYzc2ZWUyM2QzYjE3In19fQ==
+        amount: 1
+        display-name: '&b&lТорговец'
+        lore:
+        - '&fПокупай, продавай, торгуй… Что может быть лучше,'
+        - '&fчем деньги? Конечно же ещё больше денег!'
+        - ' '
+        - '&fПродано: &e{PROGRESS} &fиз &e{MAX} &fтоваров'
+        - ' '
+        - '&7▶ &6Кликните&7, чтобы забрать награду. '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+    DUELS_WIN:
+      display-name: '&b&lДуэлянт'
+      max-progress: 100
+      icon:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ5ZTRjZDVlMWI5ZjNjOGQ2Y2E1YTFiZjQ1ZDg2ZWRkMWQ1MWU1MzVkYmY4NTVmZTlkMmY1ZDRjZmZjZDIifX19
+        display-name: '&b&lДуэлянт'
+        lore:
+        - '&fНе избегай сражений, только так ты станешь настоящим'
+        - '&fмастером! И получишь несколько приятных кейсов.'
+        - ' '
+        - '&fПобед: &e{PROGRESS} &fиз &e{MAX} &fбоёв'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      icon-completed:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmU5MDc2NzJhNDcwOTM4NTI1MDU4YzBlYTMxOWQ4YmU1YmEyOGQ5NzJjNTJmMmJkNTVkYmY0MTgyYjgifX19
+        amount: 1
+        display-name: '&b&lДуэлянт'
+        lore:
+        - '&fНе избегай сражений, только так ты станешь настоящим'
+        - '&fмастером! И получишь несколько приятных кейсов.'
+        - ' '
+        - '&fПобед: &e{PROGRESS} &fиз &e{MAX} &fбоёв'
+        - ' '
+        - '&7▶ &6Кликните&7, чтобы забрать награду. '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+    MAGIC_USE:
+      display-name: '&b&lБендер'
+      max-progress: 20000
+      icon:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFmZTM2YzQxMDQyNDdjODdlYmZkMzU4YWU2Y2E3ODA5YjYxYWZmZDYyNDVmYTk4NDA2OTI3NWQxY2JhNzYzIn19fQ==
+        display-name: '&b&lБендер'
+        lore:
+        - '&fСтать лучшим магом очень непросто, нужно много'
+        - '&fпрактики. Но кейсы помогут тебе овладеть могуществом!'
+        - ' '
+        - '&fСотворено: &e{PROGRESS} &fиз &e{MAX} &5&lϟ'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      icon-completed:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc5NzM1MzdiZDIxNjJhNzhhNTg2Mzk3YTFlZGE4NTk5ZjRjOTBkYzExYTFlN2Q2NTUyODg0ODM0MjkyNTFiZCJ9fX0=
+        amount: 1
+        display-name: '&b&lБендер'
+        lore:
+        - '&fСтать лучшим магом очень непросто, нужно много'
+        - '&fпрактики. Но кейсы помогут тебе овладеть могуществом!'
+        - ' '
+        - '&fСотворено: &e{PROGRESS} &fиз &e{MAX} &5&lϟ'
+        - ' '
+        - '&7▶ &6Кликните&7, чтобы забрать награду. '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+    DISTANCE:
+      display-name: '&b&lИсследователь'
+      max-progress: 200000
+      icon:
+        material: PLAYER_HEAD
+        amount: 1
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDY5OGFkZDM5Y2Y5ZTRlYTkyZDQyZmFkZWZkZWMzYmU4YTdkYWZhMTFmYjM1OWRlNzUyZTlmNTRhZWNlZGM5YSJ9fX0=
+        display-name: '&b&lИсследователь'
+        lore:
+        - '&fИзучай этот мир, исследуй далёкие земли, открывай,'
+        - '&fпутешествуй и награда сама придёт к тебе в руки!'
+        - ' '
+        - '&fПройдено: &e{PROGRESS} &fиз &e{MAX} &fблоков'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      icon-completed:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThjY2ExZTBmYjVkOWJmNzdmNTI3MzU2ZThiZjRlNTNjYjRhNGM1NmYxMWU3NzlhYmFkYWU1NDFiYmVkYzYifX19
+        amount: 1
+        display-name: '&b&lИсследователь'
+        lore:
+        - '&fИзучай этот мир, исследуй далёкие земли, открывай,'
+        - '&fпутешествуй и награда сама придёт к тебе в руки!'
+        - ' '
+        - '&fПройдено: &e{PROGRESS} &fиз &e{MAX} &fблоков'
+        - ' '
+        - '&7▶ &6Кликните&7, чтобы забрать награду. '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+  commands:
+  - change: 20
+    commands:
+    - cases give {PLAYER} titles 1
+  - change: 20
+    commands:
+    - cases give {PLAYER} epictitles 1
+  - change: 20
+    commands:
+    - cases give {PLAYER} money 1
+  - change: 20
+    commands:
+    - cases give {PLAYER} shulkers 1
+main-page:
+  template:
+    title: <white><bold>▸ <white><bold><underlined>ЗАДАНИЯ
+    structure:
+    - B B W W I W W B B
+    - B . . . . . . . B
+    - W . 1 2 3 4 5 . W
+    - B . . . . . . . B
+    - B B W W W W W B B
+    custom-items:
+      I:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjZiMjg0ZTc3YTVlMDMyMzRmMDQ4NWM5NTU5NDI4NTAyYzlmZDM4MzUzNDEzYzlhMDI3YTJjYmY3YzhjMiJ9fX0=
+        amount: 1
+        display-name: '&b&lИНФОРМАЦИЯ'
+        lore:
+        - '&fЭто меню с заданиями.'
+        - '&fПосле выполнения любого из заданий'
+        - '&fты получишь один из следующих кейсов:'
+        - ' '
+        - '&7&lТИТУЛ-КЕЙС &7ОБЫЧНЫЙ'
+        - '&fСодержит титулы редкости'
+        - '&e&l★ &fи &a&l★★'
+        - ' '
+        - '&7&lТИТУЛ-КЕЙС &5&lЭПИЧЕСКИЙ'
+        - '&fСодержит титулы редкости'
+        - '&b&l★★★'
+        - ' '
+        - '&7ВАЛЮТ-КЕЙС'
+        - '&fСодержит от &6500 &fдо &650000'
+        - '&6золотых &fмонет'
+        - ' '
+        - '&7КИТ-КЕЙС'
+        - '&fСодержит снаряжение уровнем'
+        - '&fот &9Вождя Воды &fдо &4Властителя&f'
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+      W:
+        material: WHITE_STAINED_GLASS_PANE
+        durability: 0
+        amount: 1
+        display-name: ' &f&l⚡ '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+        lore: []
+      B:
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        durability: 3
+        amount: 1
+        display-name: ' &b&l⚡ '
+        flags:
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        enchantments: {}
+        stored-enchantments: {}
+        lore: []
+    item-templates: {}
+    describing-item-templates: {}
+  tasks:
+    PLAY_TIME: '1'
+    BUYER_SELL: '4'
+    DUELS_WIN: '3'
+    MAGIC_USE: '5'
+    DISTANCE: '2'
+messages:
+  do-not-have-permissions: <red>You don't have enough permissions!
+  only-player: <red>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  reward-taken: <green>Вы успешно забрали награду в задании {TASK}
+  task-complete: <green>Задание {TASK} было выполнено!
+main-page-back-commands:
+- menu

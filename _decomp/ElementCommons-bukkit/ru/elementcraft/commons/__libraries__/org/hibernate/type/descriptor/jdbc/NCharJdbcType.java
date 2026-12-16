@@ -1,0 +1,43 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.hibernate.type.descriptor.jdbc;
+
+import ru.elementcraft.commons.__libraries__.org.hibernate.type.descriptor.jdbc.spi.JdbcTypeRegistry;
+import ru.elementcraft.commons.__libraries__.org.hibernate.type.spi.TypeConfiguration;
+import ru.elementcraft.commons.__libraries__.org.hibernate.type.descriptor.java.JavaType;
+
+public class NCharJdbcType extends NVarcharJdbcType
+{
+    public static final NCharJdbcType INSTANCE;
+    
+    @Override
+    public String toString() {
+        return "NCharTypeDescriptor";
+    }
+    
+    @Override
+    public int getJdbcTypeCode() {
+        return -15;
+    }
+    
+    @Override
+    public JdbcType resolveIndicatedType(final JdbcTypeIndicators indicators, final JavaType<?> domainJtd) {
+        assert domainJtd != null;
+        final TypeConfiguration typeConfiguration = indicators.getTypeConfiguration();
+        final JdbcTypeRegistry jdbcTypeRegistry = typeConfiguration.getJdbcTypeRegistry();
+        int jdbcTypeCode;
+        if (indicators.isLob()) {
+            jdbcTypeCode = (indicators.isNationalized() ? 2011 : 2005);
+        }
+        else {
+            jdbcTypeCode = (indicators.isNationalized() ? -15 : 1);
+        }
+        return jdbcTypeRegistry.getDescriptor(indicators.resolveJdbcTypeCode(jdbcTypeCode));
+    }
+    
+    static {
+        INSTANCE = new NCharJdbcType();
+    }
+}

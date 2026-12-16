@@ -1,0 +1,45 @@
+#This is the main messages file for FireFreeze!
+
+#Set to "" to remove prefix
+prefix: "&4[&4&lПРОВЕРКА&4] ► "
+
+errors:
+  not_permission: "&cУ вас нет прав."
+  incorrect_usage: "&fПравильное использование: &e{COMMAND}"
+  only_players: "&cЭту команду нельзя выполнить от лица консоли."
+  player_not_found: "&cИгрок оффлайн."
+  player_already_frozen: "&cЭтот игрок уже проходит проверку!"
+  player_already_unfrozen: "&cЭтот игрок уже прошёл проверку!"
+  cannot_attack: "&cВы не можете бить этого игрока, он на проверке."
+  cannot_attack_others: "&cВы не можете бить других игроков, вы на проверке."
+  cannot_freeze_player: "&cВы не можете вызвать на проверку этого игрока."
+  cannot_freeze_yourself: "&cВы не можете вызвать на проверку себя!"
+  cannot_freeze_more: "&cВы не можете вызвать на проверку больше одного игрока."
+
+unfreeze:
+  player_unfrozen: "&fИгрок &c{PLAYER} &fзакончил проходить проверку."
+
+freeze:
+  player_frozen: "&fИгрок &c{PLAYER} &fначал проходить проверку. Все модераторы уведомлены!"
+
+anydesk_task:
+  accepted: "&a{PLAYER} has accepted the screenshare! &cID: {ID}"
+  refused: "&c{PLAYER} has refused the screenshare! &c[Ban?]"
+
+#The global prefix will not be applied in these messages
+freeze_history:
+  has_history: "&fИгрок &c{PLAYER} &fвызывался на проверку &c{ENTRIES} &fраз."
+  no_history: "&fИгрок &c{PLAYER} &fникогда не вызывался на проверку."
+  header:
+    - "&7&m---------------------------------"
+    - ""
+  history: "&4► &fПроверяющий &c{STAFF}&f, время &c{TIME}"
+  footer:
+    - ""
+    - "&7&m---------------------------------"
+
+#The global prefix will not be applied in these messages
+staff_broadcast:
+  froze: "&4[&4&lПРОВЕРКА&4] ► &fМодератор &c{STAFF} &fвызывал на проверку игрока &c{PLAYER}&f."
+  unfroze: "&4[&4&lПРОВЕРКА&4] ► &fМодератор &c{STAFF} &fзакончил проверку игрока &c{PLAYER}&f."
+  quit: "&4[&4&lПРОВЕРКА&4] ► &fИгрок &c{PLAYER} &fвышёл с сервера во время проверки и получил вечный бан."

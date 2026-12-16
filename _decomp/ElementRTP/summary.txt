@@ -1,0 +1,13 @@
+Summary for /run/media/clash/UTASHI/media/c_l_a_s_h/UTASHI/сборки ек/ElementCraft/plugins/ElementRTP.jar
+Decompiled with CFR 0.152
+
+
+ru.elementcraft.rtp.commands.RtpCommand
+----------------------------
+
+near(org.bukkit.entity.Player )
+  Unable to fully structure code
+near$lambda$18(ru.elementcraft.rtp.commands.RtpCommand java.util.List )
+  Unable to fully structure code
+world$lambda$26(org.bukkit.World ru.elementcraft.rtp.configuration.WorldRanges ru.elementcraft.rtp.commands.RtpCommand )
+  Unable to fully structure code

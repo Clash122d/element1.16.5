@@ -1,0 +1,65 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+item-data:
+  material: PAPER
+  name: <dark_purple>Единство с огнем</dark_purple>
+  description:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - "<gold>Уровень 1</gold> <level1>В темноте рядом с вами, всегда"
+  - <level1>будет появляться источник света.
+  - ""
+  - <gold>Уровень 2</gold> <level2>Звери убитые вашими огненными
+  - <level2>атаками автоматически поджарены.
+  - ""
+  - <gold>Уровень 3</gold> <level3>Все выпущенные вами
+  - <level3>теперь горят от вашего огня.
+  - ""
+  - <gold>Уровень 4</gold> <level4>Печи которые вы
+  - "<level4>устанавливаете, всегда работают быстрее."
+  - ""
+  - <gold>Уровень 5</gold> <level5>Вы получаете временную
+  - <level5>устойчивость к горению в лаве
+  customModelData: 10075
+model-data-if-not-learned: 10112
+upgrade-item-descriptions:
+  1:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - "<gold>Уровень 1</gold> <level1>В темноте рядом с вами, всегда"
+  - <level1>будет появляться источник света.
+  2:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 2</gold><level2> Звери убитые вашими огненными
+  - <level2>атаками автоматически поджарены.
+  3:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 3</gold><level3> Все выпущенные вами
+  - <level3>теперь горят от вашего огня.
+  4:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 4</gold><level4> Печи которые вы
+  - "<level4>устанавливаете, всегда работают быстрее."
+  5:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 5</gold><level5> Вы получаете временную
+  - <level5>устойчивость к горению в лаве

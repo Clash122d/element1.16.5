@@ -1,0 +1,133 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+level:
+  level-number: 2
+  world-name: level2
+  schematic-name: level2.schem
+  schematic-offset-x: 1000
+  schematic-offset-y: 100
+  schematic-offset-z: 0
+  max-distance: 150
+  available-commands:
+  - elementtraining
+  - training
+  - b elements
+  - b
+  location-teleport:
+    x: 44.5
+    "y": 8.0
+    z: 36.5
+    yaw: -0.4544983
+    pitch: -0.1500311
+  location-tasks:
+    x: 44.5
+    "y": 9.0
+    z: 39.5
+    yaw: -162.00348
+    pitch: 90.0
+  first-task:
+  - "&fОбучение часть &bII"
+  - ""
+  - "&fЗадача:"
+  - ""
+  - "&fПереключить набор нажав Shift+F: &b<changed>"
+  message-welcome: "<br><gray>╔<br><gray>║ <white>Ты уже научился использовать <aqua>магию<white>, дальше <br><gray>║ <white>ты сможешь <aqua>прокачать <white>много разных способностей. <br><gray>║ <white>Чтобы тебе было где их размещать, можно пользоваться <br><gray>║ <white>вторым <red>набором <white>способностей.<br><gray>╚<br>"
+  message-use-second-hotbar: <white>Нажми <red><b>Shift+F</b></red> <white>чтобы сменить набор с первого на второй.
+  message-hotbar-changed: "<br><gray>╔<br><gray>║ <white>Не беспокойся, твои вещи никуда не <red>пропали<white>, <br><gray>║ <white>ты выбрал второй набор. Попробуй <br><gray>║ <white>снова нажать <aqua><b>Shift+F</b><br><gray>╚<br>"
+  message-hotbar-complete: "<br><gray>╔<br><gray>║ <white>Супер! Ты научился менять наборы! Нажимай <aqua><b>Shift+F</b> <br><gray>║ <white><white>когда захочешь, и помещай в наборы все что пожелаешь. <br><gray>║ <red>Магию, предметы, блоки.<br><gray>╚<br>"
+  message-skip-stage: "<br><gray>╔<br><gray>║ <white>Стадия <aqua><stage> <white>пропущена...<br><gray>╚<br>"
+  second-task:
+  - "&fОбучение часть &bII"
+  - ""
+  - "&fЗадача:"
+  - ""
+  - "&fПолучить уровень: &c<current-level>&7/&a<need-level>"
+  - "&fУбить хотя-бы одного противника: &c<enemy-killed>"
+  message-about-passive: "<br><gray>╔<br><gray>║ <white>Не все способности в игре нужно активировать. <br><gray>║ <white>В каждой стихии есть одна <aqua>пассивная способность<white>. <br><gray>║ <white>Каждый ее уровень будет добавлять какой-то <br><gray>║ <green>полезный эффект<white>, <white>который будет работать всегда.<br><gray>╚<br>"
+  message-kill-enemies: "<br><gray>╔<br><gray>║ <white>Давай попробуем <aqua>прокачать <white>пассивную способность. <br><gray>║ <white>Накопи <aqua>5 уровней <white>опыта. <br><gray>║ <white>Убивая монстров из той темной пещеры.<br><gray>╚<br>"
+  location-enemies-in-the-cave:
+    x: 56.5
+    "y": 8.0
+    z: 29.5
+    yaw: -270.45538
+    pitch: -0.15002967
+  need-level: 5
+  menu-elements:
+  - fire
+  third-task:
+  - "&fОбучение часть &bII"
+  - ""
+  - "&fЗадача:"
+  - ""
+  - "&fПрокачать пассивку Единство с огнем: <learned>"
+  - "&fВойти в пещеру: <arrived>"
+  message-learn-skill: "<br><gray>╔<br><gray>║ <white>Молодец. Теперь <green>открой <white>книгу заклинаний, выбери огонь <br><gray>║ <white>и прокачай <aqua>пассивную способность <red>Единство с огнем.<br><gray>╚<br>"
+  message-go-to-cave: "<br><gray>╔<br><gray>║ <white>Замечательно! Теперь тебе никогда не будет темно, <br><gray>║ <white>ночью и в пещерах с тобой всегда будет свет. <br><gray>║ <white>Зайди в пещеру и <green>убедись сам.<br><gray>╚<br>"
+  location-cave:
+    x: 58.5
+    "y": 8.0
+    z: 23.5
+    yaw: -113.10422
+    pitch: 90.0
+  radius-cave: 6
+  hologram-cave:
+  - ""
+  need-kill-waves: 3
+  fourth-task:
+  - "&fОбучение часть &bII"
+  - ""
+  - "&fЗадача:"
+  - ""
+  - "&fИспользовать ульту: <ultimate-used>"
+  - ""
+  - "&fУбито волн врагов: &c<waves-killed>&7/&a<need-kill-waves>"
+  message-time-to-use-ultimate: "<br><gray>╔<br><gray>║ <white>Настало время для самых <red>сильных <white>способностей! Ульта <br><gray>║ <white>почти наверняка гарантирует тебе <green>победу <white>в поединке. <br><gray>║ <white>Но ее использование стоит <green>30 уровней опыта<white>, <br><gray>║ <white>которые потратятся за каждое ее <red>применение<white>, поэтому <br><gray>║ <white>хорошо подумай, прежде чем ее активировать.<br><gray>╚<br>"
+  message-ultimate-use-unlimited: "<br><gray>╔<br><gray>║ <white>В рамках обучения ты можешь <br><gray>║ <white>использовать ульту <red>неограниченное <white>количество раз, <br><gray>║ <white>попробуй  испытать ее на врагах.<br><gray>╚<br>"
+  location-enemies-outside-the-cave:
+    x: 34.5
+    "y": 7.0
+    z: 30.5
+    yaw: -90.604034
+    pitch: -1.350164
+  fifth-task:
+  - "&fОбучение часть &bII"
+  - ""
+  - "&fЗадача:"
+  - ""
+  - "&fИзучить любой скилл за Гем: <learned>"
+  - ""
+  - "&fПокинуть обучение пройдя в портал: <leaved>"
+  menu-all-elements:
+  - water
+  - fire
+  - earth
+  - air
+  hurricane-cooldown: 15000
+  message-level-completed: "<br><gray>╔<br><gray>║ <white>Поздравляю ты <green>завершил <white>обучение и в награду <br><gray>║ <white>получаешь Гем! Это <red>невероятно <white>полезный предмет!<br><gray>╚<br>"
+  title-level-completed: <green>Обучение завершено<white> - ты получил награду!
+  subtitle-level-completed: <white>Ищи в книге <green>Гем<white>! Это невероятно полезный предмет!
+  message-about-gem: "<br><gray>╔<br><gray>║ <white>Знаешь, на каждую способность нужно потратить несколько <br><gray>║ <green>уровней опыта<white>, и чем она сильнее, тем больше. <br><gray>║ <white>Но потратив Гем, ты прокачаешь <red>любую <white>способность <br><gray>║ <white>на 1 уровень, сколько бы <green>опыта <white>она не стоила!<br><gray>╚<br>"
+  message-you-can-upgrade-skill: "<br><gray>╔<br><gray>║ <white>Открой книгу, выбери <aqua>одну <white>способность из любой стихии, <br><gray>║ <white>чтобы <red>мгновенно <white>прокачать ее на 1 уровень. <br><gray>║ <white>Выбирай с умом, на что потратишь Гем.<br><gray>╚<br>"
+  message-leave: "<br><gray>╔<br><gray>║ <white>Теперь пора <aqua>отправляться <white>в путешествие <br><gray>║ <white>и испытать свои силы в <green>сражениях <white>с другими <br><gray>║ <white>магами. Пройди в портал, чтобы <red>завершить <white>обучение.<br><gray>╚<br>"
+  location-portal-pos-1:
+    x: 46.5
+    "y": 8.0
+    z: 16.5
+    yaw: -288.30396
+    pitch: 46.049805
+  location-portal-pos-2:
+    x: 44.5
+    "y": 10.0
+    z: 17.5
+    yaw: -95.560974
+    pitch: 81.74992
+  reward-gems: 1

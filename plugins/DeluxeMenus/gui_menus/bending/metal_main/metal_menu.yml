@@ -1,0 +1,235 @@
+menu_title: '&2&l&nСТИХИЯ МЕТАЛЛА'
+size: 44
+items:
+  "MetalWhip":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalWhip &7/ &2&lМеталлический Хлыст "
+    lore:
+        - "&2Отправьте в врагов длинный, гибкий хлыст! "
+        - " "
+        - " &2&l☠ &fУрон: &23.5 &fед."
+        - " &2&l⌛ &fПерезарядка: &22 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Нужны кусочки железа "
+        - "&f&o   или золота в инвентаре. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalWhip'
+  "MetalHook":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalHook &7/ &2&lМеталлический Крюк"
+    lore:
+        - "&2Используйте крюк для зацепки за любую поверхность. "
+        - " "
+        - " &2&l⌛ &fПерезарядка: &23 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ в нужном направлении."
+        - "&f&o   Нужны слитки железа в "
+        - "&f&o   инвентаре или железная броня. "
+        - " "
+        - "&f&o   Для отключения крюков, зажмите "
+        - "&f&o   Shift или кнопку Бега. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalHook'
+  "Extraction":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lExtraction &7/ &2&lЭкстракция"
+    lore:
+        - "&2Извлекайте ресурсы из руды."
+        - "&2Может выпасть вдвое или втрое больше руды! "
+        - " "
+        - " &2&l⌛ &fПерезарядка: &20.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на руду, нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Extraction'
+  "MetalShots":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalShots &7/ &2&lМеталлические Выстрелы "
+    lore:
+        - "&2Стреляйте острыми кусочками железа или золота! "
+        - " "
+        - " &2&l☠ &fУрон: &23 &fед."
+        - " &2&l⌛ &fПерезарядка: &23 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift, затем ЛКМ. "
+        - "&f&o   Нужны кусочки железа "
+        - "&f&o   или золота в инвентаре. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalShots'
+  "MetalFragments":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalFragments &7/ &2&lМеталлические Фрагменты"
+    lore:
+        - "&2Стреляйте железными слитками из блока или руды. "
+        - " "
+        - " &2&l☠ &fУрон: &26 &fед."
+        - " &2&l⌛ &fПерезарядка: &25 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на блок железа, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalFragments'
+  "GoldDigger":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lGoldDigger &7/ &2&lЗолотодобытчик"
+    lore:
+        - "&2С помощью этой способности можно быстро "
+        - "&2добывать золото, изумруды и алмазы."
+        - " "
+        - " &2&l⌛ &fПерезарядка: &28 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем нажмите ЛКМ на руду."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] GoldDigger'
+  "MetalStrips":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalStrips &7/ &2&lМеталлические стрипсы "
+    lore:
+        - "&2Острые железные стрипсы. Без соуса. "
+        - " "
+        - " &2&l☄ &fДлительность: &220 &fсек."
+        - " &2&l⌛ &fПерезарядка: &212 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажимайте ЛКМ, и управляйте врагом, зажав Shift. "
+        - "&f&o   Нужны слитки железа в инвентаре."
+        - "&f&o   1 стрипс – медлительность. "
+        - "&f&o   2 стрипс – утомление. "
+        - "&f&o   3 стрипс – слепота. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalStrips'
+  "MetalClips":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lMetalClips &7/ &2&lЖелезное Притяжение"
+    lore:
+        - "&2Контролируйте противника и "
+        - "&2притягивайте железные предметы."
+        - " "
+        - " &2&l☠ &fУрон: &22 &fед."
+        - " &2&l☄ &fДлительность: &210 &fсек."
+        - " &2&l⌛ &fПерезарядка: &26 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Бросайте в противника слитки железа (ЛКМ)."
+        - "&f   Когда он будет весь в осадке, зажмите Shift, "
+        - "&f   глядя на него, чтобы управлять. "
+        - "&f&o   Нужны слитки железа в инвентаре."
+        - " "
+        - "&f2) Зажмите Shift чтобы притягивать железные вещи. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MetalClips'
+  "FerroControl":
+    material: MAP
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2&lFerroControl &7/ &2&lАбсолютный Ключ &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fОткрывайте и закрывайте железные "
+        - "&fдвери, просто нажав Shift. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_FerroControl%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive FerroControl'
+      - '[refresh]'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0=
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] b'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFmYWY2YWM2YzNkZTA5Njk2MTRmZGRhN2ZiNDdiYjgxZGI3NzU0Y2ZiNmY0ZDFjN2VjZDE0M2U1NTViMzlkYSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmEzNjU0YzlkNmQ3ZGYxZmU2ZDRlNjRjNmI0M2RiY2U4NjQyMTNhOGFkM2JlZWNmZTI0MTkxOTI3MGE2M2ZlOCJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&2ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_metal'

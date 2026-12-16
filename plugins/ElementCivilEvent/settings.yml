@@ -1,0 +1,85 @@
+message-already-selected: <red>Вы уже выбрали команду
+message-team-filled: '<red>Ошибка: команда уже заполнена'
+message-team-selected:
+  AIR: выбрана стихия AIR
+  WATER: выбрана стихия WATER
+  EARTH: выбрана стихия EARTH
+  FIRE: выбрана стихия FIRE
+locations:
+  AIR:
+    position:
+      world: world
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    direction:
+      yaw: 0.0
+      pitch: 0.0
+  WATER:
+    position:
+      world: world
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    direction:
+      yaw: 0.0
+      pitch: 0.0
+  EARTH:
+    position:
+      world: world
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    direction:
+      yaw: 0.0
+      pitch: 0.0
+  FIRE:
+    position:
+      world: world
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    direction:
+      yaw: 0.0
+      pitch: 0.0
+skins:
+  AIR: airEventSkin
+  WATER: waterEventSkin
+  EARTH: earthEventSkin
+  FIRE: fireEventSkin
+origin-point:
+  position:
+    world: world
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  direction:
+    yaw: 0.0
+    pitch: 0.0
+colors:
+  FIRE: RED
+  WATER: AQUA
+  AIR: WHITE
+  EARTH: GREEN
+powered-element: true
+max-offline-time: 300000
+progress-phase:
+  boss-bar: '<red>До следующей фазы: {TIME}'
+  on-start-message: <red>1 фаза началась
+  max-time: 60000
+explore-phase:
+  boss-bar: '<red>До следующей фазы: {TIME}'
+  on-start-message: <red>2 фаза началась
+  max-time: 60000
+war-phase:
+  boss-bar: '<red>До следующей фазы: {TIME}'
+  on-start-message: <red>3 фаза началась
+  max-time: 60000
+pre-final-phase:
+  boss-bar: '<red>До начала пвп: {TIME}'
+  on-start-message: <red>4 фаза началась
+  message-countdown: '<red>Пвп начнется через: {TIME}'
+  max-time: 30000
+final-phase:
+  boss-bar: <red>Финальная фаза
+  on-start-message: <red>5 фаза началась

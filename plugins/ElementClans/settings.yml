@@ -1,0 +1,352 @@
+redis:
+  connection:
+    address: localhost
+    port: 6379
+    user: default
+    password: QDXS74LlZ1mb54whKdVfQB5w
+  instance-name: grief_5
+  bank-transactions-to-keep: 10
+clan-creation-price: 500.0
+invite-receive-cooldown: 1 мин
+clan-chat-format: <gold><b>(КЛАН-ЧАТ):<reset> <role> <white><sender><gray> » <reset><white><text>
+clan-broadcast-format: '<newline><gold><b><u>[КЛАНОВОЕ ОБЪЯВЛЕНИЕ]<reset>: <red><text><newline>'
+clan-chest-save-rate: 10 сек
+clan-level-experience:
+  1: 0
+  2: 100
+  3: 500
+  4: 1000
+  5: 2000
+  6: 3000
+  7: 4000
+  8: 5000
+  9: 7000
+  10: 9000
+  11: 12000
+  12: 15000
+  13: 20000
+  14: 25000
+  15: 30000
+  16: 40000
+  17: 50000
+  18: 70000
+  19: 80000
+  20: 100000
+time-zone: UTC+03:00
+clan-rating-top-update-rate: 1 мин
+clan-chat-cooldown: 5 сек
+broadcast-cooldown: 1 мин
+exp-boost-price: 250
+level-price: 2500
+placeholder-clan-display-name-format: '<gold>[<faction><white><clan_display_name><reset><gold>]<reset> '
+clan-home-forbidden-worlds:
+- pvp
+faction-leaders:
+  lp-group-fire: ownerfire
+  lp-group-water: ownerwater
+  lp-group-air: ownerair
+  lp-group-earth: ownerearth
+water-biomes:
+- OCEAN
+- DEEP_OCEAN
+- FROZEN_OCEAN
+- LUKEWARM_OCEAN
+clan-name-length-min: 4
+clan-name-length-max: 12
+placeholder-clan-star-format:
+  WATER: '<blue><u><b>☯<reset> '
+  AIR: '<white><u><b>≋<reset> '
+  EARTH: '<dark_green><u><b>■<reset> '
+  FIRE: '<red><u><b>▲<reset> '
+recall-cooldown: 10 мин
+recall-live-time: 15 сек
+clan-chat-spy-format: <dark_gray>[ШПИОН] <gray>[Клан=<clan_name>]:<reset> <role> <white><sender><gray>
+  » <reset><white><text>
+passive-experience-disabled-worlds:
+- pvp
+- spawn
+gui-update-rate: 800 мсек
+faction-placeholders:
+  none: ''
+  normal:
+    WATER: '<blue><u><b>☯<reset> '
+    AIR: '<white><u><b>≋<reset> '
+    EARTH: '<dark_green><u><b>■<reset> '
+    FIRE: '<red><u><b>▲<reset> '
+  leader:
+    WATER: '<blue><u><b>★<reset> '
+    AIR: '<white><u><b>★<reset> '
+    EARTH: '<dark_green><u><b>★<reset> '
+    FIRE: '<red><u><b>★<reset> '
+gui-normal-update-rate: 2 сек
+gui-fast-update-rate: 200 мсек
+passive-exp-tick-rate: 30 сек
+passive-exp-amount-per-minute: 1.0
+comet-destroy-experience: 100.0
+exp-boost-value: 0.1
+wars:
+  query-reminder-period: 10 сек
+  query-max-idle-time: 1 мин
+  query-send-cooldown: 30 сек
+  matchmaking-reminder-period: 10 сек
+  matchmaking-max-duration: 1 мин
+  matchmaking-timeout-cooldown: 3 мин
+  war-status-check-period: 200 мсек
+  min-team-size: 3
+  arena-name: elementclans_war
+  holograms-content: |-
+    <red><b>⚔ КЛАНОВАЯ ВОЙНА ⚔
+    <gray>Сейчас проходит набор игроков...
+    <yellow>На войне могут учавствовать только
+    <yellow>игроки с кланового ранга «Боец»!
+
+    Приготовиться к Войне – <green>/clanwar ready
+    Отменить готовность – <gold>/clanwar unready
+
+    Ваша команда: <this_team_state>
+    Участников в Вашей команде: <white><b><this_team_size><reset><white> игроков.
+
+    Команда противников: <enemy_team_state>
+    Участников в команде противника: <white><b><enemy_team_size><reset><white> игроков.
+  matchmaking-remaining-time-boss-bar:
+    content: 'Осталось времени на сборы: <gold><seconds></gold> секунд'
+    color: RED
+    overlay: NOTCHED_20
+    progress: .NaN
+    flags: []
+  blue-team-room:
+    position:
+      world: pvp
+      x: 14.5
+      y: 72.0
+      z: -848.5
+    direction:
+      yaw: 180.0
+      pitch: 0.0
+  red-team-room:
+    position:
+      world: pvp
+      x: 14.5
+      y: 72.0
+      z: -864.0
+    direction:
+      yaw: 0.0
+      pitch: 0.0
+  blue-team-hologram:
+    world: pvp
+    x: 14.5
+    y: 76.0
+    z: -851.5
+  red-team-hologram:
+    world: pvp
+    x: 14.5
+    y: 76.0
+    z: -861.5
+  blue-team-spawns:
+  - position:
+      world: pvp
+      x: 300.5
+      y: 33.0
+      z: -716.5
+    direction:
+      yaw: 90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 301.5
+      y: 33.0
+      z: -723.5
+    direction:
+      yaw: 90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 302.5
+      y: 33.0
+      z: -731.5
+    direction:
+      yaw: 90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 301.5
+      y: 33.0
+      z: -739.5
+    direction:
+      yaw: 90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 300.5
+      y: 33.0
+      z: -746.5
+    direction:
+      yaw: 90.0
+      pitch: 0.0
+  red-team-spawns:
+  - position:
+      world: pvp
+      x: 218.5
+      y: 33.0
+      z: -746.5
+    direction:
+      yaw: -90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 217.5
+      y: 33.0
+      z: -739.5
+    direction:
+      yaw: -90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 216.5
+      y: 33.0
+      z: -731.5
+    direction:
+      yaw: -90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 217.5
+      y: 33.0
+      z: -723.5
+    direction:
+      yaw: -90.0
+      pitch: 0.0
+  - position:
+      world: pvp
+      x: 218.5
+      y: 33.0
+      z: -716.5
+    direction:
+      yaw: -90.0
+      pitch: 0.0
+  blocked-commands:
+  - /heal
+  - /eheal
+  - /essentials:heal
+  - /essentials:eheal
+  - /tpaccept
+  - /etpaccept
+  - /tpyes
+  - /etpyes
+  - /essentials:tpaccept
+  - /essentials:etpaccept
+  - /essentials:tpyes
+  - /essentials:etpyes
+  - /tpahere
+  - /etpahere
+  - /essentials:tpahere
+  - /essentials:etpahere
+  - /back
+  - /eback
+  - /return
+  - /ereturn
+  - /essentials:back
+  - /essentials:eback
+  - /essentials:return
+  - /essentials:ereturn
+  - /sethome
+  - /esethome
+  - /createhome
+  - /ecreatehome
+  - /essentials:sethome
+  - /essentials:esethome
+  - /essentials:createhome
+  - /essentials:ecreatehome
+  - /spawn
+  - /espawn
+  - /essentials:spawn
+  - /essentials:espawn
+  - /vault
+  - /pv
+  - /playervaults
+  - /playervaults:vault
+  - /playervaults:chest
+  - /playervaults:pv
+  - /playervaults:playervaults
+  - /teleport
+  - /tpa
+  - /tpaccept
+  - /tpo
+  - /tp
+  - /tpahere
+  - /fly
+  - /gamemode
+  - //wand
+  - /spawn
+  - /home
+  - /logout
+  - /rtp
+  - /tpr
+  - /g
+  - /guild
+  - /guilds
+  - /warp
+  - /warps
+  - /back
+  - /call
+  - /eback
+  - /etpa
+  - /espawn
+  - /ehome
+  - /etp
+  - /ecall
+  - /efly
+  - /return
+  - /ereturn
+  - /to
+  - /ewarp
+  - /ewarps
+  - /setwarp
+  - /warpset
+  - /esetwarp
+  - /ecreatewarp
+  - /createwarp
+  - /essentials:ecreatewarp
+  - /essentials:createwarp
+  - /essentials:esetwarp
+  - /essentials:setwarp
+  - /ehomes
+  - /homes
+  - /god
+  - /egod
+  - /clan home
+  - /c home
+  - /clan recall
+  - /c recall
+  - /hub
+  - /ee
+  - /duel
+  - /duels
+  reward-chest-item:
+    material: CHEST
+    amount: 1
+    display-name: <b><aqua>⚔ ДОБЫЧА С КЛАНОВОЙ ВОЙНЫ ⚔
+    lore:
+    - <white>Здесь содержатся предметы, которые лежали
+    - <white>на земле в момент окончания клановой войны.
+    - ''
+    - <gray>Нажмите <gold>ПКМ</gold>, держа этот
+    - <gray>предмет в руках, чтобы достать их.
+    - ''
+    - <red>Вещи, которые не поместятся к вам в инвентарь,
+    - <red>будут выброшены на землю! Будьте осторожны!
+    - ''
+    - '<white>Внутри содержится %total_amount% предметов (%stack_count% разных стаков):'
+    - <white> 1. %item_1%
+    - <white> 2. %item_2%
+    - <white> 3. %item_3%
+    - <white> 4. %item_4%
+    - <white> 5. %item_5%
+    - <white> 6. %item_6%
+    - <white> 7. %item_7%
+    - <gray>... ещё <gold>%extra_items%</gold> предметов
+    flags: []
+    enchantments: {}
+  war-fight-max-duration: 20 мин
+user-error-debug-mode: false
+placeholder-clan-empty: <gray>Нет

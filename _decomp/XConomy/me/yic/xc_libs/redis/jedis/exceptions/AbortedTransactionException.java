@@ -1,0 +1,20 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.yic.xc_libs.redis.jedis.exceptions;
+
+public class AbortedTransactionException extends JedisDataException
+{
+    public AbortedTransactionException(final String message) {
+        super(message);
+    }
+    
+    public AbortedTransactionException(final Throwable cause) {
+        super(cause);
+    }
+    
+    public AbortedTransactionException(final String message, final Throwable cause) {
+        super(message, cause);
+    }
+}

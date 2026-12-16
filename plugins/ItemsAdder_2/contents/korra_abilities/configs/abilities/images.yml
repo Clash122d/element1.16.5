@@ -1,0 +1,480 @@
+info:
+  namespace: korra_abilities
+font_images:
+  default_ability:
+    suggest_in_command: false
+    path: "abilities/default_ability"
+    y_position: 28
+  empty:
+    suggest_in_command: false
+    path: "abilities/empty2"
+    y_position: 28
+  combo:
+    suggest_in_command: false
+    path: "abilities/combo"
+    y_position: 28
+  active:
+    suggest_in_command: false
+    path: "abilities/active"
+    y_position: 29
+  red_arrow:
+    suggest_in_command: false
+    path: "icons/arrow"
+    y_position: -92
+  ea_air:
+    suggest_in_command: false
+    path: "abilities/images/a_air"
+    y_position: 28
+  ea_avatar:
+    suggest_in_command: false
+    path: "abilities/images/a_avatar"
+    y_position: 28
+  ea_blood:
+    suggest_in_command: false
+    path: "abilities/images/a_blood"
+    y_position: 28
+  ea_chi:
+    suggest_in_command: false
+    path: "abilities/images/a_chi"
+    y_position: 28
+  ea_darkspirit:
+    suggest_in_command: false
+    path: "abilities/images/a_dark"
+    y_position: 28
+  ea_earth:
+    suggest_in_command: false
+    path: "abilities/images/a_earth"
+    y_position: 28
+  ea_lightning:
+    suggest_in_command: false
+    path: "abilities/images/a_electro"
+    y_position: 28
+  ea_energy:
+    suggest_in_command: false
+    path: "abilities/images/a_energy"
+    y_position: 28
+  ea_fire:
+    suggest_in_command: false
+    path: "abilities/images/a_fire"
+    y_position: 28
+  ea_lava:
+    suggest_in_command: false
+    path: "abilities/images/a_lava"
+    y_position: 28
+  ea_lightspirit:
+    suggest_in_command: false
+    path: "abilities/images/a_light"
+    y_position: 28
+  ea_metal:
+    suggest_in_command: false
+    path: "abilities/images/a_metal"
+    y_position: 28
+  ea_plant:
+    suggest_in_command: false
+    path: "abilities/images/a_plant"
+    y_position: 28
+  ea_adv:
+    suggest_in_command: false
+    path: "abilities/images/a_ruler"
+    y_position: 28
+  ea_sound:
+    suggest_in_command: false
+    path: "abilities/images/a_sound"
+    y_position: 28
+  ea_water:
+    suggest_in_command: false
+    path: "abilities/images/a_water"
+    y_position: 28
+  shadow_1:
+    suggest_in_command: false
+    path: "abilities/shadow1"
+    y_position: 28
+  shadow_2:
+    suggest_in_command: false
+    path: "abilities/shadow2"
+    y_position: 28
+  shadow_3:
+    suggest_in_command: false
+    path: "abilities/shadow3"
+    y_position: 28
+  shadow_4:
+    suggest_in_command: false
+    path: "abilities/shadow4"
+    y_position: 28
+  digit_0:
+    suggest_in_command: false
+    path: "generic_chars/digit_0"
+    y_position: 38
+  digit_1:
+    suggest_in_command: false
+    path: "generic_chars/digit_1"
+    y_position: 38
+  digit_2:
+    suggest_in_command: false
+    path: "generic_chars/digit_2"
+    y_position: 38
+  digit_3:
+    suggest_in_command: false
+    path: "generic_chars/digit_3"
+    y_position: 38
+  digit_4:
+    suggest_in_command: false
+    path: "generic_chars/digit_4"
+    y_position: 38
+  digit_5:
+    suggest_in_command: false
+    path: "generic_chars/digit_5"
+    y_position: 38
+  digit_6:
+    suggest_in_command: false
+    path: "generic_chars/digit_6"
+    y_position: 38
+  digit_7:
+    suggest_in_command: false
+    path: "generic_chars/digit_7"
+    y_position: 38
+  digit_8:
+    suggest_in_command: false
+    path: "generic_chars/digit_8"
+    y_position: 38
+  digit_9:
+    suggest_in_command: false
+    path: "generic_chars/digit_9"
+    y_position: 38
+  element_gui:
+    suggest_in_command: false
+    path: "guis/element_gui"
+    y_position: 33
+  choose_gui:
+    suggest_in_command: false
+    path: "guis/choose"
+    y_position: 33
+  elements_gui:
+    suggest_in_command: false
+    path: "guis/elements_gui"
+    y_position: 33
+items:
+  element__air:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/air.png"
+  element__avatar:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/avatar.png"
+  element__blood:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/blood.png"
+  element__chi:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/chi.png"
+  element__dark_magic:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/dark_magic.png"
+  element__earth:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/earth.png"
+  element__electro:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/electro.png"
+  element__energy:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/energy.png"
+  element__fire:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/fire.png"
+  element__lava:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/lava.png"
+  element__metal:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/metal.png"
+  element__plant:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/plant.png"
+  element__ruler:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/ruler.png"
+  element__secret:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/secret.png"
+  element__sound:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/sound.png"
+  element__svet_magic:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/svet_magic.png"
+  element__water:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "elements/water.png"
+      
+  blocked_element__air:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/air.png"
+  blocked_element__avatar:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/avatar.png"
+  blocked_element__blood:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/blood.png"
+  blocked_element__chi:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/chi.png"
+  blocked_element__dark_magic:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/dark_magic.png"
+  blocked_element__earth:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/earth.png"
+  blocked_element__electro:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/electro.png"
+  blocked_element__energy:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/energy.png"
+  blocked_element__fire:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/fire.png"
+  blocked_element__lava:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/lava.png"
+  blocked_element__metal:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/metal.png"
+  blocked_element__plant:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/plant.png"
+  blocked_element__ruler:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/ruler.png"
+  blocked_element__secret:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/secret.png"
+  blocked_element__sound:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/sound.png"
+  blocked_element__svet_magic:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/svet_magic.png"
+  blocked_element__water:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "blocked_elements/water.png"
+  back_button:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "buttons/back.png"
+  info_button:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "buttons/info.png"
+  am__air:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_air.png"
+  am__avatar:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_avatar.png"
+  am__blood:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_blood.png"
+  am__chi:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_chi.png"
+  am__dark:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_dark.png"
+  am__earth:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_earth.png"
+  am__electro:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_electro.png"
+  am__energy:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_energy.png"
+  am__fire:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_fire.png"
+  am__lava:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_lava.png"
+  am__light:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_light.png"
+  am__metal:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_metal.png"
+  am__plant:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_plant.png"
+  am__ruler:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_ruler.png"
+  am__sound:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_sound.png"
+  am__water:
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "abilities/models/a_water.png"
+  elements_book:
+    display_name: "§3Книга Элементов"
+    lore:
+    - ""
+    - "&7Нажмите ПКМ, держа в руке,"
+    - "&7чтобы открыть меню элементов"
+    resource:
+      material: PAPER
+      generate: true
+      textures: 
+      - "icons/book.png"

@@ -1,0 +1,582 @@
+# Language file you want to use
+Language: RU
+Log:
+  #  
+  # When enabled we will log entity removals into log files for future reference
+  Enabled: false
+  # Amount of entities need to be removed for log entry to be created
+  # Helps out to void recording small amounts of regular cleanings
+  From: 5
+HopperControl:
+  #  
+  # Enables or disable hopper item transfer rate
+  # Only for 1.8.x and above servers
+  # By enabling this any contraptions based on regular hopper ticking will break and hopper transfer rate will be adjust dinamicaly
+  # In case hopper is being used intensively, its transfer interval will get increased until max limit to lower load on server
+  # It will get reseted if hopper is not used for particular time frame
+  Enabled: true
+  # Defines default item transfer rate in ticks (20 ticks 1 second). 8 is default vanilla behavior
+  Default: 160
+  # Defines max interval between item transfer. 40 will result in 1 item every 2 seconds.
+  SlowestRate: 40
+  # Defines how often to adjust hopper transfer rate in actual transfer. So 30 will mean that after hopper transfers 30 items, its rate will get adjusted
+  AdjustEvery: 32
+WolfControl:
+  #  
+  # Checks tamed wolfs in defined chunk range and if its above allowed limit then makes them sit down
+  # This is limit per player so value of 2-3 is more than enough
+  Enabled: true
+  # Defines max allowed wolfs per player which can follow him
+  # This will be checked on general entity amount check defined belove
+  Max: 3
+EntitySpawn:
+  #  
+  # Checks Chunk when entity spawns
+  Check: true
+  # When set to true players without permissions: mfm.build.wither mfm.build.irongolem mfm.build.snowman will be prevented from building appropriate monsters
+  PreventMobBuild: false
+  # When set to true iron golems in villages will not spawn throw natural means
+  PreventIronGolemSpawn: false
+  # Range in chunks from origin. In example with range 2 all 9 (3x3) chunks will be counted as one and limits will be used as for one chunk
+  # Values are limited to 1, 2 and 3, there is no need to have anything higher than this
+  # At range of 3 chunks we will group 5x5 area which would amount to 25 chunks, use this option only if you want to have really strict limitations
+  # In 99% of times 2 chunk range will do the trick
+  GroupChunks: true
+  GroupChunksRadius: 2
+#  
+# When set to true entities which are above allowed limit will get removed
+# Disabling this will prevent entities from disappearing in front of your eyes, but this can allow player from stacking dozens or even hundreds of mobs in one chunk throw multiple methods
+# Disable at your own risk
+RemoveExisting: true
+AutoClean:
+  #  
+  # Checks chunks around players for over populated farms
+  Use: true
+  #  
+  # Informs users with mfm.cleaninform permission node how many entities we cleaned up and which ones in particular
+  Inform: true
+  # How often to check chunks in seconds. Minimal value: 30
+  Interval: 30
+  # Defines max amount of entities which we will remove from a chunk or chunk group when checking it
+  # Set to 0 if you want to disable limit
+  MaxRemoved: 0
+  # When set to true and value for ChunkRadius is provided, we will group more then one chunk into check
+  GroupChunks: false
+  # Range around player in chunks to check. 2 means that 9 chunks will be checked, 3 - 25 chunks and so on
+  # Max value is 5 to avoid unnecessary load on server
+  # 1 = 1x1 area = 1 total chunks
+  # 2 = 3x3 area = 9 total chunks
+  # 3 = 5x5 area = 25 total chunks
+  # 4 = 7x7 area = 49 total chunks
+  ChunkRadius: 1
+  # Defines range from 1 to 4 in chunks we will check around player when performing autoclean
+  # This only applies when you dont have GroupChunks enabled
+  ExpandRange: 1
+Commands:
+  Clean:
+    # Defines max amount of entities which we will remove from a chunk or chunk group when cleaning it
+    # Set to 0 if you want to disable limit
+    MaxRemoved: 0
+    # If this set to true, chunks will be grouped up and counted as one. In example with range 2 all 9 (3x3) chunks will be counted as one and limits will be used as for one chunk
+    # This will give wider range of mob cleaning
+    # This only applies for clean command. If you want to keep similar or same behavior as other options, like auto clean or spawn listener, set this to the same values as those ones
+    GroupChunks: false
+    GroupChunksRadius: 1
+#  
+# When this set to true, armor stands with items on it will be ignored on chunk cleanup
+# Recomended to keep it at true to avoid player item deletion
+IgnoreFullArmorStands: true
+#  
+# When this set to true, entities which picked items, will be ignored on chunk cleanup
+# Recommended to keep it at true to avoid player item deletion
+IgnoreEntityWithPickedItem: true
+#  
+# When this set to true, item frames with items in it will be ignored on chunk cleanup
+# Recomended to keep it at true to avoid player item deletion
+IgnoreFullItemFrames: true
+#  
+# When this set to true, tamed animals will be ignored
+# Recomended to keep it at true to avoid player animals being despawned
+IgnoreTamedAnimals: true
+#  
+# When this set to true, animals with custom name will be ignored
+# Recomended to keep it at true to avoid special player animals being despawned
+IgnoreNamedAnimals: true
+#  
+# When this set to true, animals with sadle will be ignored
+# Recomended to keep it at true to avoid special player animals being despawned
+IgnoreWithSadle: true
+#  
+# When this set to true, baby animals will be ignored
+IgnoreBabyAnimals: true
+#  
+# List of worlds to be ignored by plugin
+IgnoredWorlds:
+- Test
+#  
+# When enabled we will exclude disabled worlds from /mfm list command output
+ExcludeDisabledFromList: false
+BlockTypes:
+  #  
+  # Limitations to how many particular block we can place in each chunk
+  # This can be bypassed with mfm.bypasslimit.[btype] permission node
+  # New materials can be added manually if need be
+  Limit: false
+  List:
+    HOPPER: 10
+    PISTON: 10
+    STICKY_PISTON: 10
+    OBSERVER: 10
+  # When enabled we will check piston moved blocks between chunks
+  # This check can't be bypasses with mfm.bypasslimit.[btype] as we don't have player reference
+  # Keep in mind that this can be more heavy on server side if you have more blocks set to be checked and players decide to abuse this check itself
+  CheckPistonMove: false
+#  
+# All posible spawn reassons to check
+# Set to false if you dont want to do checks on particular spawn reasson
+SpawnReasons:
+  NATURAL: true
+  JOCKEY: true
+  CHUNK_GEN: true
+  SPAWNER: true
+  EGG: true
+  SPAWNER_EGG: true
+  LIGHTNING: true
+  BUILD_SNOWMAN: true
+  BUILD_IRONGOLEM: true
+  BUILD_WITHER: true
+  VILLAGE_DEFENSE: true
+  VILLAGE_INVASION: true
+  BREEDING: true
+  SLIME_SPLIT: true
+  REINFORCEMENTS: true
+  NETHER_PORTAL: true
+  DISPENSE_EGG: true
+  INFECTION: true
+  CURED: true
+  OCELOT_BABY: true
+  SILVERFISH_BLOCK: true
+  MOUNT: true
+  TRAP: true
+  ENDER_PEARL: true
+  SHOULDER_ENTITY: true
+  DROWNED: true
+  SHEARED: true
+  EXPLOSION: true
+  RAID: true
+  PATROL: true
+  BEEHIVE: true
+  PIGLIN_ZOMBIFIED: true
+  COMMAND: true
+  CUSTOM: true
+  DEFAULT: true
+#  
+# Settup for entity groups
+# You can define different groups for different types of animals/monsters/entities
+# If entity gets over total amount of group limit, he will not be allowed to spawn
+EntityGroups:
+  Animals:
+    Use: true
+    Limit: 40
+    List:
+    - Pig
+    - Cow
+    - Horse
+    - Rabbit
+    - Sheep
+    - Chicken
+    Worlds:
+    - world
+    - world_nether
+    - world_the_end
+    - spawn
+    - pvp
+  Monsters:
+    RemoveExisting: true
+    Use: true
+    Limit: 40
+    List:
+    - Zombie
+    - Skeleton
+    - Slime
+    - Creeper
+    - Squid
+    Worlds:
+    - world
+    - world_nether
+    - world_the_end
+    - spawn
+    - pvp
+#  
+# This list is automatically filled with ALL possible entities in game, so some of them can just not work until future update
+# If you not sure what is that entity, then keep it at -1 limit, to not limit its spawning
+EntityTypes:
+  ARMOR_STAND:
+    Use: true
+    Limit: 10
+    # When enabled entity will be included in automatic clean process
+    # If not set then defaults to true
+    AutoClean: true
+    # When disabled entity will not be allowed to be spawn over natural means
+    # Defaults to true if not set specifically
+    NaturalSpawn: true
+    # When enabled entity will be included in clean process while using /mfm clean command
+    # If not set then defaults to true
+    ManualClean: true
+    # Defines limits by specific worlds
+    # If world is not defined then default limit will be used
+    # If world is provided then we will ignore default limit and will use provided for this specific world
+    WorldLimit:
+      world: 10
+      world_nether: 10
+      world_the_end: 10
+      spawn: 10
+      pvp: 10
+  ARROW:
+    Use: true
+    Limit: 10
+  BAT:
+    Use: true
+    Limit: 20
+  BEE:
+    Use: true
+    Limit: 20
+  BLAZE:
+    Use: true
+    Limit: 30
+  BOAT:
+    Use: true
+    Limit: 10
+  CAT:
+    Use: true
+    Limit: -1
+  CAVE_SPIDER:
+    Use: true
+    Limit: 30
+  CHICKEN:
+    Use: true
+    Limit: 6
+  COD:
+    Use: true
+    Limit: 20
+  COW:
+    Use: true
+    Limit: 10
+  CREEPER:
+    Use: true
+    Limit: 30
+  DOLPHIN:
+    Use: true
+    Limit: 10
+  DONKEY:
+    Use: true
+    Limit: -1
+  DRAGON_FIREBALL:
+    Use: true
+    Limit: -1
+  DROPPED_ITEM:
+    Use: true
+    Limit: -1
+    AutoClean: true
+    NaturalSpawn: true
+    ManualClean: true
+    WorldLimit:
+      world: -1
+      world_nether: -1
+      world_the_end: -1
+      spawn: -1
+      pvp: -1
+  DROWNED:
+    Use: true
+    Limit: 10
+  EGG:
+    Use: true
+    Limit: 15
+  ELDER_GUARDIAN:
+    Use: true
+    Limit: 5
+  ENDERMAN:
+    Use: true
+    Limit: 30
+  ENDERMITE:
+    Use: true
+    Limit: 15
+  ENDER_CRYSTAL:
+    Use: true
+    Limit: 10
+  ENDER_DRAGON:
+    Use: true
+    Limit: 5
+  ENDER_PEARL:
+    Use: true
+    Limit: 10
+  EVOKER:
+    Use: false
+    Limit: -1
+  EXPERIENCE_ORB:
+    Use: true
+    Limit: 30
+  FALLING_BLOCK:
+    Use: true
+    Limit: 30
+  FIREBALL:
+    Use: true
+    Limit: 10
+  FIREWORK:
+    Use: true
+    Limit: 10
+  FISHING_HOOK:
+    Use: true
+    Limit: 30
+  FOX:
+    Use: true
+    Limit: 10
+  GHAST:
+    Use: true
+    Limit: 30
+  GIANT:
+    Use: true
+    Limit: 20
+  GUARDIAN:
+    Use: true
+    Limit: 10
+  HOGLIN:
+    Use: true
+    Limit: 20
+  HORSE:
+    Use: true
+    Limit: 15
+  HUSK:
+    Use: true
+    Limit: 20
+  ILLUSIONER:
+    Use: false
+    Limit: -1
+  IRON_GOLEM:
+    Use: true
+    Limit: 10
+  ITEM_FRAME:
+    Use: true
+    Limit: 25
+  LIGHTNING:
+    Use: false
+    Limit: -1
+  LLAMA:
+    Use: true
+    Limit: 15
+  MAGMA_CUBE:
+    Use: true
+    Limit: 20
+  MINECART:
+    Use: true
+    Limit: 15
+  MINECART_CHEST:
+    Use: true
+    Limit: 15
+  MINECART_COMMAND:
+    Use: false
+    Limit: -1
+  MINECART_FURNACE:
+    Use: true
+    Limit: 15
+  MINECART_HOPPER:
+    Use: true
+    Limit: 15
+  MINECART_MOB_SPAWNER:
+    Use: false
+    Limit: -1
+  MINECART_TNT:
+    Use: true
+    Limit: 15
+  MULE:
+    Use: true
+    Limit: -1
+  MUSHROOM_COW:
+    Use: true
+    Limit: 10
+  OCELOT:
+    Use: true
+    Limit: 5
+  PAINTING:
+    Use: true
+    Limit: 30
+  PANDA:
+    Use: true
+    Limit: 20
+  PARROT:
+    Use: true
+    Limit: 8
+  PHANTOM:
+    Use: true
+    Limit: 20
+  PIG:
+    Use: true
+    Limit: 10
+  PIGLIN:
+    Use: true
+    Limit: 20
+  PIGLIN_BRUTE:
+    Use: true
+    Limit: -1
+  PILLAGER:
+    Use: true
+    Limit: -1
+  PLAYER:
+    Use: false
+    Limit: -1
+  POLAR_BEAR:
+    Use: true
+    Limit: 10
+  PRIMED_TNT:
+    Use: true
+    Limit: -1
+  PUFFERFISH:
+    Use: true
+    Limit: 20
+  RABBIT:
+    Use: true
+    Limit: 10
+  RAVAGER:
+    Use: true
+    Limit: -1
+  SALMON:
+    Use: true
+    Limit: 20
+  SHEEP:
+    Use: true
+    Limit: 10
+  SHULKER:
+    Use: true
+    Limit: 15
+  SHULKER_BULLET:
+    Use: true
+    Limit: -1
+  SILVERFISH:
+    Use: true
+    Limit: 30
+  SKELETON:
+    Use: true
+    Limit: 30
+  SKELETON_HORSE:
+    Use: true
+    Limit: 10
+  SLIME:
+    Use: true
+    Limit: 30
+  SMALL_FIREBALL:
+    Use: true
+    Limit: 15
+  SNOWBALL:
+    Use: true
+    Limit: 15
+  SNOWMAN:
+    Use: true
+    Limit: 10
+  SPECTRAL_ARROW:
+    Use: true
+    Limit: -1
+  SPIDER:
+    Use: true
+    Limit: 30
+  SPLASH_POTION:
+    Use: true
+    Limit: 15
+  SQUID:
+    Use: true
+    Limit: 3
+  STRAY:
+    Use: false
+    Limit: -1
+  STRIDER:
+    Use: true
+    Limit: 20
+  THROWN_EXP_BOTTLE:
+    Use: true
+    Limit: 15
+  TRADER_LLAMA:
+    Use: true
+    Limit: -1
+  TRIDENT:
+    Use: true
+    Limit: -1
+  TROPICAL_FISH:
+    Use: true
+    Limit: 20
+  TURTLE:
+    Use: true
+    Limit: 20
+  VEX:
+    Use: false
+    Limit: -1
+  VILLAGER:
+    Use: true
+    Limit: 15
+  VINDICATOR:
+    Use: false
+    Limit: -1
+  WANDERING_TRADER:
+    Use: true
+    Limit: -1
+  WITCH:
+    Use: true
+    Limit: 20
+  WITHER:
+    Use: true
+    Limit: 10
+  WITHER_SKELETON:
+    Use: true
+    Limit: 10
+  WITHER_SKULL:
+    Use: true
+    Limit: -1
+  WOLF:
+    Use: true
+    Limit: 15
+  ZOGLIN:
+    Use: true
+    Limit: 20
+  ZOMBIE:
+    Use: true
+    Limit: 30
+  ZOMBIE_HORSE:
+    Use: true
+    Limit: 10
+  ZOMBIE_VILLAGER:
+    Use: true
+    Limit: -1
+  ZOMBIFIED_PIGLIN:
+    Use: true
+    Limit: 20
+  COMPLEX_PART:
+    Use: false
+    Limit: -1
+  LINGERING_POTION:
+    Use: true
+    Limit: 30
+  PIG_ZOMBIE:
+    Use: true
+    Limit: 30
+  TIPPED_ARROW:
+    Use: true
+    Limit: 30
+  WEATHER:
+    Use: false
+    Limit: -1
+  AREA_EFFECT_CLOUD:
+    Use: false
+    Limit: -1
+  LEASH_HITCH:
+    Use: true
+    Limit: 15
+  ENDER_SIGNAL:
+    Use: false
+    Limit: -1
+  EVOKER_FANGS:
+    Use: false
+    Limit: -1
+  LLAMA_SPIT:
+    Use: true
+    Limit: 10
+  UNKNOWN:
+    Use: false
+    Limit: -1

@@ -1,0 +1,261 @@
+menu_title: '&f&l▸ &f&l&nПОМОЩЬ ПО КРАФТАМ'
+open_command:
+- crafts
+size: 44
+items:
+  "craft1":
+    material: golden_apple
+    slot: 11
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lЗОЛОТОЕ ЯБЛОКО"
+    lore:
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] gapple'
+  "craft2":
+    material: enchanted_golden_apple
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lЗОЛОТОЕ ЗАЧАРОВАННОЕ ЯБЛОКО"
+    lore:
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] egapple'
+  "craft3":
+    material: POTION
+    slot: 13
+    priority: 1
+    amount: 1
+    update: true
+    rgb: 154, 35, 131
+    hide_enchantments: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    item_flags:
+        - HIDE_POTION_EFFECTS
+    display_name: "&b&lУСИЛЕННОЕ ЗЕЛЬЕ СИЛЫ 3"
+    lore:
+        - " "
+        - "&fДля получения этого зелья скрестите по"
+        - "&fодному зелью &bсилы 2 в наковальне"
+        - ""
+  "craft4":
+    material: totem_of_undying
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lТОТЕМ БЕССМЕРТИЯ"
+    lore:
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] totem'
+  "craft5":
+    material: elytra
+    slot: 15
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lЭЛИТРЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] elytra'
+  "craft6":
+    material: tnt
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&cДинамит+"
+    lore:
+        - " "
+        - "&fИмеет в 3 раза больший радиус взрыва"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] tntplus'
+  "craft7":
+    material: tnt
+    slot: 21
+    priority: 1
+    amount: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&4Динамит++"
+    lore:
+        - " "
+        - "&fИмеет в 10 раз больший радиус взрыва"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] tntplusplus'
+  "craft8":
+    material: tnt
+    slot: 22
+    priority: 1
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&eРазрушитель"
+    lore:
+        - " "
+        - "&fРазрушает блок незеритового привата"
+        - "&fи взрывает блоки обсидиана"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] razryshitel'
+  "craft9":
+    material: tnt
+    slot: 23
+    priority: 1
+    amount: 4
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&dСпавнокрад"
+    lore:
+        - " "
+        - "&fПри взрыве спавнера этим динамитом"
+        - "&Fспавнер выпадет с шансом 75%. "
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] spawnokrad'
+  "craft10":
+    material: POPPED_CHORUS_FRUIT
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&8Трапка"
+    lore:
+        - " "
+        - "&cСоздает на время нерушимый куб из"
+        - "&cкоторого невозможно выбраться."
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] trapka'
+  "craft11":
+    material: BLACK_DYE
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5Дурман"
+    lore:
+        - "&7• Радиус: 10 блоков"
+        - " "
+        - "&6Дает эффекты противникам:"
+        - "&c— Иссушение III (10сек)"
+        - "&c— Замедление V (5сек)"
+        - "&c— Утомление V (5сек)"
+        - "&c— Слепота (3сек)"
+        - "&c— Тошнота (3сек)"
+        - " "
+        - "&7Чем ближе цель, тем дольше"
+        - "&7длительность эффектов"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] durman'
+  "craft12":
+    material: glowstone_dust
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&eСветлячок"
+    lore:
+        - "&7• Радиус: 10 блоков"
+        - " "
+        - "&6Дает эффекты противникам:"
+        - "&c— Свечение (30сек)"
+        - "&c— Слепота (1сек)"
+        - " "
+        - "&7Чем ближе цель, тем дольше"
+        - "&7длительность эффектов"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] svetlyachok'
+  "craft13":
+    material: PHANTOM_MEMBRANE
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6Хронос"
+    lore:
+        - "&7• Радиус: 10 блоков"
+        - "&7• Длительность: 60 секунд"
+        - " "
+        - "&cУвеличивает задержку всех"
+        - "&cспособностей противника в 3 раза."
+        - ""
+        - "&7Чем ближе цель, тем дольше"
+        - "&7длительность эффекта"
+        - " "
+        - "&e▶ &eКликните для просмотра крафта. "
+    left_click_commands:
+      - '[openguimenu] chronos'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 44
+        - 35
+        - 43
+        - 27
+        - 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] menu'

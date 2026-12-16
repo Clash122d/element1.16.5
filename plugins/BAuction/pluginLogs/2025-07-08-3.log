@@ -1,0 +1,53 @@
+[15:49:30] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[15:49:54] [Server thread/INFO]: Enabling BAuction v1.3.3
+[15:49:54] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[15:49:54] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load db cfg
+[15:49:54] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load cfg
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load lang
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load logger
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load event manager
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load time util
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load econ
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load black list
+[15:49:54] [Server thread/INFO]: [DEBUG] enable load db
+[15:49:54] [Server thread/INFO]: [DEBUG] enable check version
+[15:49:54] [Server thread/INFO]: [DEBUG] enable init commands
+[15:49:54] [bauc File Db loader/INFO]: &b▶ &fУспешно загружено 0 предметов за 13 мс.
+[15:50:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=sovereignTV} use command ah 
+[15:52:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=sovereignTV} use command ah 
+[15:54:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=sovereignTV} use command ah 
+[16:01:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[16:02:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[16:02:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah search деревянная кирка
+[16:02:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 444434
+[16:02:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[16:02:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[16:02:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 444434
+[16:02:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[16:14:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah sell 2
+[16:14:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:14:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:14:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:15:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:15:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:17:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:18:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:19:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:20:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[16:20:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[16:20:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah help
+[16:24:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=MineFines} use command ah 
+[16:24:45] [Server thread/INFO]: Disabling BAuction v1.3.3
+[16:24:45] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[16:24:45] [Server thread/INFO]: [DEBUG] disable disable logger
+[16:24:45] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[16:24:45] [Server thread/INFO]: [DEBUG] disable disable db
+[16:24:45] [Server thread/INFO]: saved 0 items, 4 users and 0 unsold items in 1 ms
+[16:24:45] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

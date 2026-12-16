@@ -1,0 +1,23 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package kotlin.reflect.jvm.internal;
+
+import kotlin.jvm.functions.Function0;
+
+class KClassImpl$Data$$Lambda$2 implements Function0
+{
+    private final KClassImpl arg$0;
+    private final KClassImpl.Data arg$1;
+    
+    public KClassImpl$Data$$Lambda$2(final KClassImpl arg$0, final KClassImpl.Data arg$2) {
+        this.arg$0 = arg$0;
+        this.arg$1 = arg$2;
+    }
+    
+    @Override
+    public Object invoke() {
+        return simpleName_delegate$lambda$2(this.arg$0, this.arg$1);
+    }
+}

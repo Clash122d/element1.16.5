@@ -1,0 +1,120 @@
+recipes:
+  egapple:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XXX"
+      - "XYX"
+      - "XXX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDJzcxLTS5KTCuxSs/PSYlPyslPzmZkYHXOL80rYWQAAP1Ep9g6AAAA"
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDPzcxLTS5KTCuxSiwoyEllZGB1zi/NK2FkAACx4uohNQAAAA=="
+    result: "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYVDIzcxLTS5KTCuxSs1LzkjMK0lNiU/Pz0lJzYtPLCjISWVkYHXOL80rYWQAABIquQJGAAAA"
+  totem:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XXX"
+      - "XYX"
+      - "XXX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDJzcxLTS5KTCuxSs/PSYlPyslPzmZkYHXOL80rYWQAAP1Ep9g6AAAA"
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDJzcxLTS5KTCuxKihNS0stSssszmBkYHXOL80rYWQAAEbSKtc6AAAA"
+    result: "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYZDKzcxLTS5KTCuxKskvSc2Nz0+LL81LqczMS2dkYHXOL80rYWQAAB+jRK1AAAAA"
+  elytra:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XVX"
+      - "YZY"
+      - "Y Y"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDIzcxLTS5KTCuxKi4pysxLZ2Rgdc4vzSthZAAA5VFtfTYAAAA="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDMzcxLTS5KTCuxSktNLMlILWJkYHXOL80rYWQAAOViEYQ3AAAA"
+      - "Z:H4sIAAAAAAAA/xXBUQqAIBAFwGdShN0gOkm/eYZ+Y9HNhNTQ7f7RjAE0JktCO9cWSwbMPKKLHkuKmV2lU1YfKZXsD3dxk+cmYQMtFDQGS4kC46fQb+XNovABaGpu71YAAAA="
+      - "V:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYZDPzcxLTS5KTCuxKs8syUgtii/OTs1JLcnPAzJKc3IYGVid80vzShgZAOo6s1BFAAAA"
+    result: "H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDIzcxLTS5KTCuxSs2pLClK5GJgLklMZ2Zgc0nMTUxPZQABRgZW5/zSvBJGBgBJPQpMSgAAAA=="
+  tntplus:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XYX"
+      - "ZXZ"
+      - "XYX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDLzcxLTS5KTCuxKk7MS2FkYHXOL80rYWQAADhDxAw0AAAA"
+      - "Z:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDNzcxLTS5KTCuxKskrYWRgdc4vBdEAgEjEwDMAAAA="
+    result: "H4sIAAAAAAAA/42QvUoDQRSFT7IRN6uitdUyjUXSWQhpY6mWtmHYnejg7s4yM4uKBGJsBC0tfIyNGBLx5xnuvJFjUlgJVpd778c5hxMBATYOueWnQhupCiDaDdGUKbZyWYhE86Ht2cJGCCw/ixBJK3LD01ToFRb656DMKhOiXfBcmJInAptJZazKB0saEdZTacqMX4donXgIBzdMWp7JhPWGPDOiyxKVKc16TIuUdZkVV9Yv9EQL+qSaPmjhJh02aqN1pLQIATTR+VPk8twb/8rEbISL/8L07N1mNHOTmF7i/diNvf+c6pim9EXv7tHd+1Bvq/urz3Xnbj1Jczd2D37W3izAdn9ZwLFKRfZTL7C3gwbW+qoqbAPfPubiD3gBAAA="
+  tntplusplus:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XYX"
+      - "ZXZ"
+      - "XYX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDLzcxLTS5KTCuxKk7MS2FkYHXOL80rYWQAADhDxAw0AAAA"
+      - "Z:H4sIAAAAAAAA/42QvUoDQRSFT7IRN6uitdUyjUXSWQhpY6mWtmHYnejg7s4yM4uKBGJsBC0tfIyNGBLx5xnuvJFjUlgJVpd778c5hxMBATYOueWnQhupCiDaDdGUKbZyWYhE86Ht2cJGCCw/ixBJK3LD01ToFRb656DMKhOiXfBcmJInAptJZazKB0saEdZTacqMX4donXgIBzdMWp7JhPWGPDOiyxKVKc16TIuUdZkVV9Yv9EQL+qSaPmjhJh02aqN1pLQIATTR+VPk8twb/8rEbISL/8L07N1mNHOTmF7i/diNvf+c6pim9EXv7tHd+1Bvq/urz3Xnbj1Jczd2D37W3izAdn9ZwLFKRfZTL7C3gwbW+qoqbAPfPubiD3gBAAA="
+    result: "H4sIAAAAAAAA/41QPUsDQRScfIiXUxFbq2Mbi6TQNmAVS7W0DcvtRlfvbsPuBhUJxNgIWqbwZ0QxJOLHb3j7j1xPwUqweQ/mzZsZJgZqWNnjjh9JY5UugHgzQlUJrOWqkKnhPdd2hYtRc/w4RqyczC0XQpofWjh2+9nAliNCo+C5tH2eSqymA+t03i1fEGNZKNvP+GWE+mEgYfeKKcczlbJ2j2dWtliqM21YmwluzrpGCtZiTl64gNCEFvROU3qjhR83m2zYQH1fGxkBqKL5p9T5SbD/1UnYEKf/JdNDsJvRzI8Tekp2thM/CgnmCT3SB736e38bQr18o88h142/DkSa+5G/C3savGpY75QtHGghs6+iga0NVLDU0YPCVfAJesoN3IIBAAA="
+  razryshitel:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XYX"
+      - "ZXZ"
+      - "XYX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDLzcxLTS5KTCuxKk7MS2FkYHXOL80rYWQAADhDxAw0AAAA"
+      - "Z:H4sIAAAAAAAA/41QPUsDQRScfIiXUxFbq2Mbi6TQNmAVS7W0DcvtRlfvbsPuBhUJxNgIWqbwZ0QxJOLHb3j7j1xPwUqweQ/mzZsZJgZqWNnjjh9JY5UugHgzQlUJrOWqkKnhPdd2hYtRc/w4RqyczC0XQpofWjh2+9nAliNCo+C5tH2eSqymA+t03i1fEGNZKNvP+GWE+mEgYfeKKcczlbJ2j2dWtliqM21YmwluzrpGCtZiTl64gNCEFvROU3qjhR83m2zYQH1fGxkBqKL5p9T5SbD/1UnYEKf/JdNDsJvRzI8Tekp2thM/CgnmCT3SB736e38bQr18o88h142/DkSa+5G/C3savGpY75QtHGghs6+iga0NVLDU0YPCVfAJesoN3IIBAAA="
+    result: "H4sIAAAAAAAA/41RPU7DMBR+pUWkKQiJkSnywkBPkA2VERhZGJCVuGDJiSvbUSmoUikLEhyCI6SFqhUV4QrPN8IuA+qA1OEN7/P3ZzsEqEPrlBp6yZTmMgcIDwPY4insZTxniaJdE5vchFA39CaEkBuWaZqmTP3SWoreq0LfOlwE0MxpxnSPJgx2k0IbmV2vBBDCTsp1T9BBAI0LR4KTB8INFTwhcZcKzdokkUIqEpMBE0L2SZsYdmfcjm9Y4tyO7JN9xoUd4wyX9pUMm9A4k4oF4C9x/K9d33f7c4vIELJNyWvRJc7sOMIJLrHCzwi/XJG5w0arUhVO3bxjFeG3h9xaOrh0cVcbxy0iJ/N5L16+lufPKpzYR2f94aZ0+d68Dvud1Uufy5QJ/5UARwdQg+2OLHJTgx+gDmep5AEAAA=="
+  spawnokrad:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XYX"
+      - "ZXZ"
+      - "XYX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDLzcxLTS5KTCuxKk7MS2FkYHXOL80rYWQAADhDxAw0AAAA"
+      - "Z:H4sIAAAAAAAA/41RPU7DMBR+pUWkKQiJkSnywkBPkA2VERhZGJCVuGDJiSvbUSmoUikLEhyCI6SFqhUV4QrPN8IuA+qA1OEN7/P3ZzsEqEPrlBp6yZTmMgcIDwPY4insZTxniaJdE5vchFA39CaEkBuWaZqmTP3SWoreq0LfOlwE0MxpxnSPJgx2k0IbmV2vBBDCTsp1T9BBAI0LR4KTB8INFTwhcZcKzdokkUIqEpMBE0L2SZsYdmfcjm9Y4tyO7JN9xoUd4wyX9pUMm9A4k4oF4C9x/K9d33f7c4vIELJNyWvRJc7sOMIJLrHCzwi/XJG5w0arUhVO3bxjFeG3h9xaOrh0cVcbxy0iJ/N5L16+lufPKpzYR2f94aZ0+d68Dvud1Uufy5QJ/5UARwdQg+2OLHJTgx+gDmep5AEAAA=="
+    result: "H4sIAAAAAAAA/42RwUoDMRCGp27FbVS8ePIUAuLB4k2EXqs39ehJKGE3baPZzZJNqSKF2pMgPoP4BiItFtnWV0jeyNkKigehp8n8+fm/mYQABLB+zC2/ECaXOgUgOyGsyBg2E5mKyPC2bdjUEggs7xAg0ook53EszLeN5Bnvp/ra8DiEWsoTgUIkYCPq5VYnrYUfCKzFMs8Uvw2heo4mOLlj0nIlI9Zoc5WLOou00oY1mJKdrm1lPZMpwerMihuLqntxn+7VvbmZm7sPP8TzmA1qUD3VRoRQ7rH/b2S/i2P8ZlE2gKtlze4ZYVOK5Hc/9I9YJ9Tf/wwzKUeh/smP3NQV1I2xzPCucFOU5q5A1uWyrL+5yEReKYyxHSGV+gfsZmjDYHp0uHuA6QFsNRdvfaZjocq/BNjbhgqsNnUvtRX4AtpV0ZnlAQAA"
+  trapka:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XXX"
+      - "XYX"
+      - "XXX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDKzcxLTS5KTCuxyk8qzkzJTMxjZGB1zi/NK2FkAADUeTMtOAAAAA=="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYZDMzcxLTS5KTCuxykstyUgtyixJjc/MS88vYWRgdc4vzQPSAPReU2s/AAAA"
+    result: "H4sIAAAAAAAA/42RzU7CQBSFL4JaqonGpatmNi4kPkC3uFSXbsm1M+CE0pLpECWGBGFjggnPoE8AKKIE6yvceSOndaEbEhczybk5Od/9cQGKsHOKGi+FSmQcAbiHDmxIDgctGYlAYV378VUiucTIhaLGhguu1KKVIOdC/Xi3tMJ2Ex0oR9gSSRsDAbtBJ9Fxq5Z7wYVtLpN2iF0HShfWBP4dkxpDGTC/jmEiKiyIw1gxn3FUzVpDYZdVmBa32pbo2fRpQl+0pAnrlaF0FivhQNb98dqcm2vL/s3wWA/EWrMS/A/uiVJa0KtFzs3Ao0+aeDSzLcxpZcaZnpu+GZoHereFEX14tDRDmnpWLywG/4lZUmoG9vUt7oXSPJhmOXtl/zer0ww8omk2vxmYR3NvxicWUYS9ar7g85iLMLsgwNE+FGCzGnciXYBvHtkdlNsBAAA="
+  durman:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XZX"
+      - "ZYZ"
+      - "XZX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDNzcxLTS5KTCuxyk1Mz02MTy5KTcxlZGB1zi/NK2FkAACx9iz8OwAAAA=="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSs1LSS2KT61MZWRgdc4vzSthZAAAza8GcDkAAAA="
+      - "Z:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+    result: "H4sIAAAAAAAA/63ST0sbQRQA8Ge1Na6F9tKLp2EuTWkOSull6U0vKerBg/QWhp1Rl+7uhNkJVopgooig3oT26J9Dr1aSEmKMX+HNV+gn6du1JYos1FLCBnZ23u/Ne/M8gFGYnBNWLCuThjoB8KZK8CiU8CIOExUYsWL99dCuKVMzOlUejFqx6oEXWhWnQkplbrY/kQ0Ti6QEE4mIVVoXgYKnQSO1Oq7leynRs9n8fUFLFWU5AV4+92Bchmk9EhslGFukUHj3mYdWRGHA/RURparCAx1pw30uhflYqzdMPVK8wq36ZGkRj9y228I+nuMV35yAsXltVAkAJuF9obRqxMaQ+Ll1yvCYgDZ2CWv6bGaa4Xe8xAH26Lngm/C60Fpfo/qGGKPNH4oT60jePjsl7bgWc4dux+1gB3uu5fYZXlNFA9fCLl7gFf33aF/fJ3mhUDZK3q7oiOFX16TfttsjN0M6rFqtsvLMtGtmmV4RN/8A7kt2BgpsU1/+gMus/HaoFff7vnZG1Q3IK7LmHmCd5Mp13rFzVn7zb8opxe/RWe4r/+vu7wwdfiO+fzNmXfxBDXC7tHLpDiqMTpB/a1OLaCG7QZKX/lbObqibGxScV9SksTq4M2W/xxpG4PGsbiR2BH4BznUQrwwEAAA="
+  svetlyachok:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XZX"
+      - "ZYZ"
+      - "XZX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYeDPzcxLTS5KTCuxKi5NTyxiZGB1zi/NK2FkAAAm0ruZNQAAAA=="
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSs1LSS2KT61MZWRgdc4vzSthZAAAza8GcDkAAAA="
+      - "Z:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+    result: "H4sIAAAAAAAA/62TQUsbQRTHX0zEzaZgj+JpmEst5hDpbcGTgiC2Bw+ltzDsjnHpZEd2x9pQBBNFC1V68QO0vfRqJSkhm8av8OYr+En6dhOIHgIteNiFnX3/33v//9t1AYpQ2RRGvJVxEuoIwF12YC4MYKkZRtKPxZ7xGkofJUZHsh4cJsaFohENF9zQyGYigkDGY0Ul+SCNagl/X793oByJpkwOhC/hmU8y3aznAnBhIQiTAyVaDpTeUBGsf+KhESr0ubcnVCKr3NdKx9zjLamoN69yIz8aesbveIs928HUfrUXOMIBPy5DaUfH0gEAB7ZnohqxaE1B9yc/GH7DG+xi357atsfWagx/YZox6brlx7A6k3W0T1amMEbF72Y31ip44OCampIDZq/smT3DHg5sx35heGdPcETO+uTwD90HVDf0iLw1kxzL4KGjazaJ54KoGaLHVl7VbDvr8ZJAm/8FSkl2l090w1bWppSnSuXROvAn4YfjBfTxN01uz+kktZdVRhPk77q0Fjqwn7FH5N1/JXczZM4gMcUysm0K/PJR/pOFF2FxI/9SX+tAquyvAHjxHAowv6EPI1OAvze2rIAvAwAA"
+  chronos:
+    type: shaped # shaped - указывается точная форма рецепта, shapeless - можно просто накидать предметы в крафт
+    matrix: # сетка 3 на 3, как в верстаке. здесь просто раскладываются предметы. указывается только для shaped рецептов
+      - "XZX"
+      - "ZYZ"
+      - "XZX"
+    items:
+      - "X:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDMzcxLTS5KTCuxSslMzM3PS2FkYHXOL80rYWQAABhOSXU3AAAA"
+      - "Y:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSs1LSS2KT61MZWRgdc4vzSthZAAAza8GcDkAAAA="
+      - "Z:H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2DgkuJgYMpMYRDOzcxLTS5KTCuxSi/NK8gvT0ktYmRgdc4vzSthZAAAhpmMbDkAAAA="
+    result: "H4sIAAAAAAAA/5WTz0rcUBTGjx2LMQq67upyN4IOYgW7yNauipauxJ1ckjtjMJMryZVWRHBGbbuwuz5AUcRtHCY6jv9e4ZxX6JP0JEOxBadMFwnJyZff+b5zEhegAhNvlVVrOklDEwO4rxx4EQYw1Qhj7SeqZj0/Mv6WCxWr6i64odWNVAWBTvrCMX8zMbFJHRiPVUOn28rXMOnvpNY0NkoxuDAWhOl2pHYdGH3PIljak6FVUehLr6aiVFelbyKTSE/WTRTIqrT6k+U7PKcDfMB7fKCm3B+H0RWTaAcAHHg3GJGo3SfEz4NTgT8www526ZCanni9IPASb5nb46Mt92Htf1jf+dUutTDHWzrpW6MWnXjizYKgJpd7dMjlDnPnBnI/bvJonsCCxesDxYn+cyRn2C56s4cv2OXrDHNqCbwuI+Y8r6vCgcB2YYaOmRwMR2b9Y5GGh3L5Oxd3uhH4WGyBb4p293zuYcZ8sSi4nhWd57nL7LBh/5n174HjBRu466+ry8FyQZ/7g6+K0hw/67BfLtBXzJn8YVhy5/k1CvpGR3RUrrGFGRMrMLVcfs2rJtBR8bMAzEzDCLxcNjuxHYFfAMzD3EYDAAA="

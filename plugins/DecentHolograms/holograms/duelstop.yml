@@ -1,0 +1,60 @@
+location: spawn:117.614:40.510:199.341
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: 'ТОП по &b&lРЕЙТИНГУ В ДУЭЛЯХ&F:'
+    height: 0.25
+  - content: '&e&l(Подробнее о рейтинге – /RATING) '
+    height: 0.25
+  - content: ''
+    height: 0.25
+  - content: В конце вайпа топ 3 самых
+    height: 0.25
+  - content: лучших дуэлянта заберут
+    height: 0.25
+  - content: много &dЭлементов ❖
+    height: 0.25
+  - content: ''
+    height: 0.25
+  - content: '&a⒈ &f%ajlb_lb_duels_rating_1_alltime_name% &7► &a%ajlb_lb_duels_rating_1_alltime_value%
+      ℜ &f(&d2000 ❖&f)'
+    height: 0.25
+  - content: '&e⒉ &f%ajlb_lb_duels_rating_2_alltime_name% &7► &e%ajlb_lb_duels_rating_2_alltime_value%
+      ℜ &f(&d1500 ❖&f)'
+    height: 0.25
+  - content: '&6⒊ &f%ajlb_lb_duels_rating_3_alltime_name% &7► &6%ajlb_lb_duels_rating_3_alltime_value%
+      ℜ &f(&d1000 ❖&f)'
+    height: 0.3
+  - content: '&c4. &f%ajlb_lb_duels_rating_4_alltime_name% &7► &c%ajlb_lb_duels_rating_4_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c5. &f%ajlb_lb_duels_rating_5_alltime_name% &7► &c%ajlb_lb_duels_rating_5_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c6. &f%ajlb_lb_duels_rating_6_alltime_name% &7► &c%ajlb_lb_duels_rating_6_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c7. &f%ajlb_lb_duels_rating_7_alltime_name% &7► &c%ajlb_lb_duels_rating_7_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c8. &f%ajlb_lb_duels_rating_8_alltime_name% &7► &c%ajlb_lb_duels_rating_8_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c9. &f%ajlb_lb_duels_rating_9_alltime_name% &7► &c%ajlb_lb_duels_rating_9_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: '&c10. &f%ajlb_lb_duels_rating_10_alltime_name% &7► &c%ajlb_lb_duels_rating_10_alltime_value%
+      ℜ'
+    height: 0.25
+  - content: ''
+    height: 0.25
+  - content: '&6Ваша статистика&f:'
+    height: 0.25
+  - content: '&f%player_name% &7► &e%ajlb_value_duels_rating_alltime% ℜ'
+    height: 0.25
+  actions: {}

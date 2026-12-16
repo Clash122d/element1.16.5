@@ -1,0 +1,14 @@
+location: spawn:228.700:95.923:275.364
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lПоздравляю, &aТы прошел паркур'
+    height: 0.3
+  - content: '&bМолодец&f, &6Удачной игры!'
+    height: 0.3
+  actions: {}

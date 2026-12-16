@@ -1,0 +1,12 @@
+info:
+  namespace: korra_abilities
+huds:
+  hotbar_symbol:
+    enabled: true
+    show:
+      auto: false
+      creative: true
+      survival: true
+      adventure: true
+    type: CUSTOM
+    x_position_pixels: -115

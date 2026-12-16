@@ -1,0 +1,292 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+entries:
+- enchantmentKey: critical_damage
+  displayName: Крит-шанс <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.25
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: armor_crashing
+  displayName: Треск брони <level>
+  startingLevel: 2
+  maxLevel: 2
+  enchantMinLevel: 10
+  chanceToEnchant: 0.25
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: booster
+  displayName: Бустер <level>
+  startingLevel: 2
+  maxLevel: 2
+  enchantMinLevel: 10
+  chanceToEnchant: 0.22
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: magic_power
+  displayName: Усиление магии <level>
+  startingLevel: 1
+  maxLevel: 7
+  enchantMinLevel: 10
+  chanceToEnchant: 0.22
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: magic_protection
+  displayName: Защита от магии <level>
+  startingLevel: 1
+  maxLevel: 5
+  enchantMinLevel: 10
+  chanceToEnchant: 0.12
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: drop_filter
+  displayName: Фильтрация <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.04
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: fast_casting
+  displayName: Ускоренная задержка <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.01
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: experience_bonus
+  displayName: Бонус опыт <level>
+  startingLevel: 1
+  maxLevel: 3
+  enchantMinLevel: 10
+  chanceToEnchant: 0.07
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: protection_chance
+  displayName: Шанс на защиту <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.12
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: drill
+  displayName: Бур <level>
+  startingLevel: 1
+  maxLevel: 2
+  enchantMinLevel: 10
+  chanceToEnchant: 0.08
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: autosmelt
+  displayName: Автоплавка <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.1
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: magnetize
+  displayName: Притяжение <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.1
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: tool_save
+  displayName: Неразрушимость <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.07
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: lava_traveller
+  displayName: Лаваход <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.16
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: safe_gather
+  displayName: Аккуратный сбор <level>
+  startingLevel: 3
+  maxLevel: 3
+  enchantMinLevel: 10
+  chanceToEnchant: 0.2
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: auto_planting
+  displayName: Самосев <level>
+  startingLevel: 4
+  maxLevel: 4
+  enchantMinLevel: 10
+  chanceToEnchant: 0.2
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: corrosion
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: speed_caster
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: self_healer
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: phantom_executioner
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: experience_eater
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: laggy_ender_eye
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: extra_damage_in_water
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: paralysis
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: extra_unbreaking
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: restore_armor
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: freezer
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false
+- enchantmentKey: anti_thorns
+  displayName: Some enchantment <level>
+  startingLevel: 1
+  maxLevel: 1
+  enchantMinLevel: 10
+  chanceToEnchant: 0.0
+  isDiscoverable: false
+  isTreasure: false
+  isCursed: false
+  isTradeable: false

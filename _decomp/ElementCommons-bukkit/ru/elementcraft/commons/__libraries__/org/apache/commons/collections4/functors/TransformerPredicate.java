@@ -1,0 +1,40 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.functors;
+
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.FunctorException;
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.Transformer;
+import java.io.Serializable;
+import ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.Predicate;
+
+public final class TransformerPredicate<T> implements Predicate<T>, Serializable
+{
+    private static final long serialVersionUID = -2407966402920578741L;
+    private final Transformer<? super T, Boolean> iTransformer;
+    
+    public static <T> Predicate<T> transformerPredicate(final Transformer<? super T, Boolean> transformer) {
+        if (transformer == null) {
+            throw new NullPointerException("The transformer to call must not be null");
+        }
+        return new TransformerPredicate<T>(transformer);
+    }
+    
+    public TransformerPredicate(final Transformer<? super T, Boolean> transformer) {
+        this.iTransformer = transformer;
+    }
+    
+    @Override
+    public boolean evaluate(final T object) {
+        final Boolean result = this.iTransformer.transform(object);
+        if (result == null) {
+            throw new FunctorException("Transformer must return an instanceof Boolean, it was a null object");
+        }
+        return result;
+    }
+    
+    public Transformer<? super T, Boolean> getTransformer() {
+        return this.iTransformer;
+    }
+}

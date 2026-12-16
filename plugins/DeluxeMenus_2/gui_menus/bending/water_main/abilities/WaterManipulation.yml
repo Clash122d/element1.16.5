@@ -1,0 +1,111 @@
+menu_title: '&9&lПривязать способность WaterManipulation'
+size: 35
+items:
+  "WaterManipulation1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmQyMWIwYmFmYjg5NzIxY2FjNDk0ZmYyZWY1MmE1NGExODMzOTg1OGU0ZGNhOTlhNDEzYzQyZDlmODhlMGY2In19fQ==
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 1"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 1 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 1'
+  "WaterManipulation2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmIzNTEzYWE0MTE3YTNhMzI5ZTFmOWE0M2QyYThjNTFjZDcyMmFhZGQ0ZThhZjJmZWRhNjdiMzNiNjRjMjk4In19fQ==
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 2"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 2 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 2'
+  "WaterManipulation3":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjllMzhjODE0MzZmM2RhMTIwNjcyZWZiMTYyZDJmNGVhODc0YWIwY2U1NDVhZTMyMzc3N2Y1ZTU3M2MyNTRhIn19fQ==
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 3"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 3 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 3'
+  "WaterManipulation4":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzZDQ1NTIxYzI3ZmRkMmYyYjExMzlhMWExN2Q2NDk1ZThmNDdkOWYxMjM0OTNkNGRkOGFhMDZhZmY0MGNlIn19fQ==
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 4"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 4 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 4'
+  "WaterManipulation5":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWYyYTE0ZGJmOTU4ODEyNmM0M2NkMjExMWViNDFmMWRlNmQ4YzI4MWI2NTE5MTk0MzY0Yjk5NjVmYzQ1NmUifX19
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 5"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 5 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 5'
+  "WaterManipulation6":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFlN2NiMzdmZmE2ODY2MzE3NjcyOTI0MzAxYjFiMjk2MzNlNmYyM2YyNTI1NTEzZGJmNzI5YmQyZDA2NiJ9fX0=
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 6"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 6 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 6'
+  "WaterManipulation7":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIxZDU2MmM1YTUxYjY0MjI5ZmM2MjZmMjVjNDIxZjZhYzM4Y2Y3ODM5ZTFjNmM0NzE2OGZhYzM3NDJjY2RmOCJ9fX0=
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 7"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 7 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 7'
+  "WaterManipulation8":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjZiNTZjYjBiNDhkOWM5ZWRkMTk4NGFmZTE3MTNiOThlZWE5NmQyOWJlNWIyYjU4ZGE0NDQ0YTEwMThlOTVkIn19fQ==
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 8"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 8 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 8'
+  "WaterManipulation9":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTM3ZmRlZjgyOTVkZjNmYjZkZWEyMWM2YzhlNDUxZjFmN2ZkNjU3YTYxY2M2NDIzYTNjZTQyYzJmYjk2MWI2YyJ9fX0=
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lCЛОТ 9"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 9 "
+    left_click_commands:
+      - '[player] b bind WaterManipulation 9'
+  "LavaThrowex":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFkMDgwN2FjNzk1MmM0MjUwYWI1OWZiYTgyNjQ2MjIyYTFhMmNiNmQ2NDNlNGE1NjZhZTc1ZDg2MzI1NGRiIn19fQ==
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9⋘ Вернуться к выбору способностей"
+    left_click_commands:
+      - '[openguimenu] water_menu'

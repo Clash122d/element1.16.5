@@ -1,0 +1,265 @@
+'personalremove':
+  command: /personal remove
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 parent remove depcur
+  - /lp user $arg1 parent remove kurator
+  - /lp user $arg1 parent remove admin
+  - /lp user $arg1 permission unset staffwork.use
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  - /lp user $arg1 permission unset staffwork.depcur
+  - /lp user $arg1 permission unset staffwork.kurator
+  - /lp user $arg1 permission unset staffwork.admin
+  - /lp user $arg1 permission unset essentials.tp
+  text:
+  - '&aКоманда успешно выполнена! Игрок $arg1 снят с персонала!'
+  permission-node: kurator.personalremove
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdintern':
+  command: /personal add intern
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add intern
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  text:
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Стажёр!'
+  permission-node: personaladd.intern
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+
+'personaladdjunmoder':
+  command: /personal add junmoder
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add junmoder
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.junmoder
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Младший Модератор!'
+  permission-node: personaladd.junmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+ 
+'personaladdmoder':
+  command: /personal add moder
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add moder
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.moder
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Модератор!'
+  permission-node: personaladd.moder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdsenmoder':
+  command: /personal add senmoder
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add senmoder
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.senmoder
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Старший Модератор!'
+  permission-node: personaladd.senmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+ 
+'personaladdmainmoder':
+  command: /personal add mainmoder
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add mainmoder
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.mainmoder
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Главный Модератор!'
+  permission-node: personaladd.mainmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladddepcur':
+  command: /personal add depcur
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add depcur
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.depcur
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove mainmoder
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Зам. Куратора!'
+  permission-node: personaladd.mainmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdkurator':
+  command: /personal add kurator
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add kurator
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.kurator
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove depcur
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  - /lp user $arg1 permission unset staffwork.depcur
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Куратор!'
+  permission-node: personaladd.mainmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdadmin':
+  command: /personal add admin
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add admin
+  - /lp user $arg1 permission set staffwork.use
+  - /lp user $arg1 permission set staffwork.admin
+  - /lp user $arg1 parent remove intern
+  - /lp user $arg1 parent remove junmoder
+  - /lp user $arg1 parent remove moder
+  - /lp user $arg1 parent remove senmoder
+  - /lp user $arg1 parent remove depcur
+  - /lp user $arg1 parent remove kurator
+  - /lp user $arg1 permission unset staffwork.intern
+  - /lp user $arg1 permission unset staffwork.junmoder
+  - /lp user $arg1 permission unset staffwork.moder
+  - /lp user $arg1 permission unset staffwork.senmoder
+  - /lp user $arg1 permission unset staffwork.mainmoder
+  - /lp user $arg1 permission unset staffwork.depcur
+  - /lp user $arg1 permission unset staffwork.kurator
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Администратор!'
+  permission-node: personaladd.mainmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdnunja':
+  command: /personal add ninja
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 permission set essentials.tp
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Ниндзя!'
+  permission-node: personaladd.mainmoder
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+  
+'personaladdyoutube':
+  command: /personal add youtube
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add youtube
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Ютубер!'
+  permission-node: personaladd.youtube
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+  
+'personaladdstreamer':
+  command: /personal add streamer
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add streamer
+  text:
+  - '&aКоманда успешно выполнена! Игроку $arg1 был выдан Стример!'
+  permission-node: personaladd.youtube
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+
+'personalremovestreamer':
+  command: /personal yt remove
+  type:
+  - TEXT
+  - RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent remove youtube
+  - /lp user $arg1 parent remove streamer
+  text:
+  - '&aКоманда успешно выполнена! Игрок $arg1 снят с ютуберки/стримера!'
+  permission-node: personaladd.youtube
+  permission-error: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'

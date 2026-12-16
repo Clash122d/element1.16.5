@@ -1,0 +1,2271 @@
+Kits:
+  start:
+    slot: 11
+    display_item: LIGHT_GRAY_SHULKER_BOX
+    display_name: '&7&lНАБОР ОБЫЧНОГО МАГА'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 10800
+    permission: kit.start.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&7&lНАБОР ОБЫЧНОГО МАГА'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        color: 50637
+        id: LEATHER_HELMET
+        amount: '1'
+        durability: '0'
+        preview_slot: 0
+      '2':
+        color: 50637
+        id: LEATHER_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        preview_slot: 1
+      '3':
+        color: 50637
+        id: LEATHER_LEGGINGS
+        amount: '1'
+        durability: '0'
+        preview_slot: 2
+      '4':
+        color: 50637
+        id: LEATHER_BOOTS
+        amount: '1'
+        durability: '0'
+        preview_slot: 3
+      '5':
+        id: IRON_SWORD
+        amount: '1'
+        durability: '0'
+        preview_slot: 4
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        preview_slot: 5
+      '7':
+        id: COOKED_PORKCHOP
+        amount: '16'
+        durability: '0'
+        preview_slot: 6
+      '8':
+        id: OAK_LOG
+        amount: '16'
+        durability: '0'
+        preview_slot: 7
+      '9':
+        id: TORCH
+        amount: '16'
+        durability: '0'
+        preview_slot: 8
+  water:
+    slot: 12
+    display_item: BLUE_SHULKER_BOX
+    display_name: '&9&lНАБОР ВОЖДЯ ВОДЫ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 28800
+    permission: kit.water.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&9&lНАБОР ВОЖДЯ ВОДЫ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    noBuyItem:
+      display_name: '&9&lНАБОР ВОЖДЯ ВОДЫ'
+    Items:
+      '1':
+        id: CHAINMAIL_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: CHAINMAIL_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: CHAINMAIL_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: CHAINMAIL_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":1,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":1}};compound
+        id: IRON_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии I'
+        enchants:
+        - DAMAGE_ALL;1
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;1
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: IRON_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;1
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;1
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '3'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: COOKED_PORKCHOP
+        amount: '16'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: CHORUS_FRUIT
+        amount: '8'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: ENDER_PEARL
+        amount: '3'
+        durability: '0'
+        preview_slot: 11
+  chi:
+    slot: 13
+    display_item: LIGHT_BLUE_SHULKER_BOX
+    display_name: '&b&lНАБОР ЦИБЛОКЕРА'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 28800
+    permission: kit.chi.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&b&lНАБОР ЦИБЛОКЕРА'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: CHAINMAIL_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: CHAINMAIL_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: CHAINMAIL_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: CHAINMAIL_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":2,"ces:custom_enchantments_lore":{"k:s":1,"k:0":"magic_power","v:0":0},"ces:custom_enchantments":{"k:s":1,"k:0":"magic_power","v:0":2}};compound
+        id: IRON_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии II'
+        enchants:
+        - DAMAGE_ALL;2
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;2
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: IRON_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;2
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;2
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '4'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: COOKED_PORKCHOP
+        amount: '16'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: CHORUS_FRUIT
+        amount: '16'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: ENDER_PEARL
+        amount: '4'
+        durability: '0'
+        preview_slot: 11
+  earth:
+    slot: 14
+    display_item: GREEN_SHULKER_BOX
+    display_name: '&2&lНАБОР ЦАРЯ ЗЕМЛИ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.earth.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&2&lНАБОР ЦАРЯ ЗЕМЛИ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: IRON_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: IRON_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: IRON_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: IRON_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":3,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":3}};compound
+        id: IRON_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии III'
+        enchants:
+        - DAMAGE_ALL;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: IRON_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '8'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: COOKED_PORKCHOP
+        amount: '24'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: CHORUS_FRUIT
+        amount: '16'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: ENDER_PEARL
+        amount: '4'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: EXPERIENCE_BOTTLE
+        amount: '32'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: CARROT
+        amount: '16'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: POTATO
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: BEETROOT
+        amount: '16'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: PUMPKIN
+        amount: '4'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: MELON_SLICE
+        amount: '4'
+        durability: '0'
+        preview_slot: 17
+  air:
+    slot: 15
+    display_item: WHITE_SHULKER_BOX
+    display_name: '&f&lНАБОР СЕНСЕЯ ВОЗДУХА'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.air.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&f&lНАБОР СЕНСЕЯ ВОЗДУХА'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: IRON_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: IRON_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: IRON_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: IRON_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":3,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":3}};compound
+        id: IRON_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии III'
+        enchants:
+        - DAMAGE_ALL;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: IRON_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '10'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: COOKED_PORKCHOP
+        amount: '32'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: CHORUS_FRUIT
+        amount: '16'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: ENDER_PEARL
+        amount: '4'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: EXPERIENCE_BOTTLE
+        amount: '48'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: CARROT
+        amount: '16'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: POTATO
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: BEETROOT
+        amount: '16'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: PUMPKIN
+        amount: '4'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: MELON_SLICE
+        amount: '4'
+        durability: '0'
+        preview_slot: 17
+  lava:
+    slot: 20
+    display_item: YELLOW_SHULKER_BOX
+    display_name: '&6&lНАБОР МАГА ЛАВЫ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.lava.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&6&lНАБОР МАГА ЛАВЫ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":3,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":3}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии III'
+        enchants:
+        - LOOT_BONUS_MOBS;2
+        - DAMAGE_ALL;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '12'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '4'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: COOKED_PORKCHOP
+        amount: '48'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: CHORUS_FRUIT
+        amount: '32'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: ENDER_PEARL
+        amount: '6'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: CARROT
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: POTATO
+        amount: '16'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: BEETROOT
+        amount: '16'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: PUMPKIN
+        amount: '4'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: MELON_SLICE
+        amount: '4'
+        durability: '0'
+        preview_slot: 18
+  lfire:
+    slot: 21
+    display_item: RED_SHULKER_BOX
+    display_name: '&c&lНАБОР ЛОРДА ОГНЯ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.lfire.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&c&lНАБОР ЛОРДА ОГНЯ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":4,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":4}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии IV'
+        enchants:
+        - LOOT_BONUS_MOBS;2
+        - DAMAGE_ALL;4
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '12'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '4'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: COOKED_PORKCHOP
+        amount: '48'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: CHORUS_FRUIT
+        amount: '32'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: ENDER_PEARL
+        amount: '12'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: EXPERIENCE_BOTTLE
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: CARROT
+        amount: '24'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: POTATO
+        amount: '24'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: BEETROOT
+        amount: '24'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: PUMPKIN
+        amount: '4'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: MELON_SLICE
+        amount: '4'
+        durability: '0'
+        preview_slot: 19
+  blood:
+    slot: 22
+    display_item: RED_CONCRETE
+    display_name: '&4&lНАБОР МАГА КРОВИ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.blood.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&4&lНАБОР МАГА КРОВИ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    Commands: []
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;1
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":4,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":4}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии IV'
+        enchants:
+        - LOOT_BONUS_MOBS;2
+        - DAMAGE_ALL;4
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '16'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '6'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: CHORUS_FRUIT
+        amount: '48'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: ENDER_PEARL
+        amount: '12'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: EXPERIENCE_BOTTLE
+        amount: '16'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: CARROT
+        amount: '24'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: POTATO
+        amount: '24'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: BEETROOT
+        amount: '24'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: PUMPKIN
+        amount: '16'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: MELON_SLICE
+        amount: '16'
+        durability: '0'
+        preview_slot: 19
+  avatar:
+    slot: 23
+    display_item: LIGHT_BLUE_SHULKER_BOX
+    display_name: '&b&lНАБОР АВАТАРА'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &dЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &dПКМ&f, чтобы &aпосмотреть'
+    cooldown: 1209600
+    permission: kit.avatar.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&b&lНАБОР АВАТАРА'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_FALL;4
+        - PROTECTION_ENVIRONMENTAL;4
+        - SOUL_SPEED;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":5,"ces:custom_enchantments_lore":{"k:s":1,"k:0":"magic_power","v:0":0},"ces:custom_enchantments":{"k:s":1,"k:0":"magic_power","v:0":5}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии V'
+        enchants:
+        - FIRE_ASPECT;2
+        - LOOT_BONUS_MOBS;3
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: GOLDEN_APPLE
+        amount: '20'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '10'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: CARROT
+        amount: '64'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: POTATO
+        amount: '64'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: BEETROOT
+        amount: '64'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: SUGAR_CANE
+        amount: '64'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: NETHER_WART
+        amount: '64'
+        durability: '0'
+        preview_slot: 19
+      '21':
+        id: CACTUS
+        amount: '64'
+        durability: '0'
+        preview_slot: 20
+      '22':
+        id: PUMPKIN
+        amount: '64'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: MELON_SLICE
+        amount: '64'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+        preview_slot: 25
+  sdux:
+    slot: 24
+    display_item: LIME_SHULKER_BOX
+    display_name: '&a&lНАБОР ДУХА СВЕТА'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.sdux.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&a&lНАБОР ДУХА СВЕТА'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_FALL;4
+        - PROTECTION_ENVIRONMENTAL;4
+        - SOUL_SPEED;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":5,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":5}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии V'
+        enchants:
+        - FIRE_ASPECT;2
+        - LOOT_BONUS_MOBS;3
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: ELYTRA
+        amount: '1'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: GOLDEN_APPLE
+        amount: '20'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '10'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: CARROT
+        amount: '64'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: POTATO
+        amount: '64'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: BEETROOT
+        amount: '64'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: SUGAR_CANE
+        amount: '64'
+        durability: '0'
+        preview_slot: 19
+      '21':
+        id: NETHER_WART
+        amount: '64'
+        durability: '0'
+        preview_slot: 20
+      '22':
+        id: CACTUS
+        amount: '64'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: PUMPKIN
+        amount: '64'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        id: MELON_SLICE
+        amount: '64'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 25
+      '27':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+        preview_slot: 26
+  ddux:
+    slot: 30
+    display_item: GRAY_SHULKER_BOX
+    display_name: '&8&lНАБОР ДУХА ТЬМЫ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 259200
+    permission: kit.ddux.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&8&lНАБОР ДУХА ТЬМЫ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    auto_armor: true
+    Items:
+      '1':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_FALL;4
+        - PROTECTION_ENVIRONMENTAL;4
+        - SOUL_SPEED;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":5,"ces:custom_enchantments_lore":{"k:s":1,"k:0":"magic_power","v:0":0},"ces:custom_enchantments":{"k:s":1,"k:0":"magic_power","v:0":5}};compound
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии V'
+        enchants:
+        - FIRE_ASPECT;2
+        - LOOT_BONUS_MOBS;3
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: ELYTRA
+        amount: '1'
+        durability: '0'
+        preview_slot: 8
+      '10':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: GOLDEN_APPLE
+        amount: '20'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '10'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: CARROT
+        amount: '64'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: POTATO
+        amount: '64'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: BEETROOT
+        amount: '64'
+        durability: '0'
+        preview_slot: 19
+      '21':
+        id: SUGAR_CANE
+        amount: '64'
+        durability: '0'
+        preview_slot: 20
+      '22':
+        id: NETHER_WART
+        amount: '64'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: CACTUS
+        amount: '64'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        id: PUMPKIN
+        amount: '64'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        id: MELON_SLICE
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 25
+      '27':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 26
+      '28':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+        preview_slot: 27
+  great:
+    slot: 31
+    display_item: GOLDEN_APPLE
+    display_name: '&c&lНАБОР ВЕЛИКОГО'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 432000
+    permission: kit.great.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&c&lНАБОР ВЕЛИКОГО'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    auto_armor: true
+    Items:
+      '1':
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: NETHERITE_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_FALL;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - SOUL_SPEED;3
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:magic_power":5,"ces:custom_enchantments_lore":{"k:0":"magic_power","k:s":1,"v:0":0},"ces:custom_enchantments":{"k:0":"magic_power","k:s":1,"v:0":5}};compound
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        lore:
+        - '&7Усиление магии V'
+        enchants:
+        - FIRE_ASPECT;2
+        - LOOT_BONUS_MOBS;5
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: ELYTRA
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 8
+      '10':
+        id: GOLDEN_APPLE
+        amount: '32'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '16'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: CARROT
+        amount: '64'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: POTATO
+        amount: '64'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: BEETROOT
+        amount: '64'
+        durability: '0'
+        preview_slot: 19
+      '21':
+        id: SUGAR_CANE
+        amount: '64'
+        durability: '0'
+        preview_slot: 20
+      '22':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+        preview_slot: 25
+      '27':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 26
+      '28':
+        id: BONE
+        amount: '64'
+        durability: '0'
+        preview_slot: 27
+      '29':
+        id: BLAZE_ROD
+        amount: '64'
+        durability: '0'
+        preview_slot: 28
+      '30':
+        id: GUNPOWDER
+        amount: '64'
+        durability: '0'
+        preview_slot: 29
+      '31':
+        id: SPIDER_EYE
+        amount: '64'
+        durability: '0'
+        preview_slot: 30
+      '32':
+        id: END_CRYSTAL
+        amount: '4'
+        durability: '0'
+        preview_slot: 31
+  theruler:
+    slot: 32
+    display_item: ENCHANTED_GOLDEN_APPLE
+    display_name: '&4&lНАБОР ВЛАСТИТЕЛЯ'
+    display_lore:
+    - '&7'
+    - '&fДанный набор &aдоступен &fвам'
+    - '&8'
+    - '&fНажмите &bЛКМ&f, чтобы &aвзять'
+    - '&fНажмите &bПКМ&f, чтобы &aпосмотреть'
+    cooldown: 604800
+    permission: kit.theruler.yes
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&4&lНАБОР ВЛАСТИТЕЛЯ'
+      display_lore:
+      - '&7'
+      - '&fДанный набор &cне доступен &fвам'
+      - '&8'
+    auto_armor: true
+    Items:
+      '1':
+        nbt:
+        - PublicBukkitValues;{"ces:custom_enchantments_lore":{"k:s":2,"v:0":1,"v:1":0,"k:1":"protection_chance","k:0":"magic_protection"},"ces:custom_enchantments":{"k:s":2,"v:0":5,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"customenchantments:protection_chance":1,"customenchantments:magic_protection":5};compound
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lШ&x&C&B&0&0&0&0&lл&x&D&1&1&1&0&0&lе&x&D&9&2&A&0&0&lм
+          &x&E&1&4&4&0&0&lВ&x&E&A&5&D&0&0&lл&x&F&2&7&7&0&0&lа&x&F&A&9&0&0&0&lс&x&F&F&A&4&0&0&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Шанс на защиту I'
+        - '&7Защита от магии V'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_EXPLOSIONS;5
+        - PROTECTION_FIRE;5
+        - MENDING;1
+        - PROTECTION_PROJECTILE;5
+        - PROTECTION_ENVIRONMENTAL;5
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        nbt:
+        - PublicBukkitValues;{"ces:custom_enchantments_lore":{"k:s":2,"v:0":0,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"ces:custom_enchantments":{"k:s":2,"v:0":5,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"customenchantments:protection_chance":1,"customenchantments:magic_protection":5};compound
+        id: NETHERITE_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lН&x&C&B&0&C&0&0&lа&x&C&E&1&7&0&0&lг&x&D&2&2&3&0&0&lр&x&D&6&2&E&0&0&lу&x&D&A&3&A&0&0&lд&x&D&D&4&6&0&0&lн&x&E&1&5&1&0&0&lи&x&E&5&5&D&0&1&lк
+          &x&E&C&7&4&0&1&lВ&x&F&0&8&0&0&1&lл&x&F&4&8&B&0&1&lа&x&F&8&9&7&0&1&lс&x&F&B&A&2&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Защита от магии V'
+        - '&7Шанс на защиту I'
+        enchants:
+        - PROTECTION_EXPLOSIONS;5
+        - PROTECTION_FIRE;5
+        - MENDING;1
+        - PROTECTION_PROJECTILE;5
+        - PROTECTION_ENVIRONMENTAL;5
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 1
+      '3':
+        nbt:
+        - PublicBukkitValues;{"ces:custom_enchantments_lore":{"k:s":2,"v:0":0,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"ces:custom_enchantments":{"k:s":2,"v:0":5,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"customenchantments:protection_chance":1,"customenchantments:magic_protection":5};compound
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lП&x&C&C&1&0&0&0&lо&x&D&1&2&0&0&0&lн&x&D&6&2&F&0&0&lо&x&D&B&3&F&0&0&lжи
+          &x&E&6&5&F&0&1&lВ&x&E&B&6&F&0&1&lл&x&F&0&7&F&0&1&lа&x&F&5&8&E&0&1&lс&x&F&A&9&E&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Защита от магии V'
+        - '&7Шанс на защиту I'
+        enchants:
+        - PROTECTION_EXPLOSIONS;5
+        - PROTECTION_FIRE;5
+        - MENDING;1
+        - PROTECTION_PROJECTILE;5
+        - PROTECTION_ENVIRONMENTAL;5
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        nbt:
+        - PublicBukkitValues;{"ces:custom_enchantments_lore":{"k:s":2,"v:0":0,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"ces:custom_enchantments":{"k:s":2,"v:0":5,"v:1":1,"k:1":"protection_chance","k:0":"magic_protection"},"customenchantments:protection_chance":1,"customenchantments:magic_protection":5};compound
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lБ&x&C&B&0&D&0&0&lо&x&D&0&1&B&0&0&lт&x&D&4&2&8&0&0&lи&x&D&8&3&6&0&0&lн&x&D&D&4&3&0&0&lк&x&E&1&5&0&0&0&lи
+          &x&E&9&6&B&0&1&lВ&x&E&E&7&8&0&1&lл&x&F&2&8&6&0&1&lа&x&F&6&9&3&0&1&lс&x&F&B&A&1&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Защита от магии V'
+        - '&7Шанс на защиту I'
+        enchants:
+        - PROTECTION_EXPLOSIONS;5
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - PROTECTION_FIRE;5
+        - MENDING;1
+        - PROTECTION_PROJECTILE;5
+        - PROTECTION_ENVIRONMENTAL;5
+        - SOUL_SPEED;3
+        - THORNS;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:critical_damage":1,"ces:custom_enchantments_lore":{"v:0":2,"k:1":"critical_damage","k:0":"armor_crashing","k:2":"magic_power","v:2":0,"v:1":1,"k:s":3},"customenchantments:armor_crashing":2,"ces:custom_enchantments":{"v:0":2,"k:1":"critical_damage","k:0":"armor_crashing","k:2":"magic_power","v:2":7,"v:1":1,"k:s":3},"customenchantments:magic_power":7};compound
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lМ&x&C&D&1&3&0&0&lе&x&D&3&2&7&0&0&lч
+          &x&E&0&4&D&0&0&lВ&x&E&6&6&1&0&1&lл&x&E&C&7&4&0&1&lа&x&F&3&8&7&0&1&lс&x&F&9&9&B&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Усиление магии VII'
+        - '&7Крит-шанс I'
+        - '&7Треск брони II'
+        enchants:
+        - DAMAGE_ARTHROPODS;7
+        - FIRE_ASPECT;2
+        - LOOT_BONUS_MOBS;5
+        - MENDING;1
+        - DAMAGE_ALL;7
+        - DAMAGE_UNDEAD;7
+        - SWEEPING_EDGE;3
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:autosmelt":1,"ces:custom_enchantments_lore":{"v:5":0,"k:0":"tool_save","v:2":2,"v:1":4,"v:3":1,"v:4":5,"v:0":3,"k:1":"experience_bonus","k:3":"magnetize","k:2":"drop_filter","k:4":"drill","k:s":6,"k:5":"autosmelt"},"customenchantments:drop_filter":1,"customenchantments:magnetize":1,"customenchantments:experience_bonus":3,"customenchantments:tool_save":1,"ces:custom_enchantments":{"v:5":1,"k:0":"tool_save","v:2":1,"v:1":3,"v:3":1,"v:4":2,"v:0":1,"k:1":"experience_bonus","k:3":"magnetize","k:2":"drop_filter","k:4":"drill","k:s":6,"k:5":"autosmelt"},"customenchantments:drill":2};compound
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lК&x&C&C&1&0&0&0&lи&x&D&1&2&0&0&0&lр&x&D&6&2&F&0&0&lк&x&D&B&3&F&0&0&lа
+          &x&E&6&5&F&0&1&lВ&x&E&B&6&F&0&1&lл&x&F&0&7&F&0&1&lа&x&F&5&8&E&0&1&lс&x&F&A&9&E&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Автоплавка I'
+        - '&7Притяжение I'
+        - '&7Фильтрация I'
+        - '&7Неразрушимость I'
+        - '&7Бонус опыт III'
+        - '&7Бур II'
+        enchants:
+        - DIG_SPEED;10
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        nbt:
+        - PublicBukkitValues;{"ces:custom_enchantments_lore":{"v:0":1,"k:1":"experience_bonus","k:0":"tool_save","k:2":"drill","v:2":0,"v:1":2,"k:s":3},"customenchantments:drill":2,"customenchantments:tool_save":1,"ces:custom_enchantments":{"v:0":1,"k:1":"experience_bonus","k:0":"tool_save","k:2":"drill","v:2":2,"v:1":3,"k:s":3},"customenchantments:experience_bonus":3};compound
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lЛ&x&C&C&0&F&0&0&lо&x&D&0&1&D&0&0&lп&x&D&5&2&C&0&0&lа&x&D&A&3&A&0&0&lт&x&D&E&4&9&0&0&lа
+          &x&E&8&6&6&0&1&lВ&x&E&C&7&4&0&1&lл&x&F&1&8&3&0&1&lа&x&F&6&9&1&0&1&lс&x&F&A&A&0&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Бур II'
+        - '&7Неразрушимость I'
+        - '&7Бонус опыт III'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        nbt:
+        - PublicBukkitValues;{"customenchantments:experience_bonus":3,"ces:custom_enchantments_lore":{"k:s":2,"v:0":0,"v:1":1,"k:1":"experience_bonus","k:0":"tool_save"},"customenchantments:tool_save":1,"ces:custom_enchantments":{"k:s":2,"v:0":1,"v:1":3,"k:1":"experience_bonus","k:0":"tool_save"}};compound
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lТ&x&C&C&1&0&0&0&lо&x&D&1&2&0&0&0&lп&x&D&6&2&F&0&0&lо&x&D&B&3&F&0&0&lр
+          &x&E&6&5&F&0&1&lВ&x&E&B&6&F&0&1&lл&x&F&0&7&F&0&1&lа&x&F&5&8&E&0&1&lс&x&F&A&9&E&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        lore:
+        - '&7Неразрушимость I'
+        - '&7Бонус опыт III'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;5
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: ELYTRA
+        amount: '1'
+        durability: '0'
+        name: '&x&B&3&0&0&0&0&l&kA &x&C&7&0&0&0&0&lЭ&x&C&C&0&F&0&0&lл&x&D&0&1&D&0&0&lи&x&D&5&2&C&0&0&lт&x&D&A&3&A&0&0&lр&x&D&E&4&9&0&0&lы
+          &x&E&8&6&6&0&1&lВ&x&E&C&7&4&0&1&lл&x&F&1&8&3&0&1&lа&x&F&6&9&1&0&1&lс&x&F&A&A&0&0&1&lт&x&F&F&A&E&0&1&lи
+          &x&F&F&B&8&0&2&l&kA'
+        enchants:
+        - MENDING;1
+        - DURABILITY;5
+        unbreakable: 'false'
+        preview_slot: 8
+      '10':
+        id: GOLDEN_APPLE
+        amount: '48'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '16'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        id: COOKED_PORKCHOP
+        amount: '64'
+        durability: '0'
+        preview_slot: 11
+      '13':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 12
+      '14':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 19
+      '21':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 20
+      '22':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 25
+      '27':
+        id: EXPERIENCE_BOTTLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 26
+      '28':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+        preview_slot: 27
+      '29':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 28
+      '30':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 29
+      '31':
+        id: BONE
+        amount: '64'
+        durability: '0'
+        preview_slot: 30
+      '32':
+        id: BLAZE_ROD
+        amount: '64'
+        durability: '0'
+        preview_slot: 31
+      '33':
+        id: GUNPOWDER
+        amount: '64'
+        durability: '0'
+        preview_slot: 32
+      '34':
+        id: SPIDER_EYE
+        amount: '64'
+        durability: '0'
+        preview_slot: 33
+      '35':
+        id: END_CRYSTAL
+        amount: '6'
+        durability: '0'
+        preview_slot: 34

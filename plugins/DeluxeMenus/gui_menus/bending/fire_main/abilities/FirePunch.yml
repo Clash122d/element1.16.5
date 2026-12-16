@@ -1,0 +1,111 @@
+menu_title: '&c&lПривязка способностей'
+size: 35
+items:
+  "FirePunch1":
+    material: nether_star
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 1"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 1 "
+    left_click_commands:
+      - '[player] b bind FirePunch 1'
+  "FirePunch2":
+    material: nether_star
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 2"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 2 "
+    left_click_commands:
+      - '[player] b bind FirePunch 2'
+  "FirePunch3":
+    material: nether_star
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 3"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 3 "
+    left_click_commands:
+      - '[player] b bind FirePunch 3'
+  "FirePunch4":
+    material: nether_star
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 4"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 4 "
+    left_click_commands:
+      - '[player] b bind FirePunch 4'
+  "FirePunch5":
+    material: nether_star
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 5"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 5 "
+    left_click_commands:
+      - '[player] b bind FirePunch 5'
+  "FirePunch6":
+    material: nether_star
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 6"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 6 "
+    left_click_commands:
+      - '[player] b bind FirePunch 6'
+  "FirePunch7":
+    material: nether_star
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 7"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 7 "
+    left_click_commands:
+      - '[player] b bind FirePunch 7'
+  "FirePunch8":
+    material: nether_star
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 8"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 8 "
+    left_click_commands:
+      - '[player] b bind FirePunch 8'
+  "FirePunch9":
+    material: nether_star
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lСЛОТ 9"
+    lore:
+       - "&f↪ Кликните, чтобы привязать способность к слоту 9 "
+    left_click_commands:
+      - '[player] b bind FirePunch 9'
+  "FirePunchex":
+    material: torch
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&l⇐ Вернуться к выбору способностей"
+    left_click_commands:
+      - '[openguimenu] fire_menu'

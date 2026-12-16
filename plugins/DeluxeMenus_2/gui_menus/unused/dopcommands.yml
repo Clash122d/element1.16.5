@@ -1,0 +1,167 @@
+menu_title: '   &f&l&nПоздравляем с новой привилегией!'
+open_command: dopcommands
+size: 44
+items:
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjU5ZWFhZjAxMDdhM2NhOGFkNTU3ODBiZjY4YmM4ZmQxY2Q5YzI4YjA5NWQ2ZDk3ZmMwNjZiYTIwNDNjMTc1YSJ9fX0=
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lСПАСИБО ЗА ПОКУПКУ!"
+    lore:
+        - "&fПоздравляем Вас с новой привилегией!"
+        - " "
+        - "&fХотим дополнительно порекомендовать"
+        - "&fВам купить целый пак универсальных "
+        - "&fи очень полезных команд. "
+        - " "
+        - "&fКоманды: "
+        - "&b▪ &f1) &l/b who&f – позволит Вам посмотреть"
+        - "     &fсписок игроков и их стихии. "
+        - " "
+        - "&b▪ &f2) &l/b who ник&f – позволит Вам посмотреть"
+        - "     &fпривязанные способности любого игрока. "
+        - " "
+        - "&b▪ &f3) &l/b copy ник&f – позволит Вам моментально"
+        - "     &fскопировать способности любого игрока. "
+        - " "
+        - "&fСтоимость пака: &m249&f &b&n&l149&f рублей. "
+        - " "
+        - "&f⇃ Ниже написаны &n3&f причины купить этот пак. ⇂ "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "one":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWViZDg1YjdmOWU2MjIyYjM5NTQ1MWFkYjQ2Yjc2YTYyZjdlOTVkYTZmYmY3ZWZlNzE1Yzc4MzQ1NTE0MCJ9fX0=
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПЕРВАЯ ПРИЧИНА"
+    lore:
+        - "&fПоздравляем Вас с новой привилегией!"
+        - " "
+        - "&fКоманды полезны тем, что к примеру"
+        - "&fперед дуэлью Вы можете узнать бинды "
+        - "&fигрока и постваить "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "two":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTAyZWJhODNhNmE5NTM5MTdmMWQ5OTFiYjM3OWIzNmU3ZmYwNGE0OTZkMTdmNTQyNGQwNGFhMTJlZmJhYiJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lВТОРАЯ ПРИЧИНА"
+    lore:
+        - "&fПоздравляем Вас с новой привилегией!"
+        - " "
+        - "&fХотим дополнительно порекомендовать"
+        - "&fВам купить целый пак универсальных "
+        - "&fи очень полезных команд. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "three":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTFmZjUyZDE1ZTdhNzc1OGIwM2M2ZmE4NjFhY2JjZTkzYWU1NjYyZjc1NzgyNjE1NDBiMzkyZGU0MTU3YjI5In19fQ==
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lТРЕТЬЯ ПРИЧИНА"
+    lore:
+        - "&fПоздравляем Вас с новой привилегией!"
+        - " "
+        - "&fХотим дополнительно порекомендовать"
+        - "&fВам купить целый пак универсальных "
+        - "&fи очень полезных команд. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "buy":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZkNTY5ZTU2MTBmOGI5NDI5NDYyOGRiM2UyNDUxMjk3NTBjOTY5MTcwZTJlMTY4YWM5NDFlNDExMzhiMWQyOCJ9fX0=
+    slot: 40
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lИНФОРМАЦИЯ"
+    lore:
+        - "&b▪ &fПокупка происходит на нашем сайте."
+        - " "
+        - "&b▪ &fДоступ к командам выдаётся "
+        - "&b  &fсразу после покупки. "
+        - " "
+        - "&b▪ &fКоманды будут доступны  "
+        - "&b  &fна всех режимах. "
+        - " "
+        - "&7▶ Кликните, чтобы получить ссылку на сайт. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 36-39
+        - 41-44
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&lEcDonate.ru"
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 2
+        - 6
+        - 18
+        - 27
+        - 35
+        - 26
+        - 30-32
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&lEcDonate.ru"
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт Доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'

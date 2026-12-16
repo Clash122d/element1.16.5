@@ -1,0 +1,37 @@
+messages:
+  do-not-have-permissions: <red>You don't have enough permissions!
+  only-player: <red>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <red>Указанный игрок не найден!
+  dummy-created-successfully: <green>Манекен успешно создан в этой локации!
+  dummy-creation-failed: <red>Не удалось создать манекен в этой локации!
+  dummy-interact-in-region: <red>Вы не можете взаимодействовать с этим манекеном!
+  dummy-creation-in-region: <red>Вы не можете создать этот манекен в этом регионе!
+npc-name: <gold>Манекен
+dps-info: '<red>Урон в секунду: {DPS}'
+damage-holo: <red>{DAMAGE}
+entity-type: EVOKER
+max-dps-holo-time: 10000
+item:
+  material: ARMOR_STAND
+  amount: 1
+  display-name: '&6&lТренировочный манекен'
+  lore:
+  - ' '
+  - '&fКликайте ПКМ, чтобы &aразместить&f манекен.'
+  - '&fКликайте мотыгой по манекену, чтобы &cубрать&f его. '
+  flags:
+  - HIDE_ENCHANTS
+  - HIDE_DESTROYS
+  - HIDE_PLACED_ON
+  - HIDE_POTION_EFFECTS
+  - HIDE_UNBREAKABLE
+  - HIDE_ATTRIBUTES
+  enchantments:
+    DURABILITY: 1
+  durability: 0
+  stored-enchantments: {}
+allowed-worlds:
+- world
+- world_nether
+- world_the_end

@@ -1,0 +1,44 @@
+[16:26:10] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[16:26:33] [Server thread/INFO]: Enabling BAuction v1.3.3
+[16:26:33] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[16:26:33] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[16:26:33] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[16:26:33] [Server thread/INFO]: [DEBUG] enable load db cfg
+[16:26:33] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[16:26:33] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[16:26:33] [Server thread/INFO]: [DEBUG] enable load cfg
+[16:26:33] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load lang
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load logger
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load event manager
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load time util
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load econ
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load black list
+[16:26:34] [Server thread/INFO]: [DEBUG] enable load db
+[16:26:34] [Server thread/INFO]: [DEBUG] enable check version
+[16:26:34] [Server thread/INFO]: [DEBUG] enable init commands
+[16:55:33] [Server thread/INFO]: Disabling BAuction v1.3.3
+[16:55:33] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[16:55:33] [Server thread/INFO]: [DEBUG] disable disable logger
+[16:55:33] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[16:55:33] [Server thread/INFO]: [DEBUG] disable disable db
+[16:55:33] [Server thread/SEVERE]: An error occurred during shutdown in the handler: disable db
+java.lang.NullPointerException: Cannot invoke "org.by1337.bauction.db.kernel.FileDataBase.save()" because "org.by1337.bauction.Main.storage" is null
+	at org.by1337.bauction.Main.lambda$initEnablePipeline$19(Main.java:203)
+	at org.by1337.bauction.util.plugin.PluginEnablePipeline.onDisable(PluginEnablePipeline.java:36)
+	at org.by1337.bauction.Main.onDisable(Main.java:227)
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:265)
+	at org.bukkit.plugin.java.JavaPluginLoader.disablePlugin(JavaPluginLoader.java:398)
+	at org.bukkit.plugin.SimplePluginManager.disablePlugin(SimplePluginManager.java:532)
+	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:518)
+	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:511)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.disablePlugins(CraftServer.java:451)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.stop(MinecraftServer.java:909)
+	at net.minecraft.server.v1_16_R3.DedicatedServer.stop(DedicatedServer.java:760)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1191)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[16:55:33] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

@@ -1,0 +1,67 @@
+scores:
+  # Whether scores (red numbers) on server versions 1.20.3 or newer should be hidden
+  hidden: true
+
+#This is where you create the scoreboard, the first section will always be the title. 
+#Every section after that will be a line displayed on the scoreboard. You can have a max
+#of 15 lines display due to the limitations of minecraft.
+display:
+    title:
+      text:
+      - "&3ElementCraft"
+      random: false
+    line-0:
+      text:
+      - ""
+      random: false
+      score: 0
+    line-1:
+      text:
+      - "&#08C0FB╔ &fКлан: &7Нет" # &6%elementclans_player__clan_displayname_nonempty%
+      random: false
+      score: 0
+    line-2:
+      text:
+      - "&#1AC6FB╠ &fУбийств: &c%statistic_player_kills% ⚔"
+      random: false
+      score: 0
+    line-3:
+      text:
+      - "&#2DCBFB╠ &fСмертей: &4%statistic_deaths% ☢"
+      random: false
+      score: 0  
+    line-4:
+      text:
+      - "&#3FD1FC╠ &fМонеты: &6%vault_eco_balance_fixed% ⛀"
+      random: false
+      score: 0   
+    line-5:
+      text:
+      - "&#51D7FC╚ &fЭлементы: &d%playerpoints_points% &d❖"
+      random: false
+      score: 0  
+    line-6:
+      text:
+      - ""
+      random: false
+      score: 0    
+    line-7:
+      text:
+      - "&#64DCFC╔        СоцСети"
+      random: false
+      score: 0 
+    line-10:
+      text:
+      - "&#76E2FC╚  &6sc.ElementCraft.ru"
+      random: false
+      score: 0
+    line-11:
+      text:
+      - ""
+      random: false
+      score: 0
+    line-12:
+      text:
+      - "&fДонат: &6EcDonate.ru"
+      random: false
+      score: 0

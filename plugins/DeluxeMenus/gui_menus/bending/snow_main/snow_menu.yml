@@ -1,0 +1,821 @@
+menu_title: '&f&l&nСТИХИЯ ЗИМЫ'
+size: 44
+items:
+  "SnowGift_1":
+    material: paper
+    slot: 0
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowGift &7/ &f&lСнежный дар &6[Уровень I]"
+    lore:
+        - "&7Получите в подарок снег! "
+        - " "
+        - " &f&l★ &fПодготовка: &f2 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f14 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowGift'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowGift.1
+  "SnowGift_2":
+    material: MAP
+    slot: 0
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowGift &7/ &f&lСнежный дар &e[Уровень II]"
+    lore:
+        - "&7Получите в подарок снег или предметы! "
+        - " "
+        - " &f&l★ &fПодготовка: &f2 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f14 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowGift'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowGift.2
+  "SnowGift_3":
+    material: MAP
+    slot: 0
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowGift &7/ &f&lСнежный дар &c[Уровень III]"
+    lore:
+        - "&7Получите в подарок снег или ценные предметы! "
+        - " "
+        - " &f&l★ &fПодготовка: &f2 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f14 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowGift'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowGift.3
+  "SnowStorm_1":
+    material: paper
+    slot: 1
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowStorm &7/ &f&lСнежная метель &6[Уровень I]"
+    lore:
+        - "&7Покрывает всё вокруг снегом. "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f8 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 4 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowStorm'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowStorm.1
+  "SnowStorm_2":
+    material: MAP
+    slot: 1
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowStorm &7/ &f&lСнежная метель &e[Уровень II]"
+    lore:
+        - "&7Покрывает всё вокруг снегом и замедляет врагов. "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f8 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 4 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowStorm'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowStorm.2
+  "SnowStorm_3":
+    material: MAP
+    slot: 1
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowStorm &7/ &f&lСнежная метель &c[Уровень III]"
+    lore:
+        - "&7Покрывает всё вокруг снегом, замедляет"
+        - "&7врагов и накладывает обморожение. "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f8 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 4 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowStorm'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowStorm.3
+  "SnowShotgun_1":
+    material: paper
+    slot: 2
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowShotgun &7/ &f&lСнежный дробовик &6[Уровень I]"
+    lore:
+        - "&7Залп из снежков!"
+        - " "
+        - " &f&l☠ &fУрон: &f8 &fед."
+        - " &f&l⌛ &fПерезарядка: &f2 &fсек."
+        - " &f&l‼ &fИмеет сильную отдачу."
+        - " "
+        - " &f&l◜ &fРасходует 2 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowShotgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowShotgun.1
+  "SnowShotgun_2":
+    material: MAP
+    slot: 2
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowShotgun &7/ &f&lСнежный дробовик &e[Уровень II]"
+    lore:
+        - "&7Большой залп из снежков!"
+        - " "
+        - " &f&l☠ &fУрон: &f12 &fед."
+        - " &f&l⌛ &fПерезарядка: &f2 &fсек."
+        - " &f&l‼ &fИмеет сильную отдачу."
+        - " "
+        - " &f&l◜ &fРасходует 2 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowShotgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowShotgun.2
+  "SnowShotgun_3":
+    material: MAP
+    slot: 2
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowShotgun &7/ &f&lСнежный дробовик &c[Уровень III]"
+    lore:
+        - "&7Огромный залп из снежков!"
+        - " "
+        - " &f&l☠ &fУрон: &f16 &fед."
+        - " &f&l⌛ &fПерезарядка: &f2 &fсек."
+        - " &f&l‼ &fИмеет сильную отдачу."
+        - " "
+        - " &f&l◜ &fРасходует 2 снежка."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowShotgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowShotgun.3
+  "SnowMinigun_1":
+    material: paper
+    slot: 3
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowMinigun &7/ &f&lСнежный миниган &6[Уровень I]"
+    lore:
+        - "&7Вы быстро стреляете снежками!"
+        - " "
+        - " &f&l☠ &fУрон: &f1 &fед."
+        - " &f&l⌛ &fПерезарядка: &f8-32 &fсек."
+        - " &f&l‼ &fСкорость передвижения -30%"
+        - " "
+        - " &f&l◜ &fРасходует снежки."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift и нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowMinigun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowMinigun.1
+  "SnowMinigun_2":
+    material: MAP
+    slot: 3
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowMinigun &7/ &f&lСнежный миниган &e[Уровень II]"
+    lore:
+        - "&7Вы очень быстро стреляете снежками!"
+        - " "
+        - " &f&l☠ &fУрон: &f2 &fед."
+        - " &f&l⌛ &fПерезарядка: &f8-32 &fсек."
+        - " &f&l‼ &fСкорость передвижения -30%"
+        - " "
+        - " &f&l◜ &fРасходует снежки."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift и нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowMinigun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowMinigun.2
+  "SnowMinigun_3":
+    material: MAP
+    slot: 3
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowMinigun &7/ &f&lСнежный миниган &c[Уровень III]"
+    lore:
+        - "&7Вы невероятно быстро стреляете снежками!"
+        - " "
+        - " &f&l☠ &fУрон: &f3 &fед."
+        - " &f&l⌛ &fПерезарядка: &f8-32 &fсек."
+        - " &f&l‼ &fСкорость передвижения -30%"
+        - " "
+        - " &f&l◜ &fРасходует снежки."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift и нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowMinigun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowMinigun.3
+  "SnowRailgun_1":
+    material: paper
+    slot: 4
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowRailgun &7/ &f&lСнежный рейлган &6[Уровень I]"
+    lore:
+        - "&7Выстрел с очень высоким уроном, но "
+        - "&7невероятно долгой перезарядкой. "
+        - " "
+        - " &f&l☠ &fУрон: &f20 &fед."
+        - " &f&l⌛ &fПерезарядка: &f60 &fсек."
+        - " &f&l‼ &fОглушает врага"
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRailgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRailgun.1
+  "SnowRailgun_2":
+    material: MAP
+    slot: 4
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowRailgun &7/ &f&lСнежный рейлган &e[Уровень II]"
+    lore:
+        - "&7Выстрел с очень высоким уроном, "
+        - "&7но очень долгой перезарядкой. "
+        - " "
+        - " &f&l☠ &fУрон: &f20 &fед."
+        - " &f&l⌛ &fПерезарядка: &f40 &fсек."
+        - " &f&l‼ &fОглушает врага"
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRailgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRailgun.2
+  "SnowRailgun_3":
+    material: MAP
+    slot: 4
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowRailgun &7/ &f&lСнежный рейлган &c[Уровень III]"
+    lore:
+        - "&7Выстрел с очень высоким уроном, "
+        - "&7но долгой перезарядкой. "
+        - " "
+        - " &f&l☠ &fУрон: &f20 &fед."
+        - " &f&l⌛ &fПерезарядка: &f20 &fсек."
+        - " &f&l‼ &fОглушает врага"
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRailgun'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRailgun.3
+  "SnowRocket_1":
+    material: paper
+    slot: 5
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowRocket &7/ &f&lСнежная ракета &6[Уровень I]"
+    lore:
+        - "&7Морозный взрыв. "
+        - " "
+        - " &f&l★ &fПодготовка: &f1,5 &fсек."
+        - " &f&l☠ &fУрон: &f8 &fед."
+        - " &f&l⚡ &fРадиус: &f2 &fблок."
+        - " &f&l⌛ &fПерезарядка: &f16 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Направляйте ракету взглядом. "
+        - "&f&o   ЛКМ взрывает её. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRocket'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRocket.1
+  "SnowRocket_2":
+    material: MAP
+    slot: 5
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowRocket &7/ &f&lСнежная ракета &e[Уровень II]"
+    lore:
+        - "&7Большой морозный взрыв. "
+        - " "
+        - " &f&l★ &fПодготовка: &f1,5 &fсек."
+        - " &f&l☠ &fУрон: &f8 &fед."
+        - " &f&l⚡ &fРадиус: &f3 &fблок."
+        - " &f&l⌛ &fПерезарядка: &f16 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Направляйте ракету взглядом. "
+        - "&f&o   ЛКМ взрывает её. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRocket'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRocket.2
+  "SnowRocket_3":
+    material: MAP
+    slot: 5
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowRocket &7/ &f&lСнежная ракета &c[Уровень III]"
+    lore:
+        - "&7Огромный морозный взрыв. "
+        - " "
+        - " &f&l★ &fПодготовка: &f1,5 &fсек."
+        - " &f&l☠ &fУрон: &f8 &fед."
+        - " &f&l⚡ &fРадиус: &f3 &fблок."
+        - " &f&l⌛ &fПерезарядка: &f16 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 8 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Направляйте ракету взглядом. "
+        - "&f&o   ЛКМ взрывает её. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowRocket'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowRocket.3
+  "SnowArmor_1":
+    material: paper
+    slot: 6
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowArmor &7/ &f&lСнежная броня &6[Уровень I]"
+    lore:
+        - "&7Призывает лёгкую броню с ледяными шипами. "
+        - " "
+        - " &f&l• &fДлительность: &f90 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f120 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmor'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmor.1
+  "SnowArmor_2":
+    material: MAP
+    slot: 6
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowArmor &7/ &f&lСнежная броня &e[Уровень II]"
+    lore:
+        - "&7Призывает среднюю броню с ледяными шипами. "
+        - " "
+        - " &f&l• &fДлительность: &f90 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f120 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmor'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmor.2
+  "SnowArmor_3":
+    material: MAP
+    slot: 6
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - thorns;2
+    hide_enchantments: true
+    display_name: "&f&lSnowArmor &7/ &f&lСнежная броня &c[Уровень III]"
+    lore:
+        - "&7Призывает тяжёлую броню с ледяными шипами. "
+        - " "
+        - " &f&l• &fДлительность: &f90 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f120 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmor'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmor.3
+  "SnowArmy_1":
+    material: paper
+    slot: 7
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowArmy &7/ &f&lСнежная армия &6[Уровень I]"
+    lore:
+        - "&7Призывает на помощь 2 снежных лучников. "
+        - " "
+        - " &f&l• &fДлительность: &f60 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f90 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmy'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmy.1
+  "SnowArmy_2":
+    material: MAP
+    slot: 7
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowArmy &7/ &f&lСнежная армия &e[Уровень II]"
+    lore:
+        - "&7Призывает на помощь 4 снежных лучников. "
+        - " "
+        - " &f&l• &fДлительность: &f60 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f90 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmy'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmy.2
+  "SnowArmy_3":
+    material: MAP
+    slot: 7
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowArmy &7/ &f&lСнежная армия &c[Уровень III]"
+    lore:
+        - "&7Призывает на помощь 8 снежных лучников. "
+        - " "
+        - " &f&l• &fДлительность: &f60 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f90 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowArmy'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowArmy.3
+  "SnowApple_1":
+    material: paper
+    slot: 8
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowApple &7/ &f&lСнежные яблоки &6[Уровень I]"
+    lore:
+        - "&7Снежки могут заменить яблоки! "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f60 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowApple'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowApple.1
+  "SnowApple_2":
+    material: MAP
+    slot: 8
+    priority: 20
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSnowApple &7/ &f&lСнежные яблоки &e[Уровень II]"
+    lore:
+        - "&7Снежки могут заменить золотые яблоки! "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f300 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowApple'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowApple.2
+  "SnowApple_3":
+    material: MAP
+    slot: 8
+    priority: 30
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lSnowApple &7/ &f&lСнежные яблоки &c[Уровень III]"
+    lore:
+        - "&7Снежки могут заменить зачарованные яблоки! "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f590 &fсек."
+        - " "
+        - " &f&l◜ &fРасходует 16 снежков."
+        - " &f&l◟ &fНеобходимо держать снежки в руках."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SnowApple'
+    view_requirement:
+      requirements:
+        default:
+          type: has permission
+          permission: winterkeeper.SnowApple.3
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzRlNDkwZTE2NThiZmRlNGQ0ZWYxZWE3Y2Q2NDZjNTM1MzM3NzkwNWExMzY5Yjg2ZWU5NjY3NDZhZTI1Y2E3In19fQ==
+    slot: 36
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ3NDdkZTc5MmI0YmVmOWRhZGE4MDJkNmQwYzk1NzQ0NzY2MzNiYjcxZGIyNGQ0MmU2YWMxNzc3NzllYzk5NyJ9fX0=
+    slot: 37
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&fОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] snow_clearslot'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjBiZTIwNWQ2MDg5ZTQ5ODIyNWU1MTFkYmMzYzFkM2JmZDA3MzkwMzlkYTRkMmUyMzFhZWEyYmIxZjc2ZjMxYSJ9fX0=
+    slot: 44
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&fВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "
+  "info2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzE4MDc5ZDU4NDc0MTZhYmY0NGU4YzJmZWMyY2NkNDRmMDhkNzM2Y2E4ZTUxZjk1YTQzNmQ4NWY2NDNmYmMifX19
+    slot: 40
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: "&eКАК ОТКРЫТЬ И УЛУЧШАТЬ СПОСОБНОСТИ?"
+    lore:
+        - "&f "
+        - "&fДля открытия и улучшения новых способностей "
+        - "&fпосетите снеговика Олафа на спавне (/warp olaf) "
+        - "&f "

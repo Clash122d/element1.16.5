@@ -1,0 +1,16 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+arena:
+  world: world
+  pos:
+    X: 5.5
+    Y: 21.0
+    Z: 3.5
+    pitch: -1.2565747
+    yaw: -359.40164

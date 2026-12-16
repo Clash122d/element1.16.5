@@ -1,0 +1,16 @@
+location: spawn:200.543:34.150:221.395
+enabled: false
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&bВНИМАНИЕ!'
+    height: 0.3
+  - content: Получи бесплатный кейс
+    height: 0.3
+  - content: 'введя команду &b/free'
+    height: 0.3
+  actions: {}

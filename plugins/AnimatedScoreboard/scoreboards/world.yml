@@ -1,0 +1,82 @@
+scores:
+  # Whether scores (red numbers) on server versions 1.20.3 or newer should be hidden
+  hidden: true
+
+#This is where you create the scoreboard, the first section will always be the title. 
+#Every section after that will be a line displayed on the scoreboard. You can have a max
+#of 15 lines display due to the limitations of minecraft.
+display:
+  title:
+    text:
+      - "%img_element_logotitle%"
+    random: false
+  line-0:
+    text:
+      - ""
+    random: false
+    score: 8
+  line-1:
+    text:
+      - "&#F7A100❱&f Ранг: %luckperms_prefix%" # &6%elementclans_player__clan_displayname_nonempty%
+    random: false
+    score: 8
+  line-2:
+    text:
+      - "&#F8A800❱&f Клан: %elementclans_player__clan_displayname_nonempty%" # &6%elementclans_player__clan_displayname_nonempty%
+    random: false
+    score: 8
+  line-3:
+    text:
+      - "&f"
+    random: false
+    score: 8
+  line-4:
+    text:
+      - "&#F9AE00○&f Убийства: &c%statistic_player_kills% ⚔"
+    random: false
+    score: 8
+  line-5:
+    text:
+      - "&#FAB500○&f Смерти: &4%statistic_deaths% ☢"
+    random: false
+    score: 8
+  line-6:
+    text:
+      - "&#FBBB00○&f Наиграно: &a%statistic_hours_played% ч. ⌚"
+    random: false
+    score: 8
+  line-7:
+    text:
+      - "&f"
+    random: false
+    score: 8
+  line-8:
+    text:
+      - "&#FCC200Ξ&f Монеты: &6%vault_eco_balance_fixed% ⛀"
+    random: false
+    score: 8
+  line-9:
+    text:
+      - "&#FDC800Ξ&f Элементы: &d%playerpoints_points% ❖"
+    random: false
+    score: 8
+  line-blank:
+    text:
+      - ""
+    random: false
+    score: 8
+  line-10:
+    text:
+      - "&#FECF00× &fПомощь: &e/help"
+    random: false
+    score: 8
+  line-11:
+    text:
+      - "&#FFD500× &fДонат: &e/don"
+    random: false
+    score: 8
+  line-blank2:
+    text:
+      - ""
+    random: false
+    score: 8

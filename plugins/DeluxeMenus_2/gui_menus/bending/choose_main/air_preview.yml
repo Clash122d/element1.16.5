@@ -1,0 +1,524 @@
+menu_title: '&f&l&nПРЕДПРОСМОТР СПОСОБНОСТЕЙ ВОЗДУХА'
+size: 44
+items:
+  "Mirage":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lMirage &7/ &f&lМираж"
+    lore:
+        - "&fВы становитесь абсолютно невидимым. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "AirShield":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirShield &7/ &f&lВоздушный Щит"
+    lore:
+        - "&fСпособность создаёт большой "
+        - "&fзащищающий щит. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "AirBlade":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirBlade &7/ &f&lВоздушное Лезвие"
+    lore:
+        - "&fОпасное воздушное лезвие которое "
+        - "&fнаносит хороший урон врагу. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "Flatulate":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lFlatulate &7/ &f&lПердёж"
+    lore:
+        - "&fХмм..."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+  "GaleGust":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lGaleGust &7/ &f&lCиловой Выстрел"
+    lore:
+        - "&fИспользуя эту способность, Вы наносите "
+        - "&fочень сильный и внезапный удар. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "AirBreath":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirBreath &7/ &f&lВоздушное Дыхание"
+    lore:
+        - "&fВы дуете безумно сильным ветром, "
+        - "&fкоторый сносит противников с ног. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+  "AirSpout":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSpout &7/ &f&lВоздушный Столб"
+    lore:
+        - "&fСпособность создаёт большой "
+        - "&fвоздушный столб, на котором Вы "
+        - "&fможете передвигаться. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Нажимйте пробел, для того чтобы "
+        - "&f&o   подняться выше, а Shift для "
+        - "&f&o   того чтобы опуститься. "
+  "AirPunch":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirPunch &7/ &f&lВоздушный Удар"
+    lore:
+        - "&fВы атакуете Вашего врага быстрыми "
+        - "&fлёгкими воздушными ударами. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Быстро нажимайте ЛКМ. "
+  "AirGlide":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirGlide &7/ &f&lВоздушный Сёрф"
+    lore:
+        - "&fБлагодаря этой способности, во время падения "
+        - "&fВы можете приземлиться на нужное Вам место. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift при падении. "
+  "Zephyr":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lZephyr &7/ &f&lНевесомость"
+    lore:
+        - "&fБлагодаря множеству потоков, Вы "
+        - "&fзамедляете ваше падение и других существ. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift при падении. "
+        - "&f&o   Также работает с игрокми и мобами. "
+  "Tornado":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lTornado &7/ &f&lТорнадо"
+    lore:
+        - "&fТорнадо при встрече с врагом сначала "
+        - "&fзасосёт его, а после выкинет. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на противника. "
+  "AirLift":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirLift &7/ &f&lВоздушный Лифт"
+    lore:
+        - "&fНемного поднимает Вашего противника. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на противника. "
+  "Meditate":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lMeditate &7/ &f&lМедитация"
+    lore:
+        - "&fПосле того, как Вы сосредоточитесь, Вы "
+        - "&fполучите несколько серёьзных баффов. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+  "Suffocate":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSuffocate &7/ &f&lСмертельный Кокон"
+    lore:
+        - "&fЧрезвычайно опасная способность, которая "
+        - "&fлишает противников воздуха и наносит урон. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на противника. "
+  "SonicBlast":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSonicBlast &7/ &f&lОслепляющий Выстрел"
+    lore:
+        - "&fБлагодаря этой способности, Вы нанесёте "
+        - "&fурон и ослепите вашего врага за счёт "
+        - "&fобъединения высокого и низкого "
+        - "&fдавления воздуха. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+  "AirScooter":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirScooter &7/ &f&lВоздушный Скутер"
+    lore:
+        - "&fВы создаёте специальный, быстрый"
+        - "&fвоздшуный скутер, на котором Вы"
+        - "&fможете манёвренно передвигаться! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Разбегитесь, прыгните и нажмите ЛКМ. "
+  "AirCocoon":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirCocoon &7/ &f&lВоздушный Кокон"
+    lore:
+        - "&fСоздает небольшой окутывающий вас кокон, "
+        - "&fи обеспечивает защиту от любой способности. "
+        - "&fБолее того, он может помочь Вам передвигаться! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, а после нажмите ЛКМ. "
+  "AirSwipe":
+    material: paper
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSwipe &7/ &f&lВоздушный Свайп"
+    lore:
+        - "&fЭта способность не только отталкивает "
+        - "&fврагов, но и наносит им при этом урон.  "
+        - "&fКроме того, используя эту способность, Вы "
+        - "&fможете тушить огонь и охлаждать лаву.  "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц. "
+  "AirSuction":
+    material: paper
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSuction &7/ &f&lВоздушный Пылесос"
+    lore:
+        - "&fИспользуя эту способность, Вы можете "
+        - "&fприсасывать Ваших противников.  "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Нажмите Shift, отведите взгляд "
+        - "&f   в сторону и нажмите ЛКМ. "
+  "AirBlast":
+    material: paper
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirBlast &7/ &f&lВоздушный Выстрел"
+    lore:
+        - "&fСпособность позволит Вам далеко откинуть врага."
+        - "&fКроме того, используя эту способность, Вы  "
+        - "&fможете тушить огонь и охлаждать лаву. "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Нажмите Shift, отведите взгляд "
+        - "&f   в сторону и нажмите ЛКМ. "
+  "AirBurst":
+    material: paper
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirBurst &7/ &f&lВоздушный Взрыв"
+    lore:
+        - "&fКогда Вас окружило множество врагов, "
+        - "&fВы можете использовать эту "
+        - "&fспособность, чтобы откинуть всех! "
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&f2) Зажмите Shift до появления частиц, "
+        - "&f   а после нажмите ЛКМ. "
+  "ColorSwipe":
+    material: paper
+    slot: 21
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lSECRET ABILITY"
+    lore:
+        - "&f&kdasdasdasd"
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+  "AirFlow":
+    material: map
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirFlow &7/ &f&lПротивовоздушное &dCOMBO"
+    lore:
+        - "&fВы создаёте очень сильный поток воздуха. "
+        - " "
+        - "&7Использование:"
+        - "&fAirBurst (Зажмите Shift) > AirBlast (Нажмите ЛКМ) "
+  "Tailwind":
+    material: map
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lTailwind &7/ &f&lПопутный Ветер &dCOMBO"
+    lore:
+        - "&fСоздайте попутный ветер за собой, "
+        - "&fчтобы сильно увеличить скорость! "
+        - " "
+        - "&7Использование:"
+        - "&fAirBlast (Зажмите Shift) > AirBurst (Отпустите Shift) "
+  "AirSpray":
+    material: map
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSpray &7/ &f&lВоздушный Спрей &dCOMBO"
+    lore:
+        - "&fРаспыляя и создавая воздушный спрей, Вы отбрасываете "
+        - "&fврагов, и наносите им урон, если они стоят возле стены! "
+        - " "
+        - "&7Использование:"
+        - "&fAirBlast (Зажмите Shift) > AirBurst (Нажмите ЛКМ) "
+  "AirDash":
+    material: map
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirDash &7/ &f&lВоздушный Рывок &dCOMBO"
+    lore:
+        - "&fС помощью этого комбо, Вы мчитесь вперёд "
+        - "&fв любом направлении котором смотрите! "
+        - " "
+        - "&7Использование:"
+        - "&fAirBurst (Нажмите ЛКМ 2 раза) > AirSpout (Зажмите Shift) "
+  "AirSpin":
+    material: map
+    slot: 26
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSpin &7/ &f&lВоздушное Вращение &dCOMBO"
+    lore:
+        - "&fАктивируя эту способность, Вы"
+        - "&fзаставите Ваших врагов вращаться! "
+        - " "
+        - "&7Использование:"
+        - "&fAirBlast (Зажмите Shift) >"
+        - "&fAirSuction (Отпустите и снова нажмите Shift) "
+  "SummonSelf":
+    material: map
+    slot: 27
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSummonSelf &7/ &f&lВоздушный Переполох &dCOMBO"
+    lore:
+        - "&fВы выпускаете мощный воздушный импульс, который "
+        - "&fотбрасывает вас и Ваших противников, нанося им урон. "
+        - " "
+        - "&7Использование:"
+        - "&fAirBlast (Нажмите Shift 2 раза) > "
+        - "&fAirBurst (Разбегитесь и нажмите ЛКМ) "
+  "AirSlam":
+    material: map
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSlam &7/ &f&lВоздушный Хлопок &dCOMBO"
+    lore:
+        - "&fИспользуя это комбо, Вы очень и очень "
+        - "&fсильно отталикиваете вашего врага. "
+        - " "
+        - "&7Использование:"
+        - "&fAirSwipe (Смотря на противника зажмите Shift) > "
+        - "&fAirBlast (Отпустите и Нажмите Shift)"
+  "Twister":
+    material: map
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lTwister &7/ &f&lСмерч &dCOMBO"
+    lore:
+        - "&fАктивируя комбо, Вы создадите опасный "
+        - "&fсмерч, который захватит ближайших врагов! "
+        - " "
+        - "&7Использование:"
+        - "&fAirShield (Нажмите Shift) > Tornado (Зажмите Shift) > "
+        - "&fAirBlast (Нажмите ЛКМ) "
+  "AirStream":
+    material: map
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirStream &7/ &f&lВоздушный Поток &dCOMBO"
+    lore:
+        - "&fУправляйте большим потоком воздуха, который "
+        - "&fзахватывает Ваших врагов и позволяет их направлять! "
+        - " "
+        - "&7Использование:"
+        - "&fAirShield (Зажмите Shift) > AirSuction (Нажмите ЛКМ) > "
+        - "&fAirBlast (Нажмите ЛКМ) "
+  "AirSweep":
+    material: map
+    slot: 31
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSweep &7/ &f&lВоздушное Сметение &dCOMBO"
+    lore:
+        - "&fБлагодаря этому комбо, Вы можете нанести нескольким "
+        - "&fврагам умеренный урон, и далеко их откинуть. "
+        - " "
+        - "&7Использование:"
+        - "&fAirSwipe (Нажмите ЛКМ 2 раза) > AirBurst (Зажмите Shift) > "
+        - "&fAirBurst (Нажмите ЛКМ) "
+  "AirWheel":
+    material: map
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirWheel &7/ &f&lВоздушное Колесо &dCOMBO"
+    lore:
+        - "&fЭто улучшенная версия Воздушного Скутера. После "
+        - "&fактивации этой способности, Вы начинаете постепенно "
+        - "&fнабирать скорость, а заканчивая, скорость снижается. "
+        - " "
+        - "&7Использование:"
+        - "&fAirBlast (Нажмите ЛКМ) > AirScooter (Нажмите ЛКМ) > "
+        - "&fAirSuction (Разбегитесь, прыгните и нажмите ЛКМ) "
+  "AirPressure":
+    material: map
+    slot: 33
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirPressure &7/ &f&lДавление &dCOMBO"
+    lore:
+        - "&fЕсть 2 варианта использования этого комбо."
+        - "&f&nLow&f вариант позволит притягивать к себе врагов и "
+        - "&fподталкивать их вверх, создавая низкое давление."
+        - "&f&nHigh&f вариант позволит отталкивать "
+        - "&fврагов, создавая высокое давление. "
+        - " "
+        - "&7Варианты использования:"
+        - "&fLow: AirSpout (Зажать Shift) > AirShield (Нажать ЛКМ) "
+        - "&fHigh: AirSpout (Нажать Shift) > AirShield (Нажать ЛКМ) "
+  "AirSaturation":
+    material: map
+    slot: 34
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirSaturation &7/ &f&lНасыщение &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fБлагодаря этой способности, Ваш "
+        - "&fголод истощается медленее. "
+  "AirAgility":
+    material: MAP
+    slot: 35
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAirAgility &7/ &f&lНа Максимум &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fСпособность, которая позволяет магам "
+        - "&fвоздуха бегать быстрее и прыгать выше. "
+  "GracefulDescent":
+    material: map
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lGracefulDescent &ePASSIVE"
+    lore:
+        - "&7Амортизация"
+        - " "
+        - "&eОписание:"
+        - "&7Это пассивная способность, благодаря которой Вы "
+        - "&7не получите урон при падении с большой высоты "
+  "exit":
+    material: cyan_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в меню Выбора Стихии"
+    left_click_commands:
+      - '[openguimenu] choose_menu'

@@ -1,0 +1,274 @@
+command-handler:
+  messages:
+    no-permission: <red>У вас недостаточно прав для выполнения этой команды.
+    players-only: <red>Эта команда только для игроков.
+    player-not-found: <red>Указанный игрок не найден. Проверьте, онлайн ли он.
+    offline-player-not-found: <red>Указанный игрок не найден.
+    usages:
+      clan: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Вы <red>неправильно<white> используете
+        команду! Используйте <yellow>/clan help<white> чтобы узнать список команд.
+      cc: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Написать сообщение в клановый чат
+        - <yellow>/cc (сообщение)<white>
+      claninfo: <gold><b>[⚔] КЛАНЫ <reset><gold>►<white> Посмотреть информацию о другом
+        клане - <yellow>/clan info (клан)<white>
+    world-not-exists: <red>Такой мир не существует.
+    schematic-translations:
+      /clan admin debug kills <offline-player>: 'Использование: <gray>/clan admin
+        debug kills <yellow>игрок'
+      /bca <text>: '<white>Использование: <yellow>/bca (объявление)<white>'
+      /donate grant <player>: '<green>[<bold>ГРАНТ<reset><green>] ►<white> Использование:
+        <yellow>/donate grant (игрок)'
+      /donate grant: '<green>[<bold>ГРАНТ<reset><green>] ►<white> Использование: <yellow>/donate
+        grant (игрок)'
+      /element grant: '<green>[<bold>ГРАНТ<reset><green>] ►<white> Использование:
+        <yellow>/element grant (игрок)'
+      /element grant <player>: '<green>[<bold>ГРАНТ<reset><green>] ►<white> Использование:
+        <yellow>/element grant (игрок)'
+      /skull <nickname>: '<yellow>Использование: <white>/skull (ник)'
+    reload:
+      in-progress: <gray>Плагин <b><plugin></b> перезагружается...
+      success: <green>Плагин <b><plugin></b> перезагружен.
+material-translations:
+  STONE: Камень
+  POTATO: Картофель
+  CARROT: Морковь
+  WHEAT_SEEDS: Посевы
+  NETHER_WART_BLOCK: Блок адского нароста
+  BEETROOT: Блок свёклы
+  REDSTONE_ORE: Редстоуновая руда
+  COAL_ORE: Угольная руда
+  IRON_ORE: Железная руда
+  GOLD_ORE: Золотая руда
+  LAPIS_ORE: Лазуритовая руда
+item-format: <material> <gray>x<aqua><amount>
+wood-types-translations:
+  OAK: Дуб
+  SPRUCE: Сосна
+  BIRCH: Береза
+  JUNGLE: Тропическое дерево
+  ACACIA: Акация
+  DARK_OAK: Тёмный дуб
+translations:
+  wood-types:
+    OAK: Дуб
+    SPRUCE: Сосна
+    BIRCH: Береза
+    JUNGLE: Тропическое дерево
+    ACACIA: Акация
+    DARK_OAK: Тёмный дуб
+  biomes:
+    OCEAN: Океан
+    PLAINS: Равнины
+    DESERT: Пустыня
+    MOUNTAINS: Горы
+    FOREST: Лес
+    TAIGA: Тайга
+    SWAMP: Болото
+    RIVER: Река
+    NETHER_WASTES: Адские пустоши
+    THE_END: Край
+    FROZEN_OCEAN: Замерзший океан
+    FROZEN_RIVER: Замерзшая река
+    SNOWY_TUNDRA: Снежная тундра
+    SNOWY_MOUNTAINS: Снежные горы
+    MUSHROOM_FIELDS: Грибные поля
+    MUSHROOM_FIELD_SHORE: Берег грибных полей
+    BEACH: Пляж
+    DESERT_HILLS: Пустынные холмы
+    WOODED_HILLS: Лесистые холмы
+    TAIGA_HILLS: Тайговые холмы
+    MOUNTAIN_EDGE: Горная окраина
+    JUNGLE: Джунгли
+    JUNGLE_HILLS: Холмы джунглей
+    JUNGLE_EDGE: Окраина джунглей
+    DEEP_OCEAN: Глубокий океан
+    STONE_SHORE: Каменистый берег
+    SNOWY_BEACH: Снежный пляж
+    BIRCH_FOREST: Березовый лес
+    BIRCH_FOREST_HILLS: Холмы березового леса
+    DARK_FOREST: Темный лес
+    SNOWY_TAIGA: Снежная тайга
+    SNOWY_TAIGA_HILLS: Холмы снежной тайги
+    GIANT_TREE_TAIGA: Тайга с гигантскими деревьями
+    GIANT_TREE_TAIGA_HILLS: Холмы тайги с гигантскими деревьями
+    WOODED_MOUNTAINS: Лесистые горы
+    SAVANNA: Саванна
+    SAVANNA_PLATEAU: Плато саванны
+    BADLANDS: Пустоши
+    WOODED_BADLANDS_PLATEAU: Лесистое плато пустошей
+    BADLANDS_PLATEAU: Плато пустошей
+    SMALL_END_ISLANDS: Маленькие острова Края
+    END_MIDLANDS: Срединные земли Края
+    END_HIGHLANDS: Высокогорья Края
+    END_BARRENS: Пустоши Края
+    WARM_OCEAN: Теплый океан
+    LUKEWARM_OCEAN: Умеренно теплый океан
+    COLD_OCEAN: Холодный океан
+    DEEP_WARM_OCEAN: Глубокий теплый океан
+    DEEP_LUKEWARM_OCEAN: Глубокий умеренно теплый океан
+    DEEP_COLD_OCEAN: Глубокий холодный океан
+    DEEP_FROZEN_OCEAN: Глубокий замерзший океан
+    THE_VOID: Пустота
+    SUNFLOWER_PLAINS: Подсолнуховые равнины
+    DESERT_LAKES: Пустынные озера
+    GRAVELLY_MOUNTAINS: Гравийные горы
+    FLOWER_FOREST: Цветочный лес
+    TAIGA_MOUNTAINS: Горная тайга
+    SWAMP_HILLS: Холмы болот
+    ICE_SPIKES: Ледяные шпили
+    MODIFIED_JUNGLE: Изменённые джунгли
+    MODIFIED_JUNGLE_EDGE: Изменённая окраина джунглей
+    TALL_BIRCH_FOREST: Высокий березовый лес
+    TALL_BIRCH_HILLS: Холмы высокого березового леса
+    DARK_FOREST_HILLS: Холмы темного леса
+    SNOWY_TAIGA_MOUNTAINS: Горная снежная тайга
+    GIANT_SPRUCE_TAIGA: Еловая тайга с гигантскими деревьями
+    GIANT_SPRUCE_TAIGA_HILLS: Холмы еловой тайги с гигантскими деревьями
+    MODIFIED_GRAVELLY_MOUNTAINS: Изменённые гравийные горы
+    SHATTERED_SAVANNA: Раздробленная саванна
+    SHATTERED_SAVANNA_PLATEAU: Раздробленное плато саванны
+    ERODED_BADLANDS: Размытые пустоши
+    MODIFIED_WOODED_BADLANDS_PLATEAU: Изменённое лесистое плато пустошей
+    MODIFIED_BADLANDS_PLATEAU: Изменённое плато пустошей
+    BAMBOO_JUNGLE: Бамбуковые джунгли
+    BAMBOO_JUNGLE_HILLS: Холмы бамбуковых джунглей
+    SOUL_SAND_VALLEY: Долина песка душ
+    CRIMSON_FOREST: Багровый лес
+    WARPED_FOREST: Искажённый лес
+    BASALT_DELTAS: Базальтовые дельты
+  entity-types:
+    DROPPED_ITEM: Выпавший предмет
+    EXPERIENCE_ORB: Сфера опыта
+    AREA_EFFECT_CLOUD: Облако эффекта
+    ELDER_GUARDIAN: Древний страж
+    WITHER_SKELETON: Визер-скелет
+    STRAY: Зимогор
+    EGG: Яйцо
+    LEASH_HITCH: Привязь
+    PAINTING: Картина
+    ARROW: Стрела
+    SNOWBALL: Снежок
+    FIREBALL: Огненный шар
+    SMALL_FIREBALL: Малый огненный шар
+    ENDER_PEARL: Жемчуг Края
+    ENDER_SIGNAL: Глаз Края
+    SPLASH_POTION: Зелье всплеска
+    THROWN_EXP_BOTTLE: Бутылочка опыта
+    ITEM_FRAME: Рамка
+    WITHER_SKULL: Голова визера
+    PRIMED_TNT: Активированное ТНТ
+    FALLING_BLOCK: Падающий блок
+    FIREWORK: Фейерверк
+    HUSK: Хаск
+    SPECTRAL_ARROW: Спектральная стрела
+    SHULKER_BULLET: Пуля шалкера
+    DRAGON_FIREBALL: Огненный шар дракона
+    ZOMBIE_VILLAGER: Зомби-житель
+    SKELETON_HORSE: Скелет-лошадь
+    ZOMBIE_HORSE: Зомби-лошадь
+    ARMOR_STAND: Стойка для брони
+    DONKEY: Осёл
+    MULE: Мул
+    EVOKER_FANGS: Клыки поборника
+    EVOKER: Поборник
+    VEX: Вредина
+    VINDICATOR: Возмездник
+    ILLUSIONER: Иллюзионист
+    MINECART_COMMAND: Вагонетка с командным блоком
+    BOAT: Лодка
+    MINECART: Вагонетка
+    MINECART_CHEST: Вагонетка с сундуком
+    MINECART_FURNACE: Вагонетка с печью
+    MINECART_TNT: Вагонетка с ТНТ
+    MINECART_HOPPER: Вагонетка с воронкой
+    MINECART_MOB_SPAWNER: Вагонетка со спаунером
+    CREEPER: Крипер
+    SKELETON: Скелет
+    SPIDER: Паук
+    GIANT: Гигант
+    ZOMBIE: Зомби
+    SLIME: Слизень
+    GHAST: Гаст
+    ZOMBIFIED_PIGLIN: Зомбифицированный пиглин
+    ENDERMAN: Эндермен
+    CAVE_SPIDER: Пещерный паук
+    SILVERFISH: Чешуйница
+    BLAZE: Ифрит
+    MAGMA_CUBE: Магмовый куб
+    ENDER_DRAGON: Эндер-дракон
+    WITHER: Визер
+    BAT: Летучая мышь
+    WITCH: Ведьма
+    ENDERMITE: Эндермид
+    GUARDIAN: Страж
+    SHULKER: Шалкер
+    PIG: Свинья
+    SHEEP: Овца
+    COW: Корова
+    CHICKEN: Курица
+    SQUID: Кальмар
+    WOLF: Волк
+    MUSHROOM_COW: Грибная корова
+    SNOWMAN: Снеговик
+    OCELOT: Оцелот
+    IRON_GOLEM: Железный голем
+    HORSE: Лошадь
+    RABBIT: Кролик
+    POLAR_BEAR: Белый медведь
+    LLAMA: Лама
+    LLAMA_SPIT: Плевок ламы
+    PARROT: Попугай
+    VILLAGER: Житель
+    ENDER_CRYSTAL: Эндер-кристалл
+    TURTLE: Черепаха
+    PHANTOM: Фантом
+    TRIDENT: Трезубец
+    COD: Треска
+    SALMON: Лосось
+    PUFFERFISH: Рыба-фугу
+    TROPICAL_FISH: Тропическая рыба
+    DROWNED: Утопленник
+    DOLPHIN: Дельфин
+    CAT: Кошка
+    PANDA: Панда
+    PILLAGER: Разбойник
+    RAVAGER: Разоритель
+    TRADER_LLAMA: Лама торговца
+    WANDERING_TRADER: Странствующий торговец
+    FOX: Лисица
+    BEE: Пчела
+    HOGLIN: Хоглин
+    PIGLIN: Пиглин
+    STRIDER: Страйдер
+    ZOGLIN: Зоглин
+    PIGLIN_BRUTE: Брутальный пиглин
+    FISHING_HOOK: Рыболовный крючок
+    LIGHTNING: Молния
+    PLAYER: Игрок
+    UNKNOWN: Неизвестно
+  flower-types:
+    ALLIUM: Лук-порей
+    AZURE_BLUET: Голубая фиалка
+    BLUE_ORCHID: Голубая орхидея
+    DANDELION: Одуванчик
+    LILAC: Сирень
+    ORANGE_TULIP: Оранжевый тюльпан
+    OXEYE_DAISY: Маргаритка
+    PEONY: Пион
+    PINK_TULIP: Розовый тюльпан
+    POPPY: Мак
+    RED_TULIP: Красный тюльпан
+    ROSE_BUSH: Роза
+    SUNFLOWER: Подсолнух
+    WHITE_TULIP: Белый тюльпан
+mariadb:
+  address: localhost
+  port: 3306
+  database: mydatabase
+  user: user
+  password: password
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+sessions-messages:
+  loading-error: <red>Ошибка загрузки данных

@@ -1,0 +1,5283 @@
+================================
+Server Information
+================================
+
+Bukkit Version: 1.16.5-R0.1-SNAPSHOT
+Implementation: Purpur git-Purpur-"91d1580" (MC: 1.16.5)
+Player Count: 24/150
+Server Class Source: file:/home/elementcraft/servers-enabled/survival_5/server.jar
+Spawning: 
+	Ambient Spawn Limit: 1
+	Animal Spawn Limit: 4
+	Monster Spawn Limit: 10
+	Ticks per Animal Spawn: 420
+	Ticks per Monster Spawn: 64
+Configuration: 
+	Nether Enabled?: true
+	The End Enabled?: true
+	Generate Structures?: true
+	Flight Allowed?: true
+	Connection Throttle: -1
+	Idle Timeout: 0
+	Shutdown Message: Server closed
+	Default Game Mode: SURVIVAL
+	Main World Type: default
+	View Distance: 3
+Protection: Spawn Radius: 0
+
+================================
+Plugins
+================================
+
+Plugin Count: 134
+Plugin: ChatFilter: 
+	Enabled?: true
+	Full Name: ChatFilter v2.0.14
+	Version: 2.0.14
+	Website: null
+	Description: Basic Regex chat, book and anvil filter
+	Authors: A4_Papers
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ChatFilter
+	Entry Point: a4.papers.chatfilter.chatfilter.ChatFilter
+	Class: a4.papers.chatfilter.chatfilter.ChatFilter
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ChatFilter.jar
+Plugin: MenuInv: 
+	Enabled?: true
+	Full Name: MenuInv v1.5.10
+	Version: 1.5.10
+	Website: null
+	Description: Menu api for plugins
+	Authors: BoomEaro
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MenuInv
+	Entry Point: ru.boomearo.menuinv.MenuInv
+	Class: ru.boomearo.menuinv.MenuInv
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MenuInv.jar
+Plugin: PKOffHand: 
+	Enabled?: true
+	Full Name: PKOffHand v1.1
+	Version: 1.1
+	Website: null
+	Description: Activates bending when using sneak and left hand key.
+	Authors: Mac
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/PKOffHand
+	Entry Point: com.mac.lht.Main
+	Class: com.mac.lht.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PKOffHand.jar
+Plugin: ViaVersion: 
+	Enabled?: true
+	Full Name: ViaVersion v5.2.1
+	Version: 5.2.1
+	Website: https://viaversion.com
+	Description: Allows the connection of newer clients to older server versions for Minecraft servers.
+	Authors: 
+		_MylesC
+		creeper123123321
+		Gerrygames
+		kennytv
+		Matsv
+		EnZaXD
+		RK_01
+	Load Before: ProtocolLib
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ViaVersion
+	Entry Point: com.viaversion.viaversion.ViaVersionPlugin
+	Class: com.viaversion.viaversion.ViaVersionPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ViaVersion-5.2.1.jar
+Plugin: LuckPerms: 
+	Enabled?: true
+	Full Name: LuckPerms v5.4.146
+	Version: 5.4.146
+	Website: https://luckperms.net
+	Description: A permissions plugin
+	Authors: Luck
+	Load Before: Vault
+	Dependencies: 
+	Soft Dependencies: 
+		LilyPad-Connect
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/LuckPerms
+	Entry Point: me.lucko.luckperms.bukkit.loader.BukkitLoaderPlugin
+	Class: me.lucko.luckperms.bukkit.loader.BukkitLoaderPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/LuckPerms-Bukkit-5.4.146.jar
+Plugin: JAXB: 
+	Enabled?: true
+	Full Name: JAXB v1.0.0
+	Version: 1.0.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+		WorldGuard
+		WorldEdit
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/JAXB
+	Entry Point: me.akamex.jaxb.JaxbBootstrap
+	Class: me.akamex.jaxb.JaxbBootstrap
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/JAXB-1.0.0.jar
+Plugin: SAML: 
+	Enabled?: true
+	Full Name: SAML v2.0.0
+	Version: 2.0.0
+	Website: null
+	Description: 
+		Plugin for reducing performance impact of mobs and farms.
+	
+	Authors: froobynooby
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/SAML
+	Entry Point: com.froobworld.saml.Saml
+	Class: com.froobworld.saml.Saml
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/SAML%202.0.0.jar
+Plugin: HuskSync: 
+	Enabled?: true
+	Full Name: HuskSync v3.2.1
+	Version: 3.2.1
+	Website: https://william278.net
+	Description: A modern, cross-server player data synchronization system
+	Authors: William278
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		MysqlPlayerDataBridge
+		Plan
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/HuskSync
+	Entry Point: net.william278.husksync.PaperHuskSync
+	Class: net.william278.husksync.PaperHuskSync
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/HuskSync-Paper-3.2.1.jar
+Plugin: LoneLibs: 
+	Enabled?: true
+	Full Name: LoneLibs v1.0.65
+	Version: 1.0.65
+	Website: null
+	Description: Collection of libs used by my plugins
+	Authors: 
+		LoneDev
+		others
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/LoneLibs
+	Entry Point: dev.lone.LoneLibs.Main
+	Class: dev.lone.LoneLibs.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/LoneLibs_1.0.65.jar
+Plugin: Multiverse-Core: 
+	Enabled?: true
+	Full Name: Multiverse-Core v1.1
+	Version: 1.1
+	Website: null
+	Description: null
+	Authors: 
+		Rigby
+		fernferret
+		lithium3141
+		main--
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Multiverse-Core
+	Entry Point: com.onarandombox.MultiverseCore.MultiverseCore
+	Class: com.onarandombox.MultiverseCore.MultiverseCore
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Multiverse-Core-2.5.jar
+Plugin: ProtocolLib: 
+	Enabled?: true
+	Full Name: ProtocolLib v5.3.0
+	Version: 5.3.0
+	Website: null
+	Description: Provides read/write access to the Minecraft protocol.
+	Authors: 
+		dmulloy2
+		comphenix
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ProtocolLib
+	Entry Point: com.comphenix.protocol.ProtocolLib
+	Class: com.comphenix.protocol.ProtocolLib
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ProtocolLib.jar
+Plugin: AntiDisconnectSpam: 
+	Enabled?: true
+	Full Name: AntiDisconnectSpam v2.1.1
+	Version: 2.1.1
+	Website: null
+	Description: null
+	Authors: bluefireoly
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AntiDisconnectSpam
+	Entry Point: net.axay.antidisconnectspam.main.Manager
+	Class: net.axay.antidisconnectspam.main.Manager
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AntiDisconnectSpam.jar
+Plugin: CWCommands: 
+	Enabled?: true
+	Full Name: CWCommands v1.5.3
+	Version: 1.5.3
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CWCommands
+	Entry Point: ru.cwcode.commands.paperplatform.PaperMain
+	Class: ru.cwcode.commands.paperplatform.PaperMain
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PaperCommands-1.5.3.jar
+Plugin: ImageFrame: 
+	Enabled?: true
+	Full Name: ImageFrame v1.7.14.0
+	Version: 1.7.14.0
+	Website: null
+	Description: Put images on maps and walls!
+	Authors: LOOHP
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ImageFrame
+	Entry Point: com.loohp.imageframe.ImageFrame
+	Class: com.loohp.imageframe.ImageFrame
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ImageFrame-1.7.14.0.jar
+Plugin: PlaceholderAPI: 
+	Enabled?: true
+	Full Name: PlaceholderAPI v2.10.9
+	Version: 2.10.9
+	Website: null
+	Description: An awesome placeholder provider!
+	Authors: HelpChat
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/PlaceholderAPI
+	Entry Point: me.clip.placeholderapi.PlaceholderAPIPlugin
+	Class: me.clip.placeholderapi.PlaceholderAPIPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PlaceholderAPI-2.10.9.jar
+Plugin: UltimateAutoRestart: 
+	Enabled?: true
+	Full Name: UltimateAutoRestart vBuild 54a
+	Version: Build 54a
+	Website: https://norska.dev
+	Description: null
+	Authors: Norska
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/UltimateAutoRestart
+	Entry Point: dev.norska.uar.UltimateAutoRestart
+	Class: dev.norska.uar.UltimateAutoRestart
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/UltimateAutoRestart%20Build%2054a.jar
+Plugin: SimpleRename: 
+	Enabled?: true
+	Full Name: SimpleRename v13.9
+	Version: 13.9
+	Website: null
+	Description: Simple plugin to rename and relore items
+	Authors: 
+		Galaipa
+		EnergizerBEAST1
+		ScarabCoder
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: ProtocolLib
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/SimpleRename
+	Entry Point: io.github.galaipa.sr.SimpleRename
+	Class: io.github.galaipa.sr.SimpleRename
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/SimpleRename.jar
+Plugin: FartherViewDistance: 
+	Enabled?: true
+	Full Name: FartherViewDistance v9.7.7
+	Version: 9.7.7
+	Website: null
+	Description: null
+	Authors: xuancat0208
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/FartherViewDistance
+	Entry Point: xuan.cat.fartherviewdistance.code.ChunkIndex
+	Class: xuan.cat.fartherviewdistance.code.ChunkIndex
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/FartherViewDistance-9.7.7.jar
+Plugin: SkinsRestorer: 
+	Enabled?: true
+	Full Name: SkinsRestorer v15.0.13
+	Version: 15.0.13
+	Website: https://skinsrestorer.net/
+	Description: Ability to restore/change skins on servers!
+	Authors: 
+		knat
+		AlexProgrammerDE
+		Th3Tr0LLeR
+		McLive
+		DoNotSpamPls
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		ProtocolLib
+		ViaVersion
+		ViaBackwards
+		ProtocolSupport
+		MundoSK
+		floodgate
+		PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/SkinsRestorer
+	Entry Point: net.skinsrestorer.bukkit.SRBukkitBootstrap
+	Class: net.skinsrestorer.bukkit.SRBukkitBootstrap
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/SkinsRestorer.jar
+Plugin: ccInstantRespawn: 
+	Enabled?: true
+	Full Name: ccInstantRespawn v1.16.1-v0.6
+	Version: 1.16.1-v0.6
+	Website: null
+	Description: This plugin instantly respawns players after death
+	Authors: ceagle
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ccInstantRespawn
+	Entry Point: com.ceagle.ccInstantRespawn.ccInstantRespawn
+	Class: com.ceagle.ccInstantRespawn.ccInstantRespawn
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ccInstantRespawn.jar
+Plugin: FireFreeze: 
+	Enabled?: true
+	Full Name: FireFreeze v${project.version}
+	Version: ${project.version}
+	Website: null
+	Description: The best freeze plugin!
+	Authors: ImOnlyFire
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		NametagEdit
+		PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/FireFreeze
+	Entry Point: me.onlyfire.firefreeze.Firefreeze
+	Class: me.onlyfire.firefreeze.Firefreeze
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/FireFreeze.jar
+Plugin: AddSlots: 
+	Enabled?: true
+	Full Name: AddSlots v1.0
+	Version: 1.0
+	Website: N/A
+	Description: Add more slots to the server!
+	Authors: xMasterProxHD
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AddSlots
+	Entry Point: it.cyberitaly.addslots.Main
+	Class: it.cyberitaly.addslots.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AddSlots.jar
+Plugin: Pl-Hide-Pro: 
+	Enabled?: true
+	Full Name: Pl-Hide-Pro v2.5.1
+	Version: 2.5.1
+	Website: null
+	Description: null
+	Authors: Nononitas
+	Load Before: 
+	Dependencies: ProtocolLib
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Pl-Hide-Pro
+	Entry Point: eu.nononitas.plhidepro.spigot.PlHideProSpigot
+	Class: eu.nononitas.plhidepro.spigot.PlHideProSpigot
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Pl-Hide-Pro-2.5.1.jar
+Plugin: FawePatcher: 
+	Enabled?: true
+	Full Name: FawePatcher v1.0
+	Version: 1.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/FawePatcher
+	Entry Point: ru.wave.fawepatcher.FawePatcher
+	Class: ru.wave.fawepatcher.FawePatcher
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/FawePatcher-1.0.jar
+Plugin: Log4JExploitFix: 
+	Enabled?: true
+	Full Name: Log4JExploitFix v1.3.3
+	Version: 1.3.3
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ProtocolLib
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Log4JExploitFix
+	Entry Point: dev.luzifer.log4jexploitfix.Log4JExploitFix
+	Class: dev.luzifer.log4jexploitfix.Log4JExploitFix
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Log4JExploitFix-1.3.3.jar
+Plugin: AnimatedScoreboard: 
+	Enabled?: true
+	Full Name: AnimatedScoreboard v0.3.6
+	Version: 0.3.6
+	Website: null
+	Description: An animated and anti-flicker scoreboard plugin
+	Authors: JasperJH
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		MVdWPlaceholderAPI
+		GroupManager
+		LuckPerms
+		zPermissions
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AnimatedScoreboard
+	Entry Point: me.jasperjh.animatedscoreboard.AnimatedScoreboard
+	Class: me.jasperjh.animatedscoreboard.AnimatedScoreboard
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AnimatedScoreboard.jar
+Plugin: DecentHolograms: 
+	Enabled?: true
+	Full Name: DecentHolograms v2.8.12
+	Version: 2.8.12
+	Website: null
+	Description: A lightweight yet very powerful hologram plugin with many features and configuration options.
+	Authors: d0by
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		HeadDatabase
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/DecentHolograms
+	Entry Point: eu.decentsoftware.holograms.plugin.DecentHologramsPlugin
+	Class: eu.decentsoftware.holograms.plugin.DecentHologramsPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/DecentHolograms-2.8.12.jar
+Plugin: ExperienceBottles: 
+	Enabled?: true
+	Full Name: ExperienceBottles v1.0.0
+	Version: 1.0.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ExperienceBottles
+	Entry Point: splug.experiencebottles.ExperienceBottles
+	Class: splug.experiencebottles.ExperienceBottles
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ExperienceBottles-1.0.0.jar
+Plugin: IllegalStack: 
+	Enabled?: true
+	Full Name: IllegalStack v2.9.5
+	Version: 2.9.5
+	Website: https://www.spigotmc.org/resources/44411/
+	Description: Closes some dupe bugs still present in vanilla  minecraft.
+	Authors: dNiym
+	Load Before: MythicDrops
+	Dependencies: 
+	Soft Dependencies: 
+		Magic
+		Factions
+		NBTAPI
+		ProtocolLib
+		Slimefun
+		CraftingStore
+		DynamicShop
+		ClueScrolls
+		mcMMO
+		JetsMinions
+		SmartInvs
+		FactionsX
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/IllegalStack
+	Entry Point: main.java.me.dniym.IllegalStack
+	Class: main.java.me.dniym.IllegalStack
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/IllegalStack-2.9.5.jar
+Plugin: JetsAntiAFKPro: 
+	Enabled?: true
+	Full Name: JetsAntiAFKPro v3.8.3
+	Version: 3.8.3
+	Website: https://www.spigotmc.org/members/jet315.15295/
+	Description: An advanced AntiAFK Plugin
+	Authors: Jet315
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/JetsAntiAFKPro
+	Entry Point: me.jet315.antiafkpro.JetsAntiAFKPro
+	Class: me.jet315.antiafkpro.JetsAntiAFKPro
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/JetsAntiAFKPro-3.8.3.jar
+Plugin: WorldBorder: 
+	Enabled?: true
+	Full Name: WorldBorder v1.8.7
+	Version: 1.8.7
+	Website: null
+	Description: Efficient, feature-rich plugin for limiting the size of your worlds.
+	Authors: Brettflan
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: dynmap
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/WorldBorder
+	Entry Point: com.wimbli.WorldBorder.WorldBorder
+	Class: com.wimbli.WorldBorder.WorldBorder
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/WorldBorder.jar
+Plugin: BlockSyntax: 
+	Enabled?: true
+	Full Name: BlockSyntax v1.1.0-SNAPSHOT
+	Version: 1.1.0-SNAPSHOT
+	Website: null
+	Description: Blocks the usage of /<plugin>:<command>
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/BlockSyntax
+	Entry Point: com.sainttx.blocksyntax.BlockSyntax
+	Class: com.sainttx.blocksyntax.BlockSyntax
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/blocksyntax.jar
+Plugin: LeetRecipes: 
+	Enabled?: true
+	Full Name: LeetRecipes v1.0
+	Version: 1.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/LeetRecipes
+	Entry Point: ru.cyanoriss.leetrecipes.LeetRecipes
+	Class: ru.cyanoriss.leetrecipes.LeetRecipes
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/LeetRecipes-1.0.jar
+Plugin: IPMC: 
+	Enabled?: true
+	Full Name: IPMC v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/IPMC
+	Entry Point: ru.cwcode.tkach.ipmc.paper.IPMC
+	Class: ru.cwcode.tkach.ipmc.paper.IPMC
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/IPMC-1.5.0.jar
+Plugin: LangHelper: 
+	Enabled?: true
+	Full Name: LangHelper v1.5.12
+	Version: 1.5.12
+	Website: null
+	Description: LangHelper
+	Authors: BoomEaro
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/LangHelper
+	Entry Point: ru.boomearo.langhelper.LangHelper
+	Class: ru.boomearo.langhelper.LangHelper
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/LangHelper-1.5.12.jar
+Plugin: CustomDeathMessages: 
+	Enabled?: true
+	Full Name: CustomDeathMessages v1.7.2
+	Version: 1.7.2
+	Website: null
+	Description: Custom Death Messages made by Element_85
+	Authors: Element_85
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CustomDeathMessages
+	Entry Point: me.element.customdeathmessages.CustomDeathMessages
+	Class: me.element.customdeathmessages.CustomDeathMessages
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CustomDeathMessages_v1.7.2.jar
+Plugin: WorldGuardGriefFix: 
+	Enabled?: true
+	Full Name: WorldGuardGriefFix v3.0
+	Version: 3.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/WorldGuardGriefFix
+	Entry Point: ru.overwrite.wggf.WorldGuardGriefFixPlugin
+	Class: ru.overwrite.wggf.WorldGuardGriefFixPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/WGGF.jar
+Plugin: Vault: 
+	Enabled?: true
+	Full Name: Vault v1.7.3-b131
+	Version: 1.7.3-b131
+	Website: https://dev.bukkit.org/projects/vault
+	Description: Vault is a Permissions & Economy API to allow plugins to more easily hook into these systems without needing to hook each individual system themselves.
+	Authors: 
+		cereal
+		Sleaker
+		mung3r
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Vault
+	Entry Point: net.milkbowl.vault.Vault
+	Class: net.milkbowl.vault.Vault
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Vault.jar
+Plugin: CWConfig: 
+	Enabled?: true
+	Full Name: CWConfig v2.4.2
+	Version: 2.4.2
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: CWCommands
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CWConfig
+	Entry Point: ru.cwcode.tkach.config.paper.PaperPlatform
+	Class: ru.cwcode.tkach.config.paper.PaperPlatform
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CWConfig-2.4.2.jar
+Plugin: RefreshMenu: 
+	Enabled?: true
+	Full Name: RefreshMenu v1.6.0
+	Version: 1.6.0
+	Website: cwcode.ru/vk
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		ProtocolLib
+		CWCommands
+		CWConfig
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/RefreshMenu
+	Entry Point: ru.cwcode.tkach.refreshmenu.RefreshMenu
+	Class: ru.cwcode.tkach.refreshmenu.RefreshMenu
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/RefreshMenu-1.6.0.jar
+Plugin: KillerMoney: 
+	Enabled?: true
+	Full Name: KillerMoney v4.6.0
+	Version: 4.6.0
+	Website: https://www.spigotmc.org/resources/killermoney.485/
+	Description: null
+	Authors: diecode
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		MobArena
+		Multiverse-Core
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/KillerMoney
+	Entry Point: net.diecode.killermoney.BukkitMain
+	Class: net.diecode.killermoney.BukkitMain
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/KillerMoney.jar
+Plugin: HolographicDisplays: 
+	Enabled?: true
+	Full Name: HolographicDisplays v3.0.2
+	Version: 3.0.2
+	Website: null
+	Description: null
+	Authors: filoghost
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/HolographicDisplays
+	Entry Point: me.filoghost.holographicdisplays.plugin.HolographicDisplays
+	Class: me.filoghost.holographicdisplays.plugin.HolographicDisplays
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/HolographicDisplays.jar
+Plugin: InvSeePlusPlus: 
+	Enabled?: true
+	Full Name: InvSeePlusPlus v0.29.23
+	Version: 0.29.23
+	Website: https://github.com/Jannyboy11/InvSee-plus-plus/
+	Description: A plugin to view and manipulate players' inventories.
+	Authors: Jannyboy11
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		PerWorldInventory
+		Multiverse-Inventories
+		LuckPerms
+		GroupManager
+		BungeePerms
+		UltraPermissions
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/InvSeePlusPlus
+	Entry Point: com.janboerman.invsee.spigot.InvseePlusPlus
+	Class: com.janboerman.invsee.spigot.InvseePlusPlus
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/InvSee++.jar
+Plugin: PlayerPoints: 
+	Enabled?: true
+	Full Name: PlayerPoints v3.3.0
+	Version: 3.3.0
+	Website: https://www.spigotmc.org/resources/playerpoints.80745/
+	Description: A point based currency system
+	Authors: 
+		Esophose
+		Black_ixx
+	Load Before: mcMMO
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		Treasury
+		Votifier
+		PlaceholderAPI
+		TokenManager
+		GamePoints
+		NexEngine
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/PlayerPoints
+	Entry Point: org.black_ixx.playerpoints.PlayerPoints
+	Class: org.black_ixx.playerpoints.PlayerPoints
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PlayerPoints-3.3.0.jar
+Plugin: MoonCases: 
+	Enabled?: true
+	Full Name: MoonCases v2.5.2
+	Version: 2.5.2
+	Website: null
+	Description: null
+	Authors: MoonStudio
+	Load Before: 
+	Dependencies: Vault
+	Soft Dependencies: 
+		HolographicDisplays
+		DecentHolograms
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MoonCases
+	Entry Point:  I.I.L.i
+	Class:  I.I.L.i
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MoonCases.jar
+Plugin: MyCommand: 
+	Enabled?: true
+	Full Name: MyCommand v5.7.4
+	Version: 5.7.4
+	Website: null
+	Description: 
+		Make your own, customized Minecraft commands
+	
+	Authors: emmerrei (ivanfromitaly)
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MyCommand
+	Entry Point: it.emmerrei.mycommand.Main
+	Class: it.emmerrei.mycommand.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MyCommand.jar
+Plugin: PlayerKits: 
+	Enabled?: true
+	Full Name: PlayerKits v2.25.1
+	Version: 2.25.1
+	Website: null
+	Description: null
+	Authors: Ajneb97
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/PlayerKits
+	Entry Point: pk.ajneb97.PlayerKits
+	Class: pk.ajneb97.PlayerKits
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PlayerKits.jar
+Plugin: ElementCommons-bukkit: 
+	Enabled?: true
+	Full Name: ElementCommons-bukkit v-DEV
+	Version: -DEV
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		ProtocolLib
+		LuckPerms
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementCommons-bukkit
+	Entry Point: ru.elementcraft.commons.paperbin.CommonsPaperBinPlugin
+	Class: ru.elementcraft.commons.paperbin.CommonsPaperBinPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementCommons-bukkit.jar
+Plugin: CMILib: 
+	Enabled?: true
+	Full Name: CMILib v1.4.4.3
+	Version: 1.4.4.3
+	Website: https://www.spigotmc.org/resources/cmilib.87610/
+	Description: CMI library
+	Authors: Zrips
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		MVdWPlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CMILib
+	Entry Point: net.Zrips.CMILib.CMILib
+	Class: net.Zrips.CMILib.CMILib
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CMILib1.4.4.3.jar
+Plugin: spark: 
+	Enabled?: true
+	Full Name: spark v1.10.43
+	Version: 1.10.43
+	Website: https://spark.lucko.me/
+	Description: spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies.
+	Authors: Luck
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		MVdWPlaceholderAPI
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/spark
+	Entry Point: me.lucko.spark.bukkit.BukkitSparkPlugin
+	Class: me.lucko.spark.bukkit.BukkitSparkPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/spark-1.10.43-bukkit.jar
+Plugin: MineDI: 
+	Enabled?: true
+	Full Name: MineDI v1.1.0
+	Version: 1.1.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		CWCommands
+		CWConfig
+	Soft Dependencies: 
+		IPMC
+		CWConfigWebEditor
+		PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MineDI
+	Entry Point: ru.cwcode.tkach.minedi.extension.paper.Main
+	Class: ru.cwcode.tkach.minedi.extension.paper.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/PaperExtension-1.1.0.jar
+Plugin: AutoMine: 
+	Enabled?: true
+	Full Name: AutoMine v0.1.8
+	Version: 0.1.8
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		PlaceholderAPI
+		DecentHolograms
+	Soft Dependencies: MultiWorld
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AutoMine
+	Entry Point: ru.anime.automine.Main
+	Class: ru.anime.automine.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AutoMine-0.1.8.jar
+Plugin: MessageAnnouncer: 
+	Enabled?: true
+	Full Name: MessageAnnouncer v1.12.3
+	Version: 1.12.3
+	Website: null
+	Description: Announce JSON messages on interval with multiple lines!!
+	Authors: extended_clip
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MessageAnnouncer
+	Entry Point: me.clip.messageannouncer.MessageAnnouncer
+	Class: me.clip.messageannouncer.MessageAnnouncer
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MessageAnnouncer-1.12.3.jar
+Plugin: ServersNPC: 
+	Enabled?: true
+	Full Name: ServersNPC v4.2
+	Version: 4.2
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ServersNPC
+	Entry Point: io.github.gonalez.znpcs.ServersNPC
+	Class: io.github.gonalez.znpcs.ServersNPC
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/znpcs-4.2.jar
+Plugin: AdvancedPortals: 
+	Enabled?: true
+	Full Name: AdvancedPortals v2.2.1
+	Version: 2.2.1
+	Website: null
+	Description: An advanced portals plugin for bukkit.
+	Authors: sekwah41
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AdvancedPortals
+	Entry Point: com.sekwah.advancedportals.spigot.AdvancedPortalsPlugin
+	Class: com.sekwah.advancedportals.spigot.AdvancedPortalsPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Advanced-Portals-2.2.1.jar
+Plugin: FastAsyncWorldEdit: 
+	Enabled?: true
+	Full Name: FastAsyncWorldEdit v2.5.0
+	Version: 2.5.0
+	Website: https://www.spigotmc.org/resources/13932/
+	Description: Blazingly fast world manipulation for builders, large networks and developers.
+	Authors: 
+		Empire92
+		MattBDev
+		IronApollo
+		dordsor21
+		NotMyFault
+	Load Before: 
+		WorldGuard
+		PlotSquared
+	Dependencies: 
+	Soft Dependencies: Vault
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/FastAsyncWorldEdit
+	Entry Point: com.sk89q.worldedit.bukkit.WorldEditPlugin
+	Class: com.sk89q.worldedit.bukkit.WorldEditPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/FastAsyncWorldEdit-Bukkit-2.5.0.jar
+Plugin: ElementDonationExchange: 
+	Enabled?: true
+	Full Name: ElementDonationExchange v1.0.0
+	Version: 1.0.0
+	Website: https://cwcode.ru/
+	Description: null
+	Authors: Soul_KRT
+	Load Before: 
+	Dependencies: 
+		MineDI
+		RefreshMenu
+		Vault
+		LuckPerms
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementDonationExchange
+	Entry Point: ru.cwcode.soul_krt.elementcraft.elementdonationexchange.ElementDonationExchange
+	Class: ru.cwcode.soul_krt.elementcraft.elementdonationexchange.ElementDonationExchange
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementDonationExchange-1.0.0.jar
+Plugin: ElementHoloHealth: 
+	Enabled?: true
+	Full Name: ElementHoloHealth v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		DecentHolograms
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementHoloHealth
+	Entry Point: ru.elementcraft.holohealth.Main
+	Class: ru.elementcraft.holohealth.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementHoloHealth.jar
+Plugin: ChatGames: 
+	Enabled?: true
+	Full Name: ChatGames v1.0
+	Version: 1.0
+	Website: null
+	Description: null
+	Authors: Inkzzz
+	Load Before: 
+	Dependencies: 
+		Vault
+		PlayerPoints
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ChatGames
+	Entry Point: gmail.inkzzzmc.com.chatgames.ChatGames
+	Class: gmail.inkzzzmc.com.chatgames.ChatGames
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ChatGames.jar
+Plugin: WorldGuard: 
+	Enabled?: true
+	Full Name: WorldGuard v7.0.5+3827266
+	Version: 7.0.5+3827266
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: WorldEdit
+	Soft Dependencies: CommandBook
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/WorldGuard
+	Entry Point: com.sk89q.worldguard.bukkit.WorldGuardPlugin
+	Class: com.sk89q.worldguard.bukkit.WorldGuardPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/worldguard-bukkit-7.0.5-dist.jar
+Plugin: MobFarmManager: 
+	Enabled?: true
+	Full Name: MobFarmManager v2.0.5.0
+	Version: 2.0.5.0
+	Website: null
+	Description: Mob Farm Manager
+	Authors: Zrips
+	Load Before: 
+	Dependencies: CMILib
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MobFarmManager
+	Entry Point: com.MobFarmManager.Zrips.MFM
+	Class: com.MobFarmManager.Zrips.MFM
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MobFarmManager2.0.5.0.jar
+Plugin: DonatorJoinPlus: 
+	Enabled?: true
+	Full Name: DonatorJoinPlus v2.3.8
+	Version: 2.3.8
+	Website: null
+	Description: null
+	Authors: didjee2
+	Load Before: 
+	Dependencies: 
+		Vault
+		ElementCommons-bukkit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/DonatorJoinPlus
+	Entry Point: com.dbsoftwares.djp.spigot.DonatorJoinPlus
+	Class: com.dbsoftwares.djp.spigot.DonatorJoinPlus
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/DonatorJoinPlus-bukkit.jar
+Plugin: Essentials: 
+	Enabled?: true
+	Full Name: Essentials v2.21.0-dev+188-43d1e37
+	Version: 2.21.0-dev+188-43d1e37
+	Website: https://essentialsx.net/
+	Description: Provides an essential, core set of commands for Bukkit.
+	Authors: 
+		Zenexer
+		ementalo
+		Aelux
+		Brettflan
+		KimKandor
+		snowleo
+		ceulemans
+		Xeology
+		KHobbits
+		md_5
+		Iaccidentally
+		drtshock
+		vemacs
+		SupaHam
+		mdcfe
+		JRoy
+		pop4959
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		LuckPerms
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Essentials
+	Entry Point: com.earth2me.essentials.Essentials
+	Class: com.earth2me.essentials.Essentials
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/EssentialsX-2.21.0-dev+188-43d1e37.jar
+Plugin: Comprador: 
+	Enabled?: true
+	Full Name: Comprador v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		MineDI
+		RefreshMenu
+		Vault
+		ElementCommons-bukkit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Comprador
+	Entry Point: ru.cwcode.tkach.comprador.Comprador
+	Class: ru.cwcode.tkach.comprador.Comprador
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Comprador.jar
+Plugin: AnnouncerPlus: 
+	Enabled?: true
+	Full Name: AnnouncerPlus v1.3.8
+	Version: 1.3.8
+	Website: https://github.com/jpenilla/AnnouncerPlus
+	Description: Announcement plugin with support for permissions. Supports Hex colors and clickable messages/hover text using MiniMessage.
+	Authors: jmp
+	Load Before: 
+	Dependencies: Vault
+	Soft Dependencies: 
+		PlaceholderAPI
+		Essentials
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AnnouncerPlus
+	Entry Point: xyz.jpenilla.announcerplus.AnnouncerPlus
+	Class: xyz.jpenilla.announcerplus.AnnouncerPlus
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AnnouncerPlus-1.3.8.jar
+Plugin: Boosters: 
+	Enabled?: true
+	Full Name: Boosters v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		MineDI
+		ElementCommons-bukkit
+		Comprador
+		KillerMoney
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Boosters
+	Entry Point: ru.cwcode.tkach.boosters.Boosters
+	Class: ru.cwcode.tkach.boosters.Boosters
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementBooster.jar
+Plugin: XConomy: 
+	Enabled?: true
+	Full Name: XConomy v2.22.1
+	Version: 2.22.1
+	Website: https://www.spigotmc.org/resources/xconomy.75669/
+	Description: null
+	Authors: YiC
+	Load Before: PlotSquared
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		Enterprise
+		DatabaseDrivers
+		MPoints
+		PlaceholderAPI
+		Towny
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/XConomy
+	Entry Point: me.yic.xconomy.XConomy
+	Class: me.yic.xconomy.XConomy
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/XConomy.jar
+Plugin: ajLeaderboards: 
+	Enabled?: true
+	Full Name: ajLeaderboards v2.8.0
+	Version: 2.8.0
+	Website: null
+	Description: Leaderboards for your server
+	Authors: ajgeiss0702
+	Load Before: 
+	Dependencies: PlaceholderAPI
+	Soft Dependencies: 
+		Vault
+		SkinsRestorer
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ajLeaderboards
+	Entry Point: us.ajg0702.leaderboards.LeaderboardPlugin
+	Class: us.ajg0702.leaderboards.LeaderboardPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ajLeaderboards-2.8.0.jar
+Plugin: BLib: 
+	Enabled?: true
+	Full Name: BLib v1.5.2
+	Version: 1.5.2
+	Website: null
+	Description: null
+	Authors: By1337
+	Load Before: 
+	Dependencies: WorldEdit
+	Soft Dependencies: PlaceholderAPI
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/BLib
+	Entry Point: org.by1337.blib.core.BLib
+	Class: org.by1337.blib.core.BLib
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/BLib-1.5.2.jar
+Plugin: CombatTagPlus: 
+	Enabled?: true
+	Full Name: CombatTagPlus v${version}
+	Version: ${version}
+	Website: null
+	Description: Tag players in combat
+	Authors: 
+		Byteflux
+		Sudzzy
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlayerHeads
+		WorldGuard
+		Factions
+		Towny
+		mcMMO
+		EssentialsX
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CombatTagPlus
+	Entry Point: net.minelink.ctplus.CombatTagPlus
+	Class: net.minelink.ctplus.CombatTagPlus
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CombatTagPlus.jar
+Plugin: ElementLastCmd: 
+	Enabled?: true
+	Full Name: ElementLastCmd v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ElementCommons-bukkit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementLastCmd
+	Entry Point: ru.elementcraft.elementlastcmd.ElementLastCmd
+	Class: ru.elementcraft.elementlastcmd.ElementLastCmd
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementLastCmd.jar
+Plugin: ElementPlayerDonate: 
+	Enabled?: true
+	Full Name: ElementPlayerDonate v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		LuckPerms
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementPlayerDonate
+	Entry Point: ru.elementcraft.elementplayerdonate.ElementPlayerDonate
+	Class: ru.elementcraft.elementplayerdonate.ElementPlayerDonate
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementPlayerDonate.jar
+Plugin: antiRedstoneClock: 
+	Enabled?: true
+	Full Name: antiRedstoneClock v1.4.0
+	Version: 1.4.0
+	Website: https://www.spigotmc.org/resources/antiredstoneclock.18557
+	Description: Limit the redstoneClock
+	Authors: Amosar
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		WorldGuard
+		bstats
+		PlotSquared
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/antiRedstoneClock
+	Entry Point: com.trafalcraft.antiRedstoneClock.Main
+	Class: com.trafalcraft.antiRedstoneClock.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/antiRedstoneClock-1.4.0.jar
+Plugin: ElementDailyRewards: 
+	Enabled?: true
+	Full Name: ElementDailyRewards v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		MenuInv
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementDailyRewards
+	Entry Point: ru.elementcraft.elementdailyrewards.ElementDailyRewards
+	Class: ru.elementcraft.elementdailyrewards.ElementDailyRewards
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementDailyRewards.jar
+Plugin: GSit: 
+	Enabled?: true
+	Full Name: GSit v2.4.3
+	Version: 2.4.3
+	Website: https://www.spigotmc.org/resources/62325
+	Description: Relax with other players on nice seats!
+	Authors: Gecolay
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		GriefPrevention
+		PlaceholderAPI
+		PlotSquared
+		WorldGuard
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/GSit
+	Entry Point: dev.geco.gsit.GSitMain
+	Class: dev.geco.gsit.GSitMain
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/GSit-2.4.3.jar
+Plugin: CommandSync: 
+	Enabled?: true
+	Full Name: CommandSync v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ElementCommons-bukkit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CommandSync
+	Entry Point: com.meldiron.commandsync.CommandSync
+	Class: com.meldiron.commandsync.CommandSync
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CommandSync-bukkit.jar
+Plugin: ElementTitles: 
+	Enabled?: true
+	Full Name: ElementTitles v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ElementCommons-bukkit
+	Soft Dependencies: PlayerPoints
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementTitles
+	Entry Point: ru.elementcraft.elementtitles.ElementTitles
+	Class: ru.elementcraft.elementtitles.ElementTitles
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementTitles.jar
+Plugin: ElementStaffTime: 
+	Enabled?: true
+	Full Name: ElementStaffTime v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		MenuInv
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementStaffTime
+	Entry Point: ru.elementcraft.stafftime.paper.Main
+	Class: ru.elementcraft.stafftime.paper.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementStaffTime-bukkit.jar
+Plugin: Citizens: 
+	Enabled?: true
+	Full Name: Citizens v2.0.31-SNAPSHOT (build 3087)
+	Version: 2.0.31-SNAPSHOT (build 3087)
+	Website: https://www.citizensnpcs.co
+	Description: null
+	Authors: fullwall
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Vault
+		PlaceholderAPI
+		WorldGuard
+		ProtocolLib
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Citizens
+	Entry Point: net.citizensnpcs.Citizens
+	Class: net.citizensnpcs.Citizens
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Citizens-2.0.31-b3087.jar
+Plugin: ElementArenaRegen: 
+	Enabled?: true
+	Full Name: ElementArenaRegen v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: WorldEdit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementArenaRegen
+	Entry Point: ru.elementcraft.elementarenaregen.ElementArenaRegen
+	Class: ru.elementcraft.elementarenaregen.ElementArenaRegen
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementArenaRegen.jar
+Plugin: BAuction: 
+	Enabled?: true
+	Full Name: BAuction v${project.version}
+	Version: ${project.version}
+	Website: null
+	Description: null
+	Authors: By1337
+	Load Before: 
+	Dependencies: 
+		BLib
+		PlaceholderAPI
+	Soft Dependencies: 
+		PlayerPoints
+		Vault
+		BVault
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/BAuction
+	Entry Point: org.by1337.bauction.Main
+	Class: org.by1337.bauction.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/BAuction.jar
+Plugin: TAB: 
+	Enabled?: true
+	Full Name: TAB v2.8.11-pre3
+	Version: 2.8.11-pre3
+	Website: https://www.spigotmc.org/resources/57806/
+	Description: An all-in-one solution that works
+	Authors: NEZNAMY
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		Vault
+		UltraPermissions
+		LuckPerms
+		Essentials
+		LibsDisguises
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/TAB
+	Entry Point: me.neznamy.tab.platforms.bukkit.Main
+	Class: me.neznamy.tab.platforms.bukkit.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/TAB-2.8.11-pre3.jar
+Plugin: WGExtender: 
+	Enabled?: true
+	Full Name: WGExtender v3.0
+	Version: 3.0
+	Website: null
+	Description: null
+	Authors: _Shevchik_
+	Load Before: 
+	Dependencies: 
+		WorldGuard
+		WorldEdit
+		Vault
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/WGExtender
+	Entry Point: wgextender.WGExtender
+	Class: wgextender.WGExtender
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/WGExtender.jar
+Plugin: ChatEx: 
+	Enabled?: true
+	Full Name: ChatEx vSNAPSHOT
+	Version: SNAPSHOT
+	Website: null
+	Description: Chat management plugin
+	Authors: 
+		Jeter
+		Wizard_x
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PermissionsEx
+		Vault
+		PlaceholderAPI
+		Essentials
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ChatEx
+	Entry Point: de.jeter.chatex.ChatEx
+	Class: de.jeter.chatex.ChatEx
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ChatEx.jar
+Plugin: helper: 
+	Enabled?: true
+	Full Name: helper v5.6.14
+	Version: 5.6.14
+	Website: https://github.com/lucko/helper
+	Description: A utility to reduce boilerplate code in Bukkit plugins.
+	Authors: Luck
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		ProtocolLib
+		Citizens
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/helper
+	Entry Point: me.lucko.helper.internal.StandalonePlugin
+	Class: me.lucko.helper.internal.StandalonePlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/helper.jar
+Plugin: EssentialsProtect: 
+	Enabled?: true
+	Full Name: EssentialsProtect v2.21.0-dev+188-43d1e37
+	Version: 2.21.0-dev+188-43d1e37
+	Website: https://essentialsx.net/
+	Description: Provides protection for various parts of the world.
+	Authors: 
+		Zenexer
+		ementalo
+		Aelux
+		Brettflan
+		KimKandor
+		snowleo
+		ceulemans
+		Xeology
+		KHobbits
+		drtshock
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: Essentials
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/EssentialsProtect
+	Entry Point: com.earth2me.essentials.protect.EssentialsProtect
+	Class: com.earth2me.essentials.protect.EssentialsProtect
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/EssentialsXProtect-2.21.0-dev+188-43d1e37.jar
+Plugin: EssentialsSpawn: 
+	Enabled?: true
+	Full Name: EssentialsSpawn v2.21.0-dev+188-43d1e37
+	Version: 2.21.0-dev+188-43d1e37
+	Website: https://essentialsx.net/
+	Description: Provides spawn control commands, utilizing Essentials.
+	Authors: 
+		Zenexer
+		ementalo
+		Aelux
+		Brettflan
+		KimKandor
+		snowleo
+		ceulemans
+		Xeology
+		KHobbits
+		SupaHam
+		mdcfe
+		DoNotSpamPls
+		JRoy
+	Load Before: 
+	Dependencies: Essentials
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/EssentialsSpawn
+	Entry Point: com.earth2me.essentials.spawn.EssentialsSpawn
+	Class: com.earth2me.essentials.spawn.EssentialsSpawn
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/EssentialsXSpawn-2.21.0-dev+188-43d1e37.jar
+Plugin: MyPet: 
+	Enabled?: true
+	Full Name: MyPet v3.12
+	Version: 3.12
+	Website: https://www.spigotmc.org/resources/mypet.12725/
+	Description: null
+	Authors: Keyle
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		GriefPrevention
+		GriefPreventionPlus
+		Citizens
+		Multiverse-Core
+		My_Worlds
+		MythicMobs
+		PlaceholderAPI
+		ProtocolLib
+		Vault
+		WGCustomFlags
+		WorldGuard
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/MyPet
+	Entry Point: de.Keyle.MyPet.MyPetPlugin
+	Class: de.Keyle.MyPet.MyPetPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/MyPet-3.12-SNAPSHOT-B1780.jar
+Plugin: ElementUtilities: 
+	Enabled?: true
+	Full Name: ElementUtilities v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		MineDI
+		RefreshMenu
+		Vault
+		ElementCommons-bukkit
+		CombatTagPlus
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementUtilities
+	Entry Point: ru.cwcode.tkach.elementutilities.ElementUtilities
+	Class: ru.cwcode.tkach.elementutilities.ElementUtilities
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementUtilities.jar
+Plugin: ElementRTP: 
+	Enabled?: true
+	Full Name: ElementRTP v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementRTP
+	Entry Point: ru.elementcraft.rtp.Main
+	Class: ru.elementcraft.rtp.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementRTP.jar
+Plugin: ElementAntiNetherRoof: 
+	Enabled?: true
+	Full Name: ElementAntiNetherRoof v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementAntiNetherRoof
+	Entry Point: ru.elementcraft.antinetherroof.Main
+	Class: ru.elementcraft.antinetherroof.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementAntiNetherRoof.jar
+Plugin: ElementDailyTasks: 
+	Enabled?: true
+	Full Name: ElementDailyTasks v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+		MenuInv
+	Soft Dependencies: 
+		AnnouncerPlus
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementDailyTasks
+	Entry Point: ru.elementcraft.dailytasks.Main
+	Class: ru.elementcraft.dailytasks.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementDailyTasks.jar
+Plugin: Vulcan: 
+	Enabled?: true
+	Full Name: Vulcan v2.8.9
+	Version: 2.8.9
+	Website: null
+	Description: Vulcan Cheat Detection
+	Authors: 
+		frep
+		GladUrBad
+		Joshb_
+		Elevated
+		retrooper
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		DiscordBotAPI
+		PlaceholderAPI
+		ViaVersion
+		mcMMO
+		MythicMobs
+		CrackShot
+		LibsDisguises
+		floodgate
+		GSit
+		ProtocolSupport
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Vulcan
+	Entry Point: me.frep.vulcan.spigot.VulcanPlugin
+	Class: me.frep.vulcan.spigot.VulcanPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Vulcan-2.8.9.jar
+Plugin: ElementJmx: 
+	Enabled?: true
+	Full Name: ElementJmx v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementJmx
+	Entry Point: ru.elementcraft.elementjmx.Main
+	Class: ru.elementcraft.elementjmx.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementJmx-Bukkit.jar
+Plugin: ElementWarps: 
+	Enabled?: true
+	Full Name: ElementWarps v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+		LuckPerms
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementWarps
+	Entry Point: ru.elementcraft.warps.Main
+	Class: ru.elementcraft.warps.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementWarps.jar
+Plugin: AbstractCooldown: 
+	Enabled?: true
+	Full Name: AbstractCooldown v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: Vault
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/AbstractCooldown
+	Entry Point: ru.abstractcoder.abstractcooldown.AbstractCooldownPlugin
+	Class: ru.abstractcoder.abstractcooldown.AbstractCooldownPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/AbstractCooldown-bukkit.jar
+Plugin: ElementWitherLimit: 
+	Enabled?: true
+	Full Name: ElementWitherLimit v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementWitherLimit
+	Entry Point: ru.elementcraft.witherlimit.Main
+	Class: ru.elementcraft.witherlimit.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementWitherLimit.jar
+Plugin: ElementPurchases: 
+	Enabled?: true
+	Full Name: ElementPurchases v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementPurchases
+	Entry Point: ru.elementcraft.purchases.Main
+	Class: ru.elementcraft.purchases.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementPurchases.jar
+Plugin: ElementBlocksToCMD: 
+	Enabled?: true
+	Full Name: ElementBlocksToCMD v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementBlocksToCMD
+	Entry Point: ru.elementcraft.blockstocmd.Main
+	Class: ru.elementcraft.blockstocmd.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementBlocksToCMD.jar
+Plugin: ElementEnderChest: 
+	Enabled?: true
+	Full Name: ElementEnderChest v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+		MenuInv
+		CWCommands
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementEnderChest
+	Entry Point: ru.elementcraft.enderchest.Main
+	Class: ru.elementcraft.enderchest.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementEnderChest.jar
+Plugin: ItemsAdder: 
+	Enabled?: true
+	Full Name: ItemsAdder v3.6.6-legacy
+	Version: 3.6.6-legacy
+	Website: devs.beer
+	Description: Customized Minecraft without client mods!
+	Authors: LoneDev
+	Load Before: 
+	Dependencies: 
+		LoneLibs
+		ProtocolLib
+	Soft Dependencies: 
+		ViaVersion
+		LibsDisguises
+		WorldGuard
+		GriefPrevention
+		Towny
+		Essentials
+		LightAPI
+		Realistic_World
+		EpicWorldGenerator
+		EpicNetherGenerator
+		Skript
+		MythicMobs
+		PlaceholderAPI
+		PermissionsEx
+		LuckPerms
+		Vault
+		MMOItems
+		GlowAPI
+		Slimefun
+		Orebfuscator
+		ExecutableItems
+		AdvancedEnchantments
+		Mimic
+		Citizens
+		ItemBridge
+		ModelEngine
+		Denizen
+		Vulcan
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ItemsAdder
+	Entry Point: dev.lone.itemsadder.Main
+	Class: dev.lone.itemsadder.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ItemsAdder_3.6.6-legacy.jar
+Plugin: DeluxeMenus: 
+	Enabled?: true
+	Full Name: DeluxeMenus v1.14.0-Release
+	Version: 1.14.0-Release
+	Website: null
+	Description: All in one inventory menu system
+	Authors: 
+		extended_clip
+		Glare
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		PlaceholderAPI
+		Vault
+		HeadDatabase
+		ItemsAdder
+		Oraxen
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/DeluxeMenus
+	Entry Point: com.extendedclip.deluxemenus.DeluxeMenus
+	Class: com.extendedclip.deluxemenus.DeluxeMenus
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/DeluxeMenus-1.14.0-Release.jar
+Plugin: CustomItems: 
+	Enabled?: true
+	Full Name: CustomItems v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		MineDI
+		ElementCommons-bukkit
+		ItemsAdder
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CustomItems
+	Entry Point: ru.cwcode.tkach.customitems.CustomItems
+	Class: ru.cwcode.tkach.customitems.CustomItems
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementCustomItems.jar
+Plugin: CreativeManager: 
+	Enabled?: true
+	Full Name: CreativeManager v1.28.8
+	Version: 1.28.8
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+	Soft Dependencies: 
+		Slimefun
+		ChestShop
+		Citizens
+		ItemsAdder
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CreativeManager
+	Entry Point: fr.k0bus.creativemanager.CreativeManager
+	Class: fr.k0bus.creativemanager.CreativeManager
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CreativeManager-1.28.8.jar
+Plugin: ProjectKorra: 
+	Enabled?: true
+	Full Name: ProjectKorra v1.8.7
+	Version: 1.8.7
+	Website: null
+	Description: null
+	Authors: ProjectKorra
+	Load Before: 
+	Dependencies: 
+		PlaceholderAPI
+		ElementCommons-bukkit
+		Vault
+		CombatTagPlus
+		SkinsRestorer
+		CWCommands
+		CWConfig
+		RefreshMenu
+		IPMC
+	Soft Dependencies: 
+		ProtocolLib
+		WorldGuard
+		WorldEdit
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ProjectKorra
+	Entry Point: com.projectkorra.projectkorra.ProjectKorra
+	Class: com.projectkorra.projectkorra.ProjectKorra
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ProjectKorra-1.8.7.jar
+Plugin: ElementDummy: 
+	Enabled?: true
+	Full Name: ElementDummy v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		Citizens
+		DecentHolograms
+		WorldGuard
+		ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementDummy
+	Entry Point: ru.elementcraft.elementdummy.ElementDummy
+	Class: ru.elementcraft.elementdummy.ElementDummy
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementDummy.jar
+Plugin: ElementStatsForTop: 
+	Enabled?: true
+	Full Name: ElementStatsForTop v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProtocolLib
+		ProjectKorra
+		PlaceholderAPI
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementStatsForTop
+	Entry Point: ru.elementcraft.elementstatsfortop.ElementStatsForTop
+	Class: ru.elementcraft.elementstatsfortop.ElementStatsForTop
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementStatsForTop.jar
+Plugin: ElementShopGiver: 
+	Enabled?: true
+	Full Name: ElementShopGiver v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		Vulcan
+		CombatTagPlus
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementShopGiver
+	Entry Point: ru.elementcraft.shopgiver.Main
+	Class: ru.elementcraft.shopgiver.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementShopGiver.jar
+Plugin: JedCore: 
+	Enabled?: true
+	Full Name: JedCore v2.7.2-Spigot1.12.2-PK1.8.7
+	Version: 2.7.2-Spigot1.12.2-PK1.8.7
+	Website: null
+	Description: null
+	Authors: jedk1
+	Load Before: 
+	Dependencies: 
+		ProjectKorra
+		ViaVersion
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/JedCore
+	Entry Point: com.jedk1.jedcore.JedCore
+	Class: com.jedk1.jedcore.JedCore
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/JedCore-PK.jar
+Plugin: CustomEnchantments: 
+	Enabled?: true
+	Full Name: CustomEnchantments v${project.version}
+	Version: ${project.version}
+	Website: https://t.me/tkachx
+	Description: null
+	Authors: TkachGeek
+	Load Before: 
+	Dependencies: 
+		MineDI
+		ElementCommons-bukkit
+		ProjectKorra
+		RefreshMenu
+		ItemsAdder
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/CustomEnchantments
+	Entry Point: ru.cwcode.tkach.customenchantments.CustomEnchantments
+	Class: ru.cwcode.tkach.customenchantments.CustomEnchantments
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/CustomEnchantments.jar
+Plugin: Spirits: 
+	Enabled?: true
+	Full Name: Spirits vmodified
+	Version: modified
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Spirits
+	Entry Point: me.xnuminousx.spirits.Main
+	Class: me.xnuminousx.spirits.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Spirits-PK.jar
+Plugin: Dragon: 
+	Enabled?: true
+	Full Name: Dragon v1.0
+	Version: 1.0
+	Website: null
+	Description: Adds Ozai style abilities
+	Authors: Yujiro
+	Load Before: 
+	Dependencies: ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Dragon
+	Entry Point: me.yujiro.dragon.Dragon
+	Class: me.yujiro.dragon.Dragon
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Dragon-PK.jar
+Plugin: Energy: 
+	Enabled?: true
+	Full Name: Energy v${project.version}
+	Version: ${project.version}
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Energy
+	Entry Point: ru.bd.energy.Energy
+	Class: ru.bd.energy.Energy
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Energy-PK.jar
+Plugin: ElementPromo: 
+	Enabled?: true
+	Full Name: ElementPromo v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		ElementDailyRewards
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementPromo
+	Entry Point: ru.elementcraft.elementpromo.ElementPromo
+	Class: ru.elementcraft.elementpromo.ElementPromo
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementPromo.jar
+Plugin: ElementQuests: 
+	Enabled?: true
+	Full Name: ElementQuests v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		MenuInv
+		GSit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementQuests
+	Entry Point: ru.elementcraft.elementquests.ElementQuests
+	Class: ru.elementcraft.elementquests.ElementQuests
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementQuests.jar
+Plugin: ElementAbilityCollector: 
+	Enabled?: true
+	Full Name: ElementAbilityCollector v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		MenuInv
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementAbilityCollector
+	Entry Point: ru.elementcraft.elementabilitycollector.ElementAbilityCollector
+	Class: ru.elementcraft.elementabilitycollector.ElementAbilityCollector
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementAbilityCollector.jar
+Plugin: ElementTraining: 
+	Enabled?: true
+	Full Name: ElementTraining v1.0.0
+	Version: 1.0.0
+	Website: https://cwcode.ru/
+	Description: null
+	Authors: Soul_KRT
+	Load Before: 
+	Dependencies: 
+		MineDI
+		RefreshMenu
+		ProjectKorra
+		WorldEdit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementTraining
+	Entry Point: ru.cwcode.soul_krt.elementcraft.elementtraining.ElementTraining
+	Class: ru.cwcode.soul_krt.elementcraft.elementtraining.ElementTraining
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementTraining-1.0.0.jar
+Plugin: ElementAbilitiesHud: 
+	Enabled?: true
+	Full Name: ElementAbilitiesHud v1.0
+	Version: 1.0
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ItemsAdder
+		ProjectKorra
+		PlaceholderAPI
+		ElementCommons-bukkit
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementAbilitiesHud
+	Entry Point: ru.elementcraft.abilitieshud.AbilitiesHud
+	Class: ru.elementcraft.abilitieshud.AbilitiesHud
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementAbilitiesHud.jar
+Plugin: ElementGift: 
+	Enabled?: true
+	Full Name: ElementGift v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		MenuInv
+		ElementShopGiver
+		ElementDummy
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementGift
+	Entry Point: ru.elementcraft.elementgift.ElementGift
+	Class: ru.elementcraft.elementgift.ElementGift
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementGift.jar
+Plugin: Duels: 
+	Enabled?: true
+	Full Name: Duels v3.5.2
+	Version: 3.5.2
+	Website: https://www.spigotmc.org/resources/duels.20171/
+	Description: An ultimate solution to server owners wanting to create a duel system.
+	Authors: Realized
+	Load Before: 
+	Dependencies: 
+		ProjectKorra
+		ElementRTP
+		ElementCommons-bukkit
+		MenuInv
+	Soft Dependencies: 
+		ProtocolLib
+		BountyHunters
+		CombatLogX
+		CombatTagPlus
+		Essentials
+		Factions
+		LeaderHeads
+		mcMMO
+		MVdWPlaceholderAPI
+		MyPet
+		PlaceholderAPI
+		PvPManager
+		SimpleClans
+		Vault
+		WorldGuard
+		Multiverse-Core
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/Duels
+	Entry Point: me.realized.duels.DuelsPlugin
+	Class: me.realized.duels.DuelsPlugin
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Duels.jar
+Plugin: VulcanPK: 
+	Enabled?: true
+	Full Name: VulcanPK v1.0
+	Version: 1.0
+	Website: null
+	Description: Improves lavabending
+	Authors: Zeph
+	Load Before: PKConfigApi
+	Dependencies: ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/VulcanPK
+	Entry Point: me.zeph.vulcan.vulcan.Vulcan
+	Class: me.zeph.vulcan.vulcan.Vulcan
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/Vulcan-PK.jar
+Plugin: ElementPluginStats: 
+	Enabled?: true
+	Full Name: ElementPluginStats v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		WorldGuard
+		Essentials
+		ElementAbilityCollector
+		ElementWarps
+		LuckPerms
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementPluginStats
+	Entry Point: ru.elementcraft.elementpluginstats.ElementPluginStats
+	Class: ru.elementcraft.elementpluginstats.ElementPluginStats
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementPluginStats.jar
+Plugin: ElementPKLogger: 
+	Enabled?: true
+	Full Name: ElementPKLogger v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementPKLogger
+	Entry Point: ru.elementcraft.elementpklogger.ElementPKLogger
+	Class: ru.elementcraft.elementpklogger.ElementPKLogger
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementPKLogger.jar
+Plugin: ElementGrant: 
+	Enabled?: true
+	Full Name: ElementGrant v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		LuckPerms
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementGrant
+	Entry Point: ru.elementcraft.grant.Main
+	Class: ru.elementcraft.grant.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementGrant.jar
+Plugin: ElementTasks: 
+	Enabled?: true
+	Full Name: ElementTasks v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		MenuInv
+		Duels
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementTasks
+	Entry Point: ru.elementcraft.elementtasks.ElementTasks
+	Class: ru.elementcraft.elementtasks.ElementTasks
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementTasks.jar
+Plugin: ElementMission: 
+	Enabled?: true
+	Full Name: ElementMission v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		MenuInv
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementMission
+	Entry Point: ru.elementcraft.elementmission.ElementMission
+	Class: ru.elementcraft.elementmission.ElementMission
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementMission.jar
+Plugin: ElementComets: 
+	Enabled?: true
+	Full Name: ElementComets v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProtocolLib
+		ProjectKorra
+		ElementTraining
+		WorldGuard
+		DecentHolograms
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementComets
+	Entry Point: ru.elementcraft.comets.Main
+	Class: ru.elementcraft.comets.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementComets.jar
+Plugin: ElementTPCooldown: 
+	Enabled?: true
+	Full Name: ElementTPCooldown v1.6
+	Version: 1.6
+	Website: null
+	Description: null
+	Authors: NeoDev
+	Load Before: 
+	Dependencies: 
+		WorldGuard
+		Essentials
+		ElementRTP
+		Duels
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementTPCooldown
+	Entry Point: ru.elementcraft.elementtpcooldown.ElementTPCooldown
+	Class: ru.elementcraft.elementtpcooldown.ElementTPCooldown
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementTPCooldown.jar
+Plugin: ProjectAddons: 
+	Enabled?: true
+	Full Name: ProjectAddons v1.1.1
+	Version: 1.1.1
+	Website: null
+	Description: null
+	Authors: Simplicitee
+	Load Before: 
+	Dependencies: 
+		ProjectKorra
+		WorldGuard
+	Soft Dependencies: Duels
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ProjectAddons
+	Entry Point: me.simplicitee.project.addons.ProjectAddons
+	Class: me.simplicitee.project.addons.ProjectAddons
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ProjectAddons-PK.jar
+Plugin: ElementClans: 
+	Enabled?: true
+	Full Name: ElementClans v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		helper
+		LangHelper
+		ProjectKorra
+		PlayerPoints
+		PlaceholderAPI
+		LuckPerms
+		Duels
+		DecentHolograms
+		ElementArenaRegen
+		Essentials
+	Soft Dependencies: 
+		ElementComets
+		ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementClans
+	Entry Point: ru.elementcraft.clans.Main
+	Class: ru.elementcraft.clans.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementClans.jar
+Plugin: ElementTestDonate: 
+	Enabled?: true
+	Full Name: ElementTestDonate v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ProjectKorra
+		ElementGrant
+		MenuInv
+		LuckPerms
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementTestDonate
+	Entry Point: ru.elementcraft.elementtestdonate.ElementTestDonate
+	Class: ru.elementcraft.elementtestdonate.ElementTestDonate
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementTestDonate.jar
+Plugin: ElementInventoryLogger: 
+	Enabled?: true
+	Full Name: ElementInventoryLogger v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		ElementPKLogger
+		ElementClans
+	Soft Dependencies: 
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementInventoryLogger
+	Entry Point: ru.elementcraft.elementinventorylogger.ElementInventoryLogger
+	Class: ru.elementcraft.elementinventorylogger.ElementInventoryLogger
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementInventoryLogger.jar
+Plugin: ElementWGAddons: 
+	Enabled?: true
+	Full Name: ElementWGAddons v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		WorldGuard
+		ProtocolLib
+		PlaceholderAPI
+		PlayerPoints
+		Essentials
+		LuckPerms
+		ProjectKorra
+		ElementTestDonate
+		GSit
+	Soft Dependencies: ViaVersion
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementWGAddons
+	Entry Point: ru.elementcraft.wgaddons.Main
+	Class: ru.elementcraft.wgaddons.Main
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementWGAddons.jar
+Plugin: ElementMetrics: 
+	Enabled?: true
+	Full Name: ElementMetrics v-SNAPSHOT
+	Version: -SNAPSHOT
+	Website: null
+	Description: null
+	Authors: 
+	Load Before: 
+	Dependencies: 
+		ElementCommons-bukkit
+		Duels
+		CombatTagPlus
+		ElementPurchases
+		ElementClans
+		ElementDailyTasks
+		ElementQuests
+		LuckPerms
+		ProjectKorra
+		Essentials
+		ElementPromo
+		PlayerPoints
+		ElementTasks
+		ElementEnderChest
+		ElementTraining
+		ElementAbilitiesHud
+	Soft Dependencies: ElementWinterKeeper
+	Folder: /home/elementcraft/servers-enabled/survival_5/plugins/ElementMetrics
+	Entry Point: ru.elementcraft.elementmetrics.ElementMetrics
+	Class: ru.elementcraft.elementmetrics.ElementMetrics
+	Class Source: file:/home/elementcraft/servers-enabled/survival_5/plugins/ElementMetrics-bukkit.jar
+
+================================
+Scheduler
+================================
+
+Pending Task Count: 222
+Task: #8: 
+	Owner: ProtocolLib
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #18: 
+	Owner: FastAsyncWorldEdit
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #23: 
+	Owner: MenuInv
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #26: 
+	Owner: SAML
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #27: 
+	Owner: SAML
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #31: 
+	Owner: Multiverse-Core
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #34: 
+	Owner: ImageFrame
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #42: 
+	Owner: FartherViewDistance
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #50: 
+	Owner: FawePatcher
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #58: 
+	Owner: IllegalStack
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #59: 
+	Owner: JetsAntiAFKPro
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #61: 
+	Owner: WorldBorder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #63: 
+	Owner: KillerMoney
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #64: 
+	Owner: HolographicDisplays
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #65: 
+	Owner: HolographicDisplays
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #75: 
+	Owner: AutoMine
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #94: 
+	Owner: ServersNPC
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #96: 
+	Owner: AdvancedPortals
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #99: 
+	Owner: ChatGames
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #100: 
+	Owner: WorldGuard
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #102: 
+	Owner: WorldGuard
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #105: 
+	Owner: MobFarmManager
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #132: 
+	Owner: Essentials
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #144: 
+	Owner: BLib
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #145: 
+	Owner: CombatTagPlus
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #146: 
+	Owner: CombatTagPlus
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #147: 
+	Owner: ElementDailyRewards
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #148: 
+	Owner: ElementDailyRewards
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #151: 
+	Owner: Citizens
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #152: 
+	Owner: Citizens
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #153: 
+	Owner: Citizens
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #155: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #156: 
+	Owner: ElementArenaRegen
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #157: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #168: 
+	Owner: WGExtender
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #169: 
+	Owner: MyPet
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #170: 
+	Owner: MyPet
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #171: 
+	Owner: MyPet
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #173: 
+	Owner: ElementUtilities
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #176: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #179: 
+	Owner: ElementJmx
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #180: 
+	Owner: AbstractCooldown
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #185: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #189: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #192: 
+	Owner: CreativeManager
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #193: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #194: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #197: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #198: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #200: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #203: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #204: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #205: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #206: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #207: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #208: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #209: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #211: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #212: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #218: 
+	Owner: ElementDummy
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #221: 
+	Owner: ElementShopGiver
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #223: 
+	Owner: JedCore
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #224: 
+	Owner: JedCore
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #230: 
+	Owner: Energy
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #233: 
+	Owner: ElementQuests
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #238: 
+	Owner: ElementTraining
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #240: 
+	Owner: ElementTraining
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #242: 
+	Owner: ElementAbilitiesHud
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #249: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #250: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #251: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #252: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #253: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #256: 
+	Owner: Duels
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #260: 
+	Owner: ElementPKLogger
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #265: 
+	Owner: ElementTasks
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #266: 
+	Owner: ElementTasks
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #270: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #271: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #279: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #281: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #286: 
+	Owner: ElementWGAddons
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #288: 
+	Owner: ElementMetrics
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #289: 
+	Owner: ElementMetrics
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #315: 
+	Owner: FastAsyncWorldEdit
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #364: 
+	Owner: Citizens
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #365: 
+	Owner: Citizens
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #381: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404211: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404214: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404217: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404223: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404220: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404241: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404226: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404229: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404235: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404232: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404238: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404338: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404323: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404320: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404326: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404329: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404335: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404332: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404311: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404308: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404314: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404317: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3302005: 
+	Owner: PlaceholderAPI
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404411: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404414: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404417: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404515: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404512: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404509: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404661: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404667: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404664: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404670: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404691: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404688: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404673: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404679: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404676: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404682: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404685: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404849: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404855: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404852: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404858: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404861: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404834: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404837: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404843: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404840: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404846: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3404864: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #2986: 
+	Owner: Essentials
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #117757: 
+	Owner: FastAsyncWorldEdit
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3403042: 
+	Owner: SAML
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3403050: 
+	Owner: SAML
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #3405071: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: true
+Task: #261: 
+	Owner: ElementPKLogger
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #263: 
+	Owner: ElementGrant
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #10: 
+	Owner: SkinsRestorer
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #12: 
+	Owner: PlayerPoints
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #13: 
+	Owner: PlayerPoints
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #273: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #274: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #275: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #276: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #277: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #22: 
+	Owner: XConomy
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #278: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #280: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #282: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #32: 
+	Owner: Multiverse-Core
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #33: 
+	Owner: ImageFrame
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #35: 
+	Owner: ImageFrame
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #36: 
+	Owner: ImageFrame
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #41: 
+	Owner: UltimateAutoRestart
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #43: 
+	Owner: FartherViewDistance
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #44: 
+	Owner: FartherViewDistance
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #300: 
+	Owner: Minecraft
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #46: 
+	Owner: FireFreeze
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #302: 
+	Owner: Vault
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #47: 
+	Owner: Pl-Hide-Pro
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #51: 
+	Owner: AnimatedScoreboard
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #52: 
+	Owner: AnimatedScoreboard
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #53: 
+	Owner: DecentHolograms
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #57: 
+	Owner: IllegalStack
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #60: 
+	Owner: JetsAntiAFKPro
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #62: 
+	Owner: RefreshMenu
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #71: 
+	Owner: PlayerKits
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #76: 
+	Owner: MessageAnnouncer
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #332: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #77: 
+	Owner: ServersNPC
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3404158: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #95: 
+	Owner: ServersNPC
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #106: 
+	Owner: DonatorJoinPlus
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3360695: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #134: 
+	Owner: Comprador
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3360693: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #135: 
+	Owner: Comprador
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #136: 
+	Owner: Comprador
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3360699: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3360698: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3360696: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #140: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #141: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #142: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #143: 
+	Owner: ajLeaderboards
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #150: 
+	Owner: ElementTitles
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #158: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #161: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #162: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3404944: 
+	Owner: ElementDonationExchange
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #164: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #167: 
+	Owner: WGExtender
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #174: 
+	Owner: ElementAntiNetherRoof
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #175: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #177: 
+	Owner: Vulcan
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #178: 
+	Owner: Vulcan
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #181: 
+	Owner: helper
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #184: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #186: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3404937: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #187: 
+	Owner: ItemsAdder
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3404942: 
+	Owner: ElementDonationExchange
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #199: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #3405044: 
+	Owner: BAuction
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #210: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #213: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #214: 
+	Owner: ProjectKorra
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #219: 
+	Owner: ElementStatsForTop
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #226: 
+	Owner: JedCore
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #235: 
+	Owner: ElementTraining
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #237: 
+	Owner: ElementTraining
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #239: 
+	Owner: ElementTraining
+	Runnable: <Unknown>
+	Synchronous?: false
+Task: #243: 
+	Owner: ElementAbilitiesHud
+	Runnable: <Unknown>
+	Synchronous?: false
+
+================================
+Services
+================================
+
+net.luckperms.api.LuckPerms: me.lucko.luckperms.common.api.LuckPermsApiProvider@3cfb462a
+net.milkbowl.vault.chat.Chat: me.lucko.luckperms.bukkit.vault.LuckPermsVaultChat@3b7500dd
+me.lucko.helper.scoreboard.ScoreboardProvider: me.lucko.helper.scoreboard.PacketScoreboardProvider@32590e9c
+ru.elementcraft.commons.paper.spectate.SpectateService: ru.elementcraft.commons.paper.spectate.SpectateService@6317bef9
+io.github.repooper.packetevents.PacketEvents: io.github.repooper.packetevents.PacketEvents@12215ab6
+me.lucko.helper.hologram.individual.IndividualHologramFactory: me.lucko.helper.hologram.individual.PacketIndividualHologramFactory@141d3c7
+javax.script.ScriptEngineManager: javax.script.ScriptEngineManager@7b16009d
+net.essentialsx.api.v2.services.mail.MailService: com.earth2me.essentials.MailServiceImpl@25288970
+com.comphenix.protocol.metrics.Metrics: com.comphenix.protocol.metrics.Metrics@3d449389
+me.lucko.helper.bossbar.BossBarFactory: me.lucko.helper.bossbar.ViaBossBarFactory@3214b00d
+lonelibs.dev.lone.fastnbt.Metrics: lonelibs.dev.lone.fastnbt.Metrics@794d4c3a
+me.frep.vulcan.spigot.bukkit.Metrics: me.frep.vulcan.spigot.bukkit.Metrics@184f296a
+org.black_ixx.playerpoints.libs.rosegarden.RosePlugin: PlayerPoints v3.3.0
+me.lucko.spark.api.Spark: me.lucko.spark.common.api.SparkApi@10e2931
+de.Keyle.MyPet.util.metrics.Metrics: de.Keyle.MyPet.util.metrics.Metrics@160d75c5
+net.milkbowl.vault.metrics.bukkit.Metrics: net.milkbowl.vault.metrics.bukkit.Metrics@532c7a2
+com.froobworld.saml.metrics.Metrics: com.froobworld.saml.metrics.Metrics@6457ba17
+net.milkbowl.vault.economy.Economy: me.yic.xconomy.depend.economy.Vault@48c22f63
+com.sk89q.worldguard.bukkit.bstats.bukkit.Metrics: com.sk89q.worldguard.bukkit.bstats.bukkit.Metrics@14e0500d
+me.lucko.helper.scoreboard.PacketScoreboardProvider: me.lucko.helper.scoreboard.PacketScoreboardProvider@32590e9c
+me.filoghost.holographicdisplays.plugin.lib.metrics.MetricsLite: me.filoghost.holographicdisplays.plugin.lib.metrics.MetricsLite@693ebc09
+net.essentialsx.api.v2.services.BalanceTop: com.earth2me.essentials.BalanceTopImpl@7aa2795b
+me.lucko.helper.signprompt.SignPromptFactory: me.lucko.helper.signprompt.PacketSignPromptFactory@23fcf31a
+dev.lone.LoneLibs.Metrics: dev.lone.LoneLibs.Metrics@350abf50
+it.emmerrei.bstats.Metrics: it.emmerrei.bstats.Metrics@29c8930c
+me.lucko.helper.npc.NpcFactory: me.lucko.helper.npc.CitizensNpcFactory@40c95fcf
+com.projectkorra.projectkorra.util.Metrics: com.projectkorra.projectkorra.util.Metrics@4e910ef
+io.github.galaipa.sr.bukkit.MetricsLite: io.github.galaipa.sr.bukkit.MetricsLite@6479df1d
+me.neznamy.tab.platforms.bukkit.BukkitMetrics: me.neznamy.tab.platforms.bukkit.BukkitMetrics@944706d
+net.milkbowl.vault.permission.Permission: me.lucko.luckperms.bukkit.vault.LuckPermsVaultPermission@37961ad
+me.lucko.helper.hologram.HologramFactory: me.lucko.helper.hologram.BukkitHologramFactory@4f5b6745
+com.sekwah.advancedportals.spigot.metrics.Metrics: com.sekwah.advancedportals.spigot.metrics.Metrics@6570d884
+io.github.gonalez.znpcs.utility.MetricsLite: io.github.gonalez.znpcs.utility.MetricsLite@4f9d1b5f
+eu.nononitas.plhidepro.spigot.c.d: eu.nononitas.plhidepro.spigot.c.d@7217f08
+me.lucko.helper.npc.CitizensNpcFactory: me.lucko.helper.npc.CitizensNpcFactory@40c95fcf
+us.ajg0702.leaderboards.libs.bstats.bukkit.Metrics: us.ajg0702.leaderboards.libs.bstats.bukkit.Metrics@13d451e6
+me.clip.placeholderapi.metrics.bukkit.Metrics: me.clip.placeholderapi.metrics.bukkit.Metrics@70030fe0
+com.trafalcraft.antiRedstoneClock.util.bukkit.Metrics: com.trafalcraft.antiRedstoneClock.util.bukkit.Metrics@5763b55c
+me.lucko.helper.messaging.bungee.BungeeCord: me.lucko.helper.messaging.bungee.BungeeCordImpl@5bb64987
+
+================================
+Worlds
+================================
+
+World Count: 6
+World: world: 
+	UUID: 2af99db2-19aa-45d9-8bc0-2632b26ee008
+	World Type: NORMAL
+	Environment: NORMAL
+	Chunk Generator: <Default>
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: HARD
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=world},x=-144.0,y=64.0,z=-3.0,pitch=0.0,yaw=0.0}
+		Full Time: 13313965
+		Weather Duration: 92658
+		Thunder Duration: 975
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=true, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=true, drowningDamage=true, commandBlockOutput=true, forgiveDeadPlayers=true, doMobSpawning=true, maxEntityCramming=24, disableRaids=false, doWeatherCycle=true, doDaylightCycle=true, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=true, randomTickSpeed=3, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+World: world_nether: 
+	UUID: c97b4e69-627a-41fb-b400-9513f92b08d2
+	World Type: NORMAL
+	Environment: NETHER
+	Chunk Generator: <Default>
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: HARD
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=world_nether},x=0.0,y=52.0,z=0.0,pitch=0.0,yaw=0.0}
+		Full Time: 13281514
+		Weather Duration: 0
+		Thunder Duration: 0
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=true, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=true, drowningDamage=true, commandBlockOutput=true, forgiveDeadPlayers=true, doMobSpawning=true, maxEntityCramming=24, disableRaids=false, doWeatherCycle=true, doDaylightCycle=true, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=true, randomTickSpeed=3, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+World: world_the_end: 
+	UUID: 6912b975-99a4-4c58-a238-5e9b9a0c58d4
+	World Type: NORMAL
+	Environment: THE_END
+	Chunk Generator: <Default>
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: HARD
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=world_the_end},x=0.0,y=63.0,z=0.0,pitch=0.0,yaw=0.0}
+		Full Time: 13281514
+		Weather Duration: 0
+		Thunder Duration: 0
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=true, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=true, drowningDamage=true, commandBlockOutput=true, forgiveDeadPlayers=true, doMobSpawning=true, maxEntityCramming=24, disableRaids=false, doWeatherCycle=true, doDaylightCycle=true, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=true, randomTickSpeed=3, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+World: spawn: 
+	UUID: 492b11b3-e601-4790-b755-f445ba225b3c
+	World Type: NORMAL
+	Environment: NORMAL
+	Chunk Generator: <Default>
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: EASY
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=spawn},x=215.0,y=45.0,z=214.0,pitch=0.0,yaw=0.0}
+		Full Time: 4451
+		Weather Duration: 80813
+		Thunder Duration: 62988
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=false, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=true, drowningDamage=true, commandBlockOutput=true, forgiveDeadPlayers=true, doMobSpawning=false, maxEntityCramming=24, disableRaids=false, doWeatherCycle=false, doDaylightCycle=false, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=false, randomTickSpeed=0, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+World: pvp: 
+	UUID: 007dcae1-8e81-40d4-823c-07635efb580f
+	World Type: NORMAL
+	Environment: NORMAL
+	Chunk Generator: <Default>
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: HARD
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=pvp},x=8.0,y=4.0,z=8.0,pitch=0.0,yaw=0.0}
+		Full Time: 1512000
+		Weather Duration: 19995
+		Thunder Duration: 46809
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=false, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=false, drowningDamage=true, commandBlockOutput=false, forgiveDeadPlayers=true, doMobSpawning=true, maxEntityCramming=24, disableRaids=false, doWeatherCycle=false, doDaylightCycle=false, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=true, randomTickSpeed=0, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+World: level1: 
+	UUID: a32ec092-22ac-41c4-9eeb-9e0774bf686c
+	World Type: FLAT
+	Environment: NORMAL
+	Chunk Generator: ru.cwcode.cwutils.world.WorldUtils$1
+	Spawning: 
+		Animals?: true
+		Monsters?: true
+		Ambient Spawn Limit: 1
+		Animal Spawn Limit: 4
+		Monster Spawn Limit: 10
+		Water Creature Spawn Limit: 1
+	Configuration: 
+		Difficulty: NORMAL
+		Max Height: 256
+		Sea Level: 63
+	State: 
+		Spawn Location: Location{world=CraftWorld{name=level1},x=200.0,y=3.0,z=200.0,pitch=0.0,yaw=0.0}
+		Full Time: 30000
+		Weather Duration: 0
+		Thunder Duration: 0
+	Protection: 
+		PVP?: true
+		Game Rules: doFireTick=true, maxCommandChainLength=65536, fireDamage=true, reducedDebugInfo=false, disableElytraMovementCheck=false, announceAdvancements=true, drowningDamage=true, commandBlockOutput=true, forgiveDeadPlayers=true, doMobSpawning=true, maxEntityCramming=24, disableRaids=false, doWeatherCycle=false, doDaylightCycle=false, showDeathMessages=true, doTileDrops=true, universalAnger=false, doInsomnia=true, doImmediateRespawn=false, naturalRegeneration=true, doMobLoot=true, fallDamage=true, keepInventory=false, doEntityDrops=true, doLimitedCrafting=false, mobGriefing=true, randomTickSpeed=0, spawnRadius=10, doTraderSpawning=true, logAdminCommands=true, spectatorsGenerateChunks=true, sendCommandFeedback=true, doPatrolSpawning=true
+
+================================
+Performance
+================================
+
+World Count: 6
+World: world: 
+	Keep in Memory?: true
+	Entity Count: 186
+	Chunk Count: 1323
+	Tile Entity Count: 101
+	Entity Distribution: 
+		CraftLlama: 1 [0.000756/chunk]
+		CraftCow: 5 [0.003779/chunk]
+		CraftDolphin: 1 [0.000756/chunk]
+		CraftDonkey: 1 [0.000756/chunk]
+		CraftTraderLlama: 2 [0.001512/chunk]
+		CraftWanderingTrader: 1 [0.000756/chunk]
+		CraftMinecartChest: 24 [0.018141/chunk]
+		CraftPlayer: 9 [0.006803/chunk]
+		CraftExperienceOrb: 8 [0.006047/chunk]
+		CraftSpider: 3 [0.002268/chunk]
+		CraftCod: 3 [0.002268/chunk]
+		CraftFox: 2 [0.001512/chunk]
+		CraftItem: 15 [0.011338/chunk]
+		CraftZombie: 5 [0.003779/chunk]
+		CraftChicken: 13 [0.009826/chunk]
+		CraftHusk: 3 [0.002268/chunk]
+		CraftTurtle: 23 [0.017385/chunk]
+		CraftPig: 2 [0.001512/chunk]
+		CraftSkeleton: 6 [0.004535/chunk]
+		CraftRabbit: 25 [0.018896/chunk]
+		CraftPhantom: 1 [0.000756/chunk]
+		CraftDrowned: 3 [0.002268/chunk]
+		CraftCreeper: 4 [0.003023/chunk]
+		CraftSheep: 5 [0.003779/chunk]
+		CraftEnderman: 6 [0.004535/chunk]
+		CraftTropicalFish: 1 [0.000756/chunk]
+		CraftWolf: 8 [0.006047/chunk]
+		CraftSquid: 6 [0.004535/chunk]
+	Tile Entity Distribution: 
+		CraftChest: 43 [0.032502/chunk]
+		CraftLectern: 1 [0.000756/chunk]
+		CraftEnderChest: 1 [0.000756/chunk]
+		CraftFurnaceFurnace: 22 [0.016629/chunk]
+		CraftCreatureSpawner: 17 [0.012850/chunk]
+		CraftBed: 8 [0.006047/chunk]
+		CraftBanner: 1 [0.000756/chunk]
+		CraftBell: 1 [0.000756/chunk]
+		CraftSign: 7 [0.005291/chunk]
+World: world_nether: 
+	Keep in Memory?: true
+	Entity Count: 87
+	Chunk Count: 482
+	Tile Entity Count: 85
+	Entity Distribution: 
+		CraftPiglin: 3 [0.006224/chunk]
+		CraftEnderman: 3 [0.006224/chunk]
+		CraftStrider: 69 [0.143154/chunk]
+		CraftBoat: 1 [0.002075/chunk]
+		CraftPigZombie: 3 [0.006224/chunk]
+		CraftPlayer: 1 [0.002075/chunk]
+		CraftExperienceOrb: 2 [0.004149/chunk]
+		CraftGhast: 5 [0.010373/chunk]
+	Tile Entity Distribution: 
+		CraftBrewingStand: 2 [0.004149/chunk]
+		CraftHopper: 6 [0.012448/chunk]
+		CraftChest: 29 [0.060166/chunk]
+		CraftSmoker: 1 [0.002075/chunk]
+		CraftFurnaceFurnace: 2 [0.004149/chunk]
+		CraftCreatureSpawner: 3 [0.006224/chunk]
+		CraftBlastFurnace: 1 [0.002075/chunk]
+		CraftShulkerBox: 29 [0.060166/chunk]
+		CraftBarrel: 10 [0.020747/chunk]
+		CraftSign: 2 [0.004149/chunk]
+World: world_the_end: 
+	Keep in Memory?: true
+	Entity Count: 54
+	Chunk Count: 361
+	Tile Entity Count: 40
+	Entity Distribution: 
+		CraftTippedArrow: 17 [0.047091/chunk]
+		CraftDragonFireball: 34 [0.094183/chunk]
+		CraftEnderPearl: 3 [0.008310/chunk]
+	Tile Entity Distribution: 
+		CraftBlockEntityState: 20 [0.055402/chunk]
+		CraftEndGateway: 20 [0.055402/chunk]
+World: spawn: 
+	Keep in Memory?: true
+	Entity Count: 12
+	Chunk Count: 392
+	Tile Entity Count: 3060
+	Entity Distribution: CraftPlayer: 12 [0.030612/chunk]
+	Tile Entity Distribution: 
+		CraftHopper: 45 [0.114796/chunk]
+		CraftChest: 33 [0.084184/chunk]
+		CraftEnderChest: 9 [0.022959/chunk]
+		CraftEnchantingTable: 2 [0.005102/chunk]
+		CraftCampfire: 5 [0.012755/chunk]
+		CraftBarrel: 108 [0.275510/chunk]
+		CraftSign: 268 [0.683673/chunk]
+		CraftDaylightDetector: 2144 [5.469388/chunk]
+		CraftBeacon: 2 [0.005102/chunk]
+		CraftLectern: 171 [0.436224/chunk]
+		CraftFurnaceFurnace: 19 [0.048469/chunk]
+		CraftBlastFurnace: 4 [0.010204/chunk]
+		CraftDispenser: 2 [0.005102/chunk]
+		CraftSkull: 14 [0.035714/chunk]
+		CraftDropper: 1 [0.002551/chunk]
+		CraftShulkerBox: 8 [0.020408/chunk]
+		CraftBanner: 225 [0.573980/chunk]
+World: pvp: 
+	Keep in Memory?: true
+	Entity Count: 1
+	Chunk Count: 515
+	Tile Entity Count: 172
+	Entity Distribution: CraftPlayer: 1 [0.001942/chunk]
+	Tile Entity Distribution: 
+		CraftHopper: 1 [0.001942/chunk]
+		CraftChest: 1 [0.001942/chunk]
+		CraftFurnaceFurnace: 7 [0.013592/chunk]
+		CraftSkull: 12 [0.023301/chunk]
+		CraftDropper: 9 [0.017476/chunk]
+		CraftShulkerBox: 1 [0.001942/chunk]
+		CraftBanner: 2 [0.003883/chunk]
+		CraftSign: 139 [0.269903/chunk]
+World: level1: 
+	Keep in Memory?: false
+	Entity Count: 1
+	Chunk Count: 121
+	Tile Entity Count: 44
+	Entity Distribution: CraftPlayer: 1 [0.008264/chunk]
+	Tile Entity Distribution: 
+		CraftBeacon: 2 [0.016529/chunk]
+		CraftHopper: 7 [0.057851/chunk]
+		CraftDaylightDetector: 35 [0.289256/chunk]
+
+================================
+System Information
+================================
+
+Java: Oracle Corporation 17.0.12 (https://java.oracle.com/)
+Operating System: Linux 5.15.0-125-generic (amd64)
+Available Processors: 32
+Free Memory: 2248 MB
+Max Memory: 12288 MB
+Total Memory: 7044 MB
+System Load Average: 4.21875
+Java Uptime: 529 minutes
+Startup: 
+	Input Arguments: 
+		-XX:ThreadPriorityPolicy=1
+		-XX:+UnlockExperimentalVMOptions
+		-XX:+EnableJVMCIProduct
+		-XX:-UnlockExperimentalVMOptions
+		-Dserver=survival_5
+		-DIReallyKnowWhatIAmDoingISwear
+		-Xms3G
+		-Xmx12G
+		-XX:+UseZGC
+		--add-opens=java.base/java.lang=ALL-UNNAMED
+		--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+		--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+		--add-opens=java.base/java.time=ALL-UNNAMED
+		--add-opens=java.base/java.util=ALL-UNNAMED
+		--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+		--add-opens=java.base/java.util.regex=ALL-UNNAMED
+		--add-opens=java.base/java.io=ALL-UNNAMED
+		--add-opens=java.base/jdk.internal.reflect=ALL-UNNAMED
+		-Dfile.encoding=UTF-8
+		-Dcom.sun.management.jmxremote
+		-Dcom.sun.management.jmxremote.port=25578
+		-Dcom.sun.management.jmxremote.ssl=false
+		-Dcom.sun.management.jmxremote.local.only=false
+		-Dcom.sun.management.jmxremote.access.file=/home/elementcraft/jmxremote.access
+		-Dcom.sun.management.jmxremote.password.file=/home/elementcraft/jmxremote.password
+		-Dcom.sun.management.jmxremote.password.toHashes=false
+		-Djava.rmi.server.hostname=185.207.214.189
+		-XX:+HeapDumpOnOutOfMemoryError
+		-XX:HeapDumpPath=/home/elementcraft
+		-Dlog4j2.formatMsgNoLookups=true
+Virtual Machine: 
+	Name: Java HotSpot(TM) 64-Bit Server VM
+	Vendor: Oracle Corporation
+	Version: Oracle Corporation
+Specification: 
+	Name: Java Virtual Machine Specification
+	Vendor: Oracle Corporation
+	Version: 17
+Class Loader: 
+	Loaded Class Count: 75683
+	Total Loaded Class Count: 78858
+	Unloaded Class Count: 3175
+Garbage Collectors: 
+	ZGC Cycles: 
+		Collection Count: 1276
+		Collection Time: 330048ms
+	ZGC Pauses: 
+		Collection Count: 3828
+		Collection Time: 36ms
+Threads: 
+	#2 Reference Handler: RUNNABLE
+	#3 Finalizer: WAITING
+	#4 Signal Dispatcher: RUNNABLE
+	#7 JVMCI-native CompilerThread0: RUNNABLE
+	#20 Common-Cleaner: TIMED_WAITING
+	#21 Notification Thread: RUNNABLE
+	#26 RMI TCP Accept-0: RUNNABLE
+	#27 RMI TCP Accept-25578: RUNNABLE
+	#29 Log4j2-TF-1-AsyncLogger[AsyncContext@77468bd9]-1: TIMED_WAITING
+	#34 Timer hack thread: TIMED_WAITING
+	#35 Worker-Main-1: WAITING
+	#36 Worker-Main-2: WAITING
+	#37 Worker-Main-3: WAITING
+	#38 Worker-Main-4: WAITING
+	#39 Worker-Main-5: WAITING
+	#40 Worker-Main-6: WAITING
+	#41 Worker-Main-7: WAITING
+	#42 Worker-Main-8: WAITING
+	#44 Snooper Timer: WAITING
+	#43 Server thread: RUNNABLE
+	#46 Server console handler: RUNNABLE
+	#47 DestroyJavaVM: RUNNABLE
+	#48 Craft Scheduler Thread - 0: TIMED_WAITING
+	#49 Craft Scheduler Thread - 1: TIMED_WAITING
+	#50 Craft Scheduler Thread - 2: TIMED_WAITING
+	#51 Craft Scheduler Thread - 3: TIMED_WAITING
+	#52 Craft Scheduler Thread - 4: TIMED_WAITING
+	#53 Craft Scheduler Thread - 5: TIMED_WAITING
+	#54 Craft Scheduler Thread - 6: TIMED_WAITING
+	#55 Craft Scheduler Thread - 7: TIMED_WAITING
+	#56 Craft Scheduler Thread - 8: TIMED_WAITING
+	#57 Craft Scheduler Thread - 9: TIMED_WAITING
+	#58 Craft Scheduler Thread - 10: TIMED_WAITING
+	#59 Craft Scheduler Thread - 11: TIMED_WAITING
+	#60 Craft Scheduler Thread - 12: TIMED_WAITING
+	#61 Craft Scheduler Thread - 13: TIMED_WAITING
+	#62 Craft Scheduler Thread - 14: TIMED_WAITING
+	#63 Craft Scheduler Thread - 15: TIMED_WAITING
+	#64 Craft Scheduler Thread - 16: TIMED_WAITING
+	#65 Craft Scheduler Thread - 17: TIMED_WAITING
+	#66 Craft Scheduler Thread - 18: TIMED_WAITING
+	#67 Craft Scheduler Thread - 19: TIMED_WAITING
+	#68 Craft Scheduler Thread - 20: TIMED_WAITING
+	#69 Craft Scheduler Thread - 21: TIMED_WAITING
+	#70 Craft Scheduler Thread - 22: TIMED_WAITING
+	#71 Craft Scheduler Thread - 23: TIMED_WAITING
+	#72 Craft Scheduler Thread - 24: TIMED_WAITING
+	#73 Craft Scheduler Thread - 25: TIMED_WAITING
+	#74 Craft Scheduler Thread - 26: TIMED_WAITING
+	#75 Craft Scheduler Thread - 27: TIMED_WAITING
+	#76 Craft Scheduler Thread - 28: TIMED_WAITING
+	#77 Craft Scheduler Thread - 29: TIMED_WAITING
+	#78 Craft Scheduler Thread - 30: TIMED_WAITING
+	#79 Craft Scheduler Thread - 31: TIMED_WAITING
+	#80 Craft Scheduler Thread - 32: TIMED_WAITING
+	#81 Craft Scheduler Thread - 33: TIMED_WAITING
+	#82 Craft Scheduler Thread - 34: TIMED_WAITING
+	#83 Craft Scheduler Thread - 35: TIMED_WAITING
+	#84 Craft Scheduler Thread - 36: TIMED_WAITING
+	#85 Craft Scheduler Thread - 37: TIMED_WAITING
+	#86 Craft Scheduler Thread - 38: TIMED_WAITING
+	#87 Craft Scheduler Thread - 39: TIMED_WAITING
+	#88 Craft Scheduler Thread - 40: TIMED_WAITING
+	#89 Craft Scheduler Thread - 41: TIMED_WAITING
+	#90 Craft Scheduler Thread - 42: TIMED_WAITING
+	#91 Craft Scheduler Thread - 43: TIMED_WAITING
+	#92 Craft Scheduler Thread - 44: TIMED_WAITING
+	#93 Craft Scheduler Thread - 45: TIMED_WAITING
+	#94 Craft Scheduler Thread - 46: TIMED_WAITING
+	#95 Craft Scheduler Thread - 47: TIMED_WAITING
+	#96 Craft Scheduler Thread - 48: TIMED_WAITING
+	#97 Craft Scheduler Thread - 49: TIMED_WAITING
+	#98 Craft Scheduler Thread - 50: TIMED_WAITING
+	#99 Craft Scheduler Thread - 51: TIMED_WAITING
+	#100 Craft Scheduler Thread - 52: TIMED_WAITING
+	#101 Craft Scheduler Thread - 53: TIMED_WAITING
+	#102 Craft Scheduler Thread - 54: TIMED_WAITING
+	#103 Craft Scheduler Thread - 55: TIMED_WAITING
+	#104 Craft Scheduler Thread - 56: TIMED_WAITING
+	#105 Craft Scheduler Thread - 57: TIMED_WAITING
+	#106 Craft Scheduler Thread - 58: TIMED_WAITING
+	#107 Craft Scheduler Thread - 59: TIMED_WAITING
+	#108 Craft Scheduler Thread - 60: TIMED_WAITING
+	#109 Craft Scheduler Thread - 61: TIMED_WAITING
+	#110 Craft Scheduler Thread - 62: TIMED_WAITING
+	#111 Craft Scheduler Thread - 63: TIMED_WAITING
+	#112 Craft Scheduler Thread - 64: TIMED_WAITING
+	#113 Craft Scheduler Thread - 65: TIMED_WAITING
+	#114 Craft Scheduler Thread - 66: TIMED_WAITING
+	#115 Craft Scheduler Thread - 67: TIMED_WAITING
+	#116 Craft Scheduler Thread - 68: TIMED_WAITING
+	#117 Craft Scheduler Thread - 69: TIMED_WAITING
+	#118 Craft Scheduler Thread - 70: TIMED_WAITING
+	#119 Craft Scheduler Thread - 71: TIMED_WAITING
+	#120 Craft Scheduler Thread - 72: TIMED_WAITING
+	#121 Craft Scheduler Thread - 73: TIMED_WAITING
+	#122 Craft Scheduler Thread - 74: TIMED_WAITING
+	#123 Craft Scheduler Thread - 75: TIMED_WAITING
+	#124 Craft Scheduler Thread - 76: TIMED_WAITING
+	#125 Craft Scheduler Thread - 77: TIMED_WAITING
+	#126 Craft Scheduler Thread - 78: TIMED_WAITING
+	#127 Craft Scheduler Thread - 79: TIMED_WAITING
+	#128 Craft Scheduler Thread - 80: TIMED_WAITING
+	#129 Craft Scheduler Thread - 81: TIMED_WAITING
+	#130 Craft Scheduler Thread - 82: TIMED_WAITING
+	#131 Craft Scheduler Thread - 83: TIMED_WAITING
+	#132 Craft Scheduler Thread - 84: TIMED_WAITING
+	#133 Craft Scheduler Thread - 85: TIMED_WAITING
+	#134 Craft Scheduler Thread - 86: TIMED_WAITING
+	#135 Craft Scheduler Thread - 87: TIMED_WAITING
+	#136 Craft Scheduler Thread - 88: TIMED_WAITING
+	#137 Craft Scheduler Thread - 89: TIMED_WAITING
+	#138 Craft Scheduler Thread - 90: TIMED_WAITING
+	#139 Craft Scheduler Thread - 91: TIMED_WAITING
+	#140 Craft Scheduler Thread - 92: TIMED_WAITING
+	#141 Craft Scheduler Thread - 93: TIMED_WAITING
+	#142 Craft Scheduler Thread - 94: TIMED_WAITING
+	#143 Craft Scheduler Thread - 95: TIMED_WAITING
+	#144 Craft Scheduler Thread - 96: TIMED_WAITING
+	#145 Craft Scheduler Thread - 97: TIMED_WAITING
+	#146 Craft Scheduler Thread - 98: TIMED_WAITING
+	#147 Craft Scheduler Thread - 99: TIMED_WAITING
+	#148 Craft Scheduler Thread - 100: TIMED_WAITING
+	#149 Craft Scheduler Thread - 101: TIMED_WAITING
+	#150 Craft Scheduler Thread - 102: TIMED_WAITING
+	#151 Craft Scheduler Thread - 103: TIMED_WAITING
+	#152 Craft Scheduler Thread - 104: TIMED_WAITING
+	#153 Craft Scheduler Thread - 105: TIMED_WAITING
+	#154 Craft Scheduler Thread - 106: TIMED_WAITING
+	#155 Craft Scheduler Thread - 107: TIMED_WAITING
+	#156 Craft Scheduler Thread - 108: TIMED_WAITING
+	#157 Craft Scheduler Thread - 109: TIMED_WAITING
+	#158 Craft Scheduler Thread - 110: TIMED_WAITING
+	#159 Craft Scheduler Thread - 111: TIMED_WAITING
+	#160 Craft Scheduler Thread - 112: TIMED_WAITING
+	#161 Craft Scheduler Thread - 113: TIMED_WAITING
+	#162 Craft Scheduler Thread - 114: TIMED_WAITING
+	#163 Craft Scheduler Thread - 115: TIMED_WAITING
+	#164 Craft Scheduler Thread - 116: TIMED_WAITING
+	#165 Craft Scheduler Thread - 117: TIMED_WAITING
+	#166 Craft Scheduler Thread - 118: TIMED_WAITING
+	#167 Craft Scheduler Thread - 119: TIMED_WAITING
+	#168 Craft Scheduler Thread - 120: TIMED_WAITING
+	#169 Craft Scheduler Thread - 121: TIMED_WAITING
+	#170 Craft Scheduler Thread - 122: TIMED_WAITING
+	#171 Craft Scheduler Thread - 123: TIMED_WAITING
+	#172 Craft Scheduler Thread - 124: TIMED_WAITING
+	#173 Craft Scheduler Thread - 125: TIMED_WAITING
+	#174 Craft Scheduler Thread - 126: TIMED_WAITING
+	#175 Craft Scheduler Thread - 127: TIMED_WAITING
+	#176 Paper Watchdog Thread: TIMED_WAITING
+	#177 Paper Async Chunk Task Thread #0: WAITING
+	#178 Paper Async Chunk Task Thread #1: WAITING
+	#179 Paper Async Chunk Task Thread #2: WAITING
+	#180 Paper Async Chunk Task Thread #3: WAITING
+	#181 Paper Async Chunk Task Thread #4: WAITING
+	#182 Paper Async Chunk Task Thread #5: WAITING
+	#183 Paper Async Chunk Task Thread #6: WAITING
+	#184 Paper Async Chunk Task Thread #7: WAITING
+	#185 Paper Async Chunk Urgent Task Thread: WAITING
+	#186 pool-4-thread-1: TIMED_WAITING
+	#190 Netty Epoll Server IO #0: RUNNABLE
+	#204 luckperms-worker-0: WAITING
+	#205 luckperms-worker-1: WAITING
+	#206 luckperms-worker-2: WAITING
+	#207 luckperms-worker-3: WAITING
+	#208 luckperms-worker-4: WAITING
+	#209 luckperms-worker-5: WAITING
+	#210 luckperms-worker-6: WAITING
+	#211 luckperms-worker-7: TIMED_WAITING
+	#212 luckperms-worker-8: WAITING
+	#213 luckperms-worker-9: WAITING
+	#214 luckperms-scheduler: TIMED_WAITING
+	#217 WorldEdit Session Manager: TIMED_WAITING
+	#219 bStats-Metrics: TIMED_WAITING
+	#223 FileSystemWatchService: RUNNABLE
+	#224 luckperms-worker-10: WAITING
+	#226 mysql-cj-abandoned-connection-cleanup: TIMED_WAITING
+	#227 luckperms-hikari housekeeper: TIMED_WAITING
+	#234 Timer-0: TIMED_WAITING
+	#235 bStats-Metrics: TIMED_WAITING
+	#236 bStats-Metrics: TIMED_WAITING
+	#237 HikariPool-1 housekeeper: TIMED_WAITING
+	#240 bStats-Metrics: TIMED_WAITING
+	#243 commons-pool-evictor: TIMED_WAITING
+	#244 XConomyRedisSub: RUNNABLE
+	#245 bStats-Metrics: TIMED_WAITING
+	#246 helper-scheduler-timer: TIMED_WAITING
+	#247 bStats-Metrics: TIMED_WAITING
+	#248 HuskSyncHikariPool housekeeper: TIMED_WAITING
+	#249 commons-pool-evictor: TIMED_WAITING
+	#251 husksync:redis_subscriber: RUNNABLE
+	#252 bStats-Metrics: TIMED_WAITING
+	#255 Paper RegionFile IO Thread: WAITING
+	#256 spawn - Light: WAITING
+	#257 world - Light: WAITING
+	#258 world_the_end - Light: WAITING
+	#259 world_nether - Light: WAITING
+	#260 bStats-Metrics: TIMED_WAITING
+	#265 bStats-Metrics: TIMED_WAITING
+	#266 FartherViewDistance View thread: TIMED_WAITING
+	#267 FartherViewDistance AsyncTick thread #0: TIMED_WAITING
+	#268 FartherViewDistance AsyncTick thread #1: TIMED_WAITING
+	#270 bStats-Metrics: TIMED_WAITING
+	#271 bStats-Metrics: TIMED_WAITING
+	#272 bStats-Metrics: TIMED_WAITING
+	#275 bStats-Metrics: TIMED_WAITING
+	#276 HttpClient-1-SelectorManager: RUNNABLE
+	#277 bStats-Metrics: TIMED_WAITING
+	#280 HikariPool-1 housekeeper: TIMED_WAITING
+	#283 RMI Scheduler(0): TIMED_WAITING
+	#291 HttpClient-2-SelectorManager: RUNNABLE
+	#294 spark-monitoring-thread: TIMED_WAITING
+	#296 spark-async-sampler-worker-thread: TIMED_WAITING
+	#301 HikariPool-1:housekeeper: TIMED_WAITING
+	#303 Timer-1: TIMED_WAITING
+	#304 WorldGuard Region I/O: TIMED_WAITING
+	#312 Craft Async Scheduler Management Thread: WAITING
+	#313 pool-71-thread-1: WAITING
+	#315 pool-72-thread-1: TIMED_WAITING
+	#316 pool-71-thread-2: WAITING
+	#320 bStats-Metrics: TIMED_WAITING
+	#322 HikariPool-2:housekeeper: TIMED_WAITING
+	#324 AnnouncerPlus-Async-Task-Thread-1: WAITING
+	#325 AnnouncerPlus-Async-Task-Thread-2: WAITING
+	#326 AnnouncerPlus-Async-Task-Thread-3: TIMED_WAITING
+	#327 AnnouncerPlus-Async-Task-Thread-4: WAITING
+	#329 bStats-Metrics: TIMED_WAITING
+	#334 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ajLeaderboards/cache.mv.db: TIMED_WAITING
+	#336 H2-serialization: WAITING
+	#337 H2-save: WAITING
+	#339 HikariPool-3:housekeeper: TIMED_WAITING
+	#345 HikariPool-4:housekeeper: TIMED_WAITING
+	#347 bStats-Metrics: TIMED_WAITING
+	#348 Thread-31: TIMED_WAITING
+	#349 HikariPool-5:housekeeper: TIMED_WAITING
+	#351 HikariPool-6:housekeeper: TIMED_WAITING
+	#355 commons-pool-evictor: TIMED_WAITING
+	#356 pool-87-thread-1: TIMED_WAITING
+	#357 BAuction#JedisSubscriber: RUNNABLE
+	#358 pool-87-thread-2: TIMED_WAITING
+	#360 pool-87-thread-3: TIMED_WAITING
+	#361 pool-87-thread-4: TIMED_WAITING
+	#363 pool-87-thread-5: TIMED_WAITING
+	#366 bStats-Metrics: TIMED_WAITING
+	#368 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ElementWarps/data.mv.db: TIMED_WAITING
+	#370 HikariPool-7:housekeeper: TIMED_WAITING
+	#372 H2-serialization: WAITING
+	#373 H2-save: WAITING
+	#374 HikariPool-8:housekeeper: TIMED_WAITING
+	#377 HikariPool-9:housekeeper: TIMED_WAITING
+	#379 HikariPool-10:housekeeper: TIMED_WAITING
+	#381 bStats-Metrics: TIMED_WAITING
+	#385 bStats-Metrics: TIMED_WAITING
+	#387 bStats-Metrics: TIMED_WAITING
+	#392 HikariPool-11:housekeeper: TIMED_WAITING
+	#393 HikariPool-12:housekeeper: TIMED_WAITING
+	#394 Thread-37: TIMED_WAITING
+	#396 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ElementDummy/database.mv.db: TIMED_WAITING
+	#397 HikariPool-13:housekeeper: TIMED_WAITING
+	#402 ElementStatsForTop-SQL: WAITING
+	#405 H2-serialization: WAITING
+	#406 H2-save: WAITING
+	#410 HikariPool-14:housekeeper: TIMED_WAITING
+	#413 ElementQuests-scheduler-0: TIMED_WAITING
+	#415 HikariPool-15:housekeeper: TIMED_WAITING
+	#417 HikariPool-16:housekeeper: TIMED_WAITING
+	#422 HikariPool-17:housekeeper: TIMED_WAITING
+	#427 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ElementPluginStats/database.mv.db: TIMED_WAITING
+	#428 HikariPool-18:housekeeper: TIMED_WAITING
+	#431 H2-serialization: WAITING
+	#432 H2-save: WAITING
+	#434 bStats-Metrics: TIMED_WAITING
+	#436 HikariPool-19:housekeeper: TIMED_WAITING
+	#441 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ElementTasks/database.mv.db: TIMED_WAITING
+	#442 HikariPool-20:housekeeper: TIMED_WAITING
+	#447 HikariPool-21:housekeeper: TIMED_WAITING
+	#449 H2-serialization: WAITING
+	#450 H2-save: WAITING
+	#451 comet-common-timer: TIMED_WAITING
+	#453 MVStore background writer /home/elementcraft/servers-enabled/survival_5/plugins/ElementClans/h2/database.mv.db: TIMED_WAITING
+	#454 HikariPool-22:housekeeper: TIMED_WAITING
+	#457 redisson-netty-3-1: RUNNABLE
+	#458 redisson-netty-3-2: RUNNABLE
+	#459 redisson-netty-3-3: RUNNABLE
+	#460 redisson-netty-3-4: RUNNABLE
+	#461 H2-serialization: WAITING
+	#462 H2-save: WAITING
+	#456 redisson-timer-5-1: TIMED_WAITING
+	#463 redisson-netty-3-5: RUNNABLE
+	#464 redisson-netty-3-6: RUNNABLE
+	#465 redisson-netty-3-7: RUNNABLE
+	#466 redisson-4-1: WAITING
+	#467 redisson-netty-3-8: RUNNABLE
+	#468 redisson-netty-3-9: RUNNABLE
+	#469 redisson-4-2: WAITING
+	#470 redisson-netty-3-10: RUNNABLE
+	#471 redisson-netty-3-11: RUNNABLE
+	#472 redisson-4-3: WAITING
+	#473 redisson-netty-3-12: RUNNABLE
+	#474 redisson-netty-3-13: RUNNABLE
+	#475 redisson-4-4: WAITING
+	#476 redisson-netty-3-14: RUNNABLE
+	#477 redisson-netty-3-15: RUNNABLE
+	#478 redisson-4-5: WAITING
+	#479 redisson-netty-3-16: RUNNABLE
+	#480 redisson-netty-3-17: RUNNABLE
+	#481 redisson-4-6: WAITING
+	#482 redisson-netty-3-18: RUNNABLE
+	#483 redisson-netty-3-19: RUNNABLE
+	#484 redisson-4-7: WAITING
+	#485 redisson-netty-3-20: RUNNABLE
+	#486 redisson-netty-3-21: RUNNABLE
+	#487 redisson-4-8: WAITING
+	#488 redisson-netty-3-22: RUNNABLE
+	#489 redisson-netty-3-23: RUNNABLE
+	#490 redisson-4-9: WAITING
+	#491 redisson-netty-3-24: RUNNABLE
+	#492 redisson-netty-3-25: RUNNABLE
+	#493 redisson-4-10: WAITING
+	#494 redisson-netty-3-26: RUNNABLE
+	#495 redisson-netty-3-27: RUNNABLE
+	#496 redisson-4-11: WAITING
+	#497 redisson-netty-3-28: RUNNABLE
+	#498 redisson-netty-3-29: RUNNABLE
+	#499 redisson-4-12: WAITING
+	#500 redisson-netty-3-30: RUNNABLE
+	#501 redisson-netty-3-31: RUNNABLE
+	#502 redisson-4-13: WAITING
+	#503 redisson-netty-3-32: RUNNABLE
+	#504 redisson-4-14: WAITING
+	#505 redisson-4-15: WAITING
+	#506 redisson-4-16: WAITING
+	#511 HikariPool-23:housekeeper: TIMED_WAITING
+	#513 DonateTestScheduler-0: TIMED_WAITING
+	#515 HikariPool-24:housekeeper: TIMED_WAITING
+	#517 HikariPool-25:housekeeper: TIMED_WAITING
+	#523 ElementMetrics-scheduler-0: TIMED_WAITING
+	#529 Netty Epoll Server IO #1: RUNNABLE
+	#530 Timer-2: TIMED_WAITING
+	#547 ForkJoinPool-2-worker-1: WAITING
+	#552 Timer-3: TIMED_WAITING
+	#553 bStats-Metrics: TIMED_WAITING
+	#555 pool-237-thread-1: WAITING
+	#556 Java2D Disposer: WAITING
+	#557 pvp - Light: WAITING
+	#559 DecentHolograms Thread #1: WAITING
+	#560 DecentHolograms Thread #2: WAITING
+	#561 DecentHolograms Thread #3: WAITING
+	#566 Thread-57: WAITING
+	#569 ElementDailyRewards-executor-0: WAITING
+	#572 pool-70-thread-1: WAITING
+	#575 pool-18-thread-1: WAITING
+	#579 ElementPKLogger-logger-0: WAITING
+	#583 ForkJoinPool-2-worker-2: WAITING
+	#638 bStats-Metrics: TIMED_WAITING
+	#1468 Netty Epoll Server IO #2: RUNNABLE
+	#1471 Thread-59: WAITING
+	#1473 ElementDailyRewards-executor-1: WAITING
+	#1538 luckperms-worker-11: WAITING
+	#1539 luckperms-worker-12: WAITING
+	#2805 H2-lob-cleaner: WAITING
+	#3155 Netty Epoll Server IO #3: WAITING
+	#3160 Thread-63: WAITING
+	#3169 ElementDailyRewards-executor-2: WAITING
+	#3267 ElementPKLogger-logger-0: WAITING
+	#3728 ForkJoinPool-2-worker-3: TIMED_WAITING
+	#6315 Netty Epoll Server IO #4: RUNNABLE
+	#6316 Thread-65: WAITING
+	#6320 ElementDailyRewards-executor-3: WAITING
+	#7072 pool-17-thread-1: WAITING
+	#12597 pool-27-thread-1: WAITING
+	#12608 pool-27-thread-2: WAITING
+	#13053 pool-27-thread-3: WAITING
+	#13076 pool-27-thread-4: WAITING
+	#13077 pool-27-thread-5: WAITING
+	#13092 pool-27-thread-6: WAITING
+	#14093 pool-27-thread-7: WAITING
+	#21117 pool-27-thread-8: WAITING
+	#21129 pool-27-thread-9: WAITING
+	#21160 pool-27-thread-10: WAITING
+	#25102 Netty Epoll Server IO #5: RUNNABLE
+	#25105 Thread-72: WAITING
+	#25379 pool-244-thread-1: WAITING
+	#25380 pool-244-thread-2: WAITING
+	#25381 pool-244-thread-3: WAITING
+	#25382 pool-244-thread-4: WAITING
+	#25383 pool-244-thread-5: WAITING
+	#25384 pool-244-thread-6: WAITING
+	#25385 pool-244-thread-7: WAITING
+	#25386 pool-244-thread-8: WAITING
+	#25387 pool-244-thread-9: WAITING
+	#25388 pool-244-thread-10: WAITING
+	#25389 pool-244-thread-11: WAITING
+	#25390 pool-244-thread-12: WAITING
+	#25391 level1 - Light: WAITING
+	#26008 ElementPKLogger-logger-0: WAITING
+	#26759 pool-92-thread-1: WAITING
+	#27643 pool-93-thread-1: WAITING
+	#28205 pool-93-thread-2: WAITING
+	#28431 Netty Epoll Server IO #6: RUNNABLE
+	#35549 ForkJoinPool-2-worker-4: WAITING
+	#36161 luckperms-command-executor: WAITING
+	#36252 pool-158-thread-1: WAITING
+	#37742 Netty Epoll Server IO #7: RUNNABLE
+	#42434 pool-79-thread-1: WAITING
+	#51352 ForkJoinPool.commonPool-worker-69: TIMED_WAITING
+	#54492 ForkJoinPool-2-worker-5: WAITING
+	#54668 ForkJoinPool.commonPool-worker-72: WAITING
+	#54670 ForkJoinPool.commonPool-worker-73: WAITING
+	#54671 ForkJoinPool.commonPool-worker-74: WAITING
+	#54672 ForkJoinPool.commonPool-worker-75: WAITING
+	#54673 ForkJoinPool.commonPool-worker-76: WAITING
+	#54674 ForkJoinPool.commonPool-worker-77: WAITING
+	#54675 ForkJoinPool.commonPool-worker-78: WAITING
+	#54676 ForkJoinPool.commonPool-worker-79: WAITING
+	#54718 ForkJoinPool.commonPool-worker-80: WAITING
+	#54721 ForkJoinPool.commonPool-worker-81: WAITING
+	#54731 ForkJoinPool.commonPool-worker-82: WAITING
+	#54742 ForkJoinPool.commonPool-worker-83: WAITING
+	#54744 ForkJoinPool.commonPool-worker-84: WAITING
+	#54748 ForkJoinPool.commonPool-worker-86: WAITING
+	#62050 pool-92-thread-2: WAITING
+	#64798 pool-92-thread-3: WAITING
+	#66036 pool-92-thread-4: WAITING
+	#67137 pool-88-thread-1: WAITING
+	#67346 ForkJoinPool.commonPool-worker-87: WAITING
+	#67365 ForkJoinPool.commonPool-worker-89: WAITING
+	#67375 ForkJoinPool.commonPool-worker-90: WAITING
+	#67376 ForkJoinPool.commonPool-worker-91: WAITING
+	#67377 ForkJoinPool.commonPool-worker-92: WAITING
+	#67378 ForkJoinPool.commonPool-worker-93: WAITING
+	#67382 ForkJoinPool.commonPool-worker-94: WAITING
+	#67478 pool-92-thread-5: WAITING
+	#69053 pool-93-thread-3: WAITING
+	#70886 pool-93-thread-4: WAITING
+	#71201 pool-20-thread-1: WAITING
+	#71629 pool-93-thread-5: WAITING
+	#72029 pool-93-thread-6: WAITING
+	#73627 pool-93-thread-7: WAITING
+	#74015 pool-93-thread-8: WAITING
+	#74264 pool-93-thread-9: WAITING
+	#74973 pool-117-thread-1: WAITING
+	#75158 pool-250-thread-1: WAITING
+	#75569 pool-117-thread-2: WAITING
+	#75647 pool-93-thread-10: WAITING
+	#76732 pool-88-thread-2: WAITING
+	#77810 pool-207-thread-1: WAITING
+	#79103 ForkJoinPool.commonPool-worker-95: TIMED_WAITING
+	#79107 ForkJoinPool.commonPool-worker-96: WAITING
+	#79118 ForkJoinPool.commonPool-worker-97: WAITING
+	#79129 ForkJoinPool.commonPool-worker-98: WAITING
+	#79130 ForkJoinPool.commonPool-worker-99: WAITING
+	#79131 ForkJoinPool.commonPool-worker-100: WAITING
+	#79133 ForkJoinPool.commonPool-worker-101: WAITING
+	#79136 ForkJoinPool.commonPool-worker-102: WAITING
+	#79500 pool-93-thread-11: WAITING
+	#79748 pool-92-thread-6: WAITING
+	#79773 pool-92-thread-7: WAITING
+	#81012 pool-251-thread-1: WAITING
+	#81111 pool-117-thread-3: WAITING
+	#81175 pool-117-thread-4: WAITING
+	#81473 pool-117-thread-5: WAITING
+	#82042 pool-188-thread-1: WAITING
+	#82503 pool-117-thread-6: WAITING
+	#82883 ForkJoinPool.commonPool-worker-103: WAITING
+	#83634 pool-117-thread-7: WAITING
+	#83801 pool-117-thread-8: WAITING
+	#84162 pool-117-thread-9: WAITING
+	#84302 pool-93-thread-12: WAITING
+	#84428 pool-117-thread-10: WAITING
+	#84522 pool-207-thread-2: WAITING
+	#84741 pool-117-thread-11: WAITING
+	#84939 pool-92-thread-8: WAITING
+	#85114 pool-93-thread-13: WAITING
+	#85491 pool-117-thread-12: WAITING
+	#85556 pool-92-thread-9: WAITING
+	#85829 pool-117-thread-13: WAITING
+	#85963 pool-117-thread-14: WAITING
+	#87647 pool-93-thread-14: WAITING
+	#88241 pool-88-thread-3: WAITING
+	#89450 pool-92-thread-10: WAITING
+	#89926 pool-92-thread-11: WAITING
+	#91462 pool-92-thread-12: WAITING
+	#91703 pool-92-thread-13: WAITING
+	#92617 pool-88-thread-4: WAITING
+	#94604 pool-92-thread-14: WAITING
+	#95897 pool-92-thread-15: WAITING
+	#98315 pool-92-thread-16: WAITING
+	#98710 pool-90-thread-1: WAITING
+	#101056 pool-117-thread-15: WAITING
+	#102102 pool-117-thread-16: WAITING
+	#103756 pool-88-thread-5: WAITING
+	#104553 pool-92-thread-17: WAITING
+	#104888 pool-93-thread-15: WAITING
+	#107541 pool-88-thread-6: WAITING
+	#107708 pool-93-thread-16: WAITING
+	#107795 pool-92-thread-18: WAITING
+	#109379 pool-88-thread-7: WAITING
+	#111675 pool-92-thread-19: WAITING
+	#112720 pool-92-thread-20: WAITING
+	#113269 pool-93-thread-17: WAITING
+	#114959 pool-93-thread-18: WAITING
+	#118072 pool-92-thread-21: WAITING
+	#118150 pool-93-thread-19: WAITING
+	#119006 pool-92-thread-22: WAITING
+	#119222 pool-188-thread-2: WAITING
+	#119262 pool-207-thread-3: WAITING
+	#119660 pool-207-thread-4: WAITING
+	#121267 pool-198-thread-1: WAITING
+	#121331 pool-199-thread-1: WAITING
+	#121391 pool-207-thread-5: WAITING
+	#122312 pool-207-thread-6: WAITING
+	#122368 pool-188-thread-3: WAITING
+	#125803 pool-110-thread-1: WAITING
+	#131569 pool-93-thread-20: WAITING
+	#131715 pool-93-thread-21: WAITING
+	#132424 pool-93-thread-22: WAITING
+	#132939 pool-93-thread-23: WAITING
+	#133103 pool-93-thread-24: WAITING
+	#133855 pool-93-thread-25: WAITING
+	#134409 pool-93-thread-26: WAITING
+	#134536 pool-93-thread-27: WAITING
+	#134594 pool-93-thread-28: WAITING
+	#134665 pool-93-thread-29: WAITING
+	#138053 pool-92-thread-23: WAITING
+	#140639 pool-93-thread-30: WAITING
+	#142545 pool-198-thread-2: WAITING
+	#142672 pool-202-thread-1: WAITING
+	#142773 pool-92-thread-24: WAITING
+	#143109 pool-207-thread-7: WAITING
+	#143305 pool-175-thread-1: WAITING
+	#143376 pool-207-thread-8: WAITING
+	#144025 pool-88-thread-8: WAITING
+	#144374 pool-88-thread-9: WAITING
+	#144402 pool-88-thread-10: WAITING
+	#145496 pool-92-thread-25: WAITING
+	#146189 pool-93-thread-31: WAITING
+	#146205 pool-117-thread-17: WAITING
+	#146411 pool-93-thread-32: WAITING
+	#146468 pool-89-thread-1: WAITING
+	#147238 pool-79-thread-2: WAITING
+	#148225 pool-117-thread-18: WAITING
+	#149950 pool-92-thread-26: WAITING
+	#150488 pool-117-thread-19: WAITING
+	#150591 pool-117-thread-20: WAITING
+	#150758 pool-117-thread-21: WAITING
+	#150813 pool-117-thread-22: WAITING
+	#152054 pool-117-thread-23: WAITING
+	#152063 pool-117-thread-24: WAITING
+	#152150 pool-117-thread-25: WAITING
+	#152416 pool-92-thread-27: WAITING
+	#152780 pool-92-thread-28: WAITING
+	#152899 pool-117-thread-26: WAITING
+	#152924 pool-117-thread-27: WAITING
+	#153292 pool-92-thread-29: WAITING
+	#158164 pool-117-thread-28: WAITING
+	#158465 pool-92-thread-30: WAITING
+	#161286 pool-92-thread-31: WAITING
+	#162305 pool-117-thread-29: WAITING
+	#163792 pool-92-thread-32: WAITING
+	#169267 pool-117-thread-30: WAITING
+	#169418 pool-117-thread-31: WAITING
+	#170253 pool-117-thread-32: WAITING
+	#186848 pool-79-thread-3: WAITING
+	#193175 pool-148-thread-1: WAITING
+	#194581 pool-89-thread-2: WAITING
+	#198316 pool-162-thread-1: WAITING
+	#201206 pool-162-thread-2: WAITING
+	#210332 pool-162-thread-3: WAITING
+	#212246 pool-174-thread-1: WAITING
+	#214091 pool-196-thread-1: WAITING
+	#215653 luckperms-worker-13: WAITING
+	#215694 Timer-4: WAITING
+	#223047 pool-174-thread-2: WAITING
+	#223202 pool-258-thread-1: WAITING
+	#224029 pool-79-thread-4: WAITING
+	#225799 pool-196-thread-2: WAITING
+	#228456 pool-196-thread-3: WAITING
+	#231753 pool-110-thread-2: WAITING
+	#234074 pool-162-thread-4: WAITING
+	#234088 pool-162-thread-5: WAITING
+	#237257 pool-196-thread-4: WAITING
+	#238032 pool-196-thread-5: WAITING
+	#241303 pool-196-thread-6: WAITING
+	#241364 pool-196-thread-7: WAITING
+	#252420 pool-162-thread-6: WAITING
+	#253355 ForkJoinPool-8-worker-314: TIMED_WAITING
+	#253354 ForkJoinPool-8-worker-313: TIMED_WAITING
+	#253357 ForkJoinPool-8-worker-316: TIMED_WAITING
+	#257006 ForkJoinPool-8-worker-334: TIMED_WAITING
+	#257008 ForkJoinPool-8-worker-336: TIMED_WAITING
+	#263256 ForkJoinPool-4-worker-119: TIMED_WAITING
+	#264683 pool-207-thread-9: WAITING
+	#264684 ForkJoinPool-5-worker-142: TIMED_WAITING
+	#264685 ForkJoinPool-5-worker-143: TIMED_WAITING
+	#264686 ForkJoinPool-5-worker-144: TIMED_WAITING
+	#264687 ForkJoinPool-5-worker-145: WAITING
+	#264689 ForkJoinPool-5-worker-147: TIMED_WAITING
+	#264690 ForkJoinPool-5-worker-148: TIMED_WAITING
+	#264691 ForkJoinPool-5-worker-149: TIMED_WAITING
+	#264692 ForkJoinPool-5-worker-150: TIMED_WAITING
+	#264693 ForkJoinPool-5-worker-151: WAITING
+	#264694 ForkJoinPool-5-worker-152: TIMED_WAITING
+	#264695 ForkJoinPool-5-worker-153: TIMED_WAITING
+	#264696 ForkJoinPool-5-worker-154: TIMED_WAITING
+	#264698 ForkJoinPool-5-worker-156: TIMED_WAITING
+	#264843 pool-207-thread-10: WAITING
+	#264972 pool-207-thread-11: WAITING
+	#265177 ForkJoinPool-8-worker-339: TIMED_WAITING
+	#267242 pool-207-thread-12: WAITING
+	#268819 pool-207-thread-13: WAITING
+	#270344 ForkJoinPool-8-worker-349: TIMED_WAITING
+	#271914 pool-162-thread-7: WAITING
+	#272730 pool-113-thread-1: WAITING
+	#275085 ForkJoinPool-8-worker-355: TIMED_WAITING
+	#276027 pool-207-thread-14: WAITING
+	#276328 pool-207-thread-15: WAITING
+	#276468 pool-198-thread-3: WAITING
+	#276522 pool-196-thread-8: WAITING
+	#276625 pool-196-thread-9: WAITING
+	#277380 pool-207-thread-16: WAITING
+	#277555 pool-198-thread-4: WAITING
+	#277810 ForkJoinPool-8-worker-358: TIMED_WAITING
+	#277877 pool-207-thread-17: WAITING
+	#278003 pool-162-thread-8: WAITING
+	#278004 pool-199-thread-2: WAITING
+	#278264 pool-207-thread-18: WAITING
+	#279319 pool-207-thread-19: WAITING
+	#279720 pool-188-thread-4: WAITING
+	#279757 pool-207-thread-20: WAITING
+	#280516 pool-162-thread-9: WAITING
+	#280651 WorldGuard Region Chunk Table - pvp: TIMED_WAITING
+	#280904 ForkJoinPool-8-worker-360: TIMED_WAITING
+	#281300 pool-207-thread-21: WAITING
+	#281687 pool-186-thread-1: WAITING
+	#281727 pool-186-thread-2: WAITING
+	#281761 pool-186-thread-3: WAITING
+	#281787 pool-186-thread-4: WAITING
+	#281802 pool-186-thread-5: WAITING
+	#281818 pool-186-thread-6: WAITING
+	#281871 pool-186-thread-7: WAITING
+	#284292 ForkJoinPool-8-worker-363: TIMED_WAITING
+	#284293 ForkJoinPool-8-worker-364: TIMED_WAITING
+	#285810 pool-207-thread-22: WAITING
+	#286610 pool-107-thread-1: WAITING
+	#286930 pool-207-thread-23: WAITING
+	#287018 pool-207-thread-24: WAITING
+	#289272 pool-91-thread-1: WAITING
+	#292928 ForkJoinPool-8-worker-368: TIMED_WAITING
+	#292930 ForkJoinPool-8-worker-370: TIMED_WAITING
+	#292931 ForkJoinPool-8-worker-371: TIMED_WAITING
+	#292932 ForkJoinPool-8-worker-372: TIMED_WAITING
+	#293329 Duels-db-save-0: WAITING
+	#296125 helper-scheduler-78: TIMED_WAITING
+	#296198 ForkJoinPool-8-worker-373: TIMED_WAITING
+	#296199 ForkJoinPool-8-worker-374: TIMED_WAITING
+	#296200 ForkJoinPool-8-worker-375: TIMED_WAITING
+	#296201 ForkJoinPool-8-worker-376: TIMED_WAITING
+	#297110 RMI TCP Connection(idle): TIMED_WAITING
+	#299774 pool-91-thread-2: WAITING
+	#301271 pool-174-thread-3: WAITING
+	#301370 ForkJoinPool-5-worker-193: TIMED_WAITING
+	#301371 ForkJoinPool-5-worker-194: TIMED_WAITING
+	#301372 ForkJoinPool-5-worker-195: TIMED_WAITING
+	#301373 ForkJoinPool-5-worker-196: TIMED_WAITING
+	#301374 ForkJoinPool-5-worker-197: TIMED_WAITING
+	#301376 ForkJoinPool-5-worker-199: TIMED_WAITING
+	#301377 ForkJoinPool-5-worker-200: TIMED_WAITING
+	#301378 ForkJoinPool-5-worker-201: TIMED_WAITING
+	#301379 ForkJoinPool-5-worker-202: TIMED_WAITING
+	#301381 ForkJoinPool-5-worker-204: TIMED_WAITING
+	#301428 ForkJoinPool-5-worker-207: TIMED_WAITING
+	#301430 ForkJoinPool-5-worker-209: TIMED_WAITING
+	#301431 ForkJoinPool-5-worker-210: TIMED_WAITING
+	#301646 pool-207-thread-25: WAITING
+	#301822 ForkJoinPool-8-worker-377: TIMED_WAITING
+	#301823 ForkJoinPool-8-worker-378: TIMED_WAITING
+	#301825 ForkJoinPool-8-worker-380: TIMED_WAITING
+	#301826 ForkJoinPool-8-worker-381: TIMED_WAITING
+	#301827 ForkJoinPool-8-worker-382: TIMED_WAITING
+	#301828 ForkJoinPool-8-worker-383: TIMED_WAITING
+	#301829 ForkJoinPool-8-worker-384: TIMED_WAITING
+	#302068 pool-198-thread-5: WAITING
+	#302298 WorldGuard Region Chunk Table - world: TIMED_WAITING
+	#302961 pool-207-thread-26: WAITING
+	#302963 ForkJoinPool-5-worker-213: TIMED_WAITING
+	#303086 pool-87-thread-29: TIMED_WAITING
+	#303248 pool-207-thread-27: WAITING
+	#303380 pool-89-thread-3: WAITING
+	#303391 pool-177-thread-1: WAITING
+	#303568 pool-188-thread-5: WAITING
+	#303777 ForkJoinPool-8-worker-385: TIMED_WAITING
+	#303778 ForkJoinPool-8-worker-386: TIMED_WAITING
+	#303779 ForkJoinPool-8-worker-387: TIMED_WAITING
+	#303780 ForkJoinPool-9-worker-103: TIMED_WAITING
+	#304449 WorldEdit Task Executor - 121: TIMED_WAITING
+	#304916 WorldGuard Region Chunk Table - spawn: TIMED_WAITING
+	#305168 WorldGuard Task Executor - 136: TIMED_WAITING
+	#305183 Async Chat Thread - #74: TIMED_WAITING
+	#305309 ForkJoinPool-8-worker-388: TIMED_WAITING
+	#305387 RMI TCP Connection(1106)-37.27.65.116: RUNNABLE
+	#305447 pool-207-thread-28: WAITING
+	#305448 ForkJoinPool-5-worker-214: TIMED_WAITING
+	#305449 ForkJoinPool-5-worker-215: TIMED_WAITING
+	#305450 ForkJoinPool-5-worker-216: TIMED_WAITING
+	#305451 ForkJoinPool-5-worker-217: TIMED_WAITING
+	#305546 WorldGuard Region Chunk Table - world_nether: TIMED_WAITING
+	#305673 pool-198-thread-6: WAITING
+	#305720 pool-199-thread-3: WAITING
+	#306086 pool-89-thread-4: WAITING
+	#306182 pool-207-thread-29: WAITING
+	#306232 helper-scheduler-81: TIMED_WAITING
+	#306393 WorldGuard Region Chunk Table - level1: TIMED_WAITING
+	#306394 ForkJoinPool-8-worker-389: TIMED_WAITING
+	#306397 ForkJoinPool-9-worker-106: WAITING
+	#306398 pool-245-thread-52: TIMED_WAITING
+	#306811 Async-profiler Timer: RUNNABLE
+	#306975 HikariPool-18:connection-closer: TIMED_WAITING
+	#306976 HikariPool-18:connection-adder: TIMED_WAITING
+	#306977 HikariPool-25:connection-adder: TIMED_WAITING
+	#306978 luckperms-hikari connection closer: TIMED_WAITING
+	#306979 luckperms-hikari connection adder: TIMED_WAITING
+	#306980 HikariPool-8:connection-closer: TIMED_WAITING
+	#306981 HikariPool-8:connection-adder: TIMED_WAITING
+	#306991 HikariPool-25:connection-closer: TIMED_WAITING
+	#307015 AJLBFETCH-2-261842: TIMED_WAITING
+	#307016 AJLBFETCH-2-261843: TIMED_WAITING
+	#307017 AJLBFETCH-2-261844: TIMED_WAITING
+
+================================
+WorldGuard Configuration
+================================
+
+Configuration: 
+	hasCommandBookGodMode: false
+	extraStats: true
+	timedSessionHandlers: true
+	useRegionsCreatureSpawnEvent: true
+	activityHaltToggle: false
+	useGodPermission: false
+	useGodGroup: false
+	useAmphibiousGroup: false
+	usePlayerMove: true
+	usePlayerTeleports: true
+	deopOnJoin: false
+	blockInGameOp: false
+	migrateRegionsToUuid: false
+	keepUnresolvedNames: true
+	particleEffects: true
+	disablePermissionCache: false
+	disableDefaultBypass: false
+	announceBypassStatus: false
+	hostKeysAllowFMLClients: false
+World: world: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/world/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: 
+		Rule Count: 1
+		Whitelist Mode?: false
+	Regions: 
+		Region Count: 94
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+			Границы: (0, 0, 0) -> (0, 0, 0)
+World: world_nether: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/world_nether/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: 
+		Rule Count: 1
+		Whitelist Mode?: false
+	Regions: 
+		Region Count: 13
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+			Границы: (0, 0, 0) -> (0, 0, 0)
+World: world_the_end: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/world_the_end/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: 
+		Rule Count: 1
+		Whitelist Mode?: false
+	Regions: 
+		Region Count: 14
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+			Границы: (0, 0, 0) -> (0, 0, 0)
+World: spawn: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/spawn/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: 
+		Rule Count: 1
+		Whitelist Mode?: false
+	Regions: 
+		Region Count: 3
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+			Границы: (0, 0, 0) -> (0, 0, 0)
+World: pvp: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/pvp/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: 
+		Rule Count: 1
+		Whitelist Mode?: false
+	Regions: 
+		Region Count: 117
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+				CustomSetFlag{name='block-chorus'}: true
+				StateFlag{name='entry'}: DENY
+				StateFlag{name='dangerous-magic'}: DENY
+				SetFlag{name='blocked-cmds'}: /region info
+				/rg i
+				/region i
+				/rg claim
+				/region claim
+				/rg info
+				StateFlag{name='mob-spawning'}: DENY
+			Границы: (0, 0, 0) -> (0, 0, 0)
+World: level1: 
+	Configuration: 
+		blockPotions: []
+		allowAllInteract: {}
+		blockUseAtFeet: {}
+		usePaperEntityOrigin: false
+		blacklistFile: plugins/WorldGuard/worlds/level1/blacklist.txt
+		boundedLocationFlags: false
+		useRegions: true
+		simulateSponge: false
+		spongeRadius: 2
+		redstoneSponges: false
+		summaryOnStart: true
+		opPermissions: true
+		buildPermissions: false
+		buildPermissionDenyMessage: §eSorry, but you are not permitted to do that here.
+		fireSpreadDisableToggle: false
+		itemDurability: true
+		disableExpDrops: false
+		blockPotionsAlways: false
+		disableConduitEffects: false
+		pumpkinScuba: false
+		noPhysicsGravel: false
+		noPhysicsSand: false
+		ropeLadders: false
+		allowPortalAnywhere: false
+		preventWaterDamage: []
+		blockLighter: false
+		disableFireSpread: false
+		disableFireSpreadBlocks: []
+		preventLavaFire: true
+		allowedLavaSpreadOver: []
+		blockTNTExplosions: false
+		blockTNTBlockDamage: false
+		blockCreeperExplosions: false
+		blockCreeperBlockDamage: false
+		blockWitherExplosions: false
+		blockWitherBlockDamage: false
+		blockWitherSkullExplosions: false
+		blockWitherSkullBlockDamage: false
+		blockEnderDragonBlockDamage: false
+		blockEnderDragonPortalCreation: false
+		blockFireballExplosions: false
+		blockFireballBlockDamage: false
+		blockOtherExplosions: false
+		blockEntityPaintingDestroy: false
+		blockEntityItemFrameDestroy: false
+		blockEntityArmorStandDestroy: false
+		blockEntityVehicleEntry: false
+		blockPluginSpawning: true
+		blockGroundSlimes: false
+		blockZombieDoorDestruction: false
+		disableContactDamage: false
+		disableFallDamage: false
+		disableLavaDamage: false
+		disableFireDamage: false
+		disableLightningDamage: false
+		disableDrowningDamage: false
+		disableSuffocationDamage: false
+		teleportOnSuffocation: false
+		disableVoidDamage: false
+		teleportOnVoid: false
+		safeFallOnVoid: false
+		disableExplosionDamage: false
+		disableMobDamage: false
+		highFreqFlags: false
+		checkLiquidFlow: false
+		regionWand: minecraft:leather
+		blockCreatureSpawn: []
+		allowTamedSpawns: true
+		maxClaimVolume: 35000000
+		claimOnlyInsideExistingRegions: false
+		maxRegionCountPerPlayer: 1
+		antiWolfDumbness: false
+		signChestProtection: false
+		disableSignChestProtectionCheck: false
+		removeInfiniteStacks: false
+		disableCreatureCropTrampling: false
+		disablePlayerCropTrampling: false
+		disableCreatureTurtleEggTrampling: false
+		disablePlayerTurtleEggTrampling: false
+		preventLightningFire: false
+		disallowedLightningBlocks: []
+		disableThunder: false
+		disableWeather: false
+		alwaysRaining: false
+		alwaysThundering: false
+		disablePigZap: false
+		disableVillagerZap: false
+		disableCreeperPower: false
+		disableHealthRegain: false
+		disableMushroomSpread: false
+		disableIceMelting: false
+		disableSnowMelting: false
+		disableSnowFormation: false
+		disableIceFormation: false
+		disableLeafDecay: false
+		disableGrassGrowth: false
+		disableMyceliumSpread: false
+		disableVineGrowth: false
+		disableCropGrowth: false
+		disableEndermanGriefing: false
+		disableSnowmanTrails: false
+		disableSoilDehydration: false
+		disableCoralBlockFade: false
+		allowedSnowFallOver: []
+		regionInvinciblityRemovesMobs: false
+		regionCancelEmptyChatEvents: true
+		regionNetherPortalProtection: false
+		forceDefaultTitleTimes: true
+		fakePlayerBuildOverride: true
+		explosionFlagCancellation: true
+		disableDeathMessages: false
+		disableObsidianGenerators: false
+		strictEntitySpawn: false
+		ignoreHopperMoveEvents: false
+		breakDeniedHoppers: true
+		useMaxPriorityAssociation: false
+		maxRegionCounts: {null=1, sdux=5, theruler=100, lfire=3, chi=2, air=2, avatar=4, water=2, blood=3, ddux=6, great=8, lava=3, earth=2}
+	Blacklist: <Disabled>
+	Regions: 
+		Region Count: 1
+		__global__: 
+			Type: GLOBAL
+			Priority: 0
+			Parent: <none>
+			Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+			Members: {players={uuids=[], names=[]}, groups={names=[]}}
+			Флаги: 
+				StateFlag{name='block-break'}: DENY
+				StateFlag{name='mob-spawning'}: DENY
+				StateFlag{name='block-place'}: DENY
+			Границы: (0, 0, 0) -> (0, 0, 0)
+
+================================
+Applicable regions
+================================
+
+Location: spawn @ (248, 82, 260)
+Regions: 
+	spawn: 
+		Type: CUBOID
+		Priority: 0
+		Parent: <none>
+		Owners: {players={uuids=[], names=[]}, groups={names=[]}}
+		Members: {players={uuids=[], names=[]}, groups={names=[]}}
+		Флаги: 
+			StateFlag{name='creeper-explosion'}: DENY
+			StateFlag{name='pvp'}: DENY
+			StateFlag{name='wither-damage'}: DENY
+			StateFlag{name='use-anvil'}: ALLOW
+			StateFlag{name='mob-spawning'}: DENY
+			StateFlag{name='tnt'}: DENY
+			StateFlag{name='fall-damage'}: DENY
+			StateFlag{name='leaf-decay'}: DENY
+			StateFlag{name='chest-access'}: ALLOW
+			StateFlag{name='enderpearl'}: DENY
+			StateFlag{name='enderdragon-block-damage'}: DENY
+			StateFlag{name='use'}: ALLOW
+			StringFlag{name='blocked-magic'}: Zephyr, AirSpin, AquaFit, CrystalPrisonAdm, EarthSense, Crumble, ColorScreen, WaterSpout, WaterSpoutAdm, FreezingWave, AirJet, SandTrap, SubterraneanVision, Seism, EarthenWall, SnowballShoot, AirRunning, Hurricane, EarthTrembling
+			StateFlag{name='chorus-fruit-teleport'}: DENY
+		Границы: (-3000, -3000, -3000) -> (3000, 3000, 3000)
+

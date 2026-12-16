@@ -1,0 +1,7 @@
+log-format: '[%time] [%tps ТПС] [%load% Нагрузка ЦП]: Способность: %ability Игрок: %player Местоположение: %location'
+location: 'Мир: %world x: %x y: %y z: %z'
+
+date-format: 'dd-MM-yyyy'
+time-format: 'HH:mm:ss'
+
+tps-format: '%1 %2 %3'

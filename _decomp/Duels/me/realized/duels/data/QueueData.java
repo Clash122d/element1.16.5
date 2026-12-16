@@ -1,0 +1,27 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.realized.duels.data;
+
+import me.realized.duels.api.kit.Kit;
+import me.realized.duels.DuelsPlugin;
+import me.realized.duels.queue.Queue;
+
+public class QueueData
+{
+    private String kit;
+    private int bet;
+    
+    private QueueData() {
+    }
+    
+    public QueueData(final Queue queue) {
+        this.kit = ((queue.getKit() != null) ? queue.getKit().getName() : null);
+        this.bet = queue.getBet();
+    }
+    
+    public Queue toQueue(final DuelsPlugin plugin) {
+        return new Queue(plugin, (this.kit != null) ? plugin.getKitManager().get(this.kit) : null, this.bet);
+    }
+}

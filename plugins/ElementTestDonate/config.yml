@@ -1,0 +1,1784 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_testdonate
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  main-page:
+    menu-template:
+      title: <white><b>▸ <white><b><u>ОПРОБОВАТЬ ДОНАТ
+      structure:
+      - g g . . . . . g g
+      - g . . . . . . . g
+      - . . . . c . . . .
+      - g . . . . . . . g
+      - b g . . . . . g g
+      custom-items:
+        g:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <green> <green><b>EcDonate.ru <green>
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 5
+          item-templates: {}
+      item-templates: {}
+      describing-item-templates: {}
+    advanced-item-template:
+      b:
+        main:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <red>⋘ Вернуться в донат-меню
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+      c:
+        tested:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg3M2Y3M2MwOThjZWIxYzEyNDMzMTJmMTBkZDE2NTNmNTgxZWQ4NzNlNTA4ZWM4ODJkNzM2ZDBlMDNjZTBjZiJ9fX0=
+          amount: 1
+          display-name: <red><b>ТЕСТИРОВАНИЕ НЕДОСТУПНО
+          lore:
+          - '<red>Извини, но ты уже тестировал донат. '
+          - <white>
+          - '<white>Чтобы испытать донат ещё раз, '
+          - <white>купи любую привилегию!
+          - <white>
+          - '&e◈ &fСайт доната: &b&l&nEcDonate.ru'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_DESTROYS
+          - HIDE_PLACED_ON
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          stored-enchantments: {}
+        testing:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmRlODZiOGEzMTBhMDE2NGZhYTgwNmEzYjc0ZmFkOTExMmZjNTE0YjlkZWYwODc0MGFhYmNkYzQwM2ExNjQ5NiJ9fX0=
+          amount: 1
+          display-name: <yellow><b>ВЫ ПРЯМО СЕЙЧАС ТЕСТИРУЕТЕ ДОНАТ!
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_DESTROYS
+          - HIDE_PLACED_ON
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          stored-enchantments: {}
+        main:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg2ZDcxOWJlZGZlMzdlM2Q3NWM1NzIzZDc1ZTUwN2Y4ZDI0Nzg2MjViZDc4YjMxZjQyMjM0ZDFkNTE2NzZlYyJ9fX0=
+          amount: 1
+          display-name: <green><b>ИСПЫТАТЬ ДОНАТ БЕСПЛАТНО
+          lore:
+          - '<white>Боишься, что донат, который хочешь '
+          - '<white>купить, может тебе <red>не понравиться<white>?  '
+          - <white>
+          - <white>Или ты просто хочешь попробовать
+          - <white>донат перед покупкой?
+          - <white>
+          - '<white>Здесь ты можешь <yellow>протестировать<white> '
+          - <white>любой донат бесплатно!
+          - <white>
+          - <gray>▶ Кликни, чтобы продолжить.
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_DESTROYS
+          - HIDE_PLACED_ON
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          stored-enchantments: {}
+  choose-page:
+    title: <white><b>▸ <white><b><u>ОПРОБОВАТЬ ДОНАТ
+    structure:
+    - g g . . i . . g g
+    - g . . . . . . . g
+    - . . 1 . . . 2 . .
+    - g . . . . . . . g
+    - b g . . . . . g g
+    custom-items:
+      g:
+        material: LIME_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <green> <green><b>EcDonate.ru <green>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 5
+        item-templates: {}
+      i:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+        amount: 1
+        display-name: '&e&lИНФОРМАЦИЯ'
+        lore:
+        - ' '
+        - '&8 — &fВремя на тестирование доната: &e35 или 40 минут&f.'
+        - ' '
+        - '&8 — &fДонат можно испытать всего &e1 раз&f.  '
+        - '&8   &fВ следующий раз только после покупки любой привилегии.'
+        - ' '
+        flags: []
+        enchantments: {}
+        durability: 5
+        item-templates: {}
+    item-templates:
+      '2':
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU4ZjViMWZiZmU3Mzk1Nzg3ZmNmODMzYjBiNTgzMmU3NDM2OGZlNTM5YzllNTllNDk0ZWRlMTUzNjc5NGZjMiJ9fX0=
+        amount: 1
+        display-name: <gold><b><u>Ну, я ещё подумаю после теста…
+        lore:
+        - <white>
+        - '<white>У нас есть просьба! '
+        - <white>Если тебе <light_purple>понравится<white> донат,
+        - <white>который ты испытаешь, ты его
+        - <white>обязательно купишь, хорошо?
+        - <white>
+        - '&c&lВажно: '
+        - '&fДонат можно испытать всего &e1 раз&f. '
+        - '&fВ следующий раз только после покупки привилегии.'
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      '1':
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBiZDIyYzJmOTViNjQ4ZmVlMDAwMzI0MWY0ZWI1ZjIyYjU3NzlmOTllZWZjODQ3ZTk4NDkxNmE0YmU5OWFjZSJ9fX0=
+        amount: 1
+        display-name: <green><b><u>Да, если понравится, я куплю!
+        lore:
+        - '<dark_gray>(Даёт +5 минут к времени тестов) '
+        - <white>
+        - '<white>У нас есть просьба! '
+        - <white>Если тебе <light_purple>понравится<white> донат,
+        - <white>который ты испытаешь, ты его
+        - <white>обязательно купишь, хорошо?
+        - <white>
+        - '&c&lВажно: '
+        - '&fДонат можно испытать всего &e1 раз&f. '
+        - '&fВ следующий раз только после покупки привилегии.'
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      b:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться назад
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+    describing-item-templates: {}
+  group-list-page:
+    title: <white><b>▸ <white><b><u>ВЫБЕРИТЕ ДОНАТ ДЛЯ ТЕСТА
+    structure:
+    - g g . . i . . g g
+    - g . . . . . . . g
+    - . 1 2 3 4 5 6 7 .
+    - . . 8 9 a c d . .
+    - g . . . . . . . g
+    - b g . . . . . g g
+    custom-items:
+      g:
+        material: LIME_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <green> <green><b>EcDonate.ru <green>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 5
+        item-templates: {}
+      i:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+        amount: 1
+        display-name: '&e&lИНФОРМАЦИЯ'
+        lore:
+        - ' '
+        - '&8 — &fВремя на тестирование доната: &e35 или 40 минут&f.'
+        - ' '
+        - '&8 — &fДонат можно испытать всего &e1 раз&f.  '
+        - '&8   &fВ следующий раз только после покупки любой привилегии.'
+        - ' '
+        flags: []
+        enchantments: {}
+        durability: 5
+        item-templates: {}
+    item-templates:
+      b:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться назад
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+    describing-item-templates: {}
+  group-donate-icons:
+    '1': water
+    '2': chi
+    '3': earth
+    '4': air
+    '5': lava
+    '6': lfire
+    '7': blood
+    '8': avatar
+    '9': sdux
+    a: ddux
+    c: great
+    d: theruler
+  main-page-back-icon-commands:
+  - dm open donats {PLAYER}
+donate:
+  groups:
+    water:
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.water-global
+      - test_water
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &9&n[Вождь Воды]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      display-name: '&9&n[Вождь Воды]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+        amount: 1
+        display-name: '&9&n[Вождь Воды]&f — от &8&m39&f &3&n&l19&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&3&lКоманды:'
+        - '&9&l › &fКоманды привилегий &3ниже'
+        - '&9&l › &fНабор Вождя Воды — &c(нету в тест-режиме) '
+        - '&9&l › &fНовый параметр дуэлей — &3/duel (ник)'
+        - '&9&l › &fУзнать время до падения кометы — &3/comet time'
+        - '&9&l › &fВыделяющиеся титулы &9Пакку &fи &9Корра&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&3&lСтихии:'
+        - '&9&l › &fСтихии привилегий &3ниже '
+        - '&9&l › &fДоступ к стихии &3Воды '
+        - '&9&l › &fДоступ к стихии &3Растений '
+        - ' '
+        - '&3&lВозможности:'
+        - '&9 • &fПрефикс в табе и чате &9&n[Вождь Воды]&3 {PLAYER}'
+        - ' '
+        - '&9&l › &fТы можешь заприватить &32 региона '
+        - '&9&l › &fМаксимальный приват &340.000 блоков '
+        - '&9&l › &fТы можешь поставить &33 точки дома '
+        - '&9&l › &fТы можешь выставить на аукцион &35 предметов '
+        - '&9&l › &fМаксимальное время АФК &320 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+        amount: 1
+        display-name: '&9&n[Вождь Воды]&f — от &8&m39&f &3&n&l19&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&3&lКоманды:'
+        - '&9&l › &fКоманды привилегий &3ниже'
+        - '&9&l › &fНабор Вождя Воды — &c(нету в тест-режиме) '
+        - '&9&l › &fНовый параметр дуэлей — &3/duel (ник)'
+        - '&9&l › &fУзнать время до падения кометы — &3/comet time'
+        - '&9&l › &fВыделяющиеся титулы &9Пакку &fи &9Корра&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&3&lСтихии:'
+        - '&9&l › &fСтихии привилегий &3ниже '
+        - '&9&l › &fДоступ к стихии &3Воды '
+        - '&9&l › &fДоступ к стихии &3Растений '
+        - ' '
+        - '&3&lВозможности:'
+        - '&9 • &fПрефикс в табе и чате &9&n[Вождь Воды]&3 {PLAYER}'
+        - ' '
+        - '&9&l › &fТы можешь заприватить &32 региона '
+        - '&9&l › &fМаксимальный приват &340.000 блоков '
+        - '&9&l › &fТы можешь поставить &33 точки дома '
+        - '&9&l › &fТы можешь выставить на аукцион &35 предметов '
+        - '&9&l › &fМаксимальное время АФК &320 минут '
+        flags: []
+        enchantments: {}
+    chi:
+      display-name: '&b&n[Циблокер]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+        amount: 1
+        display-name: '&b&n[Циблокер]&f — от &8&m99&f &9&n&l79&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&9&lКоманды:'
+        - '&b&l › &fКоманды привилегий &9ниже'
+        - '&b&l › &fНабор Циблокера — &c(нету в тест-режиме) '
+        - '&b&l › &fПортативный верстак — &9/craft '
+        - '&b&l › &fСмотреть чужую статистику — &9/duel stats (ник) '
+        - '&b&l › &fВыделяющийся титул &bАмон&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&9&lСтихии:'
+        - '&b&l › &fСтихии привилегий &9ниже '
+        - '&b&l › &fДоступ к стихии &9Ци '
+        - ' '
+        - '&9&lВозможности:'
+        - '&b • &fПрефикс в табе и чате &b&n[Циблокер]&9 {PLAYER}'
+        - ' '
+        - '&b&l › &fТы можешь заприватить &92 региона '
+        - '&b&l › &fМаксимальный приват &945.000 блоков '
+        - '&b&l › &fТы можешь поставить &93 точки дома '
+        - '&b&l › &fТы можешь выставить на аукцион &96 предметов '
+        - '&b&l › &fТы можешь создать &92 сборки стихий '
+        - '&b&l › &fДоход с убийств увеличен на &910% '
+        - '&b&l › &fМаксимальное время АФК &925 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_chi
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &b&n[Циблокер]&f закончилось!\n\
+        &f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n им н\
+        авсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его прям\
+        о сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+        amount: 1
+        display-name: '&b&n[Циблокер]&f — от &8&m99&f &9&n&l79&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&9&lКоманды:'
+        - '&b&l › &fКоманды привилегий &9ниже'
+        - '&b&l › &fНабор Циблокера — &c(нету в тест-режиме) '
+        - '&b&l › &fПортативный верстак — &9/craft '
+        - '&b&l › &fСмотреть чужую статистику — &9/duel stats (ник) '
+        - '&b&l › &fВыделяющийся титул &bАмон&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&9&lСтихии:'
+        - '&b&l › &fСтихии привилегий &9ниже '
+        - '&b&l › &fДоступ к стихии &9Ци '
+        - ' '
+        - '&9&lВозможности:'
+        - '&b • &fПрефикс в табе и чате &b&n[Циблокер]&9 {PLAYER}'
+        - ' '
+        - '&b&l › &fТы можешь заприватить &92 региона '
+        - '&b&l › &fМаксимальный приват &945.000 блоков '
+        - '&b&l › &fТы можешь поставить &93 точки дома '
+        - '&b&l › &fТы можешь выставить на аукцион &96 предметов '
+        - '&b&l › &fТы можешь создать &92 сборки стихий '
+        - '&b&l › &fДоход с убийств увеличен на &910% '
+        - '&b&l › &fМаксимальное время АФК &925 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    earth:
+      display-name: '&2&n[Царь Земли]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+        amount: 1
+        display-name: '&2&n[Царь Земли]&f — от &8&m129&f &a&n&l89&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&a&lКоманды:'
+        - '&2&l › &fКоманды привилегий &aниже'
+        - '&2&l › &fНабор Царя Земли — &c(нету в тест-режиме) '
+        - '&2&l › &fДальнее РТП — &a/rtp far '
+        - '&2&l › &fПоставить личное время  — &a/ptime (day,night,sunset) '
+        - '&2&l › &fНадеть предмет на голову — &a/hat '
+        - '&2&l › &fДоп. ежедневная награда — &a/reward '
+        - '&2&l › &fВыделяющиеся титулы &2Тоф &fи &2Буми&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&a&lСтихии:'
+        - '&2&l › &fСтихии привилегий &aниже '
+        - '&2&l › &fДоступ к стихии &aЗемли '
+        - '&2&l › &fДоступ к стихии &aМеталла '
+        - ' '
+        - '&a&lВозможности:'
+        - '&2 • &fПрефикс в табе и чате &2&n[Царь Земли]&a {PLAYER}'
+        - ' '
+        - '&2&l › &fТы можешь заприватить &a2 региона '
+        - '&2&l › &fМаксимальный приват &a50.000 блоков '
+        - '&2&l › &fТы можешь поставить &a3 точки дома '
+        - '&2&l › &fТы можешь выставить на аукцион &a7 предметов '
+        - '&2&l › &fТы можешь создать &a3 сборки стихий '
+        - '&2&l › &fДоход с убийств увеличен на &a20% '
+        - '&2&l › &fМаксимальное время АФК &a30 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_earth
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &2&n[Царь Земли]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+        amount: 1
+        display-name: '&2&n[Царь Земли]&f — от &8&m129&f &a&n&l89&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&a&lКоманды:'
+        - '&2&l › &fКоманды привилегий &aниже'
+        - '&2&l › &fНабор Царя Земли — &c(нету в тест-режиме) '
+        - '&2&l › &fДальнее РТП — &a/rtp far '
+        - '&2&l › &fПоставить личное время  — &a/ptime (day,night,sunset) '
+        - '&2&l › &fНадеть предмет на голову — &a/hat '
+        - '&2&l › &fДоп. ежедневная награда — &a/reward '
+        - '&2&l › &fВыделяющиеся титулы &2Тоф &fи &2Буми&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&a&lСтихии:'
+        - '&2&l › &fСтихии привилегий &aниже '
+        - '&2&l › &fДоступ к стихии &aЗемли '
+        - '&2&l › &fДоступ к стихии &aМеталла '
+        - ' '
+        - '&a&lВозможности:'
+        - '&2 • &fПрефикс в табе и чате &2&n[Царь Земли]&a {PLAYER}'
+        - ' '
+        - '&2&l › &fТы можешь заприватить &a2 региона '
+        - '&2&l › &fМаксимальный приват &a50.000 блоков '
+        - '&2&l › &fТы можешь поставить &a3 точки дома '
+        - '&2&l › &fТы можешь выставить на аукцион &a7 предметов '
+        - '&2&l › &fТы можешь создать &a3 сборки стихий '
+        - '&2&l › &fДоход с убийств увеличен на &a20% '
+        - '&2&l › &fМаксимальное время АФК &a30 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    air:
+      display-name: '&f&n[Сенсей Воздуха]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+        amount: 1
+        display-name: '&f&n[Сенсей Воздуха]&f — от &8&m179&f &7&n&l129&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&7&lКоманды:'
+        - '&f&l › &fКоманды привилегий &7ниже'
+        - '&f&l › &fНабор Сенсея Воздуха — &7&c(нету в тест-режиме) '
+        - '&f&l › &fНовый параметр дуэлей — &7/duel (ник) '
+        - '&f&l › &fУлучшенный набор в &7Битве Стихий (18:00 МСК) '
+        - '&f&l › &fВозможность сделать — &7/suicide '
+        - '&f&l › &fПереименовать вещь в руке — &7/setname '
+        - '&f&l › &fДобавить описание к вещи в руке — &7/setlore '
+        - '&f&l › &fУзнать идентификатор предмета — &7/itemdb '
+        - '&f&l › &fВыделяющиеся титулы &fАппа &fи &fТензин&f — &7&c(нету в тест-режиме)'
+        - ' '
+        - '&7&lСтихии:'
+        - '&f&l › &fСтихии привилегий &7ниже '
+        - '&f&l › &fДоступ к стихии &7Воздуха '
+        - '&f&l › &fДоступ к стихии &7Звука '
+        - ' '
+        - '&7&lВозможности:'
+        - '&f • &fПрефикс в табе и чате &f&n[Сенсей Воздуха]&7 {PLAYER}'
+        - ' '
+        - '&f&l › &fТы можешь заприватить &72 региона '
+        - '&f&l › &fМаксимальный приват &755.000 блоков '
+        - '&f&l › &fТы можешь поставить &74 точки дома '
+        - '&f&l › &fТы можешь выставить на аукцион &78 предметов '
+        - '&f&l › &fТы можешь создать &73 сборки стихий '
+        - '&f&l › &fДоход с убийств увеличен на &730% '
+        - '&f&l › &fМаксимальное время АФК &735 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_air
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &f&n[Сенсей Воздуха]&f закончи\
+        лось!\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть\
+        \ \n им навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай\
+        \ его прямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+        amount: 1
+        display-name: '&f&n[Сенсей Воздуха]&f — от &8&m179&f &7&n&l129&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&7&lКоманды:'
+        - '&f&l › &fКоманды привилегий &7ниже'
+        - '&f&l › &fНабор Сенсея Воздуха — &7&c(нету в тест-режиме) '
+        - '&f&l › &fНовый параметр дуэлей — &7/duel (ник) '
+        - '&f&l › &fУлучшенный набор в &7Битве Стихий (18:00 МСК) '
+        - '&f&l › &fВозможность сделать — &7/suicide '
+        - '&f&l › &fПереименовать вещь в руке — &7/setname '
+        - '&f&l › &fДобавить описание к вещи в руке — &7/setlore '
+        - '&f&l › &fУзнать идентификатор предмета — &7/itemdb '
+        - '&f&l › &fВыделяющиеся титулы &fАппа &fи &fТензин&f — &7&c(нету в тест-режиме)'
+        - ' '
+        - '&7&lСтихии:'
+        - '&f&l › &fСтихии привилегий &7ниже '
+        - '&f&l › &fДоступ к стихии &7Воздуха '
+        - '&f&l › &fДоступ к стихии &7Звука '
+        - ' '
+        - '&7&lВозможности:'
+        - '&f • &fПрефикс в табе и чате &f&n[Сенсей Воздуха]&7 {PLAYER}'
+        - ' '
+        - '&f&l › &fТы можешь заприватить &72 региона '
+        - '&f&l › &fМаксимальный приват &755.000 блоков '
+        - '&f&l › &fТы можешь поставить &74 точки дома '
+        - '&f&l › &fТы можешь выставить на аукцион &78 предметов '
+        - '&f&l › &fТы можешь создать &73 сборки стихий '
+        - '&f&l › &fДоход с убийств увеличен на &730% '
+        - '&f&l › &fМаксимальное время АФК &735 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    lava:
+      display-name: '&6&n[Маг Лавы]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+        amount: 1
+        display-name: '&6&n[Маг Лавы]&f — от &8&m299&f &a&n&l190&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&a&lКоманды:'
+        - '&6&l › &fКоманды привилегий &aниже'
+        - '&6&l › &fНабор Мага Лавы — &a&c(нету в тест-режиме) '
+        - '&6&l › &fCделать личную погоду — &a/pweather (sun/storm/clear) '
+        - '&6&l › &fОчистить свой инвентарь — &a/ci '
+        - '&6&l › &fПортативная наковальня — &a/anvil '
+        - '&6&l › &fСделать своё название сборкам — &a/b bind'
+        - '&6&l › &fСделать своё описание сборкам — &a/b bind'
+        - '&6&l › &fВыделяющиеся титулы &6Болин &fи &6Газан&f — &a&c(нету в тест-режиме) '
+        - ' '
+        - '&a&lСтихии:'
+        - '&6&l › &fСтихии привилегий &aниже '
+        - '&6&l › &fДоступ к стихии &aЛавы '
+        - ' '
+        - '&a&lВозможности:'
+        - '&6 • &fПрефикс в табе и чате &6&n[Маг Лавы]&a {PLAYER}'
+        - ' '
+        - '&6&l › &fТы можешь заприватить &a3 региона '
+        - '&6&l › &fМаксимальный приват &a60.000 блоков '
+        - '&6&l › &fТы можешь поставить &a4 точки дома '
+        - '&6&l › &fТы можешь выставить на аукцион &a10 предметов '
+        - '&6&l › &fТы можешь создать &a4 сборки стихий '
+        - '&6&l › &fДоход с убийств увеличен на &a40% '
+        - '&6&l › &fМаксимальное время АФК &a40 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_lava
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &6&n[Маг Лавы]&f закончилось!\n\
+        &f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n им н\
+        авсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его прям\
+        о сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+        amount: 1
+        display-name: '&6&n[Маг Лавы]&f — от &8&m299&f &a&n&l190&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&a&lКоманды:'
+        - '&6&l › &fКоманды привилегий &aниже'
+        - '&6&l › &fНабор Мага Лавы — &a&c(нету в тест-режиме) '
+        - '&6&l › &fCделать личную погоду — &a/pweather (sun/storm/clear) '
+        - '&6&l › &fОчистить свой инвентарь — &a/ci '
+        - '&6&l › &fПортативная наковальня — &a/anvil '
+        - '&6&l › &fСделать своё название сборкам — &a/b bind'
+        - '&6&l › &fСделать своё описание сборкам — &a/b bind'
+        - '&6&l › &fВыделяющиеся титулы &6Болин &fи &6Газан&f — &a&c(нету в тест-режиме) '
+        - ' '
+        - '&a&lСтихии:'
+        - '&6&l › &fСтихии привилегий &aниже '
+        - '&6&l › &fДоступ к стихии &aЛавы '
+        - ' '
+        - '&a&lВозможности:'
+        - '&6 • &fПрефикс в табе и чате &6&n[Маг Лавы]&a {PLAYER}'
+        - ' '
+        - '&6&l › &fТы можешь заприватить &a3 региона '
+        - '&6&l › &fМаксимальный приват &a60.000 блоков '
+        - '&6&l › &fТы можешь поставить &a4 точки дома '
+        - '&6&l › &fТы можешь выставить на аукцион &a10 предметов '
+        - '&6&l › &fТы можешь создать &a4 сборки стихий '
+        - '&6&l › &fДоход с убийств увеличен на &a40% '
+        - '&6&l › &fМаксимальное время АФК &a40 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    lfire:
+      display-name: '&c&n[Лорд Огня]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+        amount: 1
+        display-name: '&c&n[Лорд Огня]&f — от &8&m399&f &e&n&l290&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&e&lКоманды:'
+        - '&c&l › &fКоманды привилегий &eниже'
+        - '&c&l › &fНовый параметр дуэлей — &e/duel (ник) '
+        - '&c&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) '
+        - '&c&l › &fНабор Лорда Огня — &e&c(нету в тест-режиме) '
+        - '&c&l › &fПоставить варп — &e/setwarp '
+        - '&c&l › &fУдалить свой варп — &e/delwarp '
+        - '&c&l › &fСписок своих варпов — &e/warpmylist '
+        - '&c&l › &fПортативный эндер-сундук — &e/ec'
+        - '&c&l › &fПосмотреть когда игрок был онлайн — &e/seen'
+        - '&c&l › &fВыделяющиеся титулы &cЗуко &fи &cОзай&f — &e&c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&c&l › &fСтихии привилегий &eниже '
+        - '&c&l › &fДоступ к стихии &eОгня '
+        - '&c&l › &fДоступ к стихии &eМолнии '
+        - '&c&l › &fДоступ к &eспособностям Лорда Огня '
+        - ' '
+        - '&e&lВозможности:'
+        - '&c • &fПрефикс в табе и чате &c&n[Лорд Огня]&e {PLAYER}'
+        - '&c • &fМожно зайти на &eзаполненный сервер '
+        - ' '
+        - '&c&l › &fТы можешь заприватить &e3 региона '
+        - '&c&l › &fМаксимальный приват &e65.000 блоков '
+        - '&c&l › &fТы можешь поставить &e5 точки дома '
+        - '&c&l › &fТы можешь выставить на аукцион &e11 предметов '
+        - '&c&l › &fТы можешь поставить &e1 варп '
+        - '&c&l › &fТы можешь создать &e5 сборки стихий '
+        - '&c&l › &fТы можешь купить &e2 питомца '
+        - '&c&l › &fДоход с убийств увеличен на &e50% '
+        - '&c&l › &fМаксимальное время АФК &e50 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_lfire
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &c&n[Лорд Огня]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+        amount: 1
+        display-name: '&c&n[Лорд Огня]&f — от &8&m399&f &e&n&l290&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&e&lКоманды:'
+        - '&c&l › &fКоманды привилегий &eниже'
+        - '&c&l › &fНовый параметр дуэлей — &e/duel (ник) '
+        - '&c&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) '
+        - '&c&l › &fНабор Лорда Огня — &e&c(нету в тест-режиме) '
+        - '&c&l › &fПоставить варп — &e/setwarp '
+        - '&c&l › &fУдалить свой варп — &e/delwarp '
+        - '&c&l › &fСписок своих варпов — &e/warpmylist '
+        - '&c&l › &fПортативный эндер-сундук — &e/ec'
+        - '&c&l › &fПосмотреть когда игрок был онлайн — &e/seen'
+        - '&c&l › &fВыделяющиеся титулы &cЗуко &fи &cОзай&f — &e&c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&c&l › &fСтихии привилегий &eниже '
+        - '&c&l › &fДоступ к стихии &eОгня '
+        - '&c&l › &fДоступ к стихии &eМолнии '
+        - '&c&l › &fДоступ к &eспособностям Лорда Огня '
+        - ' '
+        - '&e&lВозможности:'
+        - '&c • &fПрефикс в табе и чате &c&n[Лорд Огня]&e {PLAYER}'
+        - '&c • &fМожно зайти на &eзаполненный сервер '
+        - ' '
+        - '&c&l › &fТы можешь заприватить &e3 региона '
+        - '&c&l › &fМаксимальный приват &e65.000 блоков '
+        - '&c&l › &fТы можешь поставить &e5 точки дома '
+        - '&c&l › &fТы можешь выставить на аукцион &e11 предметов '
+        - '&c&l › &fТы можешь поставить &e1 варп '
+        - '&c&l › &fТы можешь создать &e5 сборки стихий '
+        - '&c&l › &fТы можешь купить &e2 питомца '
+        - '&c&l › &fДоход с убийств увеличен на &e50% '
+        - '&c&l › &fМаксимальное время АФК &e50 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    blood:
+      display-name: '&4&n[Маг Крови]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+        amount: 1
+        display-name: '&4&n[Маг Крови]&f — от &8&m499&f &c&n&l350&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&c&lКоманды:'
+        - '&4&l › &fКоманды привилегий &cниже'
+        - '&4&l › &fДоступ к мини-питомцам — &c/petshop '
+        - '&4&l › &fУлучшенный набор в &cБитве Стихий (18:00 МСК) '
+        - '&4&l › &fНабор Мага Крови — &c&c(нету в тест-режиме) '
+        - '&4&l › &fПосмотреть эндер-сундук игрока — &c/ec (ник) '
+        - '&4&l › &fСкопировать способности игрока — &c/b copy (ник) '
+        - '&4&l › &fОтключить телепортации к себе — &c/tptoggle '
+        - '&4&l › &fУзнать идентификатор предмета — &c/dura'
+        - '&4&l › &fУзнать высоту над уровнем моря — &c/depth'
+        - '&4&l › &fВыделяющиеся титулы &4&lХама &fи &4&lЯкон&f — &c&c(нету в тест-режиме)'
+        - ' '
+        - '&c&lСтихии:'
+        - '&4&l › &fСтихии привилегий &cниже '
+        - '&4&l › &fДоступ к стихии &cКрови '
+        - ' '
+        - '&c&lВозможности:'
+        - '&4 • &fПрефикс в табе и чате &4&n[Маг Крови]&c {PLAYER}'
+        - '&4 • &fОповещение при входе на сервер '
+        - '&4 • &fМожно зайти на &cзаполненный сервер '
+        - ' '
+        - '&4&l › &fТы можешь заприватить &c3 региона '
+        - '&4&l › &fМаксимальный приват &c75.000 блоков '
+        - '&4&l › &fТы можешь поставить &c5 точек дома '
+        - '&4&l › &fТы можешь выставить на аукцион &c12 предметов '
+        - '&4&l › &fТы можешь поставить &c1 варп '
+        - '&4&l › &fТы можешь создать &c6 сборок стихий '
+        - '&4&l › &fТы можешь купить &c3 питомца '
+        - '&4&l › &fДоход с убийств увеличен на &c60% '
+        - '&4&l › &fМаксимальное время АФК &c60 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_blood
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &4&n[Маг Крови]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+        amount: 1
+        display-name: '&4&n[Маг Крови]&f — от &8&m499&f &c&n&l350&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&c&lКоманды:'
+        - '&4&l › &fКоманды привилегий &cниже'
+        - '&4&l › &fДоступ к мини-питомцам — &c/petshop '
+        - '&4&l › &fУлучшенный набор в &cБитве Стихий (18:00 МСК) '
+        - '&4&l › &fНабор Мага Крови — &c&c(нету в тест-режиме) '
+        - '&4&l › &fПосмотреть эндер-сундук игрока — &c/ec (ник) '
+        - '&4&l › &fСкопировать способности игрока — &c/b copy (ник) '
+        - '&4&l › &fОтключить телепортации к себе — &c/tptoggle '
+        - '&4&l › &fУзнать идентификатор предмета — &c/dura'
+        - '&4&l › &fУзнать высоту над уровнем моря — &c/depth'
+        - '&4&l › &fВыделяющиеся титулы &4&lХама &fи &4&lЯкон&f — &c&c(нету в тест-режиме)'
+        - ' '
+        - '&c&lСтихии:'
+        - '&4&l › &fСтихии привилегий &cниже '
+        - '&4&l › &fДоступ к стихии &cКрови '
+        - ' '
+        - '&c&lВозможности:'
+        - '&4 • &fПрефикс в табе и чате &4&n[Маг Крови]&c {PLAYER}'
+        - '&4 • &fОповещение при входе на сервер '
+        - '&4 • &fМожно зайти на &cзаполненный сервер '
+        - ' '
+        - '&4&l › &fТы можешь заприватить &c3 региона '
+        - '&4&l › &fМаксимальный приват &c75.000 блоков '
+        - '&4&l › &fТы можешь поставить &c5 точек дома '
+        - '&4&l › &fТы можешь выставить на аукцион &c12 предметов '
+        - '&4&l › &fТы можешь поставить &c1 варп '
+        - '&4&l › &fТы можешь создать &c6 сборок стихий '
+        - '&4&l › &fТы можешь купить &c3 питомца '
+        - '&4&l › &fДоход с убийств увеличен на &c60% '
+        - '&4&l › &fМаксимальное время АФК &c60 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    avatar:
+      display-name: '&b&n[Аватар]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+        amount: 1
+        display-name: '&b&n[Аватар]&f — от &8&m899&f &6&n&l650&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&6&lКоманды:'
+        - '&b&l › &fКоманды привилегий &6ниже'
+        - '&b&l › &fНовый параметр дуэлей — &6/duel (ник) '
+        - '&b&l › &fУлучшенный набор в &6Битве Стихий (18:00 МСК) '
+        - '&b&l › &fНабор Аватара — &6&c(нету в тест-режиме) '
+        - '&b&l › &fCелать питомцу разноцветное имя — &6/petname '
+        - '&b&l › &fТелепортация к месту смерти — &6/back '
+        - '&b&l › &fРТП к игрокам — &6/rtp near '
+        - '&b&l › &fПолучить голову игрока — &6/skull'
+        - '&b&l › &fПортативная мусорка — &6/trash'
+        - '&b&l › &fОтредактировать книгу — &6/book'
+        - '&b&l › &fВыделяющиеся титулы &b&lАанг &fи &b&lРоку&f — &6&c(нету в тест-режиме)'
+        - ' '
+        - '&6&lСтихии:'
+        - '&b&l › &fСтихии привилегий &6ниже '
+        - '&b&l › &fДоступ к &6способностям Аватара '
+        - ' '
+        - '&6&lВозможности:'
+        - '&b • &fПрефикс в табе и чате &b&n[Аватар]&6 {PLAYER}'
+        - '&b • &fОповещение при входе на сервер '
+        - '&b • &fМожно зайти на &6заполненный сервер '
+        - ' '
+        - '&b&l › &fТы можешь заприватить &64 региона '
+        - '&b&l › &fМаксимальный приват &6100.000 блоков '
+        - '&b&l › &fТы можешь поставить &66 точек дома '
+        - '&b&l › &fТы можешь выставить на аукцион &613 предметов '
+        - '&b&l › &fТы можешь поставить &62 варпа '
+        - '&b&l › &fТы можешь создать &67 сборок стихий '
+        - '&b&l › &fТы можешь купить &63 питомца '
+        - '&b&l › &fДоход с убийств увеличен на &670% '
+        - '&b&l › &fМаксимальное время АФК &680 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.avatar-global
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_avatar
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &b&n[Аватар]&f закончилось!\n\
+        &f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n им н\
+        авсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его прям\
+        о сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+        amount: 1
+        display-name: '&b&n[Аватар]&f — от &8&m899&f &6&n&l650&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&6&lКоманды:'
+        - '&b&l › &fКоманды привилегий &6ниже'
+        - '&b&l › &fНовый параметр дуэлей — &6/duel (ник) '
+        - '&b&l › &fУлучшенный набор в &6Битве Стихий (18:00 МСК) '
+        - '&b&l › &fНабор Аватара — &6&c(нету в тест-режиме) '
+        - '&b&l › &fCелать питомцу разноцветное имя — &6/petname '
+        - '&b&l › &fТелепортация к месту смерти — &6/back '
+        - '&b&l › &fРТП к игрокам — &6/rtp near '
+        - '&b&l › &fПолучить голову игрока — &6/skull'
+        - '&b&l › &fПортативная мусорка — &6/trash'
+        - '&b&l › &fОтредактировать книгу — &6/book'
+        - '&b&l › &fВыделяющиеся титулы &b&lАанг &fи &b&lРоку&f — &6&c(нету в тест-режиме)'
+        - ' '
+        - '&6&lСтихии:'
+        - '&b&l › &fСтихии привилегий &6ниже '
+        - '&b&l › &fДоступ к &6способностям Аватара '
+        - ' '
+        - '&6&lВозможности:'
+        - '&b • &fПрефикс в табе и чате &b&n[Аватар]&6 {PLAYER}'
+        - '&b • &fОповещение при входе на сервер '
+        - '&b • &fМожно зайти на &6заполненный сервер '
+        - ' '
+        - '&b&l › &fТы можешь заприватить &64 региона '
+        - '&b&l › &fМаксимальный приват &6100.000 блоков '
+        - '&b&l › &fТы можешь поставить &66 точек дома '
+        - '&b&l › &fТы можешь выставить на аукцион &613 предметов '
+        - '&b&l › &fТы можешь поставить &62 варпа '
+        - '&b&l › &fТы можешь создать &67 сборок стихий '
+        - '&b&l › &fТы можешь купить &63 питомца '
+        - '&b&l › &fДоход с убийств увеличен на &670% '
+        - '&b&l › &fМаксимальное время АФК &680 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    sdux:
+      display-name: '&a&n[Дух Света]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+        amount: 1
+        display-name: '&a&n[Дух Света]&f — от &8&m1299&f &e&n&l750&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&e&lКоманды:'
+        - '&a&l › &fКоманды привилегий &eниже'
+        - '&a&l › &fДоступ к уникальным питомцам — &e/petshop'
+        - '&a&l › &fПосмотреть инвентарь игрока — &e/invsee (ник)'
+        - '&a&l › &fНабор Духа Света — &e&c(нету в тест-режиме) '
+        - '&a&l › &fАвтопринятие запросов на тп — &e/tpauto (работает в PVP)'
+        - '&a&l › &fДоп. ежедневная награда — &e/reward '
+        - '&a&l › &fВыделяющийся титул &a&lРава&f — &e&c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&a&l › &fСтихии привилегий &eниже '
+        - '&a&l › &fДоступ к стихии &eДуха Света '
+        - ' '
+        - '&e&lВозможности:'
+        - '&a • &fПрефикс в табе и чате &a&n[Дух Света]&e {PLAYER}'
+        - '&a • &fОповещение при входе на сервер '
+        - '&a • &fМожно зайти на &eзаполненный сервер '
+        - ' '
+        - '&a&l › &fТы можешь заприватить &e5 регионов '
+        - '&a&l › &fМаксимальный приват &e125.000 блоков '
+        - '&a&l › &fТы можешь поставить &e7 точек дома '
+        - '&a&l › &fТы можешь выставить на аукцион &e14 предметов '
+        - '&a&l › &fТы можешь поставить &e3 варпа '
+        - '&a&l › &fТы можешь создать &e8 сборок стихий '
+        - '&a&l › &fТы можешь купить &e5 питомцев '
+        - '&a&l › &fДоход с убийств увеличен на &e80% '
+        - '&a&l › &fМаксимальное время АФК &e100 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.ldux-global
+      - moontitles.avatar-global
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_sdux
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &a&n[Дух Света]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+        amount: 1
+        display-name: '&a&n[Дух Света]&f — от &8&m1299&f &e&n&l750&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&e&lКоманды:'
+        - '&a&l › &fКоманды привилегий &eниже'
+        - '&a&l › &fДоступ к уникальным питомцам — &e/petshop'
+        - '&a&l › &fПосмотреть инвентарь игрока — &e/invsee (ник)'
+        - '&a&l › &fНабор Духа Света — &e&c(нету в тест-режиме) '
+        - '&a&l › &fАвтопринятие запросов на тп — &e/tpauto (работает в PVP)'
+        - '&a&l › &fДоп. ежедневная награда — &e/reward '
+        - '&a&l › &fВыделяющийся титул &a&lРава&f — &e&c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&a&l › &fСтихии привилегий &eниже '
+        - '&a&l › &fДоступ к стихии &eДуха Света '
+        - ' '
+        - '&e&lВозможности:'
+        - '&a • &fПрефикс в табе и чате &a&n[Дух Света]&e {PLAYER}'
+        - '&a • &fОповещение при входе на сервер '
+        - '&a • &fМожно зайти на &eзаполненный сервер '
+        - ' '
+        - '&a&l › &fТы можешь заприватить &e5 регионов '
+        - '&a&l › &fМаксимальный приват &e125.000 блоков '
+        - '&a&l › &fТы можешь поставить &e7 точек дома '
+        - '&a&l › &fТы можешь выставить на аукцион &e14 предметов '
+        - '&a&l › &fТы можешь поставить &e3 варпа '
+        - '&a&l › &fТы можешь создать &e8 сборок стихий '
+        - '&a&l › &fТы можешь купить &e5 питомцев '
+        - '&a&l › &fДоход с убийств увеличен на &e80% '
+        - '&a&l › &fМаксимальное время АФК &e100 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    ddux:
+      display-name: '&0&n[Дух Тьмы]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+        amount: 1
+        display-name: '&0&n[Дух Тьмы]&f - от &m1499&f &8&n&l1090&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&7&lКоманды:'
+        - '&0&l › &fКоманды привилегий &8ниже'
+        - '&0&l › &fНовый параметр дуэлей — &8/duel (ник) '
+        - '&0&l › &fУлучшенный набор в &8Битве Стихий (18:00 МСК) '
+        - '&0&l › &fНабор Духа Тьмы — &8&c(нету в тест-режиме) '
+        - '&0&l › &fЛетать без ограничений — &8/fly '
+        - '&0&l › &fНайти игроков по близости — &8/near '
+        - '&0&l › &fВыделяющийся титул &0&lВату&f — &8&c(нету в тест-режиме)'
+        - ' '
+        - '&7&lСтихии:'
+        - '&0&l › &fСтихии привилегий &8ниже '
+        - '&0&l › &fДоступ к стихии &8Духа Тьмы '
+        - ' '
+        - '&7&lВозможности:'
+        - '&0 • &fПрефикс в табе и чате &0&n[Дух Тьмы]&8 {PLAYER}'
+        - '&0 • &fОповещение при входе на сервер '
+        - '&0 • &fМожно зайти на &8заполненный сервер '
+        - ' '
+        - '&0&l › &fТы можешь заприватить &86 регионов '
+        - '&0&l › &fМаксимальный приват &8150.000 блоков '
+        - '&0&l › &fТы можешь поставить &88 точек дома '
+        - '&0&l › &fТы можешь выставить на аукцион &815 предметов '
+        - '&0&l › &fТы можешь поставить &84 варпа '
+        - '&0&l › &fТы можешь создать &89 сборок стихий '
+        - '&0&l › &fТы можешь купить &88 питомцев '
+        - '&0&l › &fДоход с убийств увеличен на &890% '
+        - '&0&l › &fМаксимальное время АФК &8175 минут '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.ddux-global
+      - moontitles.ldux-global
+      - moontitles.avatar-global
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_ddux
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &0&n[Дух Тьмы]&f закончилось!\n\
+        &f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n им н\
+        авсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его прям\
+        о сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+        amount: 1
+        display-name: '&0&n[Дух Тьмы]&f - от &m1499&f &8&n&l1090&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&7&lКоманды:'
+        - '&0&l › &fКоманды привилегий &8ниже'
+        - '&0&l › &fНовый параметр дуэлей — &8/duel (ник) '
+        - '&0&l › &fУлучшенный набор в &8Битве Стихий (18:00 МСК) '
+        - '&0&l › &fНабор Духа Тьмы — &8&c(нету в тест-режиме) '
+        - '&0&l › &fЛетать без ограничений — &8/fly '
+        - '&0&l › &fНайти игроков по близости — &8/near '
+        - '&0&l › &fВыделяющийся титул &0&lВату&f — &8&c(нету в тест-режиме)'
+        - ' '
+        - '&7&lСтихии:'
+        - '&0&l › &fСтихии привилегий &8ниже '
+        - '&0&l › &fДоступ к стихии &8Духа Тьмы '
+        - ' '
+        - '&7&lВозможности:'
+        - '&0 • &fПрефикс в табе и чате &0&n[Дух Тьмы]&8 {PLAYER}'
+        - '&0 • &fОповещение при входе на сервер '
+        - '&0 • &fМожно зайти на &8заполненный сервер '
+        - ' '
+        - '&0&l › &fТы можешь заприватить &86 регионов '
+        - '&0&l › &fМаксимальный приват &8150.000 блоков '
+        - '&0&l › &fТы можешь поставить &88 точек дома '
+        - '&0&l › &fТы можешь выставить на аукцион &815 предметов '
+        - '&0&l › &fТы можешь поставить &84 варпа '
+        - '&0&l › &fТы можешь создать &89 сборок стихий '
+        - '&0&l › &fТы можешь купить &88 питомцев '
+        - '&0&l › &fДоход с убийств увеличен на &890% '
+        - '&0&l › &fМаксимальное время АФК &8175 минут '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+    great:
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.great-global
+      - moontitles.ddux-global
+      - moontitles.ldux-global
+      - moontitles.avatar-global
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - test_great
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &c&n[Великий]&f закончилось!\n\
+        &f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n им н\
+        авсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его прям\
+        о сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      display-name: '&c&n[Великий]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+        amount: 1
+        display-name: '&c&n[Великий]&f — от &8&m2999&f &b&n&l1790&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&b&lКоманды:'
+        - '&c&l › &fКоманды привилегий &bниже'
+        - '&c&l › &fДоступ к питомцу Иссушитель — &b/petshop'
+        - '&c&l › &fНовый параметр дуэлей — &b/duel (ник) '
+        - '&c&l › &fУлучшенный набор в &bБитве Стихий (18:00 МСК) '
+        - '&c&l › &fНабор Великого  — &b&c(нету в тест-режиме) '
+        - '&c&l › &fВыдать стихию игроку — &c(нету в тест-режиме) '
+        - '&c&l › &fВосстановить голод — &b/feed '
+        - '&c&l › &fПочинить любую вещь — &b/repair (КД 30 минут) '
+        - '&c&l › &fНаписать в чат &nподчёркнутым&f — &b&&bnТекст'
+        - '&c&l › &fНаписать в чат &lжирным&f — &b&&blТекст'
+        - '&c&l › &fНаписать в чат &mзачёркнутым&f — &b&&bmТекст'
+        - '&c&l › &f&bДоступ к флагу в регионе — &cdangerous-magic '
+        - '&c&l › &f&b/rg flag [название РГ] dangerous-magic allow '
+        - '&c&l › &f&bФлаг даёт доступ использовать магию в рг каждому! '
+        - '&c&l › &fВыделяющийся титул &d&lМОМО&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&b&lСтихии:'
+        - '&c&l › &fСтихии привилегий &bниже '
+        - '&c&l › &fДоступ к стихии &bЭнергии '
+        - ' '
+        - '&b&lВозможности:'
+        - '&c • &fПрефикс в табе и чате &c&n[Великий]&b {PLAYER}'
+        - '&c • &fОповещение при входе на сервер '
+        - '&c • &fМожно зайти на &bзаполненный сервер '
+        - ' '
+        - '&c&l › &fТы можешь заприватить &b8 регионов '
+        - '&c&l › &fМаксимальный приват &b200.000 блоков '
+        - '&c&l › &fТы можешь поставить &b10 точек дома '
+        - '&c&l › &fТы можешь выставить на аукцион &b20 предметов '
+        - '&c&l › &fТы можешь поставить &b6 варпов '
+        - '&c&l › &fТы можешь создать &b9 сборок стихий '
+        - '&c&l › &fТы можешь купить &b12 питомцев '
+        - '&c&l › &fДоход с убийств увеличен на &b100% '
+        - '&c&l › &fМаксимальное время АФК &b350 минут '
+        - '&c&l › &fСтихию можно выдать максимум &b4 игрокам '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+        amount: 1
+        display-name: '&c&n[Великий]&f — от &8&m2999&f &b&n&l1790&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&b&lКоманды:'
+        - '&c&l › &fКоманды привилегий &bниже'
+        - '&c&l › &fДоступ к питомцу Иссушитель — &b/petshop'
+        - '&c&l › &fНовый параметр дуэлей — &b/duel (ник) '
+        - '&c&l › &fУлучшенный набор в &bБитве Стихий (18:00 МСК) '
+        - '&c&l › &fНабор Великого  — &b&c(нету в тест-режиме) '
+        - '&c&l › &fВыдать стихию игроку — &c(нету в тест-режиме) '
+        - '&c&l › &fВосстановить голод — &b/feed '
+        - '&c&l › &fПочинить любую вещь — &b/repair (КД 30 минут) '
+        - '&c&l › &fНаписать в чат &nподчёркнутым&f — &b&&bnТекст'
+        - '&c&l › &fНаписать в чат &lжирным&f — &b&&blТекст'
+        - '&c&l › &fНаписать в чат &mзачёркнутым&f — &b&&bmТекст'
+        - '&c&l › &f&bДоступ к флагу в регионе — &cdangerous-magic '
+        - '&c&l › &f&b/rg flag [название РГ] dangerous-magic allow '
+        - '&c&l › &f&bФлаг даёт доступ использовать магию в рг каждому! '
+        - '&c&l › &fВыделяющийся титул &d&lМОМО&f — &c(нету в тест-режиме)'
+        - ' '
+        - '&b&lСтихии:'
+        - '&c&l › &fСтихии привилегий &bниже '
+        - '&c&l › &fДоступ к стихии &bЭнергии '
+        - ' '
+        - '&b&lВозможности:'
+        - '&c • &fПрефикс в табе и чате &c&n[Великий]&b {PLAYER}'
+        - '&c • &fОповещение при входе на сервер '
+        - '&c • &fМожно зайти на &bзаполненный сервер '
+        - ' '
+        - '&c&l › &fТы можешь заприватить &b8 регионов '
+        - '&c&l › &fМаксимальный приват &b200.000 блоков '
+        - '&c&l › &fТы можешь поставить &b10 точек дома '
+        - '&c&l › &fТы можешь выставить на аукцион &b20 предметов '
+        - '&c&l › &fТы можешь поставить &b6 варпов '
+        - '&c&l › &fТы можешь создать &b9 сборок стихий '
+        - '&c&l › &fТы можешь купить &b12 питомцев '
+        - '&c&l › &fДоход с убийств увеличен на &b100% '
+        - '&c&l › &fМаксимальное время АФК &b350 минут '
+        - '&c&l › &fСтихию можно выдать максимум &b4 игрокам '
+        flags: []
+        enchantments: {}
+    theruler:
+      display-name: '&4&n[Властитель]&f'
+      item:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+        amount: 1
+        display-name: '&4&n[Властитель]&f — от &8&m4990&f &e&n&l2990&f р.'
+        lore:
+        - '&eВремя на испытание доната:&f &f&l&n{TIME}'
+        - ' '
+        - '&e&lКоманды:'
+        - '&4&l › &fКоманды привилегий &eниже'
+        - '&4&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) '
+        - '&4&l › &fНабор Властителя — &c(нету в тест-режиме) '
+        - '&4&l › &fВыдать донат игроку — &c(нету в тест-режиме) '
+        - '&4&l › &fПочинить все вещи в инвентаре — &e/repair all (КД 60 минут) '
+        - '&4&l › &fСекретный чат Властителей — &e/cr '
+        - '&4&l › &fНакормить другого игрока — &e/feed (ник) '
+        - '&4&l › &fСлежка за личными сообщениями игроков — &e/socialspy '
+        - '&4&l › &fСделать фейковый ник — &e/nick (ник) '
+        - '&4&l › &fОтключить фейковый ник — &e/nick off '
+        - '&4&l › &fУзнать твинки игрока — &e/alts (ник)'
+        - '&4&l › &fСделать объявление на весь сервер — &c(нету в тест-режиме)'
+        - '&4&l › &fВыделяющиеся титулы &4&lВЛАСТЬ&f, &e&lГОСПОДИН&f и &d&lДЕСПОТ&f
+          — &c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&4&l › &fСтихии привилегий &eниже '
+        - '&4&l › &fДоступ к &eулучшенным способностям Властителя '
+        - ' '
+        - '&e&lВозможности:'
+        - '&4 • &fПрефикс в табе и чате &4&n[Властитель]&e {PLAYER}'
+        - '&4 • &fОповещение при входе на сервер '
+        - '&4 • &fМожно зайти на &eзаполненный сервер '
+        - '&4 • &fЕсли тебя убьют, с тебя &eне выпадут монеты'
+        - '&4 • &fНету задержки на &eчат, клан-чат и ЛС'
+        - ' '
+        - '&4&l › &fТы можешь заприватить &e100 регионов '
+        - '&4&l › &fМаксимальный приват &e500.000 блоков '
+        - '&4&l › &fТы можешь поставить &e100 точек дома '
+        - '&4&l › &fТы можешь выставить на аукцион &e100 предметов '
+        - '&4&l › &fТы можешь поставить &e100 варпов '
+        - '&4&l › &fТы можешь создать &e9 сборок стихий '
+        - '&4&l › &fТы можешь купить &e20 питомцев '
+        - '&4&l › &fДоход с убийств увеличен на &e150% '
+        - '&4&l › &fМаксимальное время АФК &eнеограниченно '
+        - '&4&l › &fСтихию можно выдать максимум &e10 игрокам '
+        - '&4&l › &fДонат можно выдать максимум &e2 игрокам '
+        - ' '
+        - '&a▶ Кликни, чтобы начать тестирование этого доната. '
+        flags:
+        - HIDE_ATTRIBUTES
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        enchantments: {}
+        stored-enchantments: {}
+      anti-permissions:
+      - kit.water.yes
+      - kit.chi.yes
+      - kit.earth.yes
+      - kit.default.yes
+      - kit.air.yes
+      - kit.lava.yes
+      - kit.lfire.yes
+      - kit.blood.yes
+      - kit.avatar.yes
+      - kit.sdux.yes
+      - kit.ddux.yes
+      - kit.great.yes
+      - kit.theruler.yes
+      - ElementGrant.grant.give
+      - ElementGrant.donate.give
+      - moontitles.theruler-global
+      - moontitles.great-global
+      - moontitles.ddux-global
+      - moontitles.ldux-global
+      - moontitles.avatar-global
+      - moontitles.blood-global
+      - moontitles.lfire-global
+      - moontitles.lava-global
+      - moontitles.air-global
+      - moontitles.earth-global
+      - moontitles.chi-global
+      - moontitles.water-global
+      - bca.broadcast
+      - chatex.antispam.bypass
+      - test_theruler
+      max-test-time: 2100000
+      end-test-message: "&7┏\n&f\n Испытание доната &4&n[Властитель]&f закончилось\
+        !\n&f\n Уверены, что тебе &dпонравилось&f! Теперь тебе пора завладеть \n и\
+        м навсегда и использовать его на &cполную&f мощность! \n&f\n Покупай его п\
+        рямо сейчас: &b&l&nEcDonate.ru&f &e(кликни сюда)\n&f\n&7┗"
+      end-test-title:
+        enabled: true
+        title: Испытание доната закончилось
+        subtitle: <yellow>Загляни в чат!
+        times:
+          fade-in: 10 мсек
+          stay: 3 сек
+          fade-out: 20 мсек
+      item-weight:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+        amount: 1
+        display-name: '&4&n[Властитель]&f — от &8&m4990&f &e&n&l2990&f р.'
+        lore:
+        - '&c✘ Ты уже имеешь этот донат, его не получится испытать!'
+        - ' '
+        - '&e&lКоманды:'
+        - '&4&l › &fКоманды привилегий &eниже'
+        - '&4&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) '
+        - '&4&l › &fНабор Властителя — &e&c(нету в тест-режиме) '
+        - '&4&l › &fВыдать донат игроку — &e&c(нету в тест-режиме) '
+        - '&4&l › &fПочинить все вещи в инвентаре — &e/repair all (КД 60 минут) '
+        - '&4&l › &fСекретный чат Властителей — &e/cr '
+        - '&4&l › &fНакормить другого игрока — &e/feed (ник) '
+        - '&4&l › &fСлежка за личными сообщениями игроков — &e/socialspy '
+        - '&4&l › &fСделать фейковый ник — &e/nick (ник) '
+        - '&4&l › &fОтключить фейковый ник — &e/nick off '
+        - '&4&l › &fУзнать твинки игрока — &e/alts (ник)'
+        - '&4&l › &fСделать объявление на весь сервер — &c(нету в тест-режиме)'
+        - '&4&l › &fВыделяющиеся титулы &4&lВЛАСТЬ&f, &e&lГОСПОДИН&f и &d&lДЕСПОТ&f
+          — &c(нету в тест-режиме)'
+        - ' '
+        - '&e&lСтихии:'
+        - '&4&l › &fСтихии привилегий &eниже '
+        - '&4&l › &fДоступ к &eулучшенным способностям Властителя '
+        - ' '
+        - '&e&lВозможности:'
+        - '&4 • &fПрефикс в табе и чате &4&n[Властитель]&e {PLAYER}'
+        - '&4 • &fОповещение при входе на сервер '
+        - '&4 • &fМожно зайти на &eзаполненный сервер '
+        - '&4 • &fЕсли тебя убьют, с тебя &eне выпадут монеты'
+        - '&4 • &fНету задержки на &eчат, клан-чат и ЛС'
+        - ' '
+        - '&4&l › &fТы можешь заприватить &e100 регионов '
+        - '&4&l › &fМаксимальный приват &e500.000 блоков '
+        - '&4&l › &fТы можешь поставить &e100 точек дома '
+        - '&4&l › &fТы можешь выставить на аукцион &e100 предметов '
+        - '&4&l › &fТы можешь поставить &e100 варпов '
+        - '&4&l › &fТы можешь создать &e9 сборок стихий '
+        - '&4&l › &fТы можешь купить &e20 питомцев '
+        - '&4&l › &fДоход с убийств увеличен на &e150% '
+        - '&4&l › &fМаксимальное время АФК &eнеограниченно '
+        - '&4&l › &fСтихию можно выдать максимум &e10 игрокам '
+        - '&4&l › &fДонат можно выдать максимум &e2 игрокам '
+        flags: []
+        enchantments: {}
+      blocked-commands: []
+  addition-test-time: 300000
+  testing-inform-cooldown: 240000
+  buying-inform-cooldown: 30000
+  enable-buy-inform: false
+  max-buy-inform-count: 3
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <red>Игрок не найден!
+  multi-account-detected: <red>Извините, но похоже что Вы уже тестировали донат на
+    другом аккаунте!
+  test-donate-started: <white>Вы <green>успешно<white> начали тестировать донат {NAME}<white>.
+  test-donate-started-title:
+    enabled: true
+    title: Вы начали тестировать донат
+    subtitle: '{NAME}'
+    times:
+      fade-in: 10 мсек
+      stay: 3 сек
+      fade-out: 20 мсек
+  test-donate-testing: <white>Тестирование доната {NAME} закончится через <yellow>{TIME}<white>.
+  test-donate-testing-title:
+    enabled: true
+    title: Испытание доната {NAME}
+    subtitle: 'осталось: <yellow>{TIME}'
+    times:
+      fade-in: 10 мсек
+      stay: 3 сек
+      fade-out: 20 мсек
+  test-donate-buy: <gold>Купите донат {NAME}!
+  test-donate-buy-title:
+    enabled: true
+    title: Купите донат
+    subtitle: '{NAME}'
+    times:
+      fade-in: 10 мсек
+      stay: 3 сек
+      fade-out: 20 мсек
+  donate-give-prohibition: <red>Извините, но Вы не можете выдавать донат во время
+    тестирования!
+  grant-give-prohibition: <red>Извините, но Вы не можете выдавать стихию во время
+    тестирования!
+  blocked-command: <red>Извините, но эта команда недоступна во время тестирования!
+  need-play-time: <red>Вам нужно наиграть ещё {TIME}!
+require-play-time-minutes: 180

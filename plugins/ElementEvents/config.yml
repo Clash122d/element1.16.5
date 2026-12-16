@@ -1,0 +1,2507 @@
+events:
+  minute-start: 0
+  online-start: 30
+  finish-timeout: 3
+  blacklist-commands:
+  - /heal
+  - /eheal
+  - /essentials:heal
+  - /essentials:eheal
+  - /tpaccept
+  - /etpaccept
+  - /tpyes
+  - /etpyes
+  - /essentials:tpaccept
+  - /essentials:etpaccept
+  - /essentials:tpyes
+  - /essentials:etpyes
+  - /tpahere
+  - /etpahere
+  - /essentials:tpahere
+  - /essentials:etpahere
+  - /back
+  - /eback
+  - /return
+  - /ereturn
+  - /essentials:back
+  - /essentials:eback
+  - /essentials:return
+  - /essentials:ereturn
+  - /sethome
+  - /esethome
+  - /createhome
+  - /ecreatehome
+  - /essentials:sethome
+  - /essentials:esethome
+  - /essentials:createhome
+  - /essentials:ecreatehome
+  - /spawn
+  - /espawn
+  - /essentials:spawn
+  - /essentials:espawn
+  - /vault
+  - /pv
+  - /playervaults
+  - /playervaults:vault
+  - /playervaults:chest
+  - /playervaults:pv
+  - /playervaults:playervaults
+  - /teleport
+  - /tpa
+  - /tpo
+  - /tp
+  - /fly
+  - /gamemode
+  - //wand
+  - /home
+  - /logout
+  - /rtp
+  - /tpr
+  - /g
+  - /guild
+  - /guilds
+  - /warp
+  - /warps
+  - /call
+  - /etpa
+  - /ehome
+  - /etp
+  - /ecall
+  - /efly
+  - /to
+  - /ewarp
+  - /ewarps
+  - /setwarp
+  - /warpset
+  - /esetwarp
+  - /ecreatewarp
+  - /createwarp
+  - /essentials:ecreatewarp
+  - /essentials:createwarp
+  - /essentials:esetwarp
+  - /essentials:setwarp
+  - /ehomes
+  - /homes
+  - /god
+  - /egod
+  - /clan home
+  - /c home
+  - /clan recall
+  - /c recall
+  - /kit
+  - /ekit
+  - /kits
+  - /ekits
+  - /essentials:kit
+  - /essentials:ekit
+  - /essentials:kits
+  - /essentials:ekits
+  - /enderchest
+  - /echest
+  - /eechest
+  - /eenderchest
+  - /endersee
+  - /eendersee
+  - /ec
+  - /eec
+  - /essentials:enderchest
+  - /essentials:echest
+  - /essentials:eechest
+  - /essentials:eenderchest
+  - /essentials:endersee
+  - /essentials:eendersee
+  - /essentials:ec
+  - /essentials:eec
+  - /ah
+  - /auction
+  - /auctions
+  - /auctionhouse
+  - /pa
+  - /playerauction
+  - /duel
+  - /duels
+  king-of-the-hill:
+    display-name: <underlined><bold><dark_green>Царь Горы ◈
+    rewards:
+    - eea reward main {PLAYER}
+    start-countdown: 300
+    inform-start-on-seconds:
+    - 180
+    - 60
+    - 30
+    - 10
+    timeout: 600
+    inform-timeout-on-seconds:
+    - 300
+    - 180
+    - 60
+    - 30
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    seconds-on-hill: 30
+    top-size: 5
+    top-text: <green>#{NUMBER} Место:<white> {PLAYER} — <yellow>{SECONDS}<white> секунд!
+    custom-top-text:
+    - <yellow>Первый, кто простоит на горе 30 секунд – <underlined>ПОБЕДИТ!
+    - ''
+    - <bold><red>⇩</red></bold><white> Время игроков в этом ивенте <bold><red>⇩
+    action-bar: 'Ваше время на горе: <yellow>{SECONDS}<white> секунд.'
+    items:
+      14:
+        material: EMERALD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      15:
+        material: IRON_INGOT
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      16:
+        material: ARROW
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      17:
+        material: POTION
+        amount: 7
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+    arenas:
+      arena_koth_1:
+        hill-location:
+          world: pvp
+          x: -50.5
+          y: 59.0
+          z: 526.5
+        hill-radius: 2.0
+        holograms:
+        - world: pvp
+          x: -50.5
+          y: 62.5
+          z: 529.5
+        - world: pvp
+          x: -43.5
+          y: 41.5
+          z: 538.5
+        - world: pvp
+          x: -63.5
+          y: 41.5
+          z: 517.5
+        region:
+          min:
+            world: pvp
+            x: -97
+            y: 27
+            z: 478
+          max:
+            world: pvp
+            x: -2
+            y: 130
+            z: 573
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -68.5
+            y: 39.0
+            z: 526.5
+          direction:
+            yaw: 270.0
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -61.5
+            y: 39.0
+            z: 536.5
+          direction:
+            yaw: -131.0
+            pitch: 0.0
+        - position:
+            world: pvp
+            x: -39.5
+            y: 39.0
+            z: 538.5
+          direction:
+            yaw: -221.5
+            pitch: 0.0
+        - position:
+            world: pvp
+            x: -34.5
+            y: 39.0
+            z: 526.5
+          direction:
+            yaw: -270.0
+            pitch: 0.0
+        - position:
+            world: pvp
+            x: -38.5
+            y: 39.0
+            z: 514.5
+          direction:
+            yaw: -314.8999938964844
+            pitch: 0.0
+        - position:
+            world: pvp
+            x: -50.5
+            y: 39.0
+            z: 507.5
+          direction:
+            yaw: -0.0
+            pitch: 0.0
+        - position:
+            world: pvp
+            x: -64.5
+            y: 39.0
+            z: 512.5
+          direction:
+            yaw: -45.0
+            pitch: -0.0
+      arena_koth_2:
+        hill-location:
+          world: pvp
+          x: -266.5
+          y: 57.0
+          z: 526.5
+        hill-radius: 2.0
+        holograms:
+        - world: pvp
+          x: -266.5
+          y: 62.5
+          z: 529.5
+        - world: pvp
+          x: -252.5
+          y: 41.5
+          z: 513.5
+        - world: pvp
+          x: -280.5
+          y: 41.5
+          z: 539.5
+        region:
+          min:
+            world: pvp
+            x: -316
+            y: 27
+            z: 477
+          max:
+            world: pvp
+            x: -217
+            y: 129
+            z: 575
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -266.5
+            y: 37.0
+            z: 550.5
+          direction:
+            yaw: -180.0908203125
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -250.5
+            y: 37.0
+            z: 542.5
+          direction:
+            yaw: -226.1949462890625
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -242.5
+            y: 37.0
+            z: 526.5
+          direction:
+            yaw: -270.0
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -251.5
+            y: 37.0
+            z: 511.5
+          direction:
+            yaw: -315.4007568359375
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -266.5
+            y: 37.0
+            z: 502.5
+          direction:
+            yaw: -0.0
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -280.5
+            y: 37.0
+            z: 512.5
+          direction:
+            yaw: -45.102783203125
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -290.5
+            y: 37.0
+            z: 526.5
+          direction:
+            yaw: -90.700927734375
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -281.5
+            y: 37.0
+            z: 541.5
+          direction:
+            yaw: -135.543701171875
+            pitch: -0.0
+      arena_koth_3:
+        hill-location:
+          world: pvp
+          x: -498.5
+          y: 58.0
+          z: 525.5
+        hill-radius: 2.0
+        holograms:
+        - world: pvp
+          x: -498.5
+          y: 62.5
+          z: 522.5
+        - world: pvp
+          x: -507.5
+          y: 41.5
+          z: 534.5
+        - world: pvp
+          x: -489.5
+          y: 41.5
+          z: 516.5
+        region:
+          min:
+            world: pvp
+            x: -548
+            y: 27
+            z: 477
+          max:
+            world: pvp
+            x: -451
+            y: 129
+            z: 574
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -498.5
+            y: 38.0
+            z: 549.5
+          direction:
+            yaw: -180.48516845703125
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -483.5
+            y: 38.0
+            z: 540.5
+          direction:
+            yaw: -225.3369140625
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -474.5
+            y: 38.0
+            z: 525.5
+          direction:
+            yaw: -270.1846923828125
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -483.5
+            y: 38.0
+            z: 510.5
+          direction:
+            yaw: -315.17919921875
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -498.5
+            y: 38.0
+            z: 500.5
+          direction:
+            yaw: -0.0
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -513.5
+            y: 38.0
+            z: 510.5
+          direction:
+            yaw: -45.17767333984375
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -522.5
+            y: 38.0
+            z: 525.5
+          direction:
+            yaw: -90.0255126953125
+            pitch: -0.0
+        - position:
+            world: pvp
+            x: -513.5
+            y: 38.0
+            z: 540.5
+          direction:
+            yaw: -134.725830078125
+            pitch: -0.0
+    boss-bar:
+      text: <white>Ивент начнется через <yellow>{SECONDS}<white> секунд
+      bar-color: GREEN
+      bar-style: SEGMENTED_20
+    on-start-message: "<gray>╭\n <white>Вы находитесь на ивенте <dark_green>Царь Г\
+      оры<white>!\n Ваша задача самым <dark_green>первым<white> простоять ровно\n\
+      \ <dark_green>30 секунд<white> на вершине горы в центре карты.\n \n Победите\
+      ль получает шалкер с <dark_green>ценными<white> наградами!\n<gray>╰"
+    abilities-blacklist:
+    - AirShied
+    - Shelter
+    - AirFlow
+    - DragonsScales
+    - Tornado
+    - PowerVines
+  stay-alive:
+    display-name: <underlined><bold><red>Остаться в Живых ☠
+    rewards:
+    - eea reward main {PLAYER}
+    start-countdown: 300
+    inform-start-on-seconds:
+    - 180
+    - 60
+    - 30
+    - 10
+    timeout: 600
+    inform-timeout-on-seconds:
+    - 300
+    - 180
+    - 60
+    - 30
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    items:
+      14:
+        material: EMERALD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      15:
+        material: IRON_INGOT
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      16:
+        material: ARROW
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      17:
+        material: POTION
+        amount: 7
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+    arenas:
+      arena_sa_1:
+        spawn-region:
+          min:
+            world: pvp
+            x: -202
+            y: 188
+            z: 1194
+          max:
+            world: pvp
+            x: -156
+            y: 188
+            z: 1294
+        region:
+          min:
+            world: pvp
+            x: -203
+            y: 181
+            z: 1193
+          max:
+            world: pvp
+            x: -155
+            y: 207
+            z: 1295
+        spawn-locations: []
+      arena_sa_2:
+        spawn-region:
+          min:
+            world: pvp
+            x: -353
+            y: 178
+            z: 1175
+          max:
+            world: pvp
+            x: -307
+            y: 178
+            z: 1275
+        region:
+          min:
+            world: pvp
+            x: -354
+            y: 171
+            z: 1174
+          max:
+            world: pvp
+            x: -306
+            y: 197
+            z: 1276
+        spawn-locations: []
+      arena_sa_3:
+        spawn-region:
+          min:
+            world: pvp
+            x: -514
+            y: 149
+            z: 1187
+          max:
+            world: pvp
+            x: -468
+            y: 149
+            z: 1287
+        region:
+          min:
+            world: pvp
+            x: -515
+            y: 142
+            z: 1186
+          max:
+            world: pvp
+            x: -467
+            y: 168
+            z: 1288
+        spawn-locations: []
+    boss-bar:
+      text: <white>Ивент начнется через <yellow>{SECONDS}<white> секунд
+      bar-color: RED
+      bar-style: SEGMENTED_20
+    on-start-message: "<gray>╭\n <white>Вы находитесь на ивенте <red>Остаться в Жи\
+      вых<white>!\n Ваша задача <red>остаться<white> самым последним живым игроком\
+      \ на карте!\n \n Победитель получает шалкер с <red>ценными<white> наградами\
+      !\n<gray>╰"
+    abilities-blacklist: []
+  pig-racing:
+    display-name: <underlined><bold><gold>Охотник ☋
+    bat-name: <red>Зверь
+    rewards:
+    - eea reward main {PLAYER}
+    start-countdown: 300
+    inform-start-on-seconds:
+    - 180
+    - 60
+    - 30
+    - 10
+    timeout: 600
+    inform-timeout-on-seconds:
+    - 300
+    - 180
+    - 60
+    - 30
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    bat-spawn-time: 120
+    bat-kill-to-win: 5
+    bat-effect-amplifier: 2
+    bat-respawn-radius-on-kill: 15
+    bat-max-height: 3
+    bat-killed-message: '<gold>Зверь был убит игроком <bold>{PLAYER}</bold></gold><gold>!
+      Он убил уже: <bold>{KILLS}'
+    new-bat-spawned-message: <gold>Новый зверь был заспавнен. Успей его убить!
+    action-bar: 'Вы убили зверей: <gray>{KILLS}<white> из <yellow>{KILLS_TO_WIN}<white>.'
+    items:
+      14:
+        material: EMERALD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      15:
+        material: IRON_INGOT
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      16:
+        material: ARROW
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+      17:
+        material: POTION
+        amount: 7
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+    arenas:
+      arena_hunter_1:
+        bat-spawn-region:
+          min:
+            world: pvp
+            x: -760
+            y: 29
+            z: 605
+          max:
+            world: pvp
+            x: -738
+            y: 35
+            z: 635
+        region:
+          min:
+            world: pvp
+            x: -806
+            y: 7
+            z: 570
+          max:
+            world: pvp
+            x: -708
+            y: 88
+            z: 668
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -780.6052038728776
+            y: 20.0
+            z: 633.4916727558851
+          direction:
+            yaw: -121.5185546875
+            pitch: 0.29994601011276245
+        - position:
+            world: pvp
+            x: -780.0048339142218
+            y: 20.0
+            z: 627.3222008236315
+          direction:
+            yaw: -102.91748046875
+            pitch: -4.950071811676025
+        - position:
+            world: pvp
+            x: -779.5616489403798
+            y: 19.0
+            z: 611.3982024146426
+          direction:
+            yaw: -76.220703125
+            pitch: -9.450067520141602
+        - position:
+            world: pvp
+            x: -777.7274201449256
+            y: 18.0
+            z: 607.0394115188136
+          direction:
+            yaw: -69.31689453125
+            pitch: -8.700057029724121
+        - position:
+            world: pvp
+            x: -771.3659137055415
+            y: 17.0
+            z: 599.2100889858481
+          direction:
+            yaw: -49.5224609375
+            pitch: -14.850059509277344
+        - position:
+            world: pvp
+            x: -769.2325596527061
+            y: 18.0
+            z: 594.525157548762
+          direction:
+            yaw: -40.06689453125
+            pitch: -14.25006103515625
+        - position:
+            world: pvp
+            x: -759.6513354306888
+            y: 19.0
+            z: 588.5202931181226
+          direction:
+            yaw: -25.224609375
+            pitch: -9.90002155303955
+        - position:
+            world: pvp
+            x: -752.9345464529089
+            y: 18.0
+            z: 592.6993094892416
+          direction:
+            yaw: -17.42626953125
+            pitch: -21.450010299682617
+        - position:
+            world: pvp
+            x: -747.3698242693252
+            y: 19.0
+            z: 592.3016602631558
+          direction:
+            yaw: -359.57666015625
+            pitch: -10.949999809265137
+        - position:
+            world: pvp
+            x: -740.1912095980546
+            y: 20.0
+            z: 593.6650387860116
+          direction:
+            yaw: -342.77783203125
+            pitch: -4.050001621246338
+        - position:
+            world: pvp
+            x: -736.5275050670731
+            y: 20.0
+            z: 596.6064046876519
+          direction:
+            yaw: -330.47998046875
+            pitch: -11.550002098083496
+        - position:
+            world: pvp
+            x: -724.6364057221706
+            y: 22.0
+            z: 605.7619868330917
+          direction:
+            yaw: -299.1416015625
+            pitch: -7.349977016448975
+        - position:
+            world: pvp
+            x: -724.6174931198866
+            y: 22.0
+            z: 611.2608883299918
+          direction:
+            yaw: -291.0419921875
+            pitch: -13.349958419799805
+        - position:
+            world: pvp
+            x: -726.0962809475304
+            y: 21.0
+            z: 628.9764731175829
+          direction:
+            yaw: -246.35595703125
+            pitch: -16.349945068359375
+        - position:
+            world: pvp
+            x: -726.1576398606035
+            y: 20.0
+            z: 631.9269561594483
+          direction:
+            yaw: -237.66064453125
+            pitch: -20.84994888305664
+        - position:
+            world: pvp
+            x: -735.4493609565249
+            y: 19.0
+            z: 640.6153777504686
+          direction:
+            yaw: -205.12060546875
+            pitch: -19.04991912841797
+        - position:
+            world: pvp
+            x: -740.4997711227796
+            y: 20.0
+            z: 644.6361545484382
+          direction:
+            yaw: -191.47900390625
+            pitch: -14.249909400939941
+        - position:
+            world: pvp
+            x: -747.6783855957111
+            y: 20.0
+            z: 645.5659789693995
+          direction:
+            yaw: -173.3330078125
+            pitch: -15.89990520477295
+        - position:
+            world: pvp
+            x: -754.4634862469346
+            y: 20.0
+            z: 644.4230655502867
+          direction:
+            yaw: -158.78759765625
+            pitch: -17.249895095825195
+        - position:
+            world: pvp
+            x: -759.099977027427
+            y: 21.0
+            z: 647.4426958352797
+          direction:
+            yaw: -157.1318359375
+            pitch: -4.7998948097229
+        - position:
+            world: pvp
+            x: -769.5408856517614
+            y: 20.0
+            z: 640.8168843047134
+          direction:
+            yaw: -135.08544921875
+            pitch: -10.199878692626953
+        - position:
+            world: pvp
+            x: -775.0502914178202
+            y: 19.0
+            z: 634.2778059745782
+          direction:
+            yaw: -118.14306640625
+            pitch: -11.099872589111328
+        - position:
+            world: pvp
+            x: -775.4333878086576
+            y: 19.0
+            z: 628.88757587586
+          direction:
+            yaw: -111.392578125
+            pitch: -15.149866104125977
+        - position:
+            world: pvp
+            x: -776.0854999318482
+            y: 19.0
+            z: 625.1886422027125
+          direction:
+            yaw: -100.4443359375
+            pitch: -14.549861907958984
+        - position:
+            world: pvp
+            x: -777.1859372425677
+            y: 18.0
+            z: 611.3144008989287
+          direction:
+            yaw: -72.3935546875
+            pitch: -9.14987850189209
+        - position:
+            world: pvp
+            x: -775.349985952988
+            y: 17.0
+            z: 606.9695974776895
+          direction:
+            yaw: -64.74560546875
+            pitch: -16.94988250732422
+      arena_hunter_2:
+        bat-spawn-region:
+          min:
+            world: pvp
+            x: -768
+            y: 34
+            z: 796
+          max:
+            world: pvp
+            x: -740
+            y: 51
+            z: 824
+        region:
+          min:
+            world: pvp
+            x: -811
+            y: 23
+            z: 758
+          max:
+            world: pvp
+            x: -713
+            y: 103
+            z: 856
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -750.139700417038
+            y: 35.0
+            z: 784.3863179154666
+          direction:
+            yaw: -353.4957275390625
+            pitch: -1.3115774393081665
+        - position:
+            world: pvp
+            x: -756.5584467364209
+            y: 36.0
+            z: 785.0725006075718
+          direction:
+            yaw: -10.746337890625
+            pitch: -1.4615792036056519
+        - position:
+            world: pvp
+            x: -764.257093638284
+            y: 36.0
+            z: 786.6722430626647
+          direction:
+            yaw: -31.8992919921875
+            pitch: -1.0116002559661865
+        - position:
+            world: pvp
+            x: -769.7148844437082
+            y: 36.0
+            z: 788.7935323869472
+          direction:
+            yaw: -38.050048828125
+            pitch: 0.6383676528930664
+        - position:
+            world: pvp
+            x: -772.895300706037
+            y: 35.0
+            z: 790.9373045089653
+          direction:
+            yaw: -44.652099609375
+            pitch: -2.6616368293762207
+        - position:
+            world: pvp
+            x: -776.2402954379219
+            y: 35.0
+            z: 794.8331159407777
+          direction:
+            yaw: -59.802734375
+            pitch: -2.8116371631622314
+        - position:
+            world: pvp
+            x: -780.4154726185728
+            y: 34.0
+            z: 798.4462785186973
+          direction:
+            yaw: -65.80322265625
+            pitch: -7.0116400718688965
+        - position:
+            world: pvp
+            x: -781.925142062549
+            y: 34.0
+            z: 801.7672554662795
+          direction:
+            yaw: -71.2042236328125
+            pitch: -6.561639785766602
+        - position:
+            world: pvp
+            x: -783.3880095182068
+            y: 40.0
+            z: 806.012703120172
+          direction:
+            yaw: -79.0048828125
+            pitch: 4.088376522064209
+        - position:
+            world: pvp
+            x: -783.7894353527585
+            y: 40.0
+            z: 810.6362447298357
+          direction:
+            yaw: -89.80908203125
+            pitch: 0.038376934826374054
+        - position:
+            world: pvp
+            x: -784.0599744586816
+            y: 35.0
+            z: 815.5308167061595
+          direction:
+            yaw: -102.7109375
+            pitch: -10.161643981933594
+        - position:
+            world: pvp
+            x: -783.090341033664
+            y: 35.0
+            z: 820.5823104309827
+          direction:
+            yaw: -112.6124267578125
+            pitch: -7.911656379699707
+        - position:
+            world: pvp
+            x: -782.4994107716991
+            y: 36.0
+            z: 824.5518071597329
+          direction:
+            yaw: -116.8138427734375
+            pitch: -1.9116530418395996
+        - position:
+            world: pvp
+            x: -779.7523090786525
+            y: 36.0
+            z: 829.199549117
+          direction:
+            yaw: -123.4140625
+            pitch: -4.011647701263428
+        - position:
+            world: pvp
+            x: -775.7467323236159
+            y: 35.0
+            z: 834.6554761000984
+          direction:
+            yaw: -138.8648681640625
+            pitch: -5.81165075302124
+        - position:
+            world: pvp
+            x: -767.3989061198969
+            y: 47.0
+            z: 840.0343056063712
+          direction:
+            yaw: -156.8646240234375
+            pitch: 6.038418292999268
+        - position:
+            world: pvp
+            x: -761.6999999880791
+            y: 43.0
+            z: 839.6363151042989
+          direction:
+            yaw: -162.7166748046875
+            pitch: 3.338468313217163
+        - position:
+            world: pvp
+            x: -755.8290664375024
+            y: 34.0
+            z: 840.2488215992763
+          direction:
+            yaw: -174.8687744140625
+            pitch: -11.661564826965332
+        - position:
+            world: pvp
+            x: -749.9837873842242
+            y: 35.0
+            z: 838.8305039606221
+          direction:
+            yaw: -188.369384765625
+            pitch: -10.761563301086426
+        - position:
+            world: pvp
+            x: -743.4284695576232
+            y: 36.0
+            z: 837.6596528335489
+          direction:
+            yaw: -202.171142578125
+            pitch: -7.9115681648254395
+        - position:
+            world: pvp
+            x: -736.2886804876266
+            y: 36.0
+            z: 835.5703088723441
+          direction:
+            yaw: -214.0206298828125
+            pitch: -5.661552429199219
+        - position:
+            world: pvp
+            x: -731.1673868909464
+            y: 36.0
+            z: 833.7518195525674
+          direction:
+            yaw: -223.921875
+            pitch: -3.411539316177368
+        - position:
+            world: pvp
+            x: -729.3557737109132
+            y: 35.0
+            z: 828.6090176367784
+          direction:
+            yaw: -234.122314453125
+            pitch: -6.411538124084473
+        - position:
+            world: pvp
+            x: -728.5886830395083
+            y: 34.0
+            z: 822.7784693986415
+          direction:
+            yaw: -242.6712646484375
+            pitch: -8.961525917053223
+        - position:
+            world: pvp
+            x: -726.3363438591505
+            y: 33.0
+            z: 817.2248402183557
+          direction:
+            yaw: -250.0216064453125
+            pitch: -9.711524963378906
+        - position:
+            world: pvp
+            x: -726.4557229198826
+            y: 34.0
+            z: 807.9196754439614
+          direction:
+            yaw: -276.2728271484375
+            pitch: -7.6115336418151855
+        - position:
+            world: pvp
+            x: -728.263910939152
+            y: 34.0
+            z: 803.4281940709792
+          direction:
+            yaw: -288.7237548828125
+            pitch: -10.161535263061523
+        - position:
+            world: pvp
+            x: -732.2785131169152
+            y: 34.0
+            z: 796.4049789023015
+          direction:
+            yaw: -299.9764404296875
+            pitch: -11.511536598205566
+        - position:
+            world: pvp
+            x: -736.8511328556948
+            y: 34.0
+            z: 789.7892503814448
+          direction:
+            yaw: -321.5782470703125
+            pitch: -11.511537551879883
+        - position:
+            world: pvp
+            x: -741.7029424354398
+            y: 34.0
+            z: 786.2092228154602
+          direction:
+            yaw: -329.53076171875
+            pitch: -9.411524772644043
+        - position:
+            world: pvp
+            x: -748.9080144031118
+            y: 35.0
+            z: 783.3147320336888
+          direction:
+            yaw: -350.0811767578125
+            pitch: -11.061524391174316
+        - position:
+            world: pvp
+            x: -755.0565963474287
+            y: 35.0
+            z: 780.8332350517574
+          direction:
+            yaw: -0.4322509765625
+            pitch: -10.611520767211914
+        - position:
+            world: pvp
+            x: -759.8359885026409
+            y: 36.0
+            z: 781.0672829781032
+          direction:
+            yaw: -13.48193359375
+            pitch: -3.561528205871582
+      arena_hunter_3:
+        bat-spawn-region:
+          min:
+            world: pvp
+            x: -770
+            y: 96
+            z: 1183
+          max:
+            world: pvp
+            x: -745
+            y: 106
+            z: 1208
+        region:
+          min:
+            world: pvp
+            x: -810
+            y: 83
+            z: 1146
+          max:
+            world: pvp
+            x: -712
+            y: 163
+            z: 1244
+        spawn-locations:
+        - position:
+            world: pvp
+            x: -769.845746734388
+            y: 92.0
+            z: 1172.7022238544098
+          direction:
+            yaw: -27.893798828125
+            pitch: -19.35733985900879
+        - position:
+            world: pvp
+            x: -774.687314490199
+            y: 92.0
+            z: 1176.7237413856515
+          direction:
+            yaw: -43.043701171875
+            pitch: -18.757333755493164
+        - position:
+            world: pvp
+            x: -779.4261582158912
+            y: 92.0
+            z: 1181.6830033488386
+          direction:
+            yaw: -58.042236328125
+            pitch: -18.0073299407959
+        - position:
+            world: pvp
+            x: -781.7011030498588
+            y: 92.0
+            z: 1186.9752530845033
+          direction:
+            yaw: -71.54248046875
+            pitch: -19.207311630249023
+        - position:
+            world: pvp
+            x: -784.1538647930284
+            y: 93.0
+            z: 1194.3365041457434
+          direction:
+            yaw: -87.43994140625
+            pitch: -15.457304000854492
+        - position:
+            world: pvp
+            x: -784.059206324687
+            y: 94.0
+            z: 1200.1369494303399
+          direction:
+            yaw: -102.7353515625
+            pitch: -16.057289123535156
+        - position:
+            world: pvp
+            x: -781.9540327064254
+            y: 95.0
+            z: 1206.130021209137
+          direction:
+            yaw: -115.934326171875
+            pitch: -14.407276153564453
+        - position:
+            world: pvp
+            x: -780.1549391004477
+            y: 96.0
+            z: 1210.4940884231169
+          direction:
+            yaw: -125.830810546875
+            pitch: -7.507277011871338
+        - position:
+            world: pvp
+            x: -774.741986734726
+            y: 96.0
+            z: 1218.5417886865257
+          direction:
+            yaw: -146.081298828125
+            pitch: -12.757269859313965
+        - position:
+            world: pvp
+            x: -771.5844239876758
+            y: 97.5
+            z: 1222.0268148926277
+          direction:
+            yaw: -153.5791015625
+            pitch: -7.65726900100708
+        - position:
+            world: pvp
+            x: -767.1048515509536
+            y: 94.0
+            z: 1223.8671361251636
+          direction:
+            yaw: -163.030517578125
+            pitch: -12.157256126403809
+        - position:
+            world: pvp
+            x: -759.5565416731483
+            y: 93.0
+            z: 1223.2588720764231
+          direction:
+            yaw: -176.829833984375
+            pitch: -19.50724220275879
+        - position:
+            world: pvp
+            x: -742.4060363235617
+            y: 95.0
+            z: 1217.9304814585787
+          direction:
+            yaw: -215.828369140625
+            pitch: -14.40723705291748
+        - position:
+            world: pvp
+            x: -738.0717782560583
+            y: 95.0
+            z: 1214.0545780867558
+          direction:
+            yaw: -229.02685546875
+            pitch: -12.307233810424805
+        - position:
+            world: pvp
+            x: -733.4124587538521
+            y: 95.0
+            z: 1208.5310606006992
+          direction:
+            yaw: -241.623291015625
+            pitch: -12.307228088378906
+        - position:
+            world: pvp
+            x: -731.1571614582408
+            y: 94.0
+            z: 1202.9870920088822
+          direction:
+            yaw: -253.9228515625
+            pitch: -15.757224082946777
+        - position:
+            world: pvp
+            x: -730.6877204218936
+            y: 93.0
+            z: 1197.1858677005944
+          direction:
+            yaw: -265.17431640625
+            pitch: -17.107229232788086
+        - position:
+            world: pvp
+            x: -730.3725937514861
+            y: 93.0
+            z: 1191.3191328620721
+          direction:
+            yaw: -278.523193359375
+            pitch: -16.807226181030273
+        - position:
+            world: pvp
+            x: -730.8828613130238
+            y: 94.0
+            z: 1183.781746619543
+          direction:
+            yaw: -294.274169921875
+            pitch: -16.807212829589844
+        - position:
+            world: pvp
+            x: -731.9888758500038
+            y: 95.0
+            z: 1178.4742498353755
+          direction:
+            yaw: -303.1220703125
+            pitch: -12.307207107543945
+        - position:
+            world: pvp
+            x: -749.9924064948688
+            y: 95.0
+            z: 1163.4469811185027
+          direction:
+            yaw: -344.219970703125
+            pitch: -13.657201766967773
+        - position:
+            world: pvp
+            x: -757.9084507754561
+            y: 93.0
+            z: 1163.8624304262453
+          direction:
+            yaw: -0.4150390625
+            pitch: -15.007189750671387
+        - position:
+            world: pvp
+            x: -765.0938799278675
+            y: 92.0
+            z: 1164.9233977672188
+          direction:
+            yaw: -14.064697265625
+            pitch: -20.40717887878418
+        - position:
+            world: pvp
+            x: -770.9999322886143
+            y: 92.0
+            z: 1168.2186338705235
+          direction:
+            yaw: -25.91357421875
+            pitch: -21.75715446472168
+        - position:
+            world: pvp
+            x: -776.6473774915435
+            y: 92.0
+            z: 1170.0003121882235
+          direction:
+            yaw: -37.1591796875
+            pitch: -18.607147216796875
+        - position:
+            world: pvp
+            x: -780.017847675897
+            y: 92.0
+            z: 1172.6571708163272
+          direction:
+            yaw: -44.50732421875
+            pitch: -17.857135772705078
+    boss-bar:
+      text: <white>Ивент начнется через <yellow>{SECONDS}<white> секунд
+      bar-color: YELLOW
+      bar-style: SEGMENTED_20
+    on-start-message: "<gray>╭\n <white>Вы находитесь на ивенте <yellow>Охотник<white>!\n\
+      \ Ваша задача быстрее других игроков <yellow>убить 5 зверей<white> летающих\
+      \ по карте.\n Убить зверей можно <yellow>только<white> ударом руки. \n \n По\
+      бедитель получает шалкер с <yellow>ценными<white> наградами!\n<gray>╰"
+    abilities-blacklist: []
+  battle-of-the-elements:
+    display-name: <underlined><bold><aqua>Битва Стихий ⚡
+    hours-start:
+    - 18
+    rewards:
+      1:
+      - p give {PLAYER} {POINTS}
+      2:
+      - p give {PLAYER} {POINTS}
+      3:
+      - p give {PLAYER} {POINTS}
+    percent-by-position:
+      1: 0.5
+      2: 0.3
+      3: 0.2
+    points-per-player: 5
+    start-countdown: 300
+    inform-start-on-seconds:
+    - 180
+    - 60
+    - 30
+    - 10
+    invite-countdown: 90
+    inform-invite-on-seconds:
+    - 50
+    - 90
+    - 30
+    timeout: 500
+    inform-timeout-on-seconds:
+    - 480
+    - 300
+    - 180
+    - 60
+    - 30
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    items-by-group:
+      theruler:
+        0:
+          material: DIAMOND_SWORD
+          amount: 1
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 1
+          durability: 0
+        1:
+          material: GOLDEN_CARROT
+          amount: 64
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: DIAMOND_HELMET
+          amount: 1
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: DIAMOND_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: DIAMOND_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: DIAMOND_BOOTS
+          amount: 1
+          display-name: '<white>Набор <dark_red>Властителя '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      great:
+        0:
+          material: IRON_SWORD
+          amount: 1
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 2
+          durability: 0
+        1:
+          material: GOLDEN_CARROT
+          amount: 64
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: DIAMOND_HELMET
+          amount: 1
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: IRON_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: IRON_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: DIAMOND_BOOTS
+          amount: 1
+          display-name: '<white>Набор <red>Великого '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      ddux:
+        0:
+          material: IRON_SWORD
+          amount: 1
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 2
+          durability: 0
+        1:
+          material: COOKED_BEEF
+          amount: 64
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: IRON_HELMET
+          amount: 1
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: IRON_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: IRON_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: IRON_BOOTS
+          amount: 1
+          display-name: '<white>Набор <dark_gray>Духа Тьмы '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      avatar:
+        0:
+          material: IRON_SWORD
+          amount: 1
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 2
+          durability: 0
+        1:
+          material: BAKED_POTATO
+          amount: 64
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: IRON_HELMET
+          amount: 1
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: CHAINMAIL_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: CHAINMAIL_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: IRON_BOOTS
+          amount: 1
+          display-name: '<white>Набор <aqua>Аватара '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      lfire:
+        0:
+          material: STONE_SWORD
+          amount: 1
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 3
+          durability: 0
+        1:
+          material: BREAD
+          amount: 64
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: IRON_HELMET
+          amount: 1
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: CHAINMAIL_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: CHAINMAIL_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: IRON_BOOTS
+          amount: 1
+          display-name: '<white>Набор <red>Лорда Огня '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      air:
+        0:
+          material: STONE_SWORD
+          amount: 1
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 2
+          durability: 0
+        1:
+          material: APPLE
+          amount: 64
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: CHAINMAIL_HELMET
+          amount: 1
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: CHAINMAIL_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: CHAINMAIL_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: CHAINMAIL_BOOTS
+          amount: 1
+          display-name: '<white>Набор <white>Сенсея Воздуха '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+      default:
+        0:
+          material: STONE_SWORD
+          amount: 1
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments:
+            DAMAGE_ALL: 1
+          durability: 0
+        1:
+          material: COOKIE
+          amount: 64
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        39:
+          material: LEATHER_HELMET
+          amount: 1
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        38:
+          material: CHAINMAIL_CHESTPLATE
+          amount: 1
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        37:
+          material: CHAINMAIL_LEGGINGS
+          amount: 1
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        36:
+          material: LEATHER_BOOTS
+          amount: 1
+          display-name: '<white>Набор <gray>Обычного игрока '
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        14:
+          material: EMERALD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        15:
+          material: IRON_INGOT
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        16:
+          material: ARROW
+          amount: 32
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+        17:
+          material: POTION
+          amount: 7
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 0
+    top-size: 5
+    top-text: <green>#{NUMBER} Место:<white> {PLAYER} — <yellow>{KILLS}<white> убийств!
+    custom-top-text:
+    - <yellow>Тот, кто сделает больше всего убийств – <underlined>ПОБЕДИТ!
+    - ''
+    - <bold><red>⇩</red></bold><white> Убийства игроков в этом ивенте <bold><red>⇩
+    action-bar: 'Убийств: <red>{KILLS} ⚔'
+    player-win1-message: '<newline><white>Победители <underlined><bold><aqua>Битвы
+      Стихий ⚡<reset><white>:'
+    player-win2-message: <yellow>{POSITION}. <white>{PLAYER} <gray>— <red>{KILLS}
+      ⚔ <white>(<light_purple>Выигрыш {POINTS} ❖<white>)
+    arenas:
+      arena_bote_1:
+        spawn-region:
+          min:
+            world: pvp
+            x: -801
+            y: 35
+            z: 947
+          max:
+            world: pvp
+            x: -704
+            y: 47
+            z: 1043
+        holograms:
+        - world: pvp
+          x: -733.0166781215962
+          y: 40.215711712041234
+          z: 1021.1417698566933
+        - world: pvp
+          x: -790.1820249631634
+          y: 42.82578443602437
+          z: 1001.2425044415044
+        - world: pvp
+          x: -757.9369078126764
+          y: 40.21186391238204
+          z: 955.2120152994794
+        - world: pvp
+          x: -715.5056733727107
+          y: 42.448532705485036
+          z: 986.6308051070798
+        region:
+          min:
+            world: pvp
+            x: -802
+            y: 27
+            z: 946
+          max:
+            world: pvp
+            x: -704
+            y: 109
+            z: 1044
+        spawn-locations: []
+      arena_bote_2:
+        spawn-region:
+          min:
+            world: pvp
+            x: -813
+            y: 74
+            z: 1374
+          max:
+            world: pvp
+            x: -717
+            y: 86
+            z: 1470
+        holograms:
+        - world: pvp
+          x: -734.0950195575499
+          y: 80.30031881240556
+          z: 1456.6693453739017
+        - world: pvp
+          x: -795.5502254378517
+          y: 79.17448996847527
+          z: 1438.3464492158369
+        - world: pvp
+          x: -764.0347840910069
+          y: 79.91324708579975
+          z: 1398.391858782509
+        - world: pvp
+          x: -722.1397034551146
+          y: 81.40801218684466
+          z: 1398.7081740788296
+        region:
+          min:
+            world: pvp
+            x: -814
+            y: 64
+            z: 1373
+          max:
+            world: pvp
+            x: -716
+            y: 163
+            z: 1471
+        spawn-locations: []
+      arena_bote_3:
+        spawn-region:
+          min:
+            world: pvp
+            x: -815
+            y: 82
+            z: 1560
+          max:
+            world: pvp
+            x: -718
+            y: 86
+            z: 1656
+        holograms:
+        - world: pvp
+          x: -730.5125811002381
+          y: 90.37946347898522
+          z: 1592.8382364825316
+        - world: pvp
+          x: -747.3815214064302
+          y: 88.4970765180891
+          z: 1648.370689052941
+        - world: pvp
+          x: -804.9116618135521
+          y: 87.75312310612706
+          z: 1626.6938709388307
+        - world: pvp
+          x: -787.2129865303481
+          y: 89.24818912557404
+          z: 1573.2407084972574
+        region:
+          min:
+            world: pvp
+            x: -816
+            y: 70
+            z: 1559
+          max:
+            world: pvp
+            x: -718
+            y: 155
+            z: 1657
+        spawn-locations: []
+    boss-bar:
+      text: <white>Ивент начнется через <yellow>{SECONDS}<white> секунд
+      bar-color: BLUE
+      bar-style: SEGMENTED_20
+    on-start-message: "<gray>╭\n <white>Вы находитесь на ивенте <aqua>Битва Стихий\
+      <white>!\n Он проходит каждый день в 18:00 по МСК.\n \n Ваша задача убить <aqua>к\
+      ак можно больше<white> игроков за все время ивента!\n Топ 3 игрока набивших\
+      \ больше всего киллов, <aqua>получают<white> элементы!\n \n Чем больше игрок\
+      ов <aqua>участвуют<white> в ивенте – тем выше награда!\n<gray>╰"
+    event-starting: "<strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━<reset>\n\
+      <white> <yellow>ЕЖЕДНЕВНЫЙ<white> ивент <underlined><bold><aqua>Битва Стихий\
+      \ ⚡<reset><white> начнётся через <gold>5 мин.\n<white> Успейте поучавствоват\
+      ь и попытайтесь выиграть кучу <light_purple>Элементов ❖ \n<white>\n<white> Н\
+      апишите команду <green>/ee join<white> чтобы зайти в ивент!\n<strikethrough><bold><yellow>━\
+      ━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    abilities-blacklist: []
+    event-starting-countdown: "<strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━\
+      ━━━━━━<reset>\n<white> <yellow>ЕЖЕДНЕВНЫЙ<white> ивент <underlined><bold><aqua>Б\
+      итва Стихий ⚡<reset><white> начнётся через <gold>{TIME}\n<white> Успейте поу\
+      чавствовать и попытайтесь выиграть кучу <light_purple>Элементов ❖ \n<white>\n\
+      <white> Напишите команду <green>/ee join<white> чтобы зайти в ивент!\n<strikethrough><bold><yellow>━\
+      ━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  start-inform-countdown: 0
+  max-arena-entity-live: 60
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <red>Игрок не найден!
+  joined-event: |-
+    <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы присоединились к ивенту {EVENT} ожидайте начала ивента...
+     Для выхода напишите команду – <red>/ee leave
+  already-joined-event: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы
+    уже <red>присоединились<white> к этому ивенту!
+  leaved-event: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы <red>покинули<white>
+    ивент {EVENT}
+  already-leaved-event: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы
+    <red>не находитесь<white> на ивенте!
+  event-is-running: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы <red>не
+    можете<white> присоединиться к этому ивенту, так как он уже запущен!
+  event-ended: |2
+
+    <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Ивент {EVENT} был завершен!
+  event-starting: |-
+    <strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow></bold></strikethrough><br><white> Ивент {EVENT} начнётся через <gold>5 мин.
+    <white>
+     </white></gold></white><white>Напишите команду <green>/ee join<white> чтобы зайти в ивент!
+    <strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  event-started: "\n<yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Ивент\
+    \ {EVENT} начался! \n"
+  event-winner: "\n<yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Ивент {EVENT}\
+    \ закончился с победителем <gold>{PLAYER} \n"
+  event-ended-timeout: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Время
+    ивента {EVENT} подошло к концу!
+  event-starting-countdown: |-
+    <strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow></bold></strikethrough><br><white> Ивент {EVENT} начнётся через <gold>{TIME}
+    <white>
+     </white></gold></white><white>Напишите команду <green>/ee join<white> чтобы зайти в ивент!
+    <strikethrough><bold><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  event-timeout-countdown: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Ивент
+    {EVENT} закончится через <gold>{TIME}
+  event-is-not-started: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Сейчас
+    <red>нету<white> активных ивентов!
+  command-is-not-allowed: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы
+    <red>не можете<white> использовать эту команду!
+  player-joined: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Игрок <gold>{PLAYER}<white>
+    <green>присоединился<white> к ивенту!
+  player-leaved: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Игрок <gold>{PLAYER}<white>
+    <red>покинул<white> ивент!
+  player-death-message: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы
+    погибли и теперь Вы наблюдатель! Чтобы покинуть ивент используйте команду <red>/ee
+    leave
+  shulker-reward-given: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>За
+    <green>победу<white> в ивенте Вам выдался шалкер с <gold>ценными<white> вещами,
+    он лежит у Вас в инвентаре!
+  shulker-reward-dropped: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>За
+    <green>победу<white> в ивенте Вам выдался шалкер с <gold>ценными<white> вещами,
+    но так как у Вас <red>нету места<white> в инвентаре он выпал вам под ноги!
+  ability-blacklisted: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>К сожалению,
+    эта способность <red>недоступна<white> на данном ивенте!
+  teleport-blocked: <yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Игрок
+    к которому Вы собирались телепортироваться <red>находится<white> в ивенте.
+  joined-as-spectator: "<yellow>[<bold>ИВЕНТЫ</bold></yellow><yellow>] ► <white>Вы\
+    \ присоединились к ивенту {EVENT} как наблюдатель! \nИспользуйте команду <yellow>/ee\
+    \ leave<white> чтобы покинуть ивент."
+shulker-reward:
+  main:
+    item:
+      material: MAGENTA_SHULKER_BOX
+      amount: 1
+      display-name: <light_purple><bold>☆ Награда за победу в Ивенте ☆
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 0
+    loots:
+    - material: MAGMA_CREAM
+      chance: 16
+      amount: '1:16'
+      enchantments: {}
+    - material: OBSIDIAN
+      chance: 10
+      amount: '1:32'
+      enchantments: {}
+    - material: DIAMOND_SWORD
+      chance: 3
+      amount: '1:1'
+      DAMAGE_ALL: 3
+      enchantments: {}
+    - material: DIAMOND_SWORD
+      chance: 2
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DAMAGE_ALL: 3
+    - material: DIAMOND_SWORD
+      chance: 1
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DAMAGE_ALL: 3
+    - material: DIAMOND_SWORD
+      chance: 1
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        LOOT_BONUS_MOBS: 2
+        DAMAGE_ALL: 3
+    - material: DIAMOND_PICKAXE
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+    - material: DIAMOND_PICKAXE
+      chance: 2
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+        LOOT_BONUS_BLOCKS: 2
+    - material: DIAMOND_PICKAXE
+      chance: 1
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+        SILK_TOUCH: 1
+    - material: DIAMOND_AXE
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+        SILK_TOUCH: 1
+    - material: DIAMOND_AXE
+      chance: 2
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+    - material: DIAMOND_AXE
+      chance: 1
+      amount: '1:1'
+      enchantments:
+        DIG_SPEED: 4
+    - material: DIAMOND_SHOVEL
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+    - material: DIAMOND_SHOVEL
+      chance: 2
+      amount: '1:1'
+      enchantments:
+        DURABILITY: 2
+        DIG_SPEED: 4
+        SILK_TOUCH: 1
+    - material: DIAMOND_SHOVEL
+      chance: 1
+      amount: '1:1'
+      enchantments:
+        DIG_SPEED: 4
+    - material: LEAD
+      chance: 3
+      amount: '1:1'
+      enchantments: {}
+    - material: NAME_TAG
+      chance: 3
+      amount: '1:1'
+      enchantments: {}
+    - material: GHAST_TEAR
+      chance: 8
+      amount: '1:4'
+      enchantments: {}
+    - material: BLAZE_ROD
+      chance: 14
+      amount: '1:8'
+      enchantments: {}
+    - material: SLIME_BALL
+      chance: 14
+      amount: '1:16'
+      enchantments: {}
+    - material: GUNPOWDER
+      chance: 35
+      amount: '4:32'
+      enchantments: {}
+    - material: NETHER_STAR
+      chance: 1
+      amount: '1:1'
+      enchantments: {}
+    - material: GOLDEN_CARROT
+      chance: 55
+      amount: '2:16'
+      enchantments: {}
+    - material: TNT
+      chance: 25
+      amount: '1:16'
+      enchantments: {}
+    - material: SHULKER_SHELL
+      chance: 13
+      amount: '1:2'
+      enchantments: {}
+    - material: EXPERIENCE_BOTTLE
+      chance: 45
+      amount: 32:128
+      enchantments: {}
+    - material: ENDER_PEARL
+      chance: 35
+      amount: '2:16'
+      enchantments: {}
+    - material: GOLD_INGOT
+      chance: 60
+      amount: '8:40'
+      enchantments: {}
+    - material: IRON_INGOT
+      chance: 60
+      amount: 12:64
+      enchantments: {}
+    - material: DIAMOND
+      chance: 45
+      amount: '4:32'
+      enchantments: {}
+    - material: EMERALD
+      chance: 40
+      amount: '4:32'
+      enchantments: {}
+    - material: GOLDEN_APPLE
+      chance: 60
+      amount: '2:16'
+      enchantments: {}
+    - material: CACTUS
+      chance: 13
+      amount: '1:1'
+      enchantments: {}
+    - material: DRAGON_BREATH
+      chance: 25
+      amount: '1:16'
+      enchantments: {}
+    - material: ENDER_EYE
+      chance: 13
+      amount: '1:8'
+      enchantments: {}
+    - material: DIAMOND_HELMET
+      chance: 9
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+    - material: DIAMOND_HELMET
+      chance: 7
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+    - material: DIAMOND_HELMET
+      chance: 9
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+        DURABILITY: 2
+    - material: DIAMOND_HELMET
+      chance: 4
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+        DURABILITY: 2
+    - material: DIAMOND_CHESTPLATE
+      chance: 8
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+    - material: DIAMOND_CHESTPLATE
+      chance: 6
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+    - material: DIAMOND_CHESTPLATE
+      chance: 7
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+        DURABILITY: 2
+    - material: DIAMOND_CHESTPLATE
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+        DURABILITY: 2
+    - material: DIAMOND_LEGGINGS
+      chance: 7
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+    - material: DIAMOND_LEGGINGS
+      chance: 5
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+    - material: DIAMOND_LEGGINGS
+      chance: 6
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+        DURABILITY: 2
+    - material: DIAMOND_LEGGINGS
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+        DURABILITY: 2
+    - material: DIAMOND_BOOTS
+      chance: 8
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+    - material: DIAMOND_BOOTS
+      chance: 7
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+    - material: DIAMOND_BOOTS
+      chance: 8
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 3
+        DURABILITY: 2
+    - material: DIAMOND_BOOTS
+      chance: 3
+      amount: '1:1'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+        DURABILITY: 2

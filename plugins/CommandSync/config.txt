@@ -1,0 +1,6 @@
+ip=185.207.214.148
+port=9196
+heartbeat=1000
+name=Survival6
+pass=L3EKSABdHKIEnNybcylGovVcF0kBlz5IlP1s3Pwt
+debug=false

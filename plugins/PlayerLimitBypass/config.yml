@@ -1,0 +1,10 @@
+# Player Limit Bypass Config! 
+# Made with love! <3 Stimulation 
+# config example:
+# Max-Players: 20 - Set the maximum players for your server.
+# Full-Message: '&cSorry, The server is full!' - Kick message when the server is full.
+# For Color codes, Use this website: http://minecraft.gamepedia.com/Formatting_codes
+
+PlayerLimitBypass:
+  Max-Players: 150
+  Full-Message: '&fСервер заполнен! Подожди чуточку...'

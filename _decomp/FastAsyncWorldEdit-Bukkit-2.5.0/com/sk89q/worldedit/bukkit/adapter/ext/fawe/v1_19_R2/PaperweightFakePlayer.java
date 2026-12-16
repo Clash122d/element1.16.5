@@ -1,0 +1,72 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.sk89q.worldedit.bukkit.adapter.ext.fawe.v1_19_R2;
+
+import java.util.UUID;
+import net.minecraft.world.level.block.entity.TileEntitySign;
+import net.minecraft.stats.Statistic;
+import net.minecraft.network.chat.IChatBaseComponent;
+import net.minecraft.network.protocol.game.PacketPlayInSettings;
+import java.util.OptionalInt;
+import net.minecraft.world.ITileInventory;
+import net.minecraft.world.entity.Entity;
+import org.bukkit.event.player.PlayerTeleportEvent;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.server.level.WorldServer;
+import net.minecraft.world.phys.Vec3D;
+import com.mojang.authlib.GameProfile;
+import net.minecraft.server.level.EntityPlayer;
+
+class PaperweightFakePlayer extends EntityPlayer
+{
+    private static final GameProfile FAKE_WORLDEDIT_PROFILE;
+    private static final Vec3D ORIGIN;
+    
+    PaperweightFakePlayer(final WorldServer world) {
+        super(world.n(), world, PaperweightFakePlayer.FAKE_WORLDEDIT_PROFILE);
+    }
+    
+    public Vec3D dd() {
+        return PaperweightFakePlayer.ORIGIN;
+    }
+    
+    public void l() {
+    }
+    
+    public void a(final DamageSource damagesource) {
+    }
+    
+    public Entity changeDimension(final WorldServer worldserver, final PlayerTeleportEvent.TeleportCause cause) {
+        return (Entity)this;
+    }
+    
+    public OptionalInt a(final ITileInventory factory) {
+        return OptionalInt.empty();
+    }
+    
+    public void a(final PacketPlayInSettings packet) {
+    }
+    
+    public void a(final IChatBaseComponent message, final boolean actionBar) {
+    }
+    
+    public void a(final Statistic<?> stat, final int amount) {
+    }
+    
+    public void b(final Statistic<?> stat) {
+    }
+    
+    public boolean b(final DamageSource damageSource) {
+        return true;
+    }
+    
+    public void a(final TileEntitySign sign) {
+    }
+    
+    static {
+        FAKE_WORLDEDIT_PROFILE = new GameProfile(UUID.nameUUIDFromBytes("worldedit".getBytes()), "[WorldEdit]");
+        ORIGIN = new Vec3D(0.0, 0.0, 0.0);
+    }
+}

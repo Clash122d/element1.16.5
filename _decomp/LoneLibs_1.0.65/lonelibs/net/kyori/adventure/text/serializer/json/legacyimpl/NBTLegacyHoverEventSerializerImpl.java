@@ -1,0 +1,90 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package lonelibs.net.kyori.adventure.text.serializer.json.legacyimpl;
+
+import java.util.Objects;
+import java.util.UUID;
+import lonelibs.net.kyori.adventure.nbt.BinaryTag;
+import lonelibs.net.kyori.adventure.nbt.api.BinaryTagHolder;
+import lonelibs.net.kyori.adventure.key.Key;
+import lonelibs.net.kyori.adventure.text.TextComponent;
+import lonelibs.net.kyori.adventure.text.event.HoverEvent;
+import lonelibs.org.jetbrains.annotations.NotNull;
+import lonelibs.net.kyori.adventure.text.Component;
+import java.io.IOException;
+import lonelibs.net.kyori.adventure.nbt.CompoundBinaryTag;
+import lonelibs.net.kyori.adventure.util.Codec;
+import lonelibs.net.kyori.adventure.nbt.TagStringIO;
+import lonelibs.net.kyori.adventure.text.serializer.json.LegacyHoverEventSerializer;
+
+final class NBTLegacyHoverEventSerializerImpl implements LegacyHoverEventSerializer
+{
+    static final NBTLegacyHoverEventSerializerImpl INSTANCE;
+    private static final TagStringIO SNBT_IO;
+    private static final Codec<CompoundBinaryTag, String, IOException, IOException> SNBT_CODEC;
+    static final String ITEM_TYPE = "id";
+    static final String ITEM_COUNT = "Count";
+    static final String ITEM_TAG = "tag";
+    static final String ENTITY_NAME = "name";
+    static final String ENTITY_TYPE = "type";
+    static final String ENTITY_ID = "id";
+    
+    private NBTLegacyHoverEventSerializerImpl() {
+    }
+    
+    @Override
+    public HoverEvent.ShowItem deserializeShowItem(@NotNull final Component input) throws IOException {
+        assertTextComponent(input);
+        final CompoundBinaryTag contents = NBTLegacyHoverEventSerializerImpl.SNBT_CODEC.decode(((TextComponent)input).content());
+        final CompoundBinaryTag tag = contents.getCompound("tag");
+        return HoverEvent.ShowItem.showItem(Key.key(contents.getString("id")), contents.getByte("Count", (byte)1), (tag == CompoundBinaryTag.empty()) ? null : BinaryTagHolder.encode(tag, NBTLegacyHoverEventSerializerImpl.SNBT_CODEC));
+    }
+    
+    @NotNull
+    @Override
+    public Component serializeShowItem(final HoverEvent.ShowItem input) throws IOException {
+        final CompoundBinaryTag.Builder builder = CompoundBinaryTag.builder().putString("id", input.item().asString()).putByte("Count", (byte)input.count());
+        final BinaryTagHolder nbt = input.nbt();
+        if (nbt != null) {
+            builder.put("tag", nbt.get(NBTLegacyHoverEventSerializerImpl.SNBT_CODEC));
+        }
+        return Component.text(NBTLegacyHoverEventSerializerImpl.SNBT_CODEC.encode(builder.build()));
+    }
+    
+    @Override
+    public HoverEvent.ShowEntity deserializeShowEntity(@NotNull final Component input, final Codec.Decoder<Component, String, ? extends RuntimeException> componentCodec) throws IOException {
+        assertTextComponent(input);
+        final CompoundBinaryTag contents = NBTLegacyHoverEventSerializerImpl.SNBT_CODEC.decode(((TextComponent)input).content());
+        return HoverEvent.ShowEntity.showEntity(Key.key(contents.getString("type")), UUID.fromString(contents.getString("id")), componentCodec.decode(contents.getString("name")));
+    }
+    
+    @NotNull
+    @Override
+    public Component serializeShowEntity(final HoverEvent.ShowEntity input, final Codec.Encoder<Component, String, ? extends RuntimeException> componentCodec) throws IOException {
+        final CompoundBinaryTag.Builder builder = CompoundBinaryTag.builder().putString("id", input.id().toString()).putString("type", input.type().asString());
+        final Component name = input.name();
+        if (name != null) {
+            builder.putString("name", componentCodec.encode(name));
+        }
+        return Component.text(NBTLegacyHoverEventSerializerImpl.SNBT_CODEC.encode(builder.build()));
+    }
+    
+    private static void assertTextComponent(final Component component) {
+        if (!(component instanceof TextComponent) || !component.children().isEmpty()) {
+            throw new IllegalArgumentException("Legacy events must be single Component instances");
+        }
+    }
+    
+    static {
+        INSTANCE = new NBTLegacyHoverEventSerializerImpl();
+        SNBT_IO = TagStringIO.get();
+        final TagStringIO snbt_IO = NBTLegacyHoverEventSerializerImpl.SNBT_IO;
+        Objects.requireNonNull(snbt_IO);
+        final Codec.Decoder<CompoundBinaryTag, String, X> decoder = snbt_IO::asCompound;
+        final TagStringIO snbt_IO2 = NBTLegacyHoverEventSerializerImpl.SNBT_IO;
+        Objects.requireNonNull(snbt_IO2);
+        SNBT_CODEC = Codec.codec((Codec.Decoder<CompoundBinaryTag, String, IOException>)decoder, (Codec.Encoder<CompoundBinaryTag, String, IOException>)snbt_IO2::asString);
+    }
+}

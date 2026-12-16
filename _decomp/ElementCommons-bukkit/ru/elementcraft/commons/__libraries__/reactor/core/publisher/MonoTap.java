@@ -1,0 +1,234 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.reactor.core.publisher;
+
+import ru.elementcraft.commons.__libraries__.reactor.util.annotation.Nullable;
+import ru.elementcraft.commons.__libraries__.reactor.core.Scannable;
+import ru.elementcraft.commons.__libraries__.reactor.core.CoreSubscriber;
+import ru.elementcraft.commons.__libraries__.org.reactivestreams.Publisher;
+import ru.elementcraft.commons.__libraries__.reactor.core.observability.SignalListenerFactory;
+
+final class MonoTap<T, STATE> extends InternalMonoOperator<T, T>
+{
+    final SignalListenerFactory<T, STATE> tapFactory;
+    final STATE commonTapState;
+    
+    MonoTap(final Mono<? extends T> source, final SignalListenerFactory<T, STATE> tapFactory) {
+        super(source);
+        this.tapFactory = tapFactory;
+        this.commonTapState = tapFactory.initializePublisherState(source);
+    }
+    
+    @Override
+    public CoreSubscriber<? super T> subscribeOrReturn(final CoreSubscriber<? super T> actual) throws Throwable {
+        // 
+        // This method could not be decompiled.
+        // 
+        // Original Bytecode:
+        // 
+        //     1: getfield        ru/elementcraft/commons/__libraries__/reactor/core/publisher/MonoTap.tapFactory:Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListenerFactory;
+        //     4: aload_0         /* this */
+        //     5: getfield        ru/elementcraft/commons/__libraries__/reactor/core/publisher/MonoTap.source:Lru/elementcraft/commons/__libraries__/reactor/core/publisher/Mono;
+        //     8: aload_1         /* actual */
+        //     9: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber.currentContext:()Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;
+        //    14: invokeinterface ru/elementcraft/commons/__libraries__/reactor/util/context/Context.readOnly:()Lru/elementcraft/commons/__libraries__/reactor/util/context/ContextView;
+        //    19: aload_0         /* this */
+        //    20: getfield        ru/elementcraft/commons/__libraries__/reactor/core/publisher/MonoTap.commonTapState:Ljava/lang/Object;
+        //    23: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListenerFactory.createListener:(Lru/elementcraft/commons/__libraries__/org/reactivestreams/Publisher;Lru/elementcraft/commons/__libraries__/reactor/util/context/ContextView;Ljava/lang/Object;)Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener;
+        //    28: astore_2        /* signalListener */
+        //    29: goto            40
+        //    32: astore_3        /* generatorError */
+        //    33: aload_1         /* actual */
+        //    34: aload_3         /* generatorError */
+        //    35: invokestatic    ru/elementcraft/commons/__libraries__/reactor/core/publisher/Operators.error:(Lru/elementcraft/commons/__libraries__/org/reactivestreams/Subscriber;Ljava/lang/Throwable;)V
+        //    38: aconst_null    
+        //    39: areturn        
+        //    40: invokestatic    ru/elementcraft/commons/__libraries__/reactor/core/publisher/ContextPropagationSupport.isContextPropagationAvailable:()Z
+        //    43: ifeq            64
+        //    46: aload_2         /* signalListener */
+        //    47: aload_1         /* actual */
+        //    48: dup            
+        //    49: invokevirtual   java/lang/Object.getClass:()Ljava/lang/Class;
+        //    52: pop            
+        //    53: invokedynamic   BootstrapMethod #0, get:(Lru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber;)Ljava/util/function/Supplier;
+        //    58: invokestatic    ru/elementcraft/commons/__libraries__/reactor/core/publisher/ContextPropagation.contextRestoreForTap:(Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener;Ljava/util/function/Supplier;)Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener;
+        //    61: goto            65
+        //    64: aload_2         /* signalListener */
+        //    65: astore_2        /* signalListener */
+        //    66: aload_2         /* signalListener */
+        //    67: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener.doFirst:()V
+        //    72: goto            90
+        //    75: astore_3        /* listenerError */
+        //    76: aload_2         /* signalListener */
+        //    77: aload_3         /* listenerError */
+        //    78: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener.handleListenerError:(Ljava/lang/Throwable;)V
+        //    83: aload_1         /* actual */
+        //    84: aload_3         /* listenerError */
+        //    85: invokestatic    ru/elementcraft/commons/__libraries__/reactor/core/publisher/Operators.error:(Lru/elementcraft/commons/__libraries__/org/reactivestreams/Subscriber;Ljava/lang/Throwable;)V
+        //    88: aconst_null    
+        //    89: areturn        
+        //    90: aload_2         /* signalListener */
+        //    91: aload_1         /* actual */
+        //    92: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber.currentContext:()Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;
+        //    97: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener.addToContext:(Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;)Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;
+        //   102: astore_3        /* ctx */
+        //   103: goto            137
+        //   106: astore          e
+        //   108: new             Ljava/lang/IllegalStateException;
+        //   111: dup            
+        //   112: ldc             "Unable to augment tap Context at subscription via addToContext"
+        //   114: aload           e
+        //   116: invokespecial   java/lang/IllegalStateException.<init>:(Ljava/lang/String;Ljava/lang/Throwable;)V
+        //   119: astore          listenerError
+        //   121: aload_2         /* signalListener */
+        //   122: aload           listenerError
+        //   124: invokeinterface ru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener.handleListenerError:(Ljava/lang/Throwable;)V
+        //   129: aload_1         /* actual */
+        //   130: aload           listenerError
+        //   132: invokestatic    ru/elementcraft/commons/__libraries__/reactor/core/publisher/Operators.error:(Lru/elementcraft/commons/__libraries__/org/reactivestreams/Subscriber;Ljava/lang/Throwable;)V
+        //   135: aconst_null    
+        //   136: areturn        
+        //   137: aload_1         /* actual */
+        //   138: instanceof      Lru/elementcraft/commons/__libraries__/reactor/core/Fuseable$ConditionalSubscriber;
+        //   141: ifeq            158
+        //   144: new             Lru/elementcraft/commons/__libraries__/reactor/core/publisher/FluxTap$TapConditionalSubscriber;
+        //   147: dup            
+        //   148: aload_1         /* actual */
+        //   149: checkcast       Lru/elementcraft/commons/__libraries__/reactor/core/Fuseable$ConditionalSubscriber;
+        //   152: aload_2         /* signalListener */
+        //   153: aload_3         /* ctx */
+        //   154: invokespecial   ru/elementcraft/commons/__libraries__/reactor/core/publisher/FluxTap$TapConditionalSubscriber.<init>:(Lru/elementcraft/commons/__libraries__/reactor/core/Fuseable$ConditionalSubscriber;Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener;Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;)V
+        //   157: areturn        
+        //   158: new             Lru/elementcraft/commons/__libraries__/reactor/core/publisher/FluxTap$TapSubscriber;
+        //   161: dup            
+        //   162: aload_1         /* actual */
+        //   163: aload_2         /* signalListener */
+        //   164: aload_3         /* ctx */
+        //   165: invokespecial   ru/elementcraft/commons/__libraries__/reactor/core/publisher/FluxTap$TapSubscriber.<init>:(Lru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber;Lru/elementcraft/commons/__libraries__/reactor/core/observability/SignalListener;Lru/elementcraft/commons/__libraries__/reactor/util/context/Context;)V
+        //   168: areturn        
+        //    Exceptions:
+        //  throws java.lang.Throwable
+        //    Signature:
+        //  (Lru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber<-TT;>;)Lru/elementcraft/commons/__libraries__/reactor/core/CoreSubscriber<-TT;>;
+        //    StackMapTable: 00 09 60 07 00 41 FC 00 07 07 00 5B 17 40 07 00 5B 49 07 00 41 0E 4F 07 00 41 FC 00 1E 07 00 4B 14
+        //    Exceptions:
+        //  Try           Handler
+        //  Start  End    Start  End    Type                 
+        //  -----  -----  -----  -----  ---------------------
+        //  0      29     32     40     Ljava/lang/Throwable;
+        //  66     72     75     90     Ljava/lang/Throwable;
+        //  90     103    106    137    Ljava/lang/Throwable;
+        // 
+        // The error that occurred was:
+        // 
+        // com.strobel.assembler.metadata.MetadataHelper$AdaptFailure
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitGenericParameter(MetadataHelper.java:2478)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitGenericParameter(MetadataHelper.java:2399)
+        //     at com.strobel.assembler.metadata.GenericParameter.accept(GenericParameter.java:85)
+        //     at com.strobel.assembler.metadata.DefaultTypeVisitor.visit(DefaultTypeVisitor.java:25)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.adaptRecursive(MetadataHelper.java:2433)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.adaptRecursive(MetadataHelper.java:2410)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitParameterizedType(MetadataHelper.java:2423)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitParameterizedType(MetadataHelper.java:2399)
+        //     at com.strobel.assembler.metadata.CoreMetadataFactory$UnresolvedGenericType.accept(CoreMetadataFactory.java:653)
+        //     at com.strobel.assembler.metadata.DefaultTypeVisitor.visit(DefaultTypeVisitor.java:25)
+        //     at com.strobel.assembler.metadata.MetadataHelper.adapt(MetadataHelper.java:1418)
+        //     at com.strobel.assembler.metadata.MetadataHelper.substituteGenericArguments(MetadataHelper.java:1115)
+        //     at com.strobel.assembler.metadata.MetadataHelper.getBaseType(MetadataHelper.java:804)
+        //     at com.strobel.assembler.metadata.MetadataHelper.findCommonSuperTypeCore(MetadataHelper.java:278)
+        //     at com.strobel.assembler.metadata.MetadataHelper.findCommonSuperType(MetadataHelper.java:203)
+        //     at com.strobel.assembler.ir.Frame.merge(Frame.java:369)
+        //     at com.strobel.assembler.ir.Frame.merge(Frame.java:273)
+        //     at com.strobel.decompiler.ast.AstBuilder.performStackAnalysis(AstBuilder.java:2262)
+        //     at com.strobel.decompiler.ast.AstBuilder.build(AstBuilder.java:108)
+        //     at com.strobel.decompiler.languages.java.ast.AstMethodBodyBuilder.createMethodBody(AstMethodBodyBuilder.java:203)
+        //     at com.strobel.decompiler.languages.java.ast.AstMethodBodyBuilder.createMethodBody(AstMethodBodyBuilder.java:93)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createMethodBody(AstBuilder.java:868)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createMethod(AstBuilder.java:761)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.addTypeMembers(AstBuilder.java:638)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createTypeCore(AstBuilder.java:605)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createTypeNoCache(AstBuilder.java:195)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createType(AstBuilder.java:162)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.addType(AstBuilder.java:137)
+        //     at com.strobel.decompiler.languages.java.JavaLanguage.buildAst(JavaLanguage.java:71)
+        //     at com.strobel.decompiler.languages.java.JavaLanguage.decompileType(JavaLanguage.java:59)
+        //     at com.strobel.decompiler.DecompilerDriver.decompileType(DecompilerDriver.java:334)
+        //     at com.strobel.decompiler.DecompilerDriver.decompileJar(DecompilerDriver.java:255)
+        //     at com.strobel.decompiler.DecompilerDriver.main(DecompilerDriver.java:145)
+        // 
+        throw new IllegalStateException("An error occurred while decompiling this method.");
+    }
+    
+    @Nullable
+    @Override
+    public Object scanUnsafe(final Scannable.Attr key) {
+        // 
+        // This method could not be decompiled.
+        // 
+        // Original Bytecode:
+        // 
+        //     1: getstatic       ru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr.PREFETCH:Lru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr;
+        //     4: if_acmpne       12
+        //     7: iconst_m1      
+        //     8: invokestatic    java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+        //    11: areturn        
+        //    12: aload_1         /* key */
+        //    13: getstatic       ru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr.RUN_STYLE:Lru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr;
+        //    16: if_acmpne       23
+        //    19: getstatic       ru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr$RunStyle.SYNC:Lru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr$RunStyle;
+        //    22: areturn        
+        //    23: aload_0         /* this */
+        //    24: aload_1         /* key */
+        //    25: invokespecial   ru/elementcraft/commons/__libraries__/reactor/core/publisher/InternalMonoOperator.scanUnsafe:(Lru/elementcraft/commons/__libraries__/reactor/core/Scannable$Attr;)Ljava/lang/Object;
+        //    28: areturn        
+        //    StackMapTable: 00 02 0C 0A
+        // 
+        // The error that occurred was:
+        // 
+        // com.strobel.assembler.metadata.MetadataHelper$AdaptFailure
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitGenericParameter(MetadataHelper.java:2478)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitGenericParameter(MetadataHelper.java:2399)
+        //     at com.strobel.assembler.metadata.GenericParameter.accept(GenericParameter.java:85)
+        //     at com.strobel.assembler.metadata.DefaultTypeVisitor.visit(DefaultTypeVisitor.java:25)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.adaptRecursive(MetadataHelper.java:2433)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.adaptRecursive(MetadataHelper.java:2410)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitParameterizedType(MetadataHelper.java:2423)
+        //     at com.strobel.assembler.metadata.MetadataHelper$Adapter.visitParameterizedType(MetadataHelper.java:2399)
+        //     at com.strobel.assembler.metadata.CoreMetadataFactory$UnresolvedGenericType.accept(CoreMetadataFactory.java:653)
+        //     at com.strobel.assembler.metadata.DefaultTypeVisitor.visit(DefaultTypeVisitor.java:25)
+        //     at com.strobel.assembler.metadata.MetadataHelper.adapt(MetadataHelper.java:1418)
+        //     at com.strobel.assembler.metadata.MetadataHelper.substituteGenericArguments(MetadataHelper.java:1115)
+        //     at com.strobel.assembler.metadata.MetadataHelper.getBaseType(MetadataHelper.java:804)
+        //     at com.strobel.assembler.metadata.MetadataHelper.getGenericSubTypeMappings(MetadataHelper.java:918)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.inferCall(TypeAnalysis.java:2523)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.doInferTypeForExpression(TypeAnalysis.java:1040)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.inferTypeForExpression(TypeAnalysis.java:815)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.inferTypeForExpression(TypeAnalysis.java:790)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.doInferTypeForExpression(TypeAnalysis.java:1670)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.inferTypeForExpression(TypeAnalysis.java:815)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.runInference(TypeAnalysis.java:684)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.runInference(TypeAnalysis.java:667)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.runInference(TypeAnalysis.java:373)
+        //     at com.strobel.decompiler.ast.TypeAnalysis.run(TypeAnalysis.java:95)
+        //     at com.strobel.decompiler.ast.AstOptimizer.optimize(AstOptimizer.java:109)
+        //     at com.strobel.decompiler.ast.AstOptimizer.optimize(AstOptimizer.java:42)
+        //     at com.strobel.decompiler.languages.java.ast.AstMethodBodyBuilder.createMethodBody(AstMethodBodyBuilder.java:206)
+        //     at com.strobel.decompiler.languages.java.ast.AstMethodBodyBuilder.createMethodBody(AstMethodBodyBuilder.java:93)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createMethodBody(AstBuilder.java:868)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createMethod(AstBuilder.java:761)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.addTypeMembers(AstBuilder.java:638)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createTypeCore(AstBuilder.java:605)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createTypeNoCache(AstBuilder.java:195)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.createType(AstBuilder.java:162)
+        //     at com.strobel.decompiler.languages.java.ast.AstBuilder.addType(AstBuilder.java:137)
+        //     at com.strobel.decompiler.languages.java.JavaLanguage.buildAst(JavaLanguage.java:71)
+        //     at com.strobel.decompiler.languages.java.JavaLanguage.decompileType(JavaLanguage.java:59)
+        //     at com.strobel.decompiler.DecompilerDriver.decompileType(DecompilerDriver.java:334)
+        //     at com.strobel.decompiler.DecompilerDriver.decompileJar(DecompilerDriver.java:255)
+        //     at com.strobel.decompiler.DecompilerDriver.main(DecompilerDriver.java:145)
+        // 
+        throw new IllegalStateException("An error occurred while decompiling this method.");
+    }
+}

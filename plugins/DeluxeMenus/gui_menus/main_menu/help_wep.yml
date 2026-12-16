@@ -1,0 +1,151 @@
+menu_title: '&f&l▸ &f&l&nПОМОЩЬ ПО ЗАЧАРОВАНИЯМ'
+size: 53
+items:
+  "sword":
+    material: golden_sword
+    slot: 2
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lОРУЖИЕ"
+    lore:
+        - " "
+        - "&7▶ &7Вы на этой категории. "
+    left_click_commands:
+      - '[openguimenu] help_wep'
+  "chestplate":
+    material: iron_chestplate
+    slot: 3
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lБРОНЯ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_arm'
+  "pickaxe":
+    material: iron_pickaxe
+    slot: 5
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lИНСТРУМЕНТЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_tools'
+  "book":
+    material: BOOK
+    slot: 6
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lОБЪЕДИНЕНИЕ ЗАЧАРОВАНИЙ"
+    lore:
+        - " "
+        - "&b▪ &fУзнай как повышать максимальный уровень чар."
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_unification'
+  "1":
+    material: ENCHANTED_BOOK
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6Треск брони II"
+    lore:
+        - " "
+        - "&eОписание:"
+        - "&fЛомает броню врага на 25% быстрее" 
+        - "&fпри атаке мечом и магией."
+        - "&7&o(Магия получает бафф если меч с"
+        - "&7&oэтим чаром просто лежит в инвентаре)"
+        - " "
+        - "&eКак получить?"
+        - "&7— &fВ чародейским столе"
+        - "&7— &fКупить в &6/donshop"
+  "2":
+    material: ENCHANTED_BOOK
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6Крит-шанс I"
+    lore:
+        - " "
+        - "&eОписание:"
+        - "&fЕсть шанс 20% что ты нанесешь на 15%"
+        - "&fбольше урона мечом и магией."
+        - "&7&o(Магия получает бафф если меч с"
+        - "&7&oэтим чаром просто лежит в инвентаре)"
+        - " "
+        - "&eКак получить?"
+        - "&7— &fВ чародейским столе"
+        - "&7— &fКупить в &6/donshop"
+  "3":
+    material: ENCHANTED_BOOK
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6Усиление магии VII"
+    lore:
+        - " "
+        - "&eОписание:"
+        - "&fУвеличивает урон всей магии до 8.5% за уровень."
+        - "&7&o(Магия получает бафф если меч с"
+        - "&7&oэтим чаром просто лежит в инвентаре)"
+        - " "
+        - "&eКак получить?"
+        - "&7— &fВ чародейским столе"
+        - "&7— &fКупить в &6/donshop"
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 36
+        - 46
+        - 52
+        - 44
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] menu'

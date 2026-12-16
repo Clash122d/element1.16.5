@@ -1,0 +1,89 @@
+{
+  "type": "com.loohp.imageframe.objectholders.URLStaticImageMap",
+  "index": 16,
+  "name": "tutorial",
+  "url": "https://i.ibb.co/1Jnh1yj5/9.jpg",
+  "width": 5,
+  "height": 3,
+  "ditheringType": "nearest-color",
+  "creator": "ab84713f-a134-34c2-b4d2-8078a7275c1e",
+  "hasAccess": {},
+  "creationTime": 1747085493240,
+  "mapdata": [
+    {
+      "mapid": 338,
+      "image": "0.png",
+      "markers": []
+    },
+    {
+      "mapid": 339,
+      "image": "1.png",
+      "markers": []
+    },
+    {
+      "mapid": 340,
+      "image": "2.png",
+      "markers": []
+    },
+    {
+      "mapid": 341,
+      "image": "3.png",
+      "markers": []
+    },
+    {
+      "mapid": 342,
+      "image": "4.png",
+      "markers": []
+    },
+    {
+      "mapid": 343,
+      "image": "5.png",
+      "markers": []
+    },
+    {
+      "mapid": 344,
+      "image": "6.png",
+      "markers": []
+    },
+    {
+      "mapid": 345,
+      "image": "7.png",
+      "markers": []
+    },
+    {
+      "mapid": 346,
+      "image": "8.png",
+      "markers": []
+    },
+    {
+      "mapid": 347,
+      "image": "9.png",
+      "markers": []
+    },
+    {
+      "mapid": 348,
+      "image": "10.png",
+      "markers": []
+    },
+    {
+      "mapid": 349,
+      "image": "11.png",
+      "markers": []
+    },
+    {
+      "mapid": 350,
+      "image": "12.png",
+      "markers": []
+    },
+    {
+      "mapid": 351,
+      "image": "13.png",
+      "markers": []
+    },
+    {
+      "mapid": 352,
+      "image": "14.png",
+      "markers": []
+    }
+  ]
+}

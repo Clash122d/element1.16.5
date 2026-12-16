@@ -1,0 +1,421 @@
+menu_title: '&e&l&nСТИХИЯ НОВОГО ГОДА'
+size: 44
+items:
+  "CandyDash":
+   material: paper
+   slot: 0
+   priority: 1
+   update: true
+   hide_attributes: true
+   display_name: "&e&lCandyDash &7/ &e&lКонфетный Бросок"
+   lore:
+     - "&eКонфетки сделают Вас гиперактивным."
+     - " "
+     - "&7Использование:"
+     - "&f1) Нажмите Shift."
+     - " "
+     - "&7▶ Кликните, чтобы привязать способность."
+   left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.CandyDash"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.CandyDash true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% CandyDash'
+       - '[openguimenu] CandyDash'
+   left_click_commands:
+     - '[openguimenu] CandyDash'
+   view_requirement:
+     requirements:
+       presents:
+         type: "javascript"
+         expression: "%christmaspresents_presentsfound% >= 1"
+       choose:
+         type: "!string equals"
+         input: "%projectkorra_activeElement%"
+         output: "Не выбрано"
+  "CookieDisc":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lCookieDisc &7/ &e&lПеченька "
+    lore:
+        - "&eИспользуйте вкусную печеньку "
+        - "&eкак атакующий предмет! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift для выстрела. "
+        - "&f&o  После выстрела зажмите Shift чтобы вернуть печеньку. "   
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.CookieDisc"
+       choose:
+         type: "javascript"
+         expression: "%projectkorra_activeElement% != 'Не выбрано'"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.CookieDisc true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% CookieDisc'
+       - '[openguimenu] CookieDisc'
+    left_click_commands:
+      - '[openguimenu] CookieDisc'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 2"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "SantasHelpers":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lSantasHelpers &7/ &e&lПомошники Санты"
+    lore:
+        - "&eВызовите на помощь взрывающихся помощников!"
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.SantasHelpers"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.SantasHelpers true'
+       - '[console] b add SantasHelpers %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% SantasHelpers'
+       - '[openguimenu] CandyDash'
+    left_click_commands:
+      - '[openguimenu] SantasHelpers'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 3"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "CandyCannon":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lCandyCannon &7/ &e&lКонфетная Пушка"
+    lore:
+        - "&eПокажите всем свою конфетную мощь!"
+        - " "
+        - "&7Использование:"
+        - "&f1) Кликните ПКМ по земле, далее "
+        - "&f   выберите способность и жмите ЛКМ! "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.CandyCannon"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.CandyCannon true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% CandyCannon'
+       - '[openguimenu] CandyCannon'
+    left_click_commands:
+      - '[openguimenu] CandyCannon'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 4"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "ArcticArmor":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lArcticArmor &7/ &e&lАрктическая Броня"
+    lore:
+        - "&eСоздайте снежную броню! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Кликните ПКМ по снегу или льду. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.ArcticArmor"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.ArcticArmor true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% ArcticArmor'
+       - '[openguimenu] ArcticArmor'
+    left_click_commands:
+      - '[openguimenu] ArcticArmor'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 5"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "BlackIce":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lBlackIce &7/ &e&lТёмный Лёд"
+    lore:
+        - "&eПокажите врагам истинное значение холода! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до зелёных частиц, "
+        - "&f   а затем нажмите ЛКМ.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.BlackIce"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.BlackIce true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% BlackIce'
+       - '[openguimenu] BlackIce'
+    left_click_commands:
+      - '[openguimenu] BlackIce'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 6"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "FrostBlast":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lFrostBlast &7/ &e&lМорозный Выстрел"
+    lore:
+        - "&eЗаставьте противника ощутить холод! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Кликните ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.FrostBlast"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.FrostBlast true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% FrostBlast'
+       - '[openguimenu] FrostBlast'
+    left_click_commands:
+      - '[openguimenu] FrostBlast'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 7"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "SnowBall":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lSnowBall &7/ &e&lСнежок"
+    lore:
+        - "&eПосле использования этой способности Вас "
+        - "&eбольше не позовут играть в снежки.  "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до зелёных частиц, "
+        - "&f   а затем нажмите ЛКМ.  "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.SnowBall"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.SnowBall true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% SnowBall'
+       - '[openguimenu] SnowBall'
+    left_click_commands:
+      - '[openguimenu] SnowBall'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 8"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "SnowGlobe":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lSnowGlobe &7/ &e&lСнежная Область"
+    lore:
+        - "&eЭта область будет защищать Вас от огня, "
+        - "&eповысит сопротивляемость к урону, а также "
+        - "&eзамедлит противников! "
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.SnowGlobe"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.SnowGlobe true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% SnowGlobe'
+       - '[openguimenu] SnowGlobe'
+    left_click_commands:
+      - '[openguimenu] SnowGlobe'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 9"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "SnowStorm":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&lSnowStorm &7/ &e&lСнежная буря"
+    lore:
+        - "&eЗима пришла. "
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ"
+        - "&7 "
+        - "&7Описание способностей:"
+        - "&fSnowBreath – Дыхание снега. &8Зажмите Shift."
+        - "&fBlizzard – Даёт Вам сопротивление а также защиту от огня. &8Нажмите ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_requirement:
+     requirements:
+       has_permission:
+         type: "has permission"
+         permission: "bending.ability.SnowStorm"
+     deny_commands:
+       - '[console] lp user %player_name% permission set bending.ability.SnowStorm true'
+       - '[console] b add Christmas %player_name%'
+       - '[console] elementmetrics trackgetchristmas %player_name% SnowStorm'
+       - '[openguimenu] SnowStorm'
+    left_click_commands:
+      - '[openguimenu] SnowStorm'
+    view_requirement:
+     requirements:
+      presents:
+       type: javascript
+       expression: "%christmaspresents_presentsfound% >= 10"
+      choose:
+        type: "!string equals"
+        input: "%projectkorra_activeElement%"
+        output: "Не выбрано"
+  "help":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzE4MDc5ZDU4NDc0MTZhYmY0NGU4YzJmZWMyY2NkNDRmMDhkNzM2Y2E4ZTUxZjk1YTQzNmQ4NWY2NDNmYmMifX19
+    slot: 40
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&eПодсказка"
+    lore:
+        - "&fДля получения &lспособностей"
+        - "&fищи &lподарки &fна спавне и"
+        - "&fоткрывай их нажатием &lПКМ"
+        - " "
+        - "&fТекущий прогресс: &a%christmaspresents_presentsfound%&f/&c10"
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjEyNDFmYWJmNmJmNzU4NjFlMTAyMmU1N2Y5YTgzOWYzODE4ZGExMTQ0MzQxY2IwNTAyODQ3ZDk0Y2U3YzUifX19
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZmNmQyMWQ2ZDFlMDU2MjVmYWNjZmRmNGE1MTc1ZTk5Njg0ZDllZDljYzdmOTZlNTg3ZWI5NWI2NzNlNTYwZSJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&eОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] newyear_clearslot'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&eВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

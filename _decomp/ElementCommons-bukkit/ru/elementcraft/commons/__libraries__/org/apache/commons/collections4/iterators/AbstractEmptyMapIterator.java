@@ -1,0 +1,20 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.commons.collections4.iterators;
+
+public abstract class AbstractEmptyMapIterator<K, V> extends AbstractEmptyIterator<K>
+{
+    public K getKey() {
+        throw new IllegalStateException("Iterator contains no elements");
+    }
+    
+    public V getValue() {
+        throw new IllegalStateException("Iterator contains no elements");
+    }
+    
+    public V setValue(final V value) {
+        throw new IllegalStateException("Iterator contains no elements");
+    }
+}

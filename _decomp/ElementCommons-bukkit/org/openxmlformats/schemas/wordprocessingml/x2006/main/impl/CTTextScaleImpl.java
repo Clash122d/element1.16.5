@@ -1,0 +1,92 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package org.openxmlformats.schemas.wordprocessingml.x2006.main.impl;
+
+import org.apache.xmlbeans.XmlObject;
+import org.openxmlformats.schemas.wordprocessingml.x2006.main.STTextScale;
+import org.apache.xmlbeans.SimpleValue;
+import org.apache.xmlbeans.SchemaType;
+import javax.xml.namespace.QName;
+import org.openxmlformats.schemas.wordprocessingml.x2006.main.CTTextScale;
+import org.apache.xmlbeans.impl.values.XmlComplexContentImpl;
+
+public class CTTextScaleImpl extends XmlComplexContentImpl implements CTTextScale
+{
+    private static final long serialVersionUID = 1L;
+    private static final QName VAL$0;
+    
+    public CTTextScaleImpl(final SchemaType sType) {
+        super(sType);
+    }
+    
+    @Override
+    public Object getVal() {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            SimpleValue target = null;
+            target = (SimpleValue)this.get_store().find_attribute_user(CTTextScaleImpl.VAL$0);
+            if (target == null) {
+                return null;
+            }
+            return target.getObjectValue();
+        }
+    }
+    
+    @Override
+    public STTextScale xgetVal() {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            STTextScale target = null;
+            target = (STTextScale)this.get_store().find_attribute_user(CTTextScaleImpl.VAL$0);
+            return target;
+        }
+    }
+    
+    @Override
+    public boolean isSetVal() {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            return this.get_store().find_attribute_user(CTTextScaleImpl.VAL$0) != null;
+        }
+    }
+    
+    @Override
+    public void setVal(final Object val) {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            SimpleValue target = null;
+            target = (SimpleValue)this.get_store().find_attribute_user(CTTextScaleImpl.VAL$0);
+            if (target == null) {
+                target = (SimpleValue)this.get_store().add_attribute_user(CTTextScaleImpl.VAL$0);
+            }
+            target.setObjectValue(val);
+        }
+    }
+    
+    @Override
+    public void xsetVal(final STTextScale val) {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            STTextScale target = null;
+            target = (STTextScale)this.get_store().find_attribute_user(CTTextScaleImpl.VAL$0);
+            if (target == null) {
+                target = (STTextScale)this.get_store().add_attribute_user(CTTextScaleImpl.VAL$0);
+            }
+            target.set(val);
+        }
+    }
+    
+    @Override
+    public void unsetVal() {
+        synchronized (this.monitor()) {
+            this.check_orphaned();
+            this.get_store().remove_attribute(CTTextScaleImpl.VAL$0);
+        }
+    }
+    
+    static {
+        VAL$0 = new QName("http://schemas.openxmlformats.org/wordprocessingml/2006/main", "val");
+    }
+}

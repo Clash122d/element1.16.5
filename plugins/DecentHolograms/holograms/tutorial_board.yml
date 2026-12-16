@@ -1,0 +1,18 @@
+location: tutorial2:-47.6:37:-11
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fОбратите внимание на панель справа, там указано'
+    height: 0.25
+  - content: '&fчто у вас есть &a9 &fпустых слотов.'
+    height: 0.25
+  - content: '&fЭти слоты связаны со слотами на &bпанели снизу&f,'
+    height: 0.25
+  - content: '&fно нужны, чтоб &eпривязывать &fспособности.'
+    height: 0.25
+  actions: {}

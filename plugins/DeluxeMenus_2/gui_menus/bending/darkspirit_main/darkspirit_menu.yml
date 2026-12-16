@@ -1,0 +1,428 @@
+menu_title: '&8&l&nСПОСОБНОСТИ ДУХА ТЬМЫ'
+size: 44
+items:
+  "Shackle":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lShackle &7/ &8&lСковы"
+    lore:
+        - "&8Захватите душу врага, сильно замедлив его. "
+        - " "
+        - " &8&l☄ &fДлительность: &82.5 &fсек."
+        - " &8&l⌛ &fПерезарядка: &85 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Shackle'
+  "Strike":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lStrike &7/ &8&lНападение"
+    lore:
+        - "&8Бросьтесь на врага и нанесите агрессивный укус. "
+        - " "
+        - " &8&l☠ &fУрон: &83 &fед."
+        - " &8&l⌛ &fПерезарядка: &84 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Strike'
+  "Float":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lFloat &7/ &8&lПарилка"
+    lore:
+        - "&8Парите по воздуху благодаря "
+        - "&8физиологии тёмных духов."
+        - " "
+        - " &8&l⌛ &fПерезарядка: &87 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Float2'
+  "Corruption":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lCorruption &7/ &8&lКоррупция"
+    lore:
+        - "&8Заражайте территорию тёмной энергией, "
+        - "&8нанося врагам отравление."
+        - " "
+        - " &8&l⚡ &fРадиус: &86 &fблок."
+        - " &8&l⌛ &fПерезарядка: &812 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Corruption'
+  "Vanish":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lVanish &7/ &8&lИсчезновение"
+    lore:
+        - "&8Становитесь невидимым и телепортируйтесь как дух. "
+        - " "
+        - " &8&l★ &fПодготовка: &81.5 &fсек."
+        - " &8&l⌛ &fПерезарядка: &87 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Для телепортации просто отпустите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Vanish2'
+  "Intoxicate":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lIntoxicate &7/ &8&lОтравление Души"
+    lore:
+        - "&8Разрушьте душу врага, убирая положительные "
+        - "&8эффекты и накладывая отрицательные."
+        - " "
+        - " &8&l★ &fПодготовка: &82 &fсек."
+        - " &8&l☄ &fДлительность: &85 &fсек."
+        - " &8&l⌛ &fПерезарядка: &85 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift смотря на противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Intoxicate'
+  "Possess":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lPossess &7/ &8&lВладение"
+    lore:
+        - "&8Овладейте телом моба или игрока, нанося урон! "
+        - " "
+        - " &8&l☠ &fУрон: &85 &fед."
+        - " &8&l⌛ &fПерезарядка: &89 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на противника зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Possess2'
+  "Shadow":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lShadow &7/ &8&lТьма"
+    lore:
+        - "&8Превратитесь в настояющую тьму и "
+        - "&8телепортируйтесь за доли секунды."
+        - " "
+        - " &8&l⌛ &fПерезарядка: &85 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на место телепортации "
+        - "&f   быстро жмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Shadow'
+  "Onslaught":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lOnslaught &7/ &8&lБешеная Атака"
+    lore:
+        - "&8Способность поможет вам очень быстро и "
+        - "&8резко напасть на противника. "
+        - " "
+        - " &8&l☠ &fУрон: &83 &fед."
+        - " &8&l⌛ &fПерезарядка: &87.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, а после нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Onslaught'
+  "DarkBeam":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lDarkBeam &7/ &8&lСжатые Удары"
+    lore:
+        - "&8Выпустите всплеск сжатых тёмных "
+        - "&8ударов, нанося огромный урон. "
+        - " "
+        - " &8&l★ &fПодготовка: &84 &fсек."
+        - " &8&l☠ &fУрон: &80.6 &fед."
+        - " &8&l⌛ &fПерезарядка: &87 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления "
+        - "&f   частиц, а потом жмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] DarkBeam'
+  "BackShadow":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lBackShadow &7/ &8&lЗадняя Тень"
+    lore:
+        - "&8Оставьте свою тень и телепортируйтесь"
+        - "&8к ней в любой момент за 1 клик!"
+        - " "
+        - " &8&l⌛ &fПерезарядка: &830 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ чтобы оставить тень. "
+        - "&f   Для телепортации к тени нажмите Shift. "
+        - "&f&o   Максимальное расстояние тени 20 блоков. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] BackShadow'
+  "Agility":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lAgility &7/ &8&lАгилити"
+    lore:
+        - "&8Станьте проворным и ловким, очень быстро "
+        - "&8мчась вперёд или паря над землёй. "
+        - " "
+        - " &8&l⌛ &fПерезарядка: &83-4.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Agility2'
+  "Infest":
+    material: map
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lInfest &7/ &8&lПаразитирование &dCOMBO"
+    lore:
+        - "&8Зарядите землю тёмной энергией, нанося урон "
+        - "&8врагам и восстанавливая своё здоровье."
+        - " "
+        - " &8&l☠ &fУрон: &81 &fед."
+        - " &8&l⚡ &fРадиус: &88 &fблок."
+        - " &8&l⌛ &fПерезарядка: &815 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fIntoxicate (Зажмите Shift) > Intoxicate (Нажмите ПКМ по блоку) >"
+        - "&fIntoxicate (Отпустите Shift) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Skyrocket":
+    material: map
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lSkyrocket &7/ &8&lДуховная Ракета &dCOMBO"
+    lore:
+        - "&8Взлетите в воздух и нанесите "
+        - "&8урон врагам при приземлении. "
+        - " "
+        - " &8&l☠ &fУрон: &83 &fед."
+        - " &8&l⌛ &fПерезарядка: &812 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fAgility (Нажмите Shift) > Agility (Нажмите Shift) > "
+        - "&fAgility (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Pandemonium":
+    material: map
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lPandemonium &7/ &8&lПритяжение &dCOMBO"
+    lore:
+        - "&8Создайте тёмную точку притяжения, замедляя врагов."
+        - " "
+        - " &8&l⚡ &fРадиус: &810 &fблок."
+        - " &8&l☄ &fДлительность: &810.5 &fсек."
+        - " &8&l⌛ &fПерезарядка: &818 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fIntoxicate (Нажмите Shift) > Intoxicate (Зажмите Shift) > "
+        - "&fShackle (Отпустите Shift)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Phase":
+    material: map
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lPhase &7/ &8&lФаза &dCOMBO"
+    lore:
+        - "&8Духи могут трансформироваться, для "
+        - "&8прохождения сквозь стен и полёта. "
+        - " "
+        - " &8&l☄ &fДлительность: &810 &fсек."
+        - " &8&l⌛ &fПерезарядка: &820 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fVanish (Нажмите ЛКМ 2 раза) > Possess (Нажмите Shift) > "
+        - "&fVanish (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Nightmare":
+    material: map
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lNightmare &7/ &8&lНочной Кошмар &dCOMBO"
+    lore:
+        - "&8Отправьте врага в ночной кошмар, наложив "
+        - "&8самые сильные отрицательные эффекты."
+        - " "
+        - " &8&l⚡ &fРадиус: &85 &fблок."
+        - " &8&l☄ &fДлительность: &88 &fсек."
+        - " &8&l⌛ &fПерезарядка: &816 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fIntoxicate (Зажмите Shift) > Onslaught (Отпустите Shift) >  "
+        - "&fOnslaught (Нажмите ЛКМ) > Shackle (Зажмите Shift и отпустите)"
+        - "&f&oНа противника будут наложены эффекты, если он будет в радиусе. "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "SinisterAura":
+    material: map
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lSinisterAura &7/ &8&lБоль Душ &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fКаждый раз, когда вы получаете удар, есть шанс"
+        - "&fвыпустить ауру, которая нанесёт вред врагу. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_SinisterAura%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive SinisterAura'
+      - '[refresh]'
+  "DarkAlliance":
+    material: map
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8&lDarkAlliance &7/ &8&lТёмный Альянс &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fЗлые мобы больше не нападают на вас."
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать. "
+        - "&8Пассивная способность означает что она активна всегда. "
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_DarkAlliance%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive DarkAlliance'
+      - '[refresh]'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTE4YTJkZDViZWYwYjA3M2IxMzI3MWE3ZWViOWNmZWE3YWZlODU5M2M1N2E5MzgyMWU0MzE3NTU3MjQ2MTgxMiJ9fX0=
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGM0ZTQ0MWVhYzg4NGRlMzM0N2E4Nzc1YTA3YTY2YmJjNGM4MmEyNGVkMmQwY2ZlYjFhY2FmNmNlOTlkNTNiNiJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIzNjExNzJkNTQwZDhmMGNjZWE1Yjc4ZGM3ZjRmOTNlMjRmZjMwNmU5M2I3Yjc5YjljYmIyMjNkYTRkYTEyOCJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&8ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_dark'

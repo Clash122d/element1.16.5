@@ -1,0 +1,7 @@
+log-passive-abilities: true
+ignore-log-abilities:
+- Illumination
+messages:
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  do-not-have-permissions: <green>You don't have enough permissions!
+debug-elements: true

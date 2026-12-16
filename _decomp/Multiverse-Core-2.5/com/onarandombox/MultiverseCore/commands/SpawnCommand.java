@@ -1,0 +1,85 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.onarandombox.MultiverseCore.commands;
+
+import org.bukkit.Location;
+import com.onarandombox.MultiverseCore.api.MultiverseWorld;
+import org.bukkit.entity.Entity;
+import org.bukkit.entity.Player;
+import java.util.List;
+import org.bukkit.command.CommandSender;
+import org.bukkit.ChatColor;
+import org.bukkit.permissions.Permission;
+import org.bukkit.permissions.PermissionDefault;
+import com.onarandombox.MultiverseCore.MultiverseCore;
+
+public class SpawnCommand extends MultiverseCommand
+{
+    public SpawnCommand(final MultiverseCore plugin) {
+        super(plugin);
+        final Permission otherPerm = new Permission("multiverse.core.spawn.other", "Teleports another player to the spawn of the world they are in.", PermissionDefault.OP);
+        this.setName("Spawn");
+        this.setCommandUsage("/mv spawn" + ChatColor.GOLD + " [PLAYER]");
+        this.setArgRange(0, 1);
+        this.addKey("mvspawn");
+        this.addKey("mv spawn");
+        this.addKey("mvs");
+        this.setPermission("multiverse.core.spawn.self", "Teleports you to the Spawn Point of the world you are in.", PermissionDefault.OP);
+        this.addAdditonalPermission(otherPerm);
+    }
+    
+    @Override
+    public void runCommand(final CommandSender sender, final List<String> args) {
+        Player player = null;
+        if (sender instanceof Player) {
+            player = (Player)sender;
+        }
+        if (args.size() == 1) {
+            if (player != null && !this.plugin.getMVPerms().hasPermission((CommandSender)player, "multiverse.core.spawn.other", true)) {
+                sender.sendMessage("You don't have permission to teleport another player to spawn. (multiverse.core.spawn.other)");
+                return;
+            }
+            final Player target = this.plugin.getServer().getPlayer((String)args.get(0));
+            if (target != null) {
+                target.sendMessage("Teleporting to this world's spawn...");
+                this.spawnAccurately(target);
+                if (player != null) {
+                    target.sendMessage("You were teleported by: " + ChatColor.YELLOW + player.getName());
+                }
+                else {
+                    target.sendMessage("You were teleported by: " + ChatColor.LIGHT_PURPLE + "the console");
+                }
+            }
+            else {
+                sender.sendMessage(String.valueOf(args.get(0)) + " is not logged on right now!");
+            }
+        }
+        else {
+            if (player != null && !this.plugin.getMVPerms().hasPermission((CommandSender)player, "multiverse.core.spawn.self", true)) {
+                sender.sendMessage("You don't have permission to teleport yourself to spawn. (multiverse.core.spawn.self)");
+                return;
+            }
+            if (player != null) {
+                player.sendMessage("Teleporting to this world's spawn...");
+                this.spawnAccurately(player);
+            }
+            else {
+                sender.sendMessage("From the console, you must provide a PLAYER.");
+            }
+        }
+    }
+    
+    private void spawnAccurately(final Player player) {
+        final MultiverseWorld world = this.plugin.getMVWorldManager().getMVWorld(player.getWorld().getName());
+        Location spawnLocation;
+        if (world != null) {
+            spawnLocation = world.getSpawnLocation();
+        }
+        else {
+            spawnLocation = player.getWorld().getSpawnLocation();
+        }
+        this.plugin.getSafeTTeleporter().safelyTeleport((CommandSender)player, (Entity)player, spawnLocation, false);
+    }
+}

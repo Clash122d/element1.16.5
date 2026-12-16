@@ -1,0 +1,170 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.skinsrestorer.shadow.mariadb;
+
+import java.util.Objects;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
+import net.skinsrestorer.shadow.mariadb.export.HaMode;
+
+public class HostAddress
+{
+    public final String host;
+    public int port;
+    public Boolean primary;
+    private Long threadsConnected;
+    private Long threadConnectedTimeout;
+    
+    private HostAddress(final String host, final int port, final Boolean primary) {
+        this.host = host;
+        this.port = port;
+        this.primary = primary;
+    }
+    
+    public static HostAddress from(final String host, final int port) {
+        return new HostAddress(host, port, null);
+    }
+    
+    public static HostAddress from(final String host, final int port, final boolean primary) {
+        return new HostAddress(host, port, primary);
+    }
+    
+    public static List<HostAddress> parse(final String spec, final HaMode haMode) throws SQLException {
+        if ("".equals(spec)) {
+            return new ArrayList<HostAddress>(0);
+        }
+        final String[] tokens = spec.trim().split(",");
+        final int size = tokens.length;
+        final List<HostAddress> arr = new ArrayList<HostAddress>(size);
+        for (int i = 0; i < tokens.length; ++i) {
+            final String token = tokens[i];
+            if (token.startsWith("address=")) {
+                arr.add(parseParameterHostAddress(token, haMode, i == 0));
+            }
+            else {
+                arr.add(parseSimpleHostAddress(token, haMode, i == 0));
+            }
+        }
+        return arr;
+    }
+    
+    private static HostAddress parseSimpleHostAddress(final String str, final HaMode haMode, final boolean first) throws SQLException {
+        int port = 3306;
+        String host;
+        if (str.charAt(0) == '[') {
+            final int ind = str.indexOf(93);
+            host = str.substring(1, ind);
+            if (ind != str.length() - 1 && str.charAt(ind + 1) == ':') {
+                port = getPort(str.substring(ind + 2));
+            }
+        }
+        else if (str.contains(":")) {
+            final String[] hostPort = str.split(":");
+            host = hostPort[0];
+            port = getPort(hostPort[1]);
+        }
+        else {
+            host = str;
+        }
+        final boolean primary = haMode != HaMode.REPLICATION || first;
+        return new HostAddress(host, port, primary);
+    }
+    
+    private static int getPort(final String portString) throws SQLException {
+        try {
+            return Integer.parseInt(portString);
+        }
+        catch (final NumberFormatException nfe) {
+            throw new SQLException("Incorrect port value : " + portString);
+        }
+    }
+    
+    private static HostAddress parseParameterHostAddress(final String str, final HaMode haMode, final boolean first) throws SQLException {
+        String host = null;
+        int port = 3306;
+        Boolean primary = null;
+        final String[] array = str.replace(" ", "").split("(?=\\()|(?<=\\))");
+        for (int i = 1; i < array.length; ++i) {
+            final String[] token = array[i].replace("(", "").replace(")", "").trim().split("=");
+            if (token.length != 2) {
+                throw new IllegalArgumentException("Invalid connection URL, expected key=value pairs, found " + array[i]);
+            }
+            final String key = token[0].toLowerCase();
+            final String value = token[1].toLowerCase();
+            final String s = key;
+            switch (s) {
+                case "host": {
+                    host = value.replace("[", "").replace("]", "");
+                    break;
+                }
+                case "port": {
+                    port = getPort(value);
+                    break;
+                }
+                case "type": {
+                    if ("master".equalsIgnoreCase(value) || "primary".equalsIgnoreCase(value)) {
+                        primary = true;
+                        break;
+                    }
+                    if ("slave".equalsIgnoreCase(value) || "replica".equalsIgnoreCase(value)) {
+                        primary = false;
+                        break;
+                    }
+                    throw new SQLException(String.format("Wrong type value %s (possible value primary/replica)", array[i]));
+                }
+            }
+        }
+        if (primary == null) {
+            if (haMode == HaMode.REPLICATION) {
+                primary = first;
+            }
+            else {
+                primary = true;
+            }
+        }
+        return new HostAddress(host, port, primary);
+    }
+    
+    @Override
+    public String toString() {
+        return String.format("address=(host=%s)(port=%s)%s", this.host, this.port, (this.primary != null) ? ("(type=" + (this.primary ? "primary)" : "replica)")) : "");
+    }
+    
+    @Override
+    public boolean equals(final Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (o == null || this.getClass() != o.getClass()) {
+            return false;
+        }
+        final HostAddress that = (HostAddress)o;
+        return this.port == that.port && Objects.equals(this.host, that.host) && Objects.equals(this.primary, that.primary);
+    }
+    
+    @Override
+    public int hashCode() {
+        return Objects.hash(this.host, this.port, this.primary);
+    }
+    
+    public Long getThreadsConnected() {
+        return this.threadsConnected;
+    }
+    
+    public void setThreadsConnected(final long threadsConnected) {
+        this.threadsConnected = threadsConnected;
+        this.threadConnectedTimeout = System.currentTimeMillis() + 180000L;
+    }
+    
+    public void forceThreadsConnected(final long threadsConnected, final long threadConnectedTimeout) {
+        this.threadsConnected = threadsConnected;
+        this.threadConnectedTimeout = threadConnectedTimeout;
+    }
+    
+    public Long getThreadConnectedTimeout() {
+        return this.threadConnectedTimeout;
+    }
+}

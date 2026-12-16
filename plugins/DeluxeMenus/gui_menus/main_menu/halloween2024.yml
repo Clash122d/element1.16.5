@@ -1,0 +1,501 @@
+menu_title: '&f⌛ Малифисента: варница'
+size: 44
+
+
+
+items:
+  '1_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 7
+    update: true
+    display_name: '&d⌛ &fУжасная встреча'
+    lore:
+        - ' '
+        - ' &d╭ &f&lСтой, стой, стой! '
+        - ' '
+        - '   &fЯ не буду тебя проклинать, мне нужна помощь. '
+        - '   &fЯ хочу провести эксперимент по созданию '
+        - '   &fУЖАСНОГО МЯСНОГО ГОЛЕМА. '
+        - '   &fИ я подарю тебе одного такого,'
+        - ' &d╰ &f&lесли ты мне поможешь. '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести по &d10 &fкусков сырого мяса каждого вида: '
+        - '     &fкурицы, свинины, крольчатины, баранины и говядины.    '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f8 зелий опыта;'
+        - '    &7— &f1000 золота;'
+        - '    &7— &f“Мощный деревянный меч”.'
+        - ' '
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: CHICKEN
+          amount: 10
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d10 &fсырой курицы!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        item_check_02:
+          type: has item
+          material: PORKCHOP
+          amount: 10
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d10 &fсырой свинины!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        item_check_03:
+          type: has item
+          material: RABBIT
+          amount: 10
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d10 &fсырого кролика!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        item_check_04:
+          type: has item
+          material: MUTTON
+          amount: 10
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d10 &fсырой баранины!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        item_check_05:
+          type: has item
+          material: BEEF
+          amount: 10
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d10 &fсырой говядины!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fМне нужно свежее мясо для создания особого голема.'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.1'
+      - '[console] bclear %player_name% RAW_CHICKEN 10'
+      - '[console] bclear %player_name% PORK 10'
+      - '[console] bclear %player_name% RABBIT 10'
+      - '[console] bclear %player_name% MUTTON 10'
+      - '[console] bclear %player_name% RAW_BEEF 10'
+      - '[console] eco give %player_name% 1000'
+      - '[console] give %player_name% bottleofenchanting 8'
+      - '[console] give %player_name% wood_sword 1 name:&6Мощный_деревянный_меч KNOCKBACK:5'
+      - '[close]'
+      
+      
+      
+  '2_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 6
+    update: true
+    display_name: '&d⌛ &fЭто база'
+    lore:
+        - ' '
+        - ' &d╭ &f&lА ты знал, '
+        - ' '
+        - '   &fчто в человеческом теле более 200 костей? '
+        - '   &fПринеси мне кости, чтобы я могла '
+        - ' &d╰ &f&lсобрать основу голема.  '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести &d200 &fкостей. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f16 зелий опыта;'
+        - '    &7— &f2000 золота;'
+        - '    &7— &f8 зелий огнестойкости.'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.1
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: BONE_MEAL
+          amount: 200
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d200 &fкостей!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fНикто не поддерживает тебя лучше, чем позвоночник.'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.2'
+      - '[console] bclear %player_name% BONE 200'
+      - '[console] eco give %player_name% 2000'
+      - '[console] give %player_name% bottleofenchanting 16'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[console] minecraft:give %player_name% potion 1 0 {Potion:"minecraft:fire_resistance"}'
+      - '[close]'
+      
+      
+      
+  '3_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 5
+    update: true
+    display_name: '&d⌛ &fПылающие сердца'
+    lore:
+        - ' '
+        - ' &d╭ &f&lЧтобы мой голем ожил, '
+        - ' '
+        - '   &fему нужно пылающее сердце. '
+        - '   &fНо чистый огонь ему повредит. '
+        - '   &fЯ слышала, что у магмовых кубов'
+        - ' &d╰ &f&lпылающие, но не обжигающие сердца…  '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести сгусток магмы &d8 &fштук. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f32 зелья опыта;'
+        - '    &7— &f3000 золота;'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.2
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: MAGMA_CREAM
+          amount: 8
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d8 &fсгустков магмы!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fМне нужны все сердца этих мелких магмовых кубов!'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.3'
+      - '[console] bclear %player_name% MAGMA_CREAM 8'
+      - '[console] eco give %player_name% 3000'
+      - '[console] give %player_name% bottleofenchanting 32'
+      - '[close]'
+      
+      
+      
+  '4_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 4
+    update: true
+    display_name: '&d⌛ &fСтрашила'
+    lore:
+        - ' '
+        - ' &d╭ &f&lКаждому существу нужен крепкий череп, '
+        - ' '
+        - '   &fно у голема нет мозгов, поэтому подойдёт '
+        - '   &fвсё что угодно. Принеси мне пустых тыкв, '
+        - ' &d╰ &f&lхотя бы лицо ему ужасное сделаем. '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести &d16 &fвырезанных тыкв. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f64 зелья опыта;'
+        - '    &7— &f4000 золота;'
+        - '    &7— &fТитул “ТЫКВА 2024”'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.3
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: PUMPKIN
+          amount: 16
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d16 &fвырезанных тыкв!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fСтрашный взгляд - основа ужаса!'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.4'
+      - '[console] lp user %player_name% permission set moontitles.halloween24-global'
+      - '[console] bclear %player_name% PUMPKIN 16'
+      - '[console] eco give %player_name% 4000'
+      - '[console] give %player_name% bottleofenchanting 64'
+      - '[close]'
+      
+      
+      
+  '5_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 3
+    update: true
+    display_name: '&d⌛ &fБольшой ритуал'
+    lore:
+        - ' '
+        - ' &d╭ &f&lДля проведения ритуала '
+        - ' '
+        - '   &fмне нужен особый котёл, чтобы '
+        - '   &fтуда поместилось много душ. '
+        - '   &fИ мы создадим его! Это будет  '
+        - '   &fсамый мощный котёл,'
+        - ' &d╰ &f&lчто ты когда-либо видел! '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести &d32 &fкотла. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f64 зелья опыта;'
+        - '    &7— &f5000 золота;'
+        - '    &7— &fКейс с валютой.'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.4
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: CAULDRON
+          amount: 32
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d32 &fкотла!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fМоему новому котлу будут завидовать даже демоны!'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.5'
+      - '[console] bclear %player_name% CAULDRON_ITEM 32'
+      - '[console] eco give %player_name% 5000'
+      - '[console] give %player_name% bottleofenchanting 64'
+      - '[console] cases give %player_name% money 1'
+      - '[close]'
+      
+      
+      
+  '6_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 2
+    update: true
+    display_name: '&d⌛ &fАдское пламя'
+    lore:
+        - ' '
+        - ' &d╭ &f&lДля такого котла нужно очень мощный жар. '
+        - ' '
+        - '   &fТакой же сильный как в аду. Хм… '
+        - '   &fПохоже ты знаешь, как доставить '
+        - '   &fлаву из ада в этот мир.  '
+        - ' &d╰ &f&lПоследний рывок и ты получишь свою награду. '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести &d24 &fведра лавы. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f64 зелья опыта;'
+        - '    &7— &f10000 золота;'
+        - '    &7— &f“Мощный алмазный меч”.'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.5
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: LAVA_BUCKET
+          amount: 24
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d24 &fведра лавы!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fОгромное адское пламя для огромного адского котла!'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.6'
+      - '[console] bclear %player_name% LAVA_BUCKET 24'
+      - '[console] eco give %player_name% 10000'
+      - '[console] give %player_name% bottleofenchanting 64'
+      - '[console] give %player_name% diamond_sword 1 name:&6Мощный_алмазный_меч KNOCKBACK:5'
+      - '[close]'
+      
+      
+      
+  '7_quest':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    display_name: '&d⌛ &fУпс!'
+    lore:
+        - ' '
+        - ' &d╭ &f&lВеликий момент настал! '
+        - ' '
+        - '   &fСмотри, сейчас я пробужу УЖАСНОГО МЯСНОГО ГОЛЕМА!!! '
+        - '   &fЭээ… кажется, что-то пошло не так… Ох, чёрт… '
+        - '   &fВместо голема у меня получилась эта бесформенная куча плоти!  '
+        - '   &fПохоже мы использовали неправильно мясо. Ну… '
+        - '   &fЯ смогу сделать из этого мясное пугало, '
+        - ' &d╰ &f&lа ты сможешь прикрываться им, как щитом. '
+        - ' '
+        - '  &c◉ &c&oЗадача:'
+        - '     &fПринести &d8 &fпалок. '
+        - ' '
+        - '  &d☆ &oНаграда:'
+        - '    &7— &f"Мясное пугало".'
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.6
+    click_requirement:
+      requirements:
+        item_check_01:
+          type: has item
+          material: STICK
+          amount: 8
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: Ты не принёс мне &d8 &fпалок!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: '%player_has_empty_slot%'
+          output: 'yes'
+          deny_commands:
+          - '[message]'
+          - '[message] &dМалифисента&f: У тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+    click_commands:
+      - '[message] &dМалифисента: &fОтсутствие результата - тоже результат!'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set halloween2024.complete.7'
+      - '[console] bclear %player_name% STICK 8'
+      - '[console] esg give TOTEM_OF_UNDYING halloween24 %player_name% 1'
+      - '[close]'
+      
+      
+      
+  'ended':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODRiOTc0YzVlZDUzMDA0ZjQ3NzI5OTI3MDNkNmUwOTY1OTY4ZmFmMTNkNGFhYzVhYmQ1YTcwNjM3Y2ViNyJ9fX0=
+    slot: 22
+    priority: 0
+    update: true
+    display_name: '&d✘ &fВсё!'
+    lore:
+        - ' '
+        - '   &fТы выполнил всё задания на этот Хэллоуин. '
+        - '   &fСпасибо за помощь &dМалифисенте&f! '
+        - ' '
+    view_requirement:
+      requirements:
+        permission:
+          type: 'has permission'
+          permission: halloween2024.complete.7
+    click_commands:
+      - '[sound] BLOCK_ANVIL_PLACE'
+
+      
+      
+      
+  'orange_pane':
+    material: orange_stained_glass_pane
+    data: 1
+    slots:
+        - 0-1
+        - 9
+        - 7-8
+        - 17
+        - 27
+        - 36-37
+        - 35
+        - 44
+        - 43
+    display_name: ' &d✶ '

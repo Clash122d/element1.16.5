@@ -1,0 +1,708 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_missions
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  title: <red><bold>НОВОГОДНИЙ ЭЛЕМЕНТАЛЬ ☃
+  structure:
+  - G G . . X . . G G
+  - G . . . . . . . G
+  - . . 1 2 3 4 5 . .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - G G . . . . . G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <white> <white><b>☃ <white>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+    X:
+      material: PLAYER_HEAD
+      head-texture: e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmNhYjQzM2VlZjQ5ZDM2MGUxZThkMDUxMjRjNzQ0YTczYzNlMTk2ZTI1ZDQ5YWQ5MzFiNTIxMTdmMzkwOGNhZCJ9fX0=
+      amount: 1
+      display-name: <red><b>КТО Я?
+      lore:
+      - <white>Я Новогодний Элементаль. Возможно мы
+      - <white>могли видеться с тобой в прошлом году!
+      - <white>
+      - <white>В этот Новый Год у меня для тебя есть
+      - <white>новые задания, за выполнения которых
+      - <white>я очень щедро тебя награжу!
+      - <white>
+      - <gray>(Кстати, ты случайно не видел моего брата - Тыквенное Чудо?)
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates: {}
+  describing-item-templates: {}
+missions:
+  1:
+    icon-unclaimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I3ZTU4OTEzOGJiOGU3Y2FiYWJjMjNiNjJkMzEyYTM2OWNjMzRiN2Y0Y2E0MTU0ZDg3YjJkZTEwMWE4YzRkIn19fQ==
+      amount: 1
+      display-name: <red><b>ПЕРВОЕ ЗАДАНИЕ<reset> <white>- <gray><b>НЕДОСТУПНО
+      lore:
+      - <white>
+      - <yellow> Это задание недоступно!
+      - <white> Перезйдите в меня!
+      - <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-claimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I3ZTU4OTEzOGJiOGU3Y2FiYWJjMjNiNjJkMzEyYTM2OWNjMzRiN2Y0Y2E0MTU0ZDg3YjJkZTEwMWE4YzRkIn19fQ==
+      amount: 1
+      display-name: <red><b>ПЕРВОЕ ЗАДАНИЕ<reset> <white>- <green><b>УЖЕ ВЫПОЛНЕНО
+      lore:
+      - <white><i>Как в этом году без еды?
+      - <white>В прошлом году, мы готовили Новогодний Стол!
+      - <white>Как без него в этот раз?
+      - '<white>Давай сделаем в этом году его намного богаче и сытнее! '
+      - ''
+      - '<yellow><b>Какие ресурсы нужны:'
+      - '<white> Пшеница x128, Молоко x8, Торт x4, Жареная Баранина x128, '
+      - '<white> Стейк x64, Золотая Морковь x32, Тыквенный пирог x32. '
+      - ''
+      - '<green><i>Награда: '
+      - <white>- <gold>[<red><b>☃<reset><gold>] <yellow><b>Талисман Нового Года <gold><reset><gold>[<red><b>☃<reset><gold>]
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>1000 монет ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>30 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-current:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I3ZTU4OTEzOGJiOGU3Y2FiYWJjMjNiNjJkMzEyYTM2OWNjMzRiN2Y0Y2E0MTU0ZDg3YjJkZTEwMWE4YzRkIn19fQ==
+      amount: 1
+      display-name: <red><b>ПЕРВОЕ ЗАДАНИЕ<reset> <white>- <yellow><b>ВЫПОЛНЯЕТСЯ
+      lore:
+      - <white><i>Как в этом году без еды?
+      - <white>В прошлом году, мы готовили Новогодний Стол!
+      - <white>Как без него в этот раз?
+      - '<white>Давай сделаем в этом году его намного богаче и сытнее! '
+      - ''
+      - '<yellow><b>Какие ресурсы нужны:'
+      - '<white> Пшеница x128, Молоко x8, Торт x4, Жареная Баранина x128, '
+      - '<white> Стейк x64, Золотая Морковь x32, Тыквенный пирог x32. '
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <gold>[<red><b>☃<reset><gold>] <yellow><b>Талисман Нового Года <gold><reset><gold>[<red><b>☃<reset><gold>]
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>1000 монет ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>30 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      - ''
+      - '<red>▶ Кликните, как у Вас будут все ресурсы в инвентаре! '
+      flags: []
+      enchantments: {}
+      durability: 0
+    conditions:
+      receive-items:
+      - material: WHEAT
+        amount: 128
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: MILK_BUCKET
+        amount: 8
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: CAKE
+        amount: 4
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: COOKED_MUTTON
+        amount: 128
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: COOKED_BEEF
+        amount: 64
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: GOLDEN_CARROT
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: PUMPKIN_PIE
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      kills: []
+      magic-kills: []
+      all-kills: -1
+      all-magic-kills: -1
+      all-mobs-kills: 0
+      all-magic-mobs-kills: 0
+    rewards:
+      commands:
+        earth:
+        - eco give %player% 1000
+        sdux:
+        - p give %player% 30
+        default:
+        - esg give totem newyear %player% 1
+  2:
+    icon-unclaimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTM4N2YwNWY4NTM0MWNlM2NmNGIzNWUzYTNiMzljNGE2N2Q5NmEyMjBlMzk1NDM5YzM1ZjQ4YTM2OWQzNWZhIn19fQ==
+      amount: 1
+      display-name: <red><b>ВТОРОЕ ЗАДАНИЕ<reset> <white>- <gray><b>НЕДОСТУПНО
+      lore:
+      - <white>
+      - <yellow> Это задание пока недоступно!
+      - <white> Выполните первое задание для открытия этого!
+      - <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-claimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTM4N2YwNWY4NTM0MWNlM2NmNGIzNWUzYTNiMzljNGE2N2Q5NmEyMjBlMzk1NDM5YzM1ZjQ4YTM2OWQzNWZhIn19fQ==
+      amount: 1
+      display-name: <red><b>ВТОРОЕ ЗАДАНИЕ<reset> <white>- <green><b>УЖЕ ВЫПОЛНЕНО
+      lore:
+      - <white><i>Столовые принадлежности
+      - <white>Еда, много еды... Я очень рад! Но... а чем её есть?
+      - ''
+      - '<yellow><b>Какие ресурсы нужны:'
+      - '<white> Ножницы x8, Палка x64, Золотая Мотыга x4, '
+      - '<white> Деревянный Меч x4, Бирка x2, Миска x128. '
+      - ''
+      - '<green><i>Награда: '
+      - <white>- <gold>1000 монет ⛀
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>Кейс с монетами ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>50 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-current:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTM4N2YwNWY4NTM0MWNlM2NmNGIzNWUzYTNiMzljNGE2N2Q5NmEyMjBlMzk1NDM5YzM1ZjQ4YTM2OWQzNWZhIn19fQ==
+      amount: 1
+      display-name: <red><b>ВТОРОЕ ЗАДАНИЕ<reset> <white>- <yellow><b>ВЫПОЛНЯЕТСЯ
+      lore:
+      - <white><i>Столовые принадлежности
+      - <white>Еда, много еды... Я очень рад! Но... а чем её есть?
+      - ''
+      - '<yellow><b>Какие ресурсы нужны:'
+      - '<white> Ножницы x8, Палка x64, Золотая Мотыга x4, '
+      - '<white> Деревянный Меч x4, Бирка x2, Миска x128. '
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <gold>1000 монет ⛀
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>Кейс с монетами ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>50 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      - ''
+      - '<red>▶ Кликните, как у Вас будут все ресурсы в инвентаре! '
+      flags: []
+      enchantments: {}
+      durability: 0
+    conditions:
+      receive-items:
+      - material: SHEARS
+        amount: 8
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: STICK
+        amount: 64
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: GOLDEN_HOE
+        amount: 4
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: WOODEN_SWORD
+        amount: 4
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: NAME_TAG
+        amount: 2
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: BOWL
+        amount: 128
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      kills: []
+      magic-kills: []
+      all-kills: -1
+      all-magic-kills: -1
+      all-mobs-kills: 0
+      all-magic-mobs-kills: 0
+    rewards:
+      commands:
+        earth:
+        - cases give %player% money 1
+        sdux:
+        - p give %player% 50
+        default:
+        - eco give %player% 1000
+  3:
+    icon-unclaimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ3ZmRhNTk0NzQxOGY3OTE0NzVhMWE0ZGU0YTQ3ZDUzOWZhNmJkNWY0MjhhM2UzZDQ4Yjg2MjRhZDE1NTcifX19
+      amount: 1
+      display-name: <red><b>ТРЕТЬЕ ЗАДАНИЕ<reset> <white>- <gray><b>НЕДОСТУПНО
+      lore:
+      - <white>
+      - <yellow> Это задание пока недоступно!
+      - <white> Выполните второе задание для открытия этого!
+      - <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-claimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ3ZmRhNTk0NzQxOGY3OTE0NzVhMWE0ZGU0YTQ3ZDUzOWZhNmJkNWY0MjhhM2UzZDQ4Yjg2MjRhZDE1NTcifX19
+      amount: 1
+      display-name: <red><b>ТРЕТЬЕ ЗАДАНИЕ<reset> <white>- <green><b>УЖЕ ВЫПОЛНЕНО
+      lore:
+      - <white><i>Дорогое удовольствие
+      - '<white>Новый год всегда требует затрат: подарки, угощения...'
+      - <white>Всё это непрерывная суматоха.
+      - <white>Настало время самых больших трат и суеты!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - '<white> Снежный блок x64, Тыква x32, Алмазы x64, '
+      - '<white> Измуруд x16, Золотое Яблоко x4. '
+      - ''
+      - <white> Убить 50 мобов магией
+      - ''
+      - '<green><i>Награда: '
+      - <white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодняя Кирка <reset><yellow>[<b>☃<reset><yellow>]
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодняя Лопата
+        <reset><yellow>[<b>☃<reset><yellow>] <white>(от <reset><dark_green><u>[Царь
+        Земли]<reset><white>) '
+      - '<white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодний Меч <reset><yellow>[<b>☃<reset><yellow>]
+        <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-current:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ3ZmRhNTk0NzQxOGY3OTE0NzVhMWE0ZGU0YTQ3ZDUzOWZhNmJkNWY0MjhhM2UzZDQ4Yjg2MjRhZDE1NTcifX19
+      amount: 1
+      display-name: <red><b>ТРЕТЬЕ ЗАДАНИЕ<reset> <white>- <yellow><b>ВЫПОЛНЯЕТСЯ
+      lore:
+      - <white><i>Дорогое удовольствие
+      - '<white>Новый год всегда требует затрат: подарки, угощения...'
+      - <white>Всё это непрерывная суматоха.
+      - <white>Настало время самых больших трат и суеты!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - '<white> Снежный блок x64, Тыква x32, Алмазы x64, '
+      - '<white> Измуруд x16, Золотое Яблоко x4. '
+      - ''
+      - '<white> Убить 50 мобов магией: <yellow>%all_magic_mobs_kills%<white> из <yellow>50<white>.'
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодняя Кирка <reset><yellow>[<b>☃<reset><yellow>]
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодняя Лопата
+        <reset><yellow>[<b>☃<reset><yellow>] <white>(от <reset><dark_green><u>[Царь
+        Земли]<reset><white>) '
+      - '<white>- <yellow>[<b>☃<reset><yellow>]<reset> <aqua><b>Новогодний Меч <reset><yellow>[<b>☃<reset><yellow>]
+        <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      - ''
+      - '<red>▶ Кликните, как выполните все условия! '
+      flags: []
+      enchantments: {}
+      durability: 0
+    conditions:
+      receive-items:
+      - material: SNOW_BLOCK
+        amount: 64
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: PUMPKIN
+        amount: 32
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: DIAMOND
+        amount: 64
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: EMERALD
+        amount: 16
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      - material: GOLDEN_APPLE
+        amount: 4
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 0
+        item:
+          material: PLAYER_HEAD
+          amount: 1
+          lore: []
+          flags: []
+          enchantments: {}
+        ignore-meta: false
+      kills: []
+      magic-kills: []
+      all-kills: -1
+      all-magic-kills: -1
+      all-magic-mobs-kills: 50
+      all-mobs-kills: 0
+    rewards:
+      commands:
+        earth:
+        - give %player% diamond_spade 1 name:&e[&l☃&e]_&b&lНовогодняя_Лопата_&e[&l☃&e]
+          DIG_SPEED:6 DURABILITY:10
+        sdux:
+        - give %player% diamond_sword 1 name:&e[&l☃&e]_&b&lНовогодний_Меч_&e[&l☃&e]
+          DAMAGE_ALL:5 LOOT_BONUS_MOBS:3 DURABILITY:10
+        default:
+        - give %player% diamond_pickaxe 1 name:&e[&l☃&e]_&b&lНовогодняя_Кирка_&e[&l☃&e]
+          DIG_SPEED:7 LOOT_BONUS_BLOCKS:1 DURABILITY:10
+  4:
+    icon-unclaimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZjOGJiZDNlMWFlYjQzMDg0YmY3ZmM1MjY3ZTIxOTcwN2E3NWQwYjhmYWI5YzA3ZjEzNzY4NzM2OGZjOGQ0In19fQ==
+      amount: 1
+      display-name: <red><b>ЧЕТВЁРТОЕ ЗАДАНИЕ<reset> <white>- <gray><b>НЕДОСТУПНО
+      lore:
+      - <white>
+      - <yellow> Это задание пока недоступно!
+      - <white> Выполните третье задание для открытия этого!
+      - <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-claimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZjOGJiZDNlMWFlYjQzMDg0YmY3ZmM1MjY3ZTIxOTcwN2E3NWQwYjhmYWI5YzA3ZjEzNzY4NzM2OGZjOGQ0In19fQ==
+      amount: 1
+      display-name: <red><b>ЧЕТВЁРТОЕ ЗАДАНИЕ<reset> <white>- <green><b>УЖЕ ВЫПОЛНЕНО
+      lore:
+      - <white><i>Похоже нас грабят...
+      - <white>Кто-то украл все драгоценности что ты принес!
+      - <white>Давай-ка разберемся с этим немедленно!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - '<white> Убить 50 Зомби '
+      - <white> Убить 30 Свинозомби
+      - <white> Убить 30 Ифритов
+      - <white> Убить 20 Эндерменов
+      - <white> Убить 10 Игроков Магией
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <light_purple>50 элементов ❖
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>3000 монет ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>100 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-current:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZjOGJiZDNlMWFlYjQzMDg0YmY3ZmM1MjY3ZTIxOTcwN2E3NWQwYjhmYWI5YzA3ZjEzNzY4NzM2OGZjOGQ0In19fQ==
+      amount: 1
+      display-name: <red><b>ЧЕТВЁРТОЕ ЗАДАНИЕ<reset> <white>- <yellow><b>ВЫПОЛНЯЕТСЯ
+      lore:
+      - <white><i>Похоже нас грабят...
+      - <white>Кто-то украл все драгоценности что ты принес!
+      - <white>Давай-ка разберемся с этим немедленно!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - '<white> Убить Зомби: <yellow>%ZOMBIE_kills%<white> из <yellow>50'
+      - '<white> Убить Свинозомби: <yellow>%ZOMBIFIED_PIGLIN_kills%<white> из <yellow>30'
+      - '<white> Убить Ифритов: <yellow>%BLAZE_kills%<white> из <yellow>30'
+      - '<white> Убить Эндерменов: <yellow>%ENDERMAN_kills%<white> из <yellow>20'
+      - '<white> Убить Игроков Магией: <yellow>%PLAYER_magic_kills%<white> из <yellow>10'
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <light_purple>50 элементов ❖
+      - ''
+      - '<dark_green><i>Дополнительные награды: '
+      - '<white>- <gold>3000 монет ⛀ <white>(от <reset><dark_green><u>[Царь Земли]<reset><white>) '
+      - '<white>- <light_purple>100 элементов ❖ <white>(от <reset><green><u>[Дух Света]<reset><white>) '
+      - ''
+      - '<red>▶ Кликните, как выполните все условия! '
+      flags: []
+      enchantments: {}
+      durability: 0
+    conditions:
+      receive-items: []
+      kills:
+        BLAZE: 30
+        ZOMBIE: 50
+        ZOMBIFIED_PIGLIN: 30
+        ENDERMAN: 20
+      magic-kills:
+        PLAYER: 10
+      all-kills: -1
+      all-magic-kills: -1
+      all-mobs-kills: 0
+      all-magic-mobs-kills: 0
+    rewards:
+      commands:
+        earth:
+        - eco give %player% 3000
+        sdux:
+        - p give %player% 100
+        default:
+        - p give %player% 50
+  5:
+    icon-unclaimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY1ODVkNzg0MWQwNWY4OTM3NTYzMTU2NGZjYTc3NGIzZWRlZmU4NmFmMmI2YWUzOWYzYmFlY2ViYjU0OSJ9fX0=
+      amount: 1
+      display-name: <red><b>ПЯТОЕ ЗАДАНИЕ<reset> <white>- <gray><b>НЕДОСТУПНО
+      lore:
+      - <white>
+      - <yellow> Это задание пока недоступно!
+      - <white> Выполните четвёртое задание для открытия этого!
+      - <white>
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-claimed:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY1ODVkNzg0MWQwNWY4OTM3NTYzMTU2NGZjYTc3NGIzZWRlZmU4NmFmMmI2YWUzOWYzYmFlY2ViYjU0OSJ9fX0=
+      amount: 1
+      display-name: <red><b>ПЯТОЕ ЗАДАНИЕ<reset> <white>- <green><b>УЖЕ ВЫПОЛНЕНО
+      lore:
+      - <white><i>Я очень благодарен тебе за помощь!
+      - <white>Надеюсь, мы встретимся с тобой в следующем году!
+      - <white>Желаю тебе всех благ на свете в новом 2024 году!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - <white> Убить 30 Игроков Магией
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <yellow><b>СТИХИЯ НОВОГО ГОДА<reset> <white>+ <gold>2000 монет ⛀
+      flags: []
+      enchantments: {}
+      durability: 0
+    icon-current:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY1ODVkNzg0MWQwNWY4OTM3NTYzMTU2NGZjYTc3NGIzZWRlZmU4NmFmMmI2YWUzOWYzYmFlY2ViYjU0OSJ9fX0=
+      amount: 1
+      display-name: <red><b>ПЯТОЕ ЗАДАНИЕ<reset> <white>- <yellow><b>ВЫПОЛНЯЕТСЯ
+      lore:
+      - <white>Я очень благодарен тебе за помощь!
+      - <white>Надеюсь, мы встретимся с тобой снова!
+      - <white>Желаю тебе всех благ в Новом 2024 Году!
+      - ''
+      - '<yellow><b>Что нужно:'
+      - '<white> Убить Игроков Магией: <yellow>%player_magic_kills%<white> из <yellow>30'
+      - ''
+      - '<green><i>Награда за выполнение: '
+      - <white>- <yellow><b>СТИХИЯ НОВОГО ГОДА<reset> <white>+ <gold>2000 монет ⛀
+      - ''
+      - '<red>▶ Кликните, как выполните все условия! '
+      flags: []
+      enchantments: {}
+      durability: 0
+    conditions:
+      receive-items: []
+      kills: []
+      magic-kills:
+        PLAYER: 30
+      all-kills: -1
+      all-magic-kills: -1
+      all-mobs-kills: 0
+      all-magic-mobs-kills: 0
+    rewards:
+      commands:
+        default:
+        - eco give %player% 2000
+        - b add Christmas %player%
+        - lp user %player% permission set b.add.christmas_magic
+messages:
+  do-not-have-permissions: <red>У вас не достаточно прав!
+  only-player: <red>Только игрок может сделать это!
+  player-not-found: <red>Игрок не найден!
+  configuration-reloaded: <green>Конфигурация успешно перезагружена!
+  mission-complete: <green>Задание было успешно выполнено! Награда Вам уже выдана!
+  mission-condition-failed: <red>Вы не выполнили все условия для завершения задания!
+  mission-already-competed: <green>Это задание уже выполнено!
+  mission-locked: <red>Это задание Вам пока недоступно!
+  mission-set: <red>Успешно изменено количество миссий у игрока.
+  first-open-message: <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Приветствую тебя, уважаемый
+    путешественник! Вновь явился я в ваш мир стихий, с новыми заданиями и подарками!
+  open-messages:
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Новый Год уже тут!
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Мы случаем не встречались в прошлом году?
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Готов к моим заданиям?
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Я очень рад тебя видеть!
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Новый Год, новые приключения!
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Давай сделаем этот Новый Год незабываемым!
+  - <red><bold>ЭЛЕМЕНТАЛЬ:<reset> <white>Новый Год - время чудес и волшебства, а также
+    моих заданий!
+enable-multi-account-protection: false

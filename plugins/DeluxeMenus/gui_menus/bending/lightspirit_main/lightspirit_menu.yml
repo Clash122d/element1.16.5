@@ -1,0 +1,421 @@
+menu_title: '&f&l&nСПОСОБНОСТИ ДУХА СВЕТА'
+size: 44
+items:
+  "Float":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lFloat &7/ &f&lПарилка"
+    lore:
+        - "&fПарите по воздуху благодаря "
+        - "&fфизиологии тёмных духов."
+        - " "
+        - " &7&l⌛ &fПерезарядка: &77 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Float'
+  "Safeguard":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSafeguard &7/ &f&lГарантия Защиты"
+    lore:
+        - "&fСоздаёт внутренний щит, защищающий от "
+        - "&fнегативных эффектов и дающий сопротивление. "
+        - " "
+        - " &7&l☄ &fДлительность: &720 &fсек."
+        - " &7&l⌛ &fПерезарядка: &735 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Safeguard'
+  "Vanish":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lVanish &7/ &f&lИсчезновение"
+    lore:
+        - "&fСтановитесь невидимым и телепортируйтесь как дух. "
+        - " "
+        - " &7&l★ &fПодготовка: &71.5 &fсек."
+        - " &7&l⌛ &fПерезарядка: &77 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o   Для телепортации отпустите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Vanish'
+  "Wish":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lWish &7/ &f&lОблегчение"
+    lore:
+        - "&fВосстанавливайте здоровье благодаря своей ауре. "
+        - " "
+        - " &7&l★ &fПодготовка: &74.5 &fсек."
+        - " &7&l❤ &fЛечение: &715 &fед."
+        - " &7&l⌛ &fПерезарядка: &77 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Wish'
+  "Enlightenment":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lEnlightenment &7/ &f&lОзарение"
+    lore:
+        - "&fПолучите баффы и усильте свои атаки "
+        - "&fблагодаря духовным познаниям. "
+        - " "
+        - " &7&l★ &fПодготовка: &73.8 &fсек."
+        - " &7&l☄ &fДлительность: &712 &fсек."
+        - " &7&l⌛ &fПерезарядка: &710 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - "&f&o   Духи вблизи также получат баффы. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Enlightenment'
+  "Possess":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lPossess &7/ &f&lВладение"
+    lore:
+        - "&fОвладейте телом моба или игрока, нанося урон! "
+        - " "
+        - " &7&l★ &fПодготовка: &7? &fсек."
+        - " &7&l☠ &fУрон: &75 &fед."
+        - " &7&l⌛ &fПерезарядка: &79 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Смотря на противника, зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Possess'
+  "Orb":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lOrb &7/ &f&lДуховный Шар"
+    lore:
+        - "&fУстановите на землю шар энергии, "
+        - "&fвзрывающийся при приближении врагов. "
+        - " "
+        - " &7&l★ &fПодготовка: &72 &fсек."
+        - " &7&l☠ &fУрон: &73 &fед."
+        - " &7&l⚡ &fРадиус: &73-5 &fблок."
+        - " &7&l⌛ &fПерезарядка: &710 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц и отпустите. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Orb'
+  "LightBeam":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lLightBeam &7/ &f&lСжатые Удары"
+    lore:
+        - "&fВыпустите всплеск сжатых светлых "
+        - "&fударов, нанося огромный урон. "
+        - " "
+        - " &7&l★ &fПодготовка: &74 &fсек."
+        - " &7&l☠ &fУрон: &70.6 &fед."
+        - " &7&l⌛ &fПерезарядка: &77 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления "
+        - "&f   частиц, затем нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LightBeam'
+  "Agility":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAgility &7/ &f&lАгилити"
+    lore:
+        - "&fСтаньте проворным и ловким, очень быстро "
+        - "&fмчась вперёд или паря над землёй. "
+        - " "
+        - " &7&l⌛ &fПерезарядка: &73-4.5 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&f2) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Agility'
+  "Alleviate":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAlleviate &7/ &f&lОблегчение"
+    lore:
+        - "&fИсцеляйте себя и союзников, убирая "
+        - "&fнегативные эффекты и получая регенерацию. "
+        - " "
+        - " &7&l★ &fПодготовка: &73 &fсек."
+        - " &7&l❤ &fЛечение: &77 &fед."
+        - " &7&l⌛ &fПерезарядка: &710 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&f2) Зажмите Shift, смотря на союзника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Alleviate'
+  "Shelter":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lShelter &7/ &f&lДуховное Укрытие"
+    lore:
+        - "&fСоздайте щит, отталкивающий "
+        - "&fврагов, и защитите союзников."
+        - " "
+        - " &7&l⚡ &fРадиус: &74 &fблок."
+        - " &7&l⌛ &fПерезарядка: &710 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&f2) Нажмите ЛКМ, смотря на союзника. "
+        - "&f&o   Для продолжительного эффекта щита, "
+        - "&f&o   оставайтесь рядом с союзником."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Shelter'
+  "Skyrocket":
+    material: map
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSkyrocket &7/ &f&lДуховная Ракета &dCOMBO"
+    lore:
+        - "&fВзлетите в воздух и нанесите "
+        - "&fурон врагам при приземлении. "
+        - " "
+        - " &7&l☠ &fУрон: &73 &fед."
+        - " &7&l⌛ &fПерезарядка: &712 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fAgility (Нажмите Shift) > Agility (Нажмите Shift) > "
+        - "&fAgility (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Rejuvenate":
+    material: map
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lRejuvenate &7/ &f&lИсцеляющая Зона &dCOMBO"
+    lore:
+        - "&fСоздайте исцеляющую зону, заряжая "
+        - "&fземлю положительной энергией. "
+        - " "
+        - " &7&l❤ &fЛечение: &715 &fед."
+        - " &7&l⚡ &fРадиус: &75 &fблок."
+        - " &7&l⌛ &fПерезарядка: &715 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fAlleviate (Зажмите Shift) > Alleviate (Нажмите ПКМ по блоку) > "
+        - "&fAlleviate (Отпустите Shift) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Sanctuary":
+    material: map
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lSanctuary &7/ &f&lШторм Душ &dCOMBO"
+    lore:
+        - "&fСоздайте барьер, отталкивающий "
+        - "&fврагов и усиливающий союзников.  "
+        - " "
+        - " &7&l⚡ &fРадиус: &78 &fблок."
+        - " &7&l☄ &fДлительность: &79.5 &fсек."
+        - " &7&l⌛ &fПерезарядка: &718 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fAlleviate (Нажмите Shift) > Alleviate (Зажмите Shift) > "
+        - "&fShelter (Отпустите Shift)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Awakening":
+    material: map
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAwakening &7/ &f&lПризыв Духов &dCOMBO"
+    lore:
+        - "&fПризовите духов, чтобы атаковать "
+        - "&fврагов, когда они бьют вас. "
+        - " "
+        - " &7&l☠ &fУрон: &72 &fед."
+        - " &7&l☄ &fДлительность: &714 &fсек."
+        - " &7&l⌛ &fПерезарядка: &726 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fShelter (Нажмите Shift) > Alleviate (Зажмите Shift) > "
+        - "&fEnlightenment (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Phase":
+    material: map
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lPhase &7/ &f&lФаза &dCOMBO"
+    lore:
+        - "&fДухи могут трансформироваться, для "
+        - "&fпрохождения сквозь стен и полёта. "
+        - " "
+        - " &7&l☄ &fДлительность: &710 &fсек."
+        - " &7&l⌛ &fПерезарядка: &720 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fVanish (Нажмите ЛКМ 2 раза) > Possess (Нажмите Shift) > "
+        - "&fVanish (Нажмите ЛКМ)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "WishfulThinking":
+    material: map
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lWishfulThinking &7/ &f&lПозитивное Мышление &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fПозитивное мышление светлых духов даёт"
+        - "&fшанс на регенерацию при получении удара. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_WishfulThinking%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive WishfulThinking'
+      - '[refresh]'
+  "Afterglow":
+    material: map
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lAfterglow &7/ &f&lПомощь Душ &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fПосле смерти оставляйте энергию на месте, "
+        - "&fисцеляющую духов и наносящую вред магам. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_Afterglow%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive Afterglow'
+      - '[refresh]'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzRlNDkwZTE2NThiZmRlNGQ0ZWYxZWE3Y2Q2NDZjNTM1MzM3NzkwNWExMzY5Yjg2ZWU5NjY3NDZhZTI1Y2E3In19fQ==
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ3NDdkZTc5MmI0YmVmOWRhZGE4MDJkNmQwYzk1NzQ0NzY2MzNiYjcxZGIyNGQ0MmU2YWMxNzc3NzllYzk5NyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&fОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_svet'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjBiZTIwNWQ2MDg5ZTQ5ODIyNWU1MTFkYmMzYzFkM2JmZDA3MzkwMzlkYTRkMmUyMzFhZWEyYmIxZjc2ZjMxYSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&fВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

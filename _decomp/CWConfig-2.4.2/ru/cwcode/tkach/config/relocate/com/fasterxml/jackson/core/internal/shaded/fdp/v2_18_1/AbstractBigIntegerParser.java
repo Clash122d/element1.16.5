@@ -1,0 +1,28 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.core.internal.shaded.fdp.v2_18_1;
+
+abstract class AbstractBigIntegerParser extends AbstractNumberParser
+{
+    private static final int MAX_DECIMAL_DIGITS = 646456993;
+    private static final int MAX_HEX_DIGITS = 536870912;
+    static final int RECURSION_THRESHOLD = 400;
+    
+    protected static boolean hasManyDigits(final int length) {
+        return length > 18;
+    }
+    
+    protected static void checkHexBigIntegerBounds(final int numDigits) {
+        if (numDigits > 536870912) {
+            throw new NumberFormatException("value exceeds limits");
+        }
+    }
+    
+    protected static void checkDecBigIntegerBounds(final int numDigits) {
+        if (numDigits > 646456993) {
+            throw new NumberFormatException("value exceeds limits");
+        }
+    }
+}

@@ -1,0 +1,293 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.projectkorra.projectkorra.firebending.combustion;
+
+import lombok.Generated;
+import org.bukkit.block.Block;
+import com.projectkorra.projectkorra.ProjectKorra;
+import com.projectkorra.projectkorra.ability.AirAbility;
+import com.projectkorra.projectkorra.util.DamageHandler;
+import org.bukkit.entity.LivingEntity;
+import org.bukkit.entity.Entity;
+import com.projectkorra.projectkorra.ability.FireAbility;
+import java.util.Iterator;
+import com.projectkorra.projectkorra.util.ParticleEffect;
+import com.projectkorra.projectkorra.ability.Ability;
+import com.projectkorra.projectkorra.GeneralMethods;
+import org.bukkit.Material;
+import com.projectkorra.projectkorra.ability.ElementalAbility;
+import com.projectkorra.projectkorra.avatar.AvatarState;
+import com.projectkorra.projectkorra.ability.CoreAbility;
+import org.bukkit.entity.Player;
+import org.bukkit.util.Vector;
+import org.bukkit.Location;
+import com.projectkorra.projectkorra.ability.CombustionAbility;
+
+public class Combustion extends CombustionAbility
+{
+    private static final int MAX_TICKS = 10000;
+    private boolean breakBlocks;
+    private int ticks;
+    private long cooldown;
+    private float power;
+    private double damage;
+    private double radius;
+    private double speed;
+    private double range;
+    private double speedFactor;
+    private Location location;
+    private Location origin;
+    private Vector direction;
+    
+    public Combustion(final Player player) {
+        super(player);
+        if (CoreAbility.hasAbility(player, Combustion.class) || !this.bPlayer.canBend(this)) {
+            return;
+        }
+        this.ticks = 0;
+        this.breakBlocks = CoreAbility.getConfig().getBoolean("Abilities.Fire.Combustion.BreakBlocks");
+        this.power = (float)CoreAbility.getConfig().getDouble("Abilities.Fire.Combustion.Power");
+        this.cooldown = CoreAbility.getConfig().getLong("Abilities.Fire.Combustion.Cooldown");
+        this.damage = CoreAbility.getConfig().getDouble("Abilities.Fire.Combustion.Damage");
+        this.radius = CoreAbility.getConfig().getDouble("Abilities.Fire.Combustion.Radius");
+        this.speed = CoreAbility.getConfig().getDouble("Abilities.Fire.Combustion.Speed");
+        this.range = CoreAbility.getConfig().getDouble("Abilities.Fire.Combustion.Range");
+        this.origin = player.getEyeLocation();
+        this.direction = player.getEyeLocation().getDirection().normalize();
+        this.location = this.origin.clone();
+        if (this.bPlayer.isAvatarState()) {
+            this.range = AvatarState.getValue(this.range);
+            this.damage = AvatarState.getValue(this.damage);
+        }
+        else if (ElementalAbility.isDay(player.getWorld())) {
+            this.range = this.getDayFactor(this.range);
+            this.damage = this.getDayFactor(this.damage);
+        }
+        if (GeneralMethods.isRegionProtectedFromBuild(this, GeneralMethods.getTargetedLocation(player, this.range, new Material[0]))) {
+            return;
+        }
+        this.start();
+        this.bPlayer.addCooldown(this);
+    }
+    
+    public static void explode(final Player player) {
+        final Combustion combustion = CoreAbility.getAbility(player, Combustion.class);
+        if (combustion != null) {
+            combustion.createExplosion(combustion.location, combustion.power, combustion.breakBlocks);
+            ParticleEffect.EXPLODE.display(combustion.location, (float)Math.random(), (float)Math.random(), (float)Math.random(), 0.0f, 3);
+        }
+    }
+    
+    @Deprecated
+    public static boolean removeAroundPoint(final Location loc, final double radius) {
+        for (final Combustion combustion : CoreAbility.getAbilities(Combustion.class)) {
+            if (combustion.location.getWorld().equals(loc.getWorld()) && combustion.location.distanceSquared(loc) <= radius * radius) {
+                explode(combustion.getPlayer());
+                combustion.remove();
+                return true;
+            }
+        }
+        return false;
+    }
+    
+    public static long getMaxTicks() {
+        return 10000L;
+    }
+    
+    private void advanceLocation() {
+        ParticleEffect.FIREWORKS_SPARK.display(this.location, (float)Math.random() / 2.0f, (float)Math.random() / 2.0f, (float)Math.random() / 2.0f, 0.0f, 5);
+        ParticleEffect.FLAME.display(this.location, (float)Math.random() / 2.0f, (float)Math.random() / 2.0f, (float)Math.random() / 2.0f, 0.0f, 2);
+        FireAbility.playCombustionSound(this.location);
+        this.location = this.location.add(this.direction.clone().multiply(this.speedFactor));
+    }
+    
+    private void createExplosion(final Location block, final float power, final boolean canBreakBlocks) {
+        if (canFireGrief()) {
+            block.getWorld().createExplosion(block.getX(), block.getY(), block.getZ(), power, true, canBreakBlocks);
+        }
+        for (final Entity entity : block.getWorld().getEntities()) {
+            if (entity instanceof LivingEntity && entity.getLocation().distanceSquared(block) < this.radius * this.radius) {
+                DamageHandler.damageEntity(entity, this.damage, this);
+                AirAbility.breakBreathbendingHold(entity);
+            }
+        }
+        this.remove();
+    }
+    
+    @Override
+    public void progress() {
+        if (!this.bPlayer.canBendIgnoreCooldowns(this)) {
+            this.remove();
+            return;
+        }
+        if (GeneralMethods.isRegionProtectedFromBuild(this, this.location)) {
+            this.remove();
+            return;
+        }
+        this.speedFactor = this.speed * (ProjectKorra.time_step / 1000.0);
+        ++this.ticks;
+        if (this.ticks > 10000) {
+            this.remove();
+            return;
+        }
+        if (this.location.distanceSquared(this.origin) > this.range * this.range) {
+            this.remove();
+            return;
+        }
+        final Block block = this.location.getBlock();
+        if (block != null && block.getType() != Material.AIR && !ElementalAbility.isWater(block)) {
+            this.createExplosion(block.getLocation(), this.power, this.breakBlocks);
+        }
+        for (final Entity entity : this.location.getWorld().getEntities()) {
+            if (entity instanceof LivingEntity && entity.getLocation().distanceSquared(this.location) <= 4.0 && !entity.equals(this.player)) {
+                this.createExplosion(this.location, this.power, this.breakBlocks);
+            }
+        }
+        this.advanceLocation();
+    }
+    
+    @Override
+    public String getName() {
+        return "Combustion";
+    }
+    
+    @Override
+    public Location getLocation() {
+        if (this.location != null) {
+            return this.location;
+        }
+        return this.origin;
+    }
+    
+    @Override
+    public long getCooldown() {
+        return this.cooldown;
+    }
+    
+    @Override
+    public boolean isSneakAbility() {
+        return true;
+    }
+    
+    @Override
+    public boolean isHarmlessAbility() {
+        return false;
+    }
+    
+    @Override
+    public double getCollisionRadius() {
+        return this.getRadius();
+    }
+    
+    @Generated
+    public boolean isBreakBlocks() {
+        return this.breakBlocks;
+    }
+    
+    @Generated
+    public int getTicks() {
+        return this.ticks;
+    }
+    
+    @Generated
+    public float getPower() {
+        return this.power;
+    }
+    
+    @Generated
+    public double getDamage() {
+        return this.damage;
+    }
+    
+    @Generated
+    public double getRadius() {
+        return this.radius;
+    }
+    
+    @Generated
+    public double getSpeed() {
+        return this.speed;
+    }
+    
+    @Generated
+    public double getRange() {
+        return this.range;
+    }
+    
+    @Generated
+    public double getSpeedFactor() {
+        return this.speedFactor;
+    }
+    
+    @Generated
+    public Location getOrigin() {
+        return this.origin;
+    }
+    
+    @Generated
+    public Vector getDirection() {
+        return this.direction;
+    }
+    
+    @Generated
+    public void setBreakBlocks(final boolean breakBlocks) {
+        this.breakBlocks = breakBlocks;
+    }
+    
+    @Generated
+    public void setTicks(final int ticks) {
+        this.ticks = ticks;
+    }
+    
+    @Generated
+    public void setCooldown(final long cooldown) {
+        this.cooldown = cooldown;
+    }
+    
+    @Generated
+    public void setPower(final float power) {
+        this.power = power;
+    }
+    
+    @Generated
+    public void setDamage(final double damage) {
+        this.damage = damage;
+    }
+    
+    @Generated
+    public void setRadius(final double radius) {
+        this.radius = radius;
+    }
+    
+    @Generated
+    public void setSpeed(final double speed) {
+        this.speed = speed;
+    }
+    
+    @Generated
+    public void setRange(final double range) {
+        this.range = range;
+    }
+    
+    @Generated
+    public void setSpeedFactor(final double speedFactor) {
+        this.speedFactor = speedFactor;
+    }
+    
+    @Generated
+    public void setLocation(final Location location) {
+        this.location = location;
+    }
+    
+    @Generated
+    public void setOrigin(final Location origin) {
+        this.origin = origin;
+    }
+    
+    @Generated
+    public void setDirection(final Vector direction) {
+        this.direction = direction;
+    }
+}

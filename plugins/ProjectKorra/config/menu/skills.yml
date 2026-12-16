@@ -1,0 +1,67 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Студия разработки плагинов для майнкрафт Clockwork vk.com/cwcode
+#"
+---
+close-button-item: !<CloseButtonIngredient>
+  menu-char: X
+  item:
+    material: PAPER
+    name: <red>Закрыть меню
+    description:
+    - ""
+    customModelData: 10136
+back-button-item: !<BackButtonIngredient>
+  menu-char: <
+  item:
+    material: PAPER
+    name: <white>Вернуться к выбору стихии
+    description:
+    - ""
+    customModelData: 10017
+gem-item: !<GemIngredient>
+  menu-char: I
+  item:
+    material: PAPER
+    name: "<green>Гемы"
+    description:
+    - "<white>Ваш баланс: <green><balance><white> %img_gems%"
+    - ""
+    - "<white>Для прокачки за Гемы, используйте"
+    - "<aqua>ПКМ <white>по Скиллу."
+    - ""
+    - "<white>Купить можно на сайте: <aqua>EcDonate.ru"
+    customModelData: 10135
+upgrade-item:
+  item:
+    material: PAPER
+    name: <dark_purple>Прокачать за <levels> лвл. или <gems> Гем
+    description:
+    - <gold><ЛКМ> - прокачать за опыт
+    - <green><ПКМ> - прокачать за Гемы
+    customModelData: 10133
+  item-if-max-level:
+    material: PAPER
+    name: <rainbow>Достигнут максимальный уровень</rainbow><red>!
+    description:
+    - ""
+    customModelData: 10134
+  model-data-if-cant-upgrade: 10134
+menu-shape:
+  type: !<chest>
+    size: 54
+  name: <white>%img_offset_-46%%img_abilities_gui%%img_offset_-190%<black><bold>▸ <black><bold>СПОСОБНОСТИ
+  shape:
+  - <#######X
+  - "#########"
+  - "########I"
+  - "#########"
+  - abcdefghu
+  - ABCDEFGHU
+  ingredientMap: {}

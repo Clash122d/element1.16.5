@@ -1,0 +1,9 @@
+# pStats collects some data for plugin authors like how many servers are using their plugins.
+# To honor their work, you should not disable it.
+# This has nearly no effect on the server performance!
+# Check out https://pstats.devs.beer/ to learn more :)
+enabled: true
+serverUuid: 355f2517-04bc-4b32-a646-f7441e0a15be
+logFailedRequests: false
+logSentData: false
+logResponseStatusText: false

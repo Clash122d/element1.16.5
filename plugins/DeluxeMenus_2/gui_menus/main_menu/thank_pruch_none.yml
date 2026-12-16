@@ -1,0 +1,53 @@
+menu_title: '&f&l❤ СПАСИБО ЗА ПОКУПКУ!'
+size: 44
+items:
+  "thankyou":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&c&lБЛАГОДАРНОСТЬ"
+    lore:
+        - "&fМы благодарим&f Вас за покупку привилегии! "
+        - "&f"
+        - "&fВаши &eдонаты&f помогают нашему с Вами серверу &eжить&f "
+        - "&fи постоянно &eразвиваться&f – выпуская &eкачественные "
+        - "&f&eобновления&f и ежедневно &eулучшая&f Ваш игровой процесс! "
+        - "&f"
+        - "&fНадеемся, новая привилегия будет &eрадовать&f Вас каждый день! "
+        - "&f"
+        - "&f&lС уважением, Администрация Проекта ElementCraft &c❣&f "
+  "blue":
+    material: blue_stained_glass_pane
+    data: 14
+    slots:
+        - 0-1
+        - 9
+        - 7-8
+        - 17
+        - 27
+        - 36-37
+        - 35
+        - 44
+        - 43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &c&l❤ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 3-5
+        - 28
+        - 38
+        - 34
+        - 42
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l❤ "

@@ -1,0 +1,633 @@
+# Сортировка предметов
+# type - COMPARE_MAX или COMPARE_MIN, max - предметы будут находится в порядке убывания value, min - наоборот
+# value - по какому значению отсортировывать предметы, должно быть число
+# selected-name - когда выбрана эта сортировка, unselected-name - когда другая
+# priority - в каком порядке будет список с выбором сортировки
+sorting:
+  sorting-1:
+    name: sorting-5
+    type: COMPARE_MAX
+    value: '{sale_time}'
+    selected-name: '&r  &6❱ Сначала новые'
+    unselected-name: '&r&6• &fСначала новые'
+    priority: 0
+
+  sorting-2:
+    name: sorting-6
+    type: COMPARE_MIN
+    value: '{sale_time}'
+    selected-name: '&r  &6❱ Сначала старые'
+    unselected-name: '&r&6• &fСначала старые'
+    priority: 1
+
+  sorting-3:
+    name: sorting-1
+    type: COMPARE_MAX
+    value: '{price}'
+    selected-name: '&r  &6❱ Сначала дорогие'
+    unselected-name: '&r&6• &fСначала дорогие'
+    priority: 2
+
+  sorting-4:
+    name: sorting-2
+    type: COMPARE_MIN
+    value: '{price}'
+    selected-name: '&r  &6❱ Сначала дешевые'
+    unselected-name: '&r&6• &fСначала дешевые'
+    priority: 3
+
+  sorting-5:
+    name: sorting-3
+    type: COMPARE_MAX
+    value: '{price_for_one}'
+    selected-name: '&r  &6❱ Сначала дорогие за ед.товара'
+    unselected-name: '&r&6• &fСначала дорогие за ед.товара'
+    priority: 4
+
+  sorting-6:
+    name: sorting-4
+    type: COMPARE_MIN
+    value: '{price_for_one}'
+    selected-name: '&r  &6❱ Сначала дешевые за ед.товара'
+    unselected-name: '&r&6• &fСначала дешевые за ед.товара'
+    priority: 5
+
+
+
+# Каждый предмет получает теги для сортировки
+# Все теги указываются в нижнем регистре
+# В теги попадают
+#   - Материал
+#   - Все зачарования
+#   - Все эффекты зелий
+#   - И несколько особенный
+# Список особенных тегов
+#   - isflammable - Проверьте, не является ли материал блоком и не может ли он загореться.
+#   - isburnable - Проверьте, не представляет ли материал блок и может ли он сгореть.
+#   - isfuel - Проверяет, можно ли использовать этот материал в качестве топлива в печи.
+#   - hasgravity - Действует ли на этот материал сила тяжести.
+#   - issolid - Проверьте, является ли материал блочным и твердым (на нем можно строить)
+#   - isrecord - Если этот материал представляет собой воспроизводимый музыкальный диск.
+#   - isedible - Проверяет, съедобен ли этот материал.
+#   - isblock - Проверяет, является ли этот материал размещаемым блоком.
+#   - any - Любой предмет
+#
+special:
+  # Это категория по поиску /ah search <>. Она появится только если игрок ввёл эту команду
+  search:
+    name: search
+    selected-name: '&r  &6❱ Поиск'
+    unselected-name: '&r&6• &fПоиск'
+    display-name: 'Поиск'
+    priority: 0 # приоритет он влияет на то в каком порядке будут категории
+    tags: [ ] # Теги сами подставятся
+  # Все категории ниже можно изменять как угодно плагин не привязан к их ключам
+categories:
+  any:
+    name: any
+    raw-name: 'Всё подряд'
+    selected-name: '&r  &6❱ Всё подряд'
+    unselected-name: '&r&6• &fВсё подряд'
+    priority: 1
+    tags:
+      - 'any'
+  tools:
+    name: tools
+    raw-name: 'Инструменты'
+    selected-name: '&r  &6❱ Инструменты'
+    unselected-name: '&r&6• &fИнструменты'
+    priority: 2
+    tags:
+      - 'is_tool'
+  weapon:
+    name: weapon
+    raw-name: 'Оружие'
+    selected-name: '&r  &6❱ Оружие'
+    unselected-name: '&r&6• &fОружие'
+    priority: 3
+    tags:
+      - 'is_weapon'
+  blocks:
+    name: blocks
+    raw-name: 'Блоки'
+    selected-name: '&r  &6❱ Блоки'
+    unselected-name: '&r&6• &fБлоки'
+    priority: 4
+    tags:
+      - 'is_blocks'
+
+  decblocks:
+    name: decblocks
+    raw-name: 'Декоративные блоки'
+    selected-name: '&r  &6❱ Декоративные блоки'
+    unselected-name: '&r&6• &fДекоративные блоки'
+    priority: 5
+    tags:
+      - 'is_decblocks'
+
+  mechanisms:
+    name: mechanisms
+    raw-name: 'Механизмы'
+    selected-name: '&r  &6❱ Механизмы'
+    unselected-name: '&r&6• &fМеханизмы'
+    priority: 6
+    tags:
+      - 'acacia_button'
+      - 'acacia_pressure_plate'
+      - 'activator_rail'
+      - 'birch_button'
+      - 'birch_pressure_plate'
+      - 'chest_minecart'
+      - 'comparator'
+      - 'crimson_button'
+      - 'crimson_pressure_plate'
+      - 'dark_oak_button'
+      - 'dark_oak_pressure_plate'
+      - 'daylight_detector'
+      - 'detector_rail'
+      - 'dispenser'
+      - 'dropper'
+      - 'furnace_minecart'
+      - 'hopper'
+      - 'hopper_minecart'
+      - 'jungle_button'
+      - 'jungle_pressure_plate'
+      - 'lever'
+      - 'light_weighted_pressure_plate'
+      - 'minecart'
+      - 'oak_button'
+      - 'oak_pressure_plate'
+      - 'observer'
+      - 'piston'
+      - 'polished_blackstone_button'
+      - 'polished_blackstone_pressure_plate'
+      - 'powered_rail'
+      - 'rail'
+      - 'redstone'
+      - 'redstone_lamp'
+      - 'redstone_torch'
+      - 'repeater'
+      - 'spruce_button'
+      - 'stone_pressure_plate'
+      - 'target'
+      - 'tnt_minecart'
+      - 'trapped_chest'
+      - 'tripwire_hook'
+      - 'warped_button'
+      - 'warped_pressure_plate'
+  alchemy:
+    name: alchemy
+    raw-name: 'Алхимия'
+    selected-name: '&r  &6❱ Алхимия'
+    unselected-name: '&r&6• &fАлхимия'
+    priority: 7
+    tags:
+      - 'blaze_powder'
+      - 'blaze_rod'
+      - 'brewing_stand'
+      - 'brown_mushroom'
+      - 'dragon_breath'
+      - 'fermented_spider_eye'
+      - 'ghast_tear'
+      - 'glass_bottle'
+      - 'glistering_melon_slice'
+      - 'glowstone'
+      - 'glowstone_dust'
+      - 'golden_carrot'
+      - 'gunpowder'
+      - 'magma_cream'
+      - 'nether_wart'
+      - 'phantom_membrane'
+      - 'rabbit_foot'
+      - 'scute'
+      - 'sugar'
+
+  food:
+    name: food
+    raw-name: 'Еда'
+    selected-name: '&r  &6❱ Еда'
+    unselected-name: '&r&6• &fЕда'
+    priority: 8
+    tags:
+      - 'apple'
+      - 'baked_potato'
+      - 'beef'
+      - 'beetroot'
+      - 'beetroot_soup'
+      - 'bread'
+      - 'cake'
+      - 'carrot'
+      - 'chicken'
+      - 'chorus_fruit'
+      - 'cod'
+      - 'cooked_beef'
+      - 'cooked_chicken'
+      - 'cooked_cod'
+      - 'cooked_mutton'
+      - 'cooked_porkchop'
+      - 'cooked_rabbit'
+      - 'cooked_salmon'
+      - 'cookie'
+      - 'dried_kelp'
+      - 'enchanted_golden_apple'
+      - 'golden_apple'
+      - 'golden_carrot'
+      - 'honey_bottle'
+      - 'melon_slice'
+      - 'mushroom_stew'
+      - 'mutton'
+      - 'poisonous_potato'
+      - 'porkchop'
+      - 'potato'
+      - 'pufferfish'
+      - 'pumpkin_pie'
+      - 'rabbit'
+      - 'rabbit_stew'
+      - 'salmon'
+      - 'suspicious_stew'
+      - 'sweet_berries'
+      - 'tropical_fish'
+
+  potions:
+    name: potions
+    raw-name: 'Зелья'
+    selected-name: '&r  &6❱ Зелья'
+    unselected-name: '&r&6• &fЗелья'
+    priority: 9
+    tags:
+      - 'glass_bottle'
+      - 'lingering_potion'
+      - 'potion'
+      - 'splash_potion'
+
+  enchanted:
+    name: enchanted
+    raw-name: 'Зачарование'
+    selected-name: '&r  &6❱ Зачарование'
+    unselected-name: '&r&6• &fЗачарование'
+    priority: 10
+    tags:
+      - 'is_enchanted_books'
+      - 'anvil'
+      - 'book'
+      - 'bookshelf'
+      - 'chipped_anvil'
+      - 'damaged_anvil'
+      - 'enchanted_book'
+      - 'enchanting_table'
+      - 'experience_bottle'
+      - 'grindstone'
+      - 'aqua_affinity'
+      - 'bane_of_arthropods'
+      - 'blast_protection'
+      - 'channeling'
+      - 'curse_of_binding'
+      - 'curse_of_vanishing'
+      - 'depth_strider'
+      - 'efficiency'
+      - 'feather_falling'
+      - 'fire_aspect'
+      - 'fire_protection'
+      - 'flame'
+      - 'fortune'
+      - 'frost_walker'
+      - 'impaling'
+      - 'infinity'
+      - 'knockback'
+      - 'looting'
+      - 'loyalty'
+      - 'luck_of_the_sea'
+      - 'lure'
+      - 'mending'
+      - 'multishot'
+      - 'piercing'
+      - 'power'
+      - 'projectile_protection'
+      - 'protection'
+      - 'punch'
+      - 'quick_charge'
+      - 'respiration'
+      - 'riptide'
+      - 'sharpness'
+      - 'silk_touch'
+      - 'smite'
+      - 'soul_speed'
+      - 'sweeping_edge'
+      - 'thorns'
+      - 'unbreaking'
+
+  armor:
+    name: armor
+    raw-name: 'Броня'
+    selected-name: '&r  &6❱ Броня'
+    unselected-name: '&r&6• &fБроня'
+    priority: 11
+    tags:
+      - 'is_armor'
+      - 'turtle_helmet'
+
+  jewelry:
+    name: jewelry
+    raw-name: 'Драгоценности'
+    selected-name: '&r  &6❱ Драгоценности'
+    unselected-name: '&r&6• &fДрагоценности'
+    priority: 14
+    tags:
+      - 'tnt'
+      - 'customtnt:type:haeshka'
+      - 'customtnt:type:c4'
+      - 'customtnt:type:spike'
+      - 'ancient_debris'
+      - 'black_shulker_box'
+      - 'blue_shulker_box'
+      - 'brown_shulker_box'
+      - 'charcoal'
+      - 'coal'
+      - 'coal_block'
+      - 'coal_ore'
+      - 'creeper_head'
+      - 'cyan_shulker_box'
+      - 'diamond'
+      - 'diamond_block'
+      - 'diamond_ore'
+      - 'dragon_head'
+      - 'emerald'
+      - 'emerald_block'
+      - 'emerald_ore'
+      - 'enchanted_golden_apple'
+      - 'end_crystal'
+      - 'end_portal_frame'
+      - 'gilded_blackstone'
+      - 'gold_block'
+      - 'gold_ingot'
+      - 'gold_nugget'
+      - 'gold_ore'
+      - 'gray_shulker_box'
+      - 'green_shulker_box'
+      - 'iron_block'
+      - 'iron_ingot'
+      - 'iron_nugget'
+      - 'iron_ore'
+      - 'lapis_block'
+      - 'lapis_lazuli'
+      - 'lapis_ore'
+      - 'light_blue_shulker_box'
+      - 'light_gray_shulker_box'
+      - 'lime_shulker_box'
+      - 'magenta_shulker_box'
+      - 'netherite_block'
+      - 'netherite_ingot'
+      - 'netherite_scrap'
+      - 'nether_gold_ore'
+      - 'nether_quartz_ore'
+      - 'orange_shulker_box'
+      - 'pink_shulker_box'
+      - 'player_head'
+      - 'purple_shulker_box'
+      - 'quartz'
+      - 'redstone'
+      - 'redstone_block'
+      - 'redstone_ore'
+      - 'red_shulker_box'
+      - 'respawn_anchor'
+      - 'shulker_box'
+      - 'skeleton_skull'
+      - 'white_shulker_box'
+      - 'wither_skeleton_skull'
+      - 'yellow_shulker_box'
+      - 'zombie_head'
+
+  roots:
+    name: roots
+    raw-name: 'Растительность'
+    selected-name: '&r  &6❱ Растительность'
+    unselected-name: '&r&6• &fРастительность'
+    priority: 15
+    tags:
+      - 'acacia_sapling'
+      - 'allium'
+      - 'azure_bluet'
+      - 'bamboo'
+      - 'beetroot_seeds'
+      - 'birch_sapling'
+      - 'blue_orchid'
+      - 'brain_coral'
+      - 'brain_coral_fan'
+      - 'brain_coral_wall_fan'
+      - 'bubble_coral'
+      - 'bubble_coral_fan'
+      - 'bubble_coral_wall_fan'
+      - 'cactus'
+      - 'chorus_flower'
+      - 'chorus_plant'
+      - 'cocoa_beans'
+      - 'cornflower'
+      - 'crimson_fungus'
+      - 'crimson_roots'
+      - 'dandelion'
+      - 'dark_oak_sapling'
+      - 'dead_bush'
+      - 'fern'
+      - 'fire_coral'
+      - 'fire_coral_fan'
+      - 'fire_coral_wall_fan'
+      - 'grass'
+      - 'horn_coral'
+      - 'horn_coral_fan'
+      - 'jungle_sapling'
+      - 'kelp'
+      - 'large_fern'
+      - 'lilac'
+      - 'lily_of_the_valley'
+      - 'lily_pad'
+      - 'melon'
+      - 'melon_seeds'
+      - 'nether_sprouts'
+      - 'nether_wart'
+      - 'oak_sapling'
+      - 'orange_tulip'
+      - 'oxeye_daisy'
+      - 'peony'
+      - 'pink_tulip'
+      - 'poppy'
+      - 'potted_acacia_sapling'
+      - 'pumpkin'
+      - 'pumpkin_seeds'
+      - 'red_mushroom'
+      - 'red_tulip'
+      - 'rose_bush'
+      - 'seagrass'
+      - 'sea_pickle'
+      - 'spruce_sapling'
+      - 'sugar_cane'
+      - 'sunflower'
+      - 'sweet_berries'
+      - 'tall_grass'
+      - 'tall_seagrass'
+      - 'tube_coral'
+      - 'tube_coral_fan'
+      - 'tube_coral_wall_fan'
+      - 'twisting_vines'
+      - 'vine'
+      - 'warped_fungus'
+      - 'warped_hyphae'
+      - 'warped_nylium'
+      - 'warped_roots'
+      - 'warped_stem'
+      - 'weeping_vines'
+      - 'wheat'
+      - 'wheat_seeds'
+      - 'white_tulip'
+      - 'wither_rose'
+
+  mobloot:
+    name: mobloot
+    raw-name: 'Лут с мобов'
+    selected-name: '&r  &6❱ Лут с мобов'
+    unselected-name: '&r&6• &fЛут с мобов'
+    priority: 16
+    tags:
+      - 'arrow'
+      - 'blaze_rod'
+      - 'bone'
+      - 'ender_pearl'
+      - 'feather'
+      - 'ghast_tear'
+      - 'gunpowder'
+      - 'horn_coral_fan'
+      - 'horn_coral_wall_fan'
+      - 'ink_sac'
+      - 'leather'
+      - 'magma_cream'
+      - 'nautilus_shell'
+      - 'phantom_membrane'
+      - 'prismarine_crystals'
+      - 'prismarine_shard'
+      - 'rabbit_foot'
+      - 'rabbit_hide'
+      - 'rotten_flesh'
+      - 'shulker_shell'
+      - 'slime_ball'
+      - 'spider_eye'
+      - 'string'
+  others:
+    name: others
+    raw-name: 'Разное'
+    selected-name: '&r  &6❱ Разное'
+    unselected-name: '&r&6• &fРазное'
+    priority: 17
+    tags:
+      - 'acacia_boat'
+      - 'black_banner'
+      - 'black_dye'
+      - 'blue_banner'
+      - 'blue_dye'
+      - 'bone_meal'
+      - 'bowl'
+      - 'brick'
+      - 'brown_banner'
+      - 'brown_dye'
+      - 'bucket'
+      - 'clay_ball'
+      - 'clock'
+      - 'cobweb'
+      - 'cod_bucket'
+      - 'compass'
+      - 'conduit'
+      - 'creeper_banner_pattern'
+      - 'cyan_banner'
+      - 'cyan_dye'
+      - 'dark_oak_boat'
+      - 'dead_brain_coral'
+      - 'dead_brain_coral_fan'
+      - 'dead_brain_coral_wall_fan'
+      - 'dead_bubble_coral'
+      - 'dead_bubble_coral_fan'
+      - 'dead_bubble_coral_wall_fan'
+      - 'dead_fire_coral'
+      - 'dead_fire_coral_fan'
+      - 'dead_fire_coral_wall_fan'
+      - 'dead_horn_coral'
+      - 'dead_horn_coral_fan'
+      - 'dead_horn_coral_wall_fan'
+      - 'dead_tube_coral'
+      - 'dead_tube_coral_fan'
+      - 'dead_tube_coral_wall_fan'
+      - 'diamond_horse_armor'
+      - 'egg'
+      - 'ender_eye'
+      - 'filled_map'
+      - 'firework_rocket'
+      - 'firework_star'
+      - 'fire_charge'
+      - 'flint'
+      - 'flower_banner_pattern'
+      - 'flower_pot'
+      - 'globe_banner_pattern'
+      - 'golden_horse_armor'
+      - 'gray_banner'
+      - 'gray_dye'
+      - 'green_banner'
+      - 'green_dye'
+      - 'heart_of_the_sea'
+      - 'heavy_weighted_pressure_plate'
+      - 'honeycomb'
+      - 'iron_horse_armor'
+      - 'jungle_boat'
+      - 'lava_bucket'
+      - 'lead'
+      - 'leather_horse_armor'
+      - 'light_blue_banner'
+      - 'light_blue_dye'
+      - 'light_gray_banner'
+      - 'light_gray_dye'
+      - 'lime_banner'
+      - 'lime_dye'
+      - 'magenta_banner'
+      - 'magenta_dye'
+      - 'map'
+      - 'milk_bucket'
+      - 'mojang_banner_pattern'
+      - 'music_disc_11'
+      - 'music_disc_13'
+      - 'music_disc_blocks'
+      - 'music_disc_cat'
+      - 'music_disc_chirp'
+      - 'music_disc_far'
+      - 'music_disc_mall'
+      - 'music_disc_mellohi'
+      - 'music_disc_pigstep'
+      - 'music_disc_stal'
+      - 'music_disc_strad'
+      - 'music_disc_wait'
+      - 'music_disc_ward'
+      - 'name_tag'
+      - 'nether_brick'
+      - 'oak_boat'
+      - 'orange_banner'
+      - 'orange_dye'
+      - 'paper'
+      - 'piglin_banner_pattern'
+      - 'pink_banner'
+      - 'pink_dye'
+      - 'popped_chorus_fruit'
+      - 'pufferfish_bucket'
+      - 'purple_banner'
+      - 'purple_dye'
+      - 'red_banner'
+      - 'red_dye'
+      - 'saddle'
+      - 'salmon_bucket'
+      - 'skull_banner_pattern'
+      - 'snowball'
+      - 'spruce_boat'
+      - 'stick'
+      - 'tropical_fish_bucket'
+      - 'turtle_egg'
+      - 'water_bucket'
+      - 'white_banner'
+      - 'white_dye'
+      - 'writable_book'
+      - 'written_book'
+      - 'yellow_banner'
+      - 'yellow_dye'

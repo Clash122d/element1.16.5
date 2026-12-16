@@ -1,0 +1,52 @@
+element-shop:
+  title: '&c&l▸ &c&l&nМАГАЗИН'
+  white-glass-border:
+    type: WHITE_STAINED_GLASS_PANE
+    data: 0
+    name: '&f'
+    lore:
+      - ' &f&l☃ '
+      - ''
+  red-glass-border:
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+    name: '&f'
+    lore:
+      - ' &c&l☃ '
+      - ''
+  orange-glass-quit-item:
+    type: ORANGE_STAINED_GLASS_PANE
+    data: 1
+    name: '&f'
+    lore:
+      - '&6⋘ Вернуться в Меню Элементаля'
+      - ''
+  information-about-shop:
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU3MGExZmZjMzZhMmMyYjYyNzdiZDIxNDFjYTk2ZjU5NDM4NDVlMTg5ZjViZmNlNmY1YmYwNjhhY2VkNmU0NSJ9fX0='
+    name: '&c&lМАГАЗИН ЭЛЕМЕНТАЛЯ'
+    lore:
+      - " "
+      - "&c▪ &fЭксклюзивный временный магазин за Элементы,"
+      - "&c▪ &fс по-настоящему уникальными предметами! "
+      - "&c▪ &fКоличество предметов едино для сервера "
+      - "&c▪ &fпоэтому успевайте покупать, пока не купили другие! :) "
+      - ""
+      - "&fВаш баланс Элементов: &d%playerpoints_points_formatted% ❖ "
+  re-roll-item-shop:
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU4ZmZiZmQ3ODkwZGZiYTg4NDExNjZkNjg4YzkzYTg4YjZlOGNhYzRkMDI2MDY0NGNhYzlmM2FmZDU3YzYzZSJ9fX0='
+    name: '&6&lОБНОВИТЬ ПРЕДМЕТЫ'
+    lore:
+      - "&f"
+      - "&c▪ &fПозволяет моментально обновить "
+      - "&c▪ &fпредметы для всего сервера! "
+      - " "
+      - "&dЦена: 32 Элемента ❖ "
+      - " "
+      - "&7▶ &7Кликните, чтобы обновить. "
+  barrier-item-stock-max:
+    type: BARRIER
+    name: '§f'
+    lore:
+      - '§cПредмет закончился!'
+      - '§f'
+  close-menu-command: 'dm open nyquest %player%'

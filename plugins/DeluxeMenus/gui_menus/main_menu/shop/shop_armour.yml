@@ -1,0 +1,447 @@
+menu_title: '&f&l▸ &f&l&nБРОНЯ'
+size: 53
+items:
+  "netherite_helmet1":
+    material: netherite_helmet
+    slot: 12
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lШ&#CB0000&lл&#D11100&lе&#D92A00&lм &#E14400&lВ&#EA5D00&lл&#F27700&lа&#FA9000&lс&#FFA400&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Подводник&f "
+        - "&e– Взрывоустойчивость V&f "
+        - "&e– Огнеупорность V&f "
+        - "&e– Починка&f "
+        - "&e– Защита от снарядов V&f "
+        - "&e– Защита V&f "
+        - "&e– Подводное дыхание III&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Шанс на защиту I&f "
+        - "&e– Защита от магии V&f "
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - "[console] give %player_name% netherite_helmet 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"magic_protection\",\"v:0\":1,\"k:1\":\"protection_chance\",\"v:1\":0,\"k:s\":2},\"customenchantments:protection_chance\":1,\"ces:custom_enchantments\":{\"k:0\":\"magic_protection\",\"v:0\":5,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:magic_protection\":5},Enchantments:[{id:\"minecraft:aqua_affinity\",lvl:1s},{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:5s},{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:respiration\",lvl:3s},{id:\"minecraft:thorns\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:5s}],Damage:0,display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"Ш\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CB0000\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D11100\",\"text\":\"е\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D92A00\",\"text\":\"м \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E14400\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EA5D00\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F27700\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FA9000\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFA400\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Шанс на защиту I\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Защита от магии V\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Шлем_Власти'
+  "netherite_chestplate1":
+    material: netherite_chestplate
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lН&#CB0C00&lа&#CE1700&lг&#D22300&lр&#D62E00&lу&#DA3A00&lд&#DD4600&lн&#E15100&lи&#E55D01&lк &#EC7401&lВ&#F08001&lл&#F48B01&lа&#F89701&lс&#FBA201&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Взрывоустойчивость V&f "
+        - "&e– Огнеупорность V&f "
+        - "&e– Починка&f "
+        - "&e– Защита от снарядов V&f "
+        - "&e– Защита V&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Шанс на защиту I&f "
+        - "&e– Защита от магии V&f "
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - "[console] give %player_name% netherite_chestplate 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"magic_protection\",\"v:0\":0,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:protection_chance\":1,\"ces:custom_enchantments\":{\"k:0\":\"magic_protection\",\"v:0\":5,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:magic_protection\":5},Enchantments:[{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:5s},{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:thorns\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:5s}],Damage:0,display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"Н\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CB0C00\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CE1700\",\"text\":\"г\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D22300\",\"text\":\"р\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D62E00\",\"text\":\"у\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DA3A00\",\"text\":\"д\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DD4600\",\"text\":\"н\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E15100\",\"text\":\"и\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E55D01\",\"text\":\"к \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EC7401\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F08001\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F48B01\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F89701\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FBA201\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Защита от магии V\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Шанс на защиту I\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Нагрудник_Власти'
+  "elytra1":
+    material: ELYTRA
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&bНерушимые Элитры"
+    lore:
+        - " "
+        - "&6Неразрушаемый"
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - "[console] give %player_name% elytra 1 0 unbreakable name:&bНерушимые_Элитры"
+      - '[console] ep add %player_name% Нерушимые_Элитры'
+  "netherite_leggings1":
+    material: netherite_leggings
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lП&#CC1000&lо&#D12000&lн&#D62F00&lо&#DB3F00&lжи &#E65F01&lВ&#EB6F01&lл&#F07F01&lа&#F58E01&lс&#FA9E01&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Взрывоустойчивость V&f "
+        - "&e– Огнеупорность V&f "
+        - "&e– Починка&f "
+        - "&e– Защита от снарядов V&f "
+        - "&e– Защита V&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Шанс на защиту I&f "
+        - "&e– Защита от магии V&f "
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - "[console] give %player_name% netherite_leggings 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"magic_protection\",\"v:0\":0,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:protection_chance\":1,\"ces:custom_enchantments\":{\"k:0\":\"magic_protection\",\"v:0\":5,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:magic_protection\":5},Enchantments:[{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:5s},{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:thorns\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:5s}],Damage:0,display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"П\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CC1000\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D12000\",\"text\":\"н\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D62F00\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DB3F00\",\"text\":\"жи \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E65F01\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EB6F01\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F07F01\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F58E01\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FA9E01\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Защита от магии V\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Шанс на защиту I\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Поножи_Власти'
+  "netherite_boots1":
+    material: netherite_boots
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&#B30000&k&lA &#C70000&lБ&#CB0D00&lо&#D01B00&lт&#D42800&lи&#D83600&lн&#DD4300&lк&#E15000&lи &#E96B01&lВ&#EE7801&lл&#F28601&lа&#F69301&lс&#FBA101&lт&#FFAE01&lи &#FFB802&k&lA"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Взрывоустойчивость V&f "
+        - "&e– Огнеупорность V&f "
+        - "&e– Подводная ходьба III&f "
+        - "&e– Невесомость IV&f "
+        - "&e– Починка&f "
+        - "&e– Защита от снарядов V&f "
+        - "&e– Защита V&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Скорость души III&f "
+        - "&e– Шанс на защиту I&f "
+        - "&e– Защита от магии V&f "
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - "[console] give %player_name% netherite_boots 1 0 {PublicBukkitValues:{\"ces:custom_enchantments_lore\":{\"k:0\":\"magic_protection\",\"v:0\":0,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:protection_chance\":1,\"ces:custom_enchantments\":{\"k:0\":\"magic_protection\",\"v:0\":5,\"k:1\":\"protection_chance\",\"v:1\":1,\"k:s\":2},\"customenchantments:magic_protection\":5},Enchantments:[{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:depth_strider\",lvl:3s},{id:\"minecraft:feather_falling\",lvl:4s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:5s},{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:soul_speed\",lvl:3s},{id:\"minecraft:thorns\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:5s}],Damage:0,display:{Name:'{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#B30000\",\"text\":\"A \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#C70000\",\"text\":\"Б\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#CB0D00\",\"text\":\"о\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D01B00\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D42800\",\"text\":\"и\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#D83600\",\"text\":\"н\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#DD4300\",\"text\":\"к\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E15000\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#E96B01\",\"text\":\"В\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#EE7801\",\"text\":\"л\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F28601\",\"text\":\"а\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#F69301\",\"text\":\"с\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FBA101\",\"text\":\"т\"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFAE01\",\"text\":\"и \"},{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":true,\"color\":\"#FFB802\",\"text\":\"A\"}],\"text\":\"\"}',Lore:['{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Защита от магии V\"}],\"text\":\"\"}','{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Шанс на защиту I\"}],\"text\":\"\"}']}}"
+      - '[console] ep add %player_name% Ботинки_Власти'
+  "netherite_helmet2":
+    material: netherite_helmet
+    slot: 14
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lШлем &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Подводное дыхание III&f "
+        - "&e– Подводник&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - "[console] give %player_name% netherite_helmet 1 protection:5 respiration:3 WATER_WORKER:1 THORNS:3 durability:5 MENDING:1 name:&b☄_&f&lШлем_&b&lАватара_&b☄"
+      - '[console] ep add %player_name% Шлем_Аватара'
+  "netherite_chestplate2":
+    material: netherite_chestplate
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lНагрудник &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - "[console] give %player_name% netherite_chestplate 1 protection:5 THORNS:3 durability:5 MENDING:1 name:&b☄_&f&lНагрудник_&b&lАватара_&b☄"
+      - '[console] ep add %player_name% Нагрудник_Аватара'
+  "netherite_leggings2":
+    material: netherite_leggings
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lПоножи &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - "[console] give %player_name% netherite_leggings 1 protection:5 THORNS:3 durability:5 MENDING:1 name:&b☄_&f&lПоножи_&b&lАватара_&b☄"
+      - '[console] ep add %player_name% Поножи_Аватара'
+  "netherite_boots2":
+    material: netherite_boots
+    slot: 41
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b☄ &f&lБотинки &b&lАватара &b☄"
+    lore:
+        - " "
+        - "&6Зачарования: "
+        - "&e– Защита V&f "
+        - "&e– Невосомость IV&f "
+        - "&e– Скорость души III&f " 
+        - "&e– Шипы III&f "
+        - "&e– Прочность V&f "
+        - "&e– Починка&f "
+        - " "
+        - "&d◈ &fЦена: &d349 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - "[console] give %player_name% netherite_boots 1 protection:5 PROTECTION_FALL:5 SOUL_SPEED:3 THORNS:3 DEPTH_STRIDER:3 durability:5 MENDING:1 name:&b☄_&f&lБотинки_&b&lАватара_&b☄"
+      - '[console] ep add %player_name% Ботинки_Аватара'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 49
+        - 3
+        - 4
+        - 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

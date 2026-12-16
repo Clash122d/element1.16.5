@@ -1,0 +1,2705 @@
+#
+# Плагин был разработан командой разработчиков студии "MoonStudio" и является их гордостью.
+# По любым вопросам просьба клиентам незамедлительно обращаться в сообщения сообщества.
+# Vk: vk.com/moonstudio
+CASE-SENSITIVE-NAMES: false
+HOLO-HEIGHT-Y: 2.0
+DEFAULT_HOLOGRAM:
+  - '&b&lКЕЙСЫ'
+  - '&fНажмите, чтобы открыть'
+HISTORY:
+  ENABLED: false
+  FORMAT:
+    NAME: '&a&l{player}'
+    LORE:
+      - ''
+      - ' Дата: &6&l{date}'
+      - ' Время: &6&l{time}'
+      - ' Выигрыш: {prize}'
+      - ''
+GUI:
+  ROWS: 6
+  TITLE: '&f&l◉ КЕЙСЫ'
+  CASES_ITEMS:
+    defaultcase:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjNmZmUyNmI1N2Y2YWZkMjBhMDcxOThlYmZmMjRhMjcyYWJlNjUxOGM2NzZhZjU0YjkzMjFiMDlkMTNkNmU2MyJ9fX0=
+      SLOT: 21
+      NAME: '&b&lБЕСПЛАТНЫЙ КЕЙС СО ВСЕМ' 
+      LORE:
+        - '&fКоличество кейсов: &b%cases_defaultcase%'
+        - ''
+        - '&b▪ &fЭто кейс со всем. Тут выпадают'
+        - '&b▪ &fценные предметы и даже донат!'
+        - ''
+        - '&b&l➥ &fДля получения кейса вводи &b/free'
+    greatcase:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+      SLOT: 23
+      NAME: '&fКЕЙС ДЛЯ &c&n[Великий]'
+      LORE:
+        - '&fКоличество кейсов: &b%cases_greatcase%'
+        - ''
+        - '&b▪ &fЭто кейс со всем. Тут выпадают'
+        - '&b▪ &fочень ценные предметы с повышенными шансами!'
+        - ''
+        - '&b&l➥ &fДля получения кейса вводи &b/free'
+    lfirecase:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+      SLOT: 22
+      NAME: '&fКЕЙС ДЛЯ &c&n[Лорд Огня]'
+      LORE:
+        - '&fКоличество кейсов: &b%cases_lfirecase%'
+        - ''
+        - '&b▪ &fЭто кейс со всем. Тут выпадают'
+        - '&b▪ &fболее ценные предметы с обычными шансами!'
+        - ''
+        - '&b&l➥ &fДля получения кейса вводи &b/free'
+    donate:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzFmN2NkZmVhMmQyMWNkNWY2ZWJiZjQ4NDgxNzYxYzZjYmRmMzZkMDBmZTY0MDgzNjg2ZTlhZWFhM2YxZjIxNyJ9fX0=
+      SLOT: 28
+      NAME: '&b&lДОНАТ-КЕЙС'
+      LORE:
+        - '&fКоличество кейсов: &b%cases_donate%'
+        - '&fИнформация о привилегиях – &b/donate'
+        - ''
+        - '&fОткрыв кейс, ты &bгарантированно&f получишь '
+        - '&fодну из привилегий на сервере.'
+        - ''
+        - ' &f‣ Сохраняется всегда привилегия &b&lвыше '
+        - ' &f‣ Выпадают только привилегии &b&lнавсегда  '
+        - ''
+        - '&fДонаты, которые выпадают:'
+        - ' &f— &4&n[Властитель]'
+        - ' &f— &c&n[Великий]'
+        - ' &f— &8&n[Дух Тьмы]'
+        - ' &f— &a&n[Дух Света]'
+        - ' &f— &b&n[Аватар]'
+        - ' &f— &4&n[Маг Крови]'
+        - ' &f— &c&n[Лорд Огня]'
+        - ' &f— &6&n[Маг Лавы]'
+        - ' &f— &f&n[Сенсей Воздуха]'
+        - ' &f— &2&n[Царь Земли]'
+        - ' &f— &b&n[Циблокер]'
+        - ' &f— &9&n[Вождь Воды]'
+        - ''
+        - '&b&l➥ &fКупить на сайте: &b&l&nEcDonate.ru'
+    titles:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+      SLOT: 32
+      NAME: '&7&lТИТУЛ-КЕЙС &7ОБЫЧНЫЙ'
+      LORE:
+        - ''
+        - '&fКоличество кейсов: &7%cases_titles%'
+        - ''
+        - ' &fВыпадают все титулы редкости: '
+        - ' &7» &e✭'
+        - ' &7» &a✭✭'
+        - ''
+        - '&7&l➥ &fМожно получить выполняя задания – &7&l/tasks'
+    epictitles:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ1MjQwZmNmMWE5Nzk2MzI3ZGRhNTU5Mzk4NTM0M2FmOTEyMWE3MTU2YmM3NmUzZDZiMzQxYjAyZTZhNmU1MiJ9fX0=
+      SLOT: 34
+      NAME: '&7&lТИТУЛ-КЕЙС &5ЭПИЧЕСКИЙ'
+      LORE:
+        - ''
+        - '&fКоличество кейсов: &7%cases_epictitles%'
+        - ''
+        - ' &fВыпадают все титулы редкости: '
+        - ' &7» &b✭✭✭'
+        - ''
+        - '&7&l➥ &fМожно получить выполняя задания – &7&l/tasks'
+    shulkers:
+      ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjQ1Y2YwNDIxNzJjOWU0ZTdjOGVlYTU3MGFjOGJiZDc2ZGM3ZDhkNTYxYWUwZjdiNjA5MzdiM2JkNGQ5MmUxOSJ9fX0=
+      SLOT: 30
+      NAME: '&a&lШАЛКЕРЫ С СНАРЯЖЕНИЕМ'
+      LORE:
+        - '&fКоличество кейсов: &b%cases_shulkers%'
+        - ''
+        - ' &fВ этих шалкерах содержится &bснаряжение&f '
+        - ' &7(инструменты, броня, кристаллы) &fиз  '
+        - ' &fнаборов для донатеров!'
+        - ''
+        - '&fСнаряжение, которое выпадает:'
+        - ' &f— &7Снаряжение &4&n[Властителя]'
+        - ' &f— &7Снаряжение &c&n[Великого]'
+        - ' &f— &7Снаряжение &8&n[Духа Тьмы]'
+        - ' &f— &7Снаряжение &a&n[Духа Света]'
+        - ' &f— &7Снаряжение &b&n[Аватара]'
+        - ' &f— &7Снаряжение &4&n[Мага Крови]'
+        - ' &f— &7Снаряжение &c&n[Лорда Огня]'
+        - ' &f— &7Снаряжение &6&n[Мага Лавы]'
+        - ' &f— &7Снаряжение &f&n[Сенсея Воздуха]'
+        - ' &f— &7Снаряжение &2&n[Царя Земли]'
+        - ' &f— &7Снаряжение &b&n[Циблокера]'
+        - ' &f— &7Снаряжение &9&n[Вождя Воды]'
+        - ''
+        - '&7&l➥ &fМожно получить выполняя задания – &7&l/tasks'
+  DEFAULT_ITEMS:
+    info:
+      SLOT: 4
+      ID: PAPER
+      NAME: '&b&lИНФОРМАЦИЯ'
+      LORE:
+        - ''
+        - '&b ▪ &fПри открытии донат-кейсов сохраняется'
+        - '&f   всегда &bсамая высокая&f привилегия.'
+        - ''
+        - '&b ▪ &fДля открытия кейса, кликните по его предмету. '
+        - ''
+        - '&b ▪ &fКейсы сохраняются после вайпов. '
+        - ''
+        - '&fПокупка только на сайте: &b&l&nEcDonate.ru'
+      AMOUNT: 1
+    glass1:
+      SLOT: 0
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass2:
+      SLOT: 1
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass3:
+      SLOT: 2
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass4:
+      SLOT: 3
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass5:
+      SLOT: 5
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass6:
+      SLOT: 6
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass7:
+      SLOT: 7
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass8:
+      SLOT: 8
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass9:
+      SLOT: 9
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass10:
+      SLOT: 12
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass11:
+      SLOT: 13
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass12:
+      SLOT: 14
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass13:
+      SLOT: 17
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass14:
+      SLOT: 18
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass15:
+      SLOT: 26
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass16:
+      SLOT: 27
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass17:
+      SLOT: 35
+      ID: WHITE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass18:
+      SLOT: 36
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+    glass19:
+      SLOT: 44
+      ID: LIGHT_BLUE_STAINED_GLASS_PANE
+      NAME: ''
+      LORE:
+        - ''
+      AMOUNT: 1
+MESSAGES:
+  NO_PERMISSIONS: '&6&lКейсы&f: У вас недостаточно прав!'
+  HELP:
+    - '&6&lКейсы.&f Помощь |'
+    - ''
+    - Выдать кейсы игроку - &a&l/cases give [ник] [название_кейса] [количество]
+    - Установить кейсы игроку - &a&l/cases set [ник] [название_кейса] [количество]
+    - Отнять кейсы у игрока - &a&l/cases delete [ник] [название_кейса] [количество]
+    - Установить кейс - &a&l/cases setcase [направление, x или z]
+    - Удалить последний установленный кейс - &a&l/cases delcase
+    - ''
+  NOT_NUMERIC: '&6&lКейсы&f: Вы неправильно ввели число'
+  COMMAND_GIVE_USE: '&6&lКейсы&f: Вы неправильно ввели команду, посмотрите ее использование
+    - &a&l/cases'
+  COMMAND_SET_USE: '&6&lКейсы&f: Вы неправильно ввели команду, посмотрите ее использование
+    - &a&l/cases'
+  COMMAND_DELETE_USE: '&6&lКейсы&f: Вы неправильно ввели команду, посмотрите ее использование
+    - &a&l/cases'
+  COMMAND_SETCASE_USE: '&6&lКейсы&f: Вы неправильно ввели команду, посмотрите ее использование
+    - &a&l/cases'
+  COMMAND_GIVE_SUCCESS: '&6&lКейсы&f: Вы выдали игроку &a&l{player}&f &c&l{amount}
+    {case}&f кейсов'
+  COMMAND_SET_SUCCESS: '&6&lКейсы&f: Вы установили игроку &a&l{player}&f &c&l{amount}
+    {case}&f кейсов'
+  COMMAND_DELETE_SUCCESS: '&6&lКейсы&f: Вы отняли у игрока &a&l{player}&f &c&l{amount}
+    {case}&f кейсов'
+  COMMAND_SETCASE_SUCCESS: '&6&lКейсы&f: Вы успешно установили кейс по направлению
+    вращения &c&l{direction}'
+  COMMAND_DELCASE_SUCCESS: '&6&lКейсы&f: Вы успешно удалили локацию последнего кейса'
+  COMMAND_DELCASE_NOT_FOUND: '&6&lКейсы&f: На данный момент не установлен ещё ни один
+    кейс'
+  CASE_NOT_LOADED: '&6&lКейсы&f: Непредвиденная ошибка'
+  CASE_IN_OPEN: '&b&lКЕЙСЫ&f: Кейс уже открывается, пожалуйста, подождите'
+  NO_CASES: '&b&lКЕЙСЫ&f: У вас нету &a&l{case}&f кейсов'
+  COMMAND_SETCASE_SUCESS: '&6&lКейсы&f: Вы успешно установили кейс по направлению
+    вращения &c&l{direction}'
+  CASE_IS_OPEN: '&b&lКЕЙСЫ&f: Кейс уже открывает кто-то другой'
+  CASE_GET:
+    - '&b&lКЕЙСЫ&f: На ваш аккаунт было выдано &b{0}&f кейсов типа &b{1}&f'
+CASES:
+  defaultcase:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: false
+      LEVELS:
+        default: 0
+        water: 1
+        chi: 2
+        earth: 3
+        air: 4
+        lava: 5
+        lfire: 6
+        blood: 7
+        avatar: 8
+        sdux: 9
+        ddux: 10
+        great: 11
+        theruler: 12
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      chi:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+        TYPE: GROUP
+        TITLE: '&bДОНАТ &b&n[Циблокер]'
+        COMMANDS:
+          - console;lp user {player} parent addtemp chi 30d replace
+          - console;lp user {player} permission settemp 30d.buydonate.chi true 30d
+          - console;elementtestdonate buy {player} chi
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &b&n[Циблокер]&f
+            на &b/warp case\n\n
+          - tm;&b&n[Циблокер];Поздравляем!
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Донат Циблокер на 30 дней'
+        CHANCE: 0.5
+      sokki_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&cМеч Сокки'
+        COMMANDS:
+          - 'console;give {player} diamond_sword 1 name:&9&l⚔_&9&lМеч_Сокки_&9&l⚔ DAMAGE_ALL:5 DURABILITY:5'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Меч Сокки'
+        CHANCE: 1
+      vashir_bow:
+        ID: BOW
+        TYPE: GROUP
+        TITLE: '&cЛук Вашир'
+        COMMANDS:
+          - 'console;give {player} bow 1 name:&4➷_&c&lЛук_Вашир_&4➹ DURABILITY:5 POWER:5 flame:1 Infinity:1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Лук Вашир'
+        CHANCE: 2
+      netherite_pickaxe:
+        ID: NETHERITE_PICKAXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовая кирка'
+        COMMANDS:
+          - 'console;give {player} netherite_pickaxe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовую кирку'
+        CHANCE: 1
+      earth_shovel:
+        ID: DIAMOND_SHOVEL
+        TYPE: GROUP
+        TITLE: '&2Лопата народа земли'
+        COMMANDS:
+          - 'console;give {player} diamond_shovel 1 name:&6&l◍_&a&lЛопата_Народа_Земли_&6&l◍ DIG_SPEED:5 DURABILITY:5 LOOT_BONUS_BLOCKS:3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <dark_green>Лопату народа земли'
+        CHANCE: 3
+      fire_leggings:
+        ID: NETHERITE_LEGGINGS
+        TYPE: GROUP
+        TITLE: '&cПоножи хозяина огня'
+        COMMANDS:
+          - 'console;give {player} diamond_leggings 1 protection:5 durability:5 name:&e¤_&4&lПоножи_Хозяина_Огня_&e¤'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Поножи хозяина огня'
+        CHANCE: 3
+      netherite_chestplate:
+        ID: NETHERITE_CHESTPLATE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый нагрудник'
+        COMMANDS:
+          - 'console;give {player} netherite_chestplate 1 {Enchantments:[{id:"protection",lvl:4},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый нагрудник'
+        CHANCE: 1
+      netherite_boots:
+        ID: NETHERITE_BOOTS
+        TYPE: GROUP
+        TITLE: '&bНезеритовые ботинки'
+        COMMANDS:
+          - 'console;give {player} netherite_boots 1 {Enchantments:[{id:"feather_falling",lvl:4},{id:"mending",lvl:1},{id:"protection",lvl:5},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовые ботинки'
+        CHANCE: 3
+      diamond_blocks:
+        ID: DIAMOND_BLOCK
+        TYPE: GROUP
+        TITLE: '&b12 алмазных блоков'
+        COMMANDS:
+          - 'console;give {player} diamond_block 12'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>12 алмазных блоков'
+        CHANCE: 1.5
+      tnt:
+        ID: TNT
+        TYPE: GROUP
+        TITLE: '&c16 Динамита'
+        COMMANDS:
+          - 'console;give {player} tnt 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>16 Динамита'
+        CHANCE: 3
+      end_crystals:
+        ID: END_CRYSTAL
+        TYPE: GROUP
+        TITLE: '&d16 кристаллов энда'
+        COMMANDS:
+          - 'console;give {player} end_crystal 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 кристаллов энда'
+        CHANCE: 3
+      totem:
+        ID: TOTEM_OF_UNDYING
+        TYPE: GROUP
+        TITLE: '&6Тотем бессмертия'
+        COMMANDS:
+          - 'console;give {player} totem_of_undying 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Тотем бессмертия'
+        CHANCE: 2
+      ender_pearls:
+        ID: ENDER_PEARL
+        TYPE: GROUP
+        TITLE: '&516 Эндер жемчугов'
+        COMMANDS:
+          - 'console;give {player} ender_pearl 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 Эндер жемчугов'
+        CHANCE: 4
+      blaze_rods:
+        ID: BLAZE_ROD
+        TYPE: GROUP
+        TITLE: '&e32 огненных стержня'
+        COMMANDS:
+          - 'console;give {player} blaze_rod 32'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <yellow>32 огненных стержня'
+        CHANCE: 4
+      golden_apple:
+        ID: GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&62 золотых чар яблока'
+        COMMANDS:
+          - 'console;give {player} golden_apple 2'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>2 золотых чар яблока'
+        CHANCE: 1
+      normal_golden_apple:
+        ID: GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&68 золотых яблок'
+        COMMANDS:
+          - 'console;give {player} golden_apple 8'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>8 золотых яблок'
+        CHANCE: 4
+      sharpness_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Острота V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"sharpness",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Острота V'
+        CHANCE: 4
+      fortune_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Удача III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"fortune",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Удача III'
+        CHANCE: 3
+      efficiency_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Эффективность V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"efficiency",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Эффективность V'
+        CHANCE: 4
+      unbreaking_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Прочность III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Прочность III'
+        CHANCE: 3
+      korra_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&3Свиток Корры'
+        COMMANDS:
+          - 'console;esg give scroll korra {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <blue>Свиток Корры'
+        CHANCE: 4
+      azula_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&cСвиток Азулы'
+        COMMANDS:
+          - 'console;esg give scroll azula {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Свиток Азулы'
+        CHANCE: 4
+      gau_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&2Свиток Гау'
+        COMMANDS:
+          - 'console;esg give scroll gau {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <dark_green>Свиток Гау'
+        CHANCE: 4
+      ai_ai_talisman:
+        ID: PLAYER_HEAD
+        TYPE: GROUP
+        TITLE: '&6Талисман Ай-Ай'
+        COMMANDS:
+          - 'console;esg give totem totem_aiai {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Талисман Ай-Ай'
+        CHANCE: 2
+      coins:
+        ID: GOLD_INGOT
+        TYPE: GROUP
+        TITLE: '&e20000 монет'
+        COMMANDS:
+          - 'console;eco give {player} 20000'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <yellow>20000 монет'
+        CHANCE: 5
+      golden_carrots:
+        ID: GOLDEN_CARROT
+        TYPE: GROUP
+        TITLE: '&664 золотых моркови'
+        COMMANDS:
+          - 'console;give {player} golden_carrot 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>64 золотых моркови'
+        CHANCE: 3
+      netherite_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&bНезеритовый меч'
+        COMMANDS:
+          - 'console;give {player} netherite_sword 1 {Enchantments:[{id:"fire_aspect",lvl:2},{id:"looting",lvl:3},{id:"sharpness",lvl:4},{id:"unbreaking",lvl:3},{id:"sweeping",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый меч'
+        CHANCE: 2
+      netherite_axe:
+        ID: NETHERITE_AXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый топор'
+        COMMANDS:
+          - 'console;give {player} netherite_axe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый топор'
+        CHANCE: 3
+      mending_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Починка'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"mending",lvl:1}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Починка'
+        CHANCE: 3
+      exp_bottles:
+        ID: EXPERIENCE_BOTTLE
+        TYPE: GROUP
+        TITLE: '&a64 бутылочек опыта'
+        COMMANDS:
+          - 'console;give {player} experience_bottle 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <green>64 бутылочек опыта'
+        CHANCE: 4
+      wither_skulls:
+        ID: WITHER_SKELETON_SKULL
+        TYPE: GROUP
+        TITLE: '&83 головы визер скелета'
+        COMMANDS:
+          - 'console;give {player} wither_skeleton_skull 3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gray>3 головы визер скелета'
+        CHANCE: 3
+      regen_potion:
+        ID: SPLASH_POTION
+        TYPE: GROUP
+        TITLE: '&cЗелье регенерации II'
+        COMMANDS:
+          - 'console;give {player} potion 1 0 {Potion:"minecraft:strong_regeneration"}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Зелье регенерации II'
+        CHANCE: 4
+  lfirecase:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: false
+      LEVELS:
+        default: 0
+        water: 1
+        chi: 2
+        earth: 3
+        air: 4
+        lava: 5
+        lfire: 6
+        blood: 7
+        avatar: 8
+        sdux: 9
+        ddux: 10
+        great: 11
+        theruler: 12
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      dragon_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&5Меч Дракон Созина'
+        COMMANDS:
+          - 'console;give {player} diamond_sword 1 name:&4✴_&c&lДракон_Созина_&4✴ DAMAGE_ALL:5 LOOT_BONUS_MOBS:3 Sweeping_Edge:3 DURABILITY:5'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Меч Дракон Созина'
+        CHANCE: 1
+      sokki_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&cМеч Сокки'
+        COMMANDS:
+          - 'console;give {player} diamond_sword 1 name:&9&l⚔_&9&lМеч_Сокки_&9&l⚔ DAMAGE_ALL:5 DURABILITY:5'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Меч Сокки'
+        CHANCE: 1
+      vashir_bow:
+        ID: BOW
+        TYPE: GROUP
+        TITLE: '&6Лук Вашир'
+        COMMANDS:
+          - 'console;give {player} bow 1 name:&4➷_&c&lЛук_Вашир_&4➹ DURABILITY:5 POWER:5 flame:1 Infinity:1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Лук Вашир'
+        CHANCE: 2
+      netherite_pickaxe:
+        ID: NETHERITE_PICKAXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовая кирка'
+        COMMANDS:
+          - 'console;give {player} netherite_pickaxe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовую кирку'
+        CHANCE: 2
+      earth_shovel:
+        ID: DIAMOND_SHOVEL
+        TYPE: GROUP
+        TITLE: '&2Лопата народа земли'
+        COMMANDS:
+          - 'console;give {player} diamond_shovel 1 name:&6&l◍_&a&lЛопата_Народа_Земли_&6&l◍ DIG_SPEED:5 DURABILITY:5 LOOT_BONUS_BLOCKS:3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <dark_green>Лопату народа земли'
+        CHANCE: 3
+      avatar_leggings:
+        ID: NETHERITE_LEGGINGS
+        TYPE: GROUP
+        TITLE: '&3Поножи Аватара'
+        COMMANDS:
+          - 'console;give {player} netherite_leggings 1 {Enchantments:[{id:"protection",lvl:5},{id:"unbreaking",lvl:3}],display:{Name:''{"text":"Поножи Аватара","color":"dark_aqua"}''}}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <blue>Поножи Аватара'
+        CHANCE: 2
+      netherite_chestplate:
+        ID: NETHERITE_CHESTPLATE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый нагрудник'
+        COMMANDS:
+          - 'console;give {player} netherite_chestplate 1 {Enchantments:[{id:"protection",lvl:5},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый нагрудник'
+        CHANCE: 1
+      netherite_boots:
+        ID: NETHERITE_BOOTS
+        TYPE: GROUP
+        TITLE: '&bНезеритовые ботинки'
+        COMMANDS:
+          - 'console;give {player} netherite_boots 1 {Enchantments:[{id:"feather_falling",lvl:4},{id:"mending",lvl:1},{id:"protection",lvl:5},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовые ботинки'
+        CHANCE: 3
+      diamond_blocks:
+        ID: DIAMOND_BLOCK
+        TYPE: GROUP
+        TITLE: '&b12 алмазных блоков'
+        COMMANDS:
+          - 'console;give {player} diamond_block 12'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>12 алмазных блоков'
+        CHANCE: 1
+      tnt:
+        ID: TNT
+        TYPE: GROUP
+        TITLE: '&c32 Динамита'
+        COMMANDS:
+          - 'console;give {player} tnt 32'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>32 Динамита'
+        CHANCE: 3
+      end_crystals:
+        ID: END_CRYSTAL
+        TYPE: GROUP
+        TITLE: '&d16 кристаллов энда'
+        COMMANDS:
+          - 'console;give {player} end_crystal 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 кристаллов энда'
+        CHANCE: 3
+      totem:
+        ID: TOTEM_OF_UNDYING
+        TYPE: GROUP
+        TITLE: '&6Тотем бессмертия'
+        COMMANDS:
+          - 'console;give {player} totem_of_undying 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Тотем бессмертия'
+        CHANCE: 2
+      ender_pearls:
+        ID: ENDER_PEARL
+        TYPE: GROUP
+        TITLE: '&516 Эндер жемчугов'
+        COMMANDS:
+          - 'console;give {player} ender_pearl 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 Эндер жемчугов'
+        CHANCE: 4
+      blaze_rods:
+        ID: BLAZE_ROD
+        TYPE: GROUP
+        TITLE: '&e32 огненных стержня'
+        COMMANDS:
+          - 'console;give {player} blaze_rod 32'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <yellow>32 огненных стержня'
+        CHANCE: 4
+      enchanted_golden_apple:
+        ID: ENCHANTED_GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&64 золотых чар яблока'
+        COMMANDS:
+          - 'console;give {player} enchanted_golden_apple 4'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>4 золотых чар яблока'
+        CHANCE: 1
+      golden_apple:
+        ID: GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&616 золотых яблок'
+        COMMANDS:
+          - 'console;give {player} golden_apple 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>16 золотых яблок'
+        CHANCE: 4
+      sharpness_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Острота V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"sharpness",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Острота V'
+        CHANCE: 4
+      fortune_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Удача III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"fortune",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Удача III'
+        CHANCE: 3
+      efficiency_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Эффективность V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"efficiency",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Эффективность V'
+        CHANCE: 4
+      unbreaking_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Прочность III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Прочность III'
+        CHANCE: 3
+      korra_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&3Свиток Корры'
+        COMMANDS:
+          - 'console;esg give scroll korra {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <blue>Свиток Корры'
+        CHANCE: 4
+      azula_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&cСвиток Азулы'
+        COMMANDS:
+          - 'console;esg give scroll azula {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Свиток Азулы'
+        CHANCE: 4
+      emerald_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&aСвиток Изумрудной ловушки'
+        COMMANDS:
+          - 'console;esg give scroll crystal_prison {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <green>Свиток Изумрудной ловушки'
+        CHANCE: 4
+      hippo_talisman:
+        ID: PLAYER_HEAD
+        TYPE: GROUP
+        TITLE: '&6Талисман Гиппо'
+        COMMANDS:
+          - 'console;esg give totem totem_gippo {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Талисман Гиппо'
+        CHANCE: 2
+      coins:
+        ID: GOLD_INGOT
+        TYPE: GROUP
+        TITLE: '&e50000 монет'
+        COMMANDS:
+          - 'console;eco give {player} 50000'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <yellow>50000 монет'
+        CHANCE: 5
+      golden_carrots:
+        ID: GOLDEN_CARROT
+        TYPE: GROUP
+        TITLE: '&664 золотых моркови'
+        COMMANDS:
+          - 'console;give {player} golden_carrot 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>64 золотых моркови'
+        CHANCE: 3
+      netherite_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&bНезеритовый меч'
+        COMMANDS:
+          - 'console;give {player} netherite_sword 1 {Enchantments:[{id:"fire_aspect",lvl:2},{id:"looting",lvl:3},{id:"sharpness",lvl:5},{id:"unbreaking",lvl:3},{id:"sweeping",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый меч'
+        CHANCE: 2
+      netherite_axe:
+        ID: NETHERITE_AXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый топор'
+        COMMANDS:
+          - 'console;give {player} netherite_axe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый топор'
+        CHANCE: 3
+      mending_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Починка'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"mending",lvl:1}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Починка'
+        CHANCE: 3
+      exp_bottles:
+        ID: EXPERIENCE_BOTTLE
+        TYPE: GROUP
+        TITLE: '&a64 бутылочек опыта'
+        COMMANDS:
+          - 'console;give {player} experience_bottle 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <green>64 бутылочек опыта'
+        CHANCE: 4
+      wither_skulls:
+        ID: WITHER_SKELETON_SKULL
+        TYPE: GROUP
+        TITLE: '&83 головы визер скелета'
+        COMMANDS:
+          - 'console;give {player} wither_skeleton_skull 3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gray>3 головы визер скелета'
+        CHANCE: 3
+      regen_potion:
+        ID: SPLASH_POTION
+        TYPE: GROUP
+        TITLE: '&cЗелье регенерации II'
+        COMMANDS:
+          - 'console;give {player} potion 1 {Potion:"minecraft:strong_regeneration"}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Зелье регенерации II'
+        CHANCE: 4
+  greatcase:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: false
+      LEVELS:
+        default: 0
+        water: 1
+        chi: 2
+        earth: 3
+        air: 4
+        lava: 5
+        lfire: 6
+        blood: 7
+        avatar: 8
+        sdux: 9
+        ddux: 10
+        great: 11
+        theruler: 12
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      avatar_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&5Меч Аватара'
+        COMMANDS:
+          - 'console;give {player} diamond_sword 1 name:&b&l⚡_&f&lМеч_&b&lАватара_&b&l⚡ DAMAGE_ALL:7 LOOT_BONUS_MOBS:5 Sweeping_Edge:3 DURABILITY:5'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Меч Аватара'
+        CHANCE: 1
+      sokki_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&cМеч Сокки'
+        COMMANDS:
+          - 'console;give {player} diamond_sword 1 name:&9&l⚔_&9&lМеч_Сокки_&9&l⚔ DAMAGE_ALL:5 DURABILITY:5'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Меч Сокки'
+        CHANCE: 1
+      vashir_bow:
+        ID: BOW
+        TYPE: GROUP
+        TITLE: '&6Лук Вашир'
+        COMMANDS:
+          - 'console;give {player} bow 1 name:&4➷_&c&lЛук_Вашир_&4➹ DURABILITY:5 POWER:5 flame:1 Infinity:1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Лук Вашир'
+        CHANCE: 2
+      netherite_pickaxe:
+        ID: NETHERITE_PICKAXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовая кирка'
+        COMMANDS:
+          - 'console;give {player} netherite_pickaxe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовую кирку'
+        CHANCE: 2
+      earth_shovel:
+        ID: DIAMOND_SHOVEL
+        TYPE: GROUP
+        TITLE: '&2Лопата народа земли'
+        COMMANDS:
+          - 'console;give {player} diamond_shovel 1 name:&6&l◍_&a&lЛопата_Народа_Земли_&6&l◍ DIG_SPEED:5 DURABILITY:5 LOOT_BONUS_BLOCKS:3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <dark_green>Лопату народа земли'
+        CHANCE: 3
+      avatar_leggings:
+        ID: NETHERITE_LEGGINGS
+        TYPE: GROUP
+        TITLE: '&3Поножи Аватара'
+        COMMANDS:
+          - 'console;give {player} diamond_leggings 1 protection:5 THORNS:5 durability:5 MENDING:1 name:&b☄_&f&lПоножи_&b&lАватара_&b☄'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <blue>Поножи Аватара'
+        CHANCE: 2
+      netherite_chestplate:
+        ID: NETHERITE_CHESTPLATE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый нагрудник'
+        COMMANDS:
+          - 'console;give {player} netherite_chestplate 1 {Enchantments:[{id:"protection",lvl:5},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый нагрудник'
+        CHANCE: 1
+      avatar_chestplate:
+        ID: NETHERITE_CHESTPLATE
+        TYPE: GROUP
+        TITLE: '&5Кираса Аватара'
+        COMMANDS:
+          - 'console;give {player} diamond_chestplate 1 protection:5 THORNS:5 durability:5 MENDING:1 name:&b☄_&f&lКираса_&b&lАватара_&b☄'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Кирасу Аватара'
+        CHANCE: 4
+      netherite_boots:
+        ID: NETHERITE_BOOTS
+        TYPE: GROUP
+        TITLE: '&bНезеритовые ботинки'
+        COMMANDS:
+          - 'console;give {player} netherite_boots 1 {Enchantments:[{id:"feather_falling",lvl:4},{id:"mending",lvl:1},{id:"protection",lvl:5},{id:"thorns",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовые ботинки'
+        CHANCE: 3
+      diamond_blocks:
+        ID: DIAMOND_BLOCK
+        TYPE: GROUP
+        TITLE: '&b12 алмазных блоков'
+        COMMANDS:
+          - 'console;give {player} diamond_block 12'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>12 алмазных блоков'
+        CHANCE: 1
+      tnt:
+        ID: TNT
+        TYPE: GROUP
+        TITLE: '&c32 Динамита'
+        COMMANDS:
+          - 'console;give {player} tnt 32'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>32 Динамита'
+        CHANCE: 3
+      end_crystals:
+        ID: END_CRYSTAL
+        TYPE: GROUP
+        TITLE: '&d16 кристаллов энда'
+        COMMANDS:
+          - 'console;give {player} end_crystal 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 кристаллов энда'
+        CHANCE: 3
+      totem:
+        ID: TOTEM_OF_UNDYING
+        TYPE: GROUP
+        TITLE: '&6Тотем бессмертия'
+        COMMANDS:
+          - 'console;give {player} totem_of_undying 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Тотем бессмертия'
+        CHANCE: 2
+      ender_pearls:
+        ID: ENDER_PEARL
+        TYPE: GROUP
+        TITLE: '&516 Эндер жемчугов'
+        COMMANDS:
+          - 'console;give {player} ender_pearl 16'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>16 Эндер жемчугов'
+        CHANCE: 4
+      enchanted_golden_apple:
+        ID: ENCHANTED_GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&66 золотых чар яблок'
+        COMMANDS:
+          - 'console;give {player} enchanted_golden_apple 6'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>6 золотых чар яблок'
+        CHANCE: 1
+      golden_apple:
+        ID: GOLDEN_APPLE
+        TYPE: GROUP
+        TITLE: '&624 золотых яблока'
+        COMMANDS:
+          - 'console;give {player} golden_apple 24'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>24 золотых яблока'
+        CHANCE: 4
+      sharpness_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Острота V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"sharpness",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Острота V'
+        CHANCE: 4
+      fortune_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Удача III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"fortune",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Удача III'
+        CHANCE: 3
+      efficiency_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Эффективность V'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"efficiency",lvl:5}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Эффективность V'
+        CHANCE: 4
+      unbreaking_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Прочность III'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Прочность III'
+        CHANCE: 3
+      korra_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&3Свиток Корры'
+        COMMANDS:
+          - 'console;esg give scroll korra {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <blue>Свиток Корры'
+        CHANCE: 4
+      azula_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&cСвиток Азулы'
+        COMMANDS:
+          - 'console;esg give scroll azula {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Свиток Азулы'
+        CHANCE: 4
+      emerald_scroll:
+        ID: PAPER
+        TYPE: GROUP
+        TITLE: '&aСвиток Изумрудной ловушки'
+        COMMANDS:
+          - 'console;esg give scroll crystal_prison {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <green>Свиток Изумрудной ловушки'
+        CHANCE: 4
+      iro_talisman:
+        ID: PLAYER_HEAD
+        TYPE: GROUP
+        TITLE: '&6Талисман Айро'
+        COMMANDS:
+          - 'console;esg give totem totem_airo {player} 1'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>Талисман Айро'
+        CHANCE: 2
+      coins:
+        ID: GOLD_INGOT
+        TYPE: GROUP
+        TITLE: '&e100000 монет'
+        COMMANDS:
+          - 'console;eco give {player} 100000'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <yellow>100000 монет'
+        CHANCE: 5
+      golden_carrots:
+        ID: GOLDEN_CARROT
+        TYPE: GROUP
+        TITLE: '&664 золотых моркови'
+        COMMANDS:
+          - 'console;give {player} golden_carrot 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gold>64 золотых моркови'
+        CHANCE: 3
+      netherite_sword:
+        ID: NETHERITE_SWORD
+        TYPE: GROUP
+        TITLE: '&bНезеритовый меч'
+        COMMANDS:
+          - 'console;give {player} netherite_sword 1 {Enchantments:[{id:"fire_aspect",lvl:2},{id:"looting",lvl:3},{id:"sharpness",lvl:5},{id:"unbreaking",lvl:3},{id:"sweeping",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый меч'
+        CHANCE: 2
+      netherite_axe:
+        ID: NETHERITE_AXE
+        TYPE: GROUP
+        TITLE: '&bНезеритовый топор'
+        COMMANDS:
+          - 'console;give {player} netherite_axe 1 {Enchantments:[{id:"efficiency",lvl:5},{id:"fortune",lvl:3},{id:"unbreaking",lvl:3}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <aqua>Незеритовый топор'
+        CHANCE: 3
+      mending_book:
+        ID: ENCHANTED_BOOK
+        TYPE: GROUP
+        TITLE: '&dКнига Починка'
+        COMMANDS:
+          - 'console;give {player} enchanted_book 1 {StoredEnchantments:[{id:"mending",lvl:1}]}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <light_purple>Книгу Починка'
+        CHANCE: 3
+      exp_bottles:
+        ID: EXPERIENCE_BOTTLE
+        TYPE: GROUP
+        TITLE: '&a64 бутылочек опыта'
+        COMMANDS:
+          - 'console;give {player} experience_bottle 64'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <green>64 бутылочек опыта'
+        CHANCE: 4
+      wither_skulls:
+        ID: WITHER_SKELETON_SKULL
+        TYPE: GROUP
+        TITLE: '&83 головы визер скелета'
+        COMMANDS:
+          - 'console;give {player} wither_skeleton_skull 3'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <gray>3 головы визер скелета'
+        CHANCE: 3
+      regen_potion:
+        ID: SPLASH_POTION
+        TYPE: GROUP
+        TITLE: '&cЗелье регенерации II'
+        COMMANDS:
+          - 'console;give {player} potion 1 {Potion:"minecraft:strong_regeneration"}'
+          - 'console;announcerplus send {player} <aqua>► <white>Вы выиграли <red>Зелье регенерации II'
+        CHANCE: 4
+  donate:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: false
+      LEVELS:
+        default: 0
+        water: 1
+        chi: 2
+        earth: 3
+        air: 4
+        lava: 5
+        lfire: 6
+        blood: 7
+        avatar: 8
+        sdux: 9
+        ddux: 10
+        great: 11
+        theruler: 12
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      water:
+        TYPE: GROUP
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+        TITLE: '&9&n[Вождь Воды]'
+        COMMANDS:
+          - console;lp user {player} parent add water
+          - console;elementtestdonate buy {player} water
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &9&n[Вождь Воды]&f
+            на &b/warp case\n\n
+          - tm;&9&n[Вождь Воды];Поздравляем!
+        CHANCE: 26
+      chi:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+        TYPE: GROUP
+        TITLE: '&b&n[Циблокер]'
+        COMMANDS:
+          - console;lp user {player} parent add chi
+          - console;elementtestdonate buy {player} chi
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &b&n[Циблокер]&f
+            на &b/warp case\n\n
+          - tm;&b&n[Циблокер];Поздравляем!
+        CHANCE: 27
+      earth:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+        TYPE: GROUP
+        TITLE: '&2&n[Царь Земли]'
+        COMMANDS:
+          - console;lp user {player} parent add earth
+          - console;elementtestdonate buy {player} earth
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &2&n[Царь Земли]&f
+            на &b/warp case\n\n
+          - console;sync console all bc \n\n&r
+          - tm;&2&n[Царь Земли];Поздравляем!
+        CHANCE: 20
+      air:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+        TYPE: GROUP
+        TITLE: '&f&n[Сенсей Воздуха]'
+        COMMANDS:
+          - console;lp user {player} parent add air
+          - console;elementtestdonate buy {player} air
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &f&n[Сенсей Воздуха]&f
+            на &b/warp case\n\n
+          - tm;&f&n[Сенсей Воздуха];Поздравляем!
+        CHANCE: 14
+      lava:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+        TYPE: GROUP
+        TITLE: '&6&n[Маг Лавы]'
+        COMMANDS:
+          - console;lp user {player} parent add lava
+          - console;elementtestdonate buy {player} lava
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &6&n[Маг Лавы]&f
+            на &b/warp case\n\n
+          - tm;&6&n[Маг Лавы];Поздравляем!
+        CHANCE: 5.5
+      lfire:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+        TYPE: GROUP
+        TITLE: '&c&n[Лорд Огня]'
+        COMMANDS:
+          - console;lp user {player} parent add lfire
+          - console;elementtestdonate buy {player} lfire
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &c&n[Лорд Огня]&f
+            на &b/warp case\n\n
+          - tm;&c&n[Лорд Огня];Поздравляем!
+        CHANCE: 3
+      blood:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+        TYPE: GROUP
+        TITLE: '&4&n[Маг Крови]'
+        COMMANDS:
+          - console;lp user {player} parent add blood
+          - console;elementtestdonate buy {player} blood
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &4&n[Маг Крови]&f
+            на &b/warp case\n\n
+          - tm;&4&n[Маг Крови];Поздравляем!
+        CHANCE: 2
+      avatar:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+        TYPE: GROUP
+        TITLE: '&b&n[Аватар]'
+        COMMANDS:
+          - console;lp user {player} parent add avatar
+          - console;elementtestdonate buy {player} avatar
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &b&n[Аватар]&f
+            на &b/warp case\n\n
+          - tm;&b&n[Аватар];Поздравляем!
+        CHANCE: 1
+      sdux:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+        TYPE: GROUP
+        TITLE: '&a&n[Дух Света]'
+        COMMANDS:
+          - console;lp user {player} parent add sdux
+          - console;elementtestdonate buy {player} sdux
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &a&n[Дух Света]&f
+            на &b/warp case\n\n
+          - tm;&a&n[Дух];Поздравляем!
+        CHANCE: 0.5
+      ddux:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+        TYPE: GROUP
+        TITLE: '&0&n[Дух Тьмы]'
+        COMMANDS:
+          - console;lp user {player} parent add ddux
+          - console;elementtestdonate buy {player} ddux
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &0&n[Дух Тьмы]&f
+            на &b/warp case\n\n
+          - tm;&0&n[Дух];Поздравляем!
+        CHANCE: 0.5
+      great:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+        TYPE: GROUP
+        TITLE: '&c&n[Великий]'
+        COMMANDS:
+          - console;lp user {player} parent add great
+          - console;elementtestdonate buy {player} great
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &c&n[Великий]&f
+            на &b/warp case\n\n
+          - tm;&c&n[Великий];Поздравляем!
+        CHANCE: 0.5
+      theruler:
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+        TYPE: GROUP
+        TITLE: '&4&n[Властитель]'
+        COMMANDS:
+          - console;lp user {player} parent add theruler
+          - console;elementtestdonate buy {player} theruler
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fвыиграл &4&n[Властитель]&f
+            на &b/warp case\n\n
+          - tm;&4&n[Властитель];Поздравляем!
+        CHANCE: 0.1
+  shulkers:
+    OPEN_MESSAGES: []
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      'wateritems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdkMGQ4NmUxZjExMDg0NjhhYzE1MGRhZmEyOGU3ZDA2MTlhNmUzMDY2Y2I0Mjk5NGJjNmMxODY2YmQyNjdlMyJ9fX0=
+        TITLE: '&7Снаряжение &9&n[Вождя Воды]'
+        COMMANDS:
+          - console;essentials:kit casewater {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &9&n[Вождя Воды]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &9&n[Вождя Воды];Поздравляем!
+        CHANCE: 4
+      'chiitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGJjZjJlNWEwZWU3MmJiZDYzYjA4MzM2OTE4ZjExNzMwMTIwYTQ5ZGYzNTU3Y2ZhODRmZjY0NTBmYmM0YzY1YyJ9fX0=
+        TITLE: '&7Снаряжение &b&n[Циблокера]'
+        COMMANDS:
+          - console;essentials:kit casechi {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &b&n[Циблокера]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &b&n[Циблокера];Поздравляем!
+        CHANCE: 11
+      'earthitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZkODg4MWQwMmZlOWNlZTg1OWFjNTk3NzMxYjJkZjQ2YmVlNmQ1MmM0NDYyMDVmOWRhOWRmYTdiZDExMTY5NCJ9fX0=
+        TITLE: '&7Снаряжение &2&n[Царя Земли]'
+        COMMANDS:
+          - console;essentials:kit caseearth {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &2&n[Царя Земли]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &2&n[Царя Земли];Поздравляем!
+        CHANCE: 15
+      'airitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2UwNjZjNTY5ZDRiOTRlNDliMjM3NzBlNDZjOWEwZTFkNzM2NzExYmVjYjcwMjgwOTM3NWUyZDVhMzJmMmE5OSJ9fX0=
+        TITLE: '&7Снаряжение &f&n[Сенсея Воздуха]'
+        COMMANDS:
+          - console;essentials:kit caseair {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &f&n[Сенсея Воздуха]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &f&n[Сенсея Воздуха];Поздравляем!
+        CHANCE: 20
+      'lavaitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTgzY2JiN2I5OGUxOTU0ZGQyYzAwN2VhNDU5NzVmYzdmZTFmNmViZWE3YzEyZDc1YTU3OGQwOTYwZjM0OTk2In19fQ==
+        TITLE: '&7Снаряжение &6&n[Мага Лавы]'
+        COMMANDS:
+          - console;essentials:kit caselava {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &6&n[Мага Лавы]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &6&n[Мага Лавы];Поздравляем!
+        CHANCE: 15
+      'lorditems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzI0YWE3YmYwNTZjY2QzZDRlNjMxOTdiMDRkODlmMGU5YmE3OWZhNjA0OWM1MDMwMjk1MjE3MjRlMjM0MDU0YSJ9fX0=
+        TITLE: '&7Снаряжение &c&n[Лорда Огня]'
+        COMMANDS:
+          - console;essentials:kit caselord {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &c&n[Лорда Огня]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &c&n[Лорда Огня];Поздравляем!
+        CHANCE: 11
+      'blooditems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzI0YWE3YmYwNTZjY2QzZDRlNjMxOTdiMDRkODlmMGU5YmE3OWZhNjA0OWM1MDMwMjk1MjE3MjRlMjM0MDU0YSJ9fX0=
+        TITLE: '&7Снаряжение &4&n[Мага Крови]'
+        COMMANDS:
+          - console;essentials:kit caseblood {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &4&n[Мага Крови]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &4&n[Мага Крови];Поздравляем!
+        CHANCE: 9
+      'avataritems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTMzMzZkNzQxNjI1ZGMwYWY0NjAyNGE4YzY1NDMwN2U1Njk1ZWZkMzc5YjE1OTY3OGFlNjVjZmEwNGEyMzkxNCJ9fX0=
+        TITLE: '&7Снаряжение &b&n[Аватара]'
+        COMMANDS:
+          - console;essentials:kit caseavatar {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &b&n[Аватара]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &b&n[Аватара];Поздравляем!
+        CHANCE: 5
+      'lightitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjQ1Y2YwNDIxNzJjOWU0ZTdjOGVlYTU3MGFjOGJiZDc2ZGM3ZDhkNTYxYWUwZjdiNjA5MzdiM2JkNGQ5MmUxOSJ9fX0=
+        TITLE: '&7Снаряжение &a&n[Духа Света]'
+        COMMANDS:
+          - console;essentials:kit caselight {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &a&n[Духа Света]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &a&n[Духа Света];Поздравляем!
+        CHANCE: 4
+      'darkitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY2MTc0YzAxYTY3ZTFlYWRhOWRiMTZiYjU1MWRkZWUzMmRmY2JmMzc2MTEzODJmODhjZGIxZTYyODk1YmFiMiJ9fX0=
+        TITLE: '&7Снаряжение &8&n[Духа Тьмы]'
+        COMMANDS:
+          - console;essentials:kit casedark {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &8&n[Духа Тьмы]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &8&n[Духа Тьмы];Поздравляем!
+        CHANCE: 3
+      'greatitems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzI0YWE3YmYwNTZjY2QzZDRlNjMxOTdiMDRkODlmMGU5YmE3OWZhNjA0OWM1MDMwMjk1MjE3MjRlMjM0MDU0YSJ9fX0=
+        TITLE: '&7Снаряжение &c&n[Великого]'
+        COMMANDS:
+          - console;essentials:kit casegreat {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &c&n[Великого]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &c&n[Великого];Поздравляем!
+        CHANCE: 2
+      'theruleritems':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzI0YWE3YmYwNTZjY2QzZDRlNjMxOTdiMDRkODlmMGU5YmE3OWZhNjA0OWM1MDMwMjk1MjE3MjRlMjM0MDU0YSJ9fX0=
+        TITLE: '&7Снаряжение &4&n[Властителя]'
+        COMMANDS:
+          - console;essentials:kit casetheruler {player}
+          - console;sync console all bc \n\n   &fИгрок &b{player} &fполучил &7Снаряжение &4&n[Властителя]&r &fна &b/warp case\n\n
+          - tm;&7Снаряжение &4&n[Властителя];Поздравляем!
+        CHANCE: 1
+  titles:
+    OPEN_MESSAGES: []
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: false
+      ROTATE_TIME: 2
+      ITEMS_SPEED: 16
+      PARTICLES_SPEED: 12
+    ITEMS:
+      '1':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQxNzRmNTliY2FhNjE0OWFlNWVjNGY0MTQxYzRlNTczZTkzYTQzMjdjMjY0Mjc5YmUzZTg3ZWE3NTIxZjQ2NCJ9fX0=
+        TITLE: '&7Щитоносец'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.shield-global true
+          - tm;&7Щитоносец &e✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '2':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI1YzdhNjUyNjI3NjYzOWUyODgxMDJkNDUyMGY4MWRmYjZiNGZmMDZkMWRmM2M5MDg4YzVmMmI3NTlmYjU2In19fQ==
+        TITLE: '&7Непробиваемый'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.impenet-global true
+          - tm;&7Непробиваемый &e✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '3':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGI5MmQzMTQ5Y2Y2YjNjNDcwNDM1ZWJiZWZkMWFmNzRmMWVkZTRiZjYwZWY3OTExN2NiMWEyYjI3ZjQ5ZjI4NCJ9fX0=
+        TITLE: '&7Ливер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.liver-global true
+          - tm;&7Ливер &e✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '4':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjEzM2EyNGVhZDQyYjY5ZWI0N2U0ZTYzYzRmMTJmNGUwZGE2Yjk0ZTNhMWM3NWQ2YzRmNjUzNWQzOGI0In19fQ==
+        TITLE: '&7Комбер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.comber-global true
+          - tm;&7Комбер &e✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '5':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGNhZmJhYzUwNjgxOTdmZGExODYzNmRmYzRjZTdmOWRmNWFmOWIyYTA2ZTZmOTFlMzhhZTM1ZTRjNDM1YjJkZiJ9fX0=
+        TITLE: '&cЧитер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.cheat-global true
+          - tm;&cЧитер &a✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '6':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZjYzZiODM3NjNhNjdmY2FkYTFlYTE4NGMyZDE3NTJhZDI0MDc0NmM2YmUyNThhNzM5ODNkOGI2NTdmNGJiNSJ9fX0=
+        TITLE: '&cСтрейфер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.strafe-global true
+          - tm;&cСтрейфер &a✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '7':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEyODRkOTc4MDViZTUzMWNhZGYwNjI3YzVjMjllOTAzNWUxNzEyMTU4MWRjYWJjZjk1MTBmZmQ5ZDQ2MDdmZiJ9fX0=
+        TITLE: '&cНулёвый'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.nulev-global true
+          - tm;&cНулёвый &a✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '8':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmYzZTc5ZDM5MjU3ZDBkNjFlYjc4NWMxYzBiM2YzYjgyZTFiMWJkZDQyYjZlOGE4YzE5YTZmZDNhNDM4YjU5OCJ9fX0=
+        TITLE: '&cНезабываемый'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.nezabiv-global true
+          - tm;&cНезабываемый &a✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '9':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY2ZDdiOTEyOTRiOWIxY2I5ZjQxMzJjMDJkZDUzMzIyMTMyMGZjZjA2OTZlMWExMTUxNTQzZDYxMmQyZGIifX19
+        TITLE: '&7Воздух'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.airr-global true
+          - tm;&7Воздух &e✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '10':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliNWViM2RiNzJkMjdlZjc4YTg3ZjhkMjZiMjJkNGQxYWY4Yzg3MGJiYzFkZGViN2NkNGQxNDFiZDkxMGIyIn19fQ==
+        TITLE: '&aЗемля'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.earthr-global true
+          - tm;&aЗемля &e✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '11':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzBhNDRkNTFlY2M3OWY2OTRjZmQ2MDIyOGM4ODQyODg0OGNhNjE4ZTM2YTY1OWE0MTZlOTI0NmQ4NDFhZWM4In19fQ==
+        TITLE: '&cОгонь'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.firer-global true
+          - tm;&cОгонь &e✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '12':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQ4NGFhNWJlZTg5OGE2ZTg5NjBhM2Y5YTk5NzU5YjFmMzlmOWRjYjMyMTA1MGY3MTRjZDcyYjNkOGE4MDQxIn19fQ==
+        TITLE: '&9Вода'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.waterr-global true
+          - tm;&9Вода &e✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '13':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQ2ODhmMTc0MzA1MWYwMGY5Yjc2ZmNmZWE0NDZhYWEzYTY2ZWE0MjNhOTA4ZjRiNmU1YjBiMDZiNDA2NDg5MCJ9fX0=
+        TITLE: '&cСпамер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.spamer-global true
+          - tm;&cСпамер &a✭✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '14':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSJ9fX0=
+        TITLE: '&aКристаллоюзер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.crystall-global true
+          - tm;&aКристаллоюзер &a✭✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '15':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTkyYzI3MzljNjE5MGRiMzgzNTdmZWY2Yjk4N2JlYmQyZGJiOTEzZWIxM2Y1ZjQ0OTQ1NzE3ZWIxNmRkMiJ9fX0=
+        TITLE: '&8Чёрная Вдова'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.widow-global true
+          - tm;&8Чёрная Вдова &e✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '16':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDlhNDg4NjMwMTdlNGZmZjJiYmNjZGYyYzA1M2FjYjdiZGM3Y2FiYzM4MmVjOGI2ZGI1ODI2NDgwZWM5YSJ9fX0=
+        TITLE: '&8Ник Фьюри'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.fury-global true
+          - tm;&8Ник Фьюри &e✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '17':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjgyZTE3ZmJiYTIxOWJhMjRlMWJjYzA2YTMxMTU3Njk1MWE3NWExYTc3OGRhNmNkM2EyMzRmNmZjNTcifX19
+        TITLE: '&7Гамора'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.gamora-global true
+          - tm;&7Гамора &e✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '18':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM5ODFlOWZmMWFhNWUyNTQ5ZDc4ODE1ZWFiZDhiZDU1NWUyZTI1OTFiYmNjYmQwNWY0NjU2YjMzODJmNmUifX19
+        TITLE: '&6Росомаха'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.roso-global true
+          - tm;&6Росомаха &a✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '19':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ3MDZlNzlmOGQwNTY0ZjczZWRmODdhYTIyOGQ0MzgxNDI0ZTM4ZWY4ZjlkOTRjODBiMzMxNjU2NmYwODkifX19
+        TITLE: '&cСорвиголова'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sorv-global true
+          - tm;&cСорвиголова &a✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '20':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWFjOWI4NDYzNGIyNTFhZjQwZjhkMDQxYTE1OTgxNjI1ZmEwOTg0NDllZDg0NDJmMGFjOTVmMGM3NjZhZjk0NyJ9fX0=
+        TITLE: '&8Кара&fтель'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.karat-global true
+          - tm;&8Кара&fтель &a✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '21':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM0ZDU1OTBkNmRiZmQ3NTBiZGMwYzQ4NWE5YjI0OWYxMzllNGY4MmI2ODJkNjM3MGRiZGNlYTc1MWM1YjhhMiJ9fX0=
+        TITLE: '&7Бобба Фетт'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.fett-global true
+          - tm;&7Бобба Фетт &e✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '22':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmZiYjA2ZmQxYTM1NmRiMDU2MTE4YTZjNDM3MTc0M2FiZDdhZGNkNGZmOTYxNTQ0YjBmNTMzNTdmOWI3NjIifX19
+        TITLE: '&7Лея Органа'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.leya-global true
+          - tm;&7Лея Органа &e✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '23':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMzOGZlNTIxYzRiYjcwMGNiMGU3ODUxNzRjNWVhN2FmM2U2OGI3MTA1ZTdhYTJmZjJhNTYwNjJjNjE3N2Y5OSJ9fX0=
+        TITLE: '&7Штурмовик'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.shtoor-global true
+          - tm;&7Штурмовик &e✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '24':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIyNTkzZjM4ODkyNTdmZDVhZjliMzlkMGFmOTg4YmJkMzBlZDk0ZGIxYWNiNDY2NDIyMjY0YjZjMzM0NCJ9fX0=
+        TITLE: '&8Джабба'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.djaba-global true
+          - tm;&8Джабба &e✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '25':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTE3Njg5NmEyMDMxZmFhYWI4M2E0MTQyNmI0MGE1ZGE2NGU5MzEzNzk4ZDBmYmI4ZTMzYTZmYjBhYTQ0YzU5In19fQ==
+        TITLE: '&cДарт Мол'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.dart-global true
+          - tm;&cДарт Мол &a✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '26':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4ZDQ4MjZhMGQ5ZWE4Y2NmZGU1MmYzYWE5YWNjMTYwNzcyY2RjOGYzY2E1ODFhNWEzZGZjNzQ0M2YzODc0NCJ9fX0=
+        TITLE: '&2Квай-Гон'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.kwaigon-global true
+          - tm;&2Квай-Гон &a✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '27':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTcyYmVlODNmNDdiMmU3M2MyNDhkNWVjNjk0NGIwMjYyNTQ3MjQzMjk0NjA2YWJiZjkzMjVlNzdjNTBmNjk5ZiJ9fX0=
+        TITLE: '&8Мейс &7Винду'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.windw-global true
+          - tm;&8Мейс &7Винду &a✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '28':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc2OWQ0YjRlNDkzZjJmYTZhZDU5MjUxYmIyZWZkYzAzMmZjODlhYTc5NGUyM2ExYjUyMmQ1YmM5OGRlIn19fQ==
+        TITLE: '&cГраф Дуку'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.graph-global true
+          - tm;&cГраф Дуку &a✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '29':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4MGIzNzRhZmNmYmQ2ZjU0ZDc0MTUxMDE0YTQ4N2VhYjc0N2RmZDU2ZTdjNTY0MTUzNzUyZjJjYzkyMTdkIn19fQ==
+        TITLE: '&7Сноук'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.snouk-global true
+          - tm;&7Сноук &a✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '30':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg5ZTlkMjVlZmRmNWUzZWE1ZDg5ZDkzY2YyN2U3YThjZjU0YmNiNzYzMjFmNDA3YWYyZDQzZDUzYmMxZjNmOCJ9fX0=
+        TITLE: '&8Рыцарь'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.knight-global true
+          - tm;&8Рыцарь &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '31':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDI1NTU3YmQ1YTgyYjBjMjEwNDVlMzIyMGMzMzgwYWM5ZTBlZDQ2ZGM4M2I1ZjAwYTlkZjJlM2QzZTUwNDVhMiJ9fX0=
+        TITLE: '&7Епископ'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.episkop-global true
+          - tm;&7Епископ &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '32':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNhOGVmMjQ1OGEyYjEwMjYwYjg3NTY1NThmNzY3OWJjYjdlZjY5MWQ0MWY1MzRlZmVhMmJhNzUxMDczMTVjYyJ9fX0=
+        TITLE: '&7Крестьянин'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.krest-global true
+          - tm;&7Крестьянин &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '33':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY1NjM0YTIyNDJhNTRiZjJmNDliMTYxZTg1OGIwNjQ4YTExMDQwYTMwYjU3ODg0Njg4MWViYzFiZDE4ZGU4MSJ9fX0=
+        TITLE: '&7Командор'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.komandor-global true
+          - tm;&7Командор &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '34':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2MmU4MGQ2NjY3ZTljOTBkOWNhZTNjZjkzYjQ2YzcxMmI0NmFhZmViYmFiNzFiMDM1ODJjZjJlNGQzODlkMCJ9fX0=
+        TITLE: '&7Магнат'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.magnat-global true
+          - tm;&7Магнат &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '35':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTEzZDExNzU0ZGY2ZmE0NjBiNDliZjJkOWUxODdhMmM1OWUwMGNlYzU5YjRkYWJiYjE5ZDNmM2M1NGI2NmI3YSJ9fX0=
+        TITLE: '&8Тамплиер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.tamp-global true
+          - tm;&8Тамплиер &e✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '36':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIwMTIwM2FkNmMxMWJlYzU0ODUwNDZiZjkxMmRkMDhiZDE1NGNjNjZjOWY3MWRmODI2YmUzY2I5YzIwOWE0ZiJ9fX0=
+        TITLE: '&2Герцог'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.gercog-global true
+          - tm;&2Герцог &a✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '37':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQyM2JjNjFmNWUxYWY4YjIwOTI3MTJjMGMzOGEzODgxYjU2ZDQzZGE4ODE3NmFkN2E3MmFhYTg2NTlkNTU4NyJ9fX0=
+        TITLE: '&2Феодал'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.feod-global true
+          - tm;&2Феодал &a✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '38':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDRiNTNhMjFkZWE2OGQwMDVjNDI4NjY5MTJlYTFiMjgzZjJiZGZmMTgyNDhhY2FiY2VjODZmMmY2Nzg0ODM1MiJ9fX0=
+        TITLE: '&3Холоп'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.holop-global true
+          - tm;&3Холоп &a✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '39':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY5ODQ3N2Q3ZDUzMjc0OGFmNGUwOTExNWVmMTZiYjk1OTk0ZjBlNThiMDkwZTZkMzA2NDQ1OGJiOWFlMTY4NyJ9fX0=
+        TITLE: '&5Маркиз'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.markiz-global true
+          - tm;&5Маркиз &a✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '40':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWIxZTc0NDkxYTY0OGY5ZTliNjAyMGU3YTM1ZDdmMWFkMzg0YzVlNDg3MzZiOTlhODRhNjI5NTM4OTc0YWRkZiJ9fX0=
+        TITLE: '&7Шиноби'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.shinobi-global true
+          - tm;&7Шиноби &e✭;&fИз категории &dАниме
+        CHANCE: 1
+      '41':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQxMzhjNDRlYzZjNmM1ZjBmODUyZGQ2NmU5ZTFlMTQwNDhiMWJkMDRjMzEyNGIzOTMwNzg2ODBjODA0YWIwOSJ9fX0=
+        TITLE: '&7Отаку'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.otak-global true
+          - tm;&7Отаку &e✭;&fИз категории &dАниме
+        CHANCE: 1
+      '42':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZlZGU3ZmYzZDM2MmU5Zjk3NWRmODhjNDdjMjA1NGFjYTY4ZjYzY2JlMTM4MGVjNThiMDI0MTcxODgwNWE3YSJ9fX0=
+        TITLE: '&7Хикка'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hikka-global true
+          - tm;&7Хикка &e✭;&fИз категории &dАниме
+        CHANCE: 1
+      '43':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGMxYTRhMjBjNjU3MDIxMDM0NGM1YTEyNWM1NGNlYzNlMGYwNzE4MTI3ODhhMDNhMzA4YWRmNTliZDdhMjE3MSJ9fX0=
+        TITLE: '&7Сэмпай'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sempai-global true
+          - tm;&7Сэмпай &e✭;&fИз категории &dАниме
+        CHANCE: 1
+      '44':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q5MWNiYTQ5ODg5NmNhMGI2ZWVlYTg1NzVmYTJiYWRhMmRjOWQ4OWI5YjU5MmQ0ZDk1NTlhZmM0MjEyZjNlNSJ9fX0=
+        TITLE: '&7Квинси'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.kwinsi-global true
+          - tm;&7Квинси &e✭;&fИз категории &dАниме
+        CHANCE: 1
+      '45':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODllYzQ3YzdjZDMyNmMzMzYxNmQ5MjU0NDA2ZDliOTE2YzQ4OTVjMWI0YjI5ZTRjOTUwMzk2MzA0NDkwNmI0NyJ9fX0=
+        TITLE: '&4Хокаге'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hokage-global true
+          - tm;&4Хокаге &a✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '46':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmE0MDIwYzA5MjgxYzZlZTQzMzcyNTMyNjYwMzcyMjllMDU5ZmJiZTVkMTgxNWFlM2JiMTQ4YzEyOTY5Yzg1MiJ9fX0=
+        TITLE: '&5Э&fмилия'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.emilia-global true
+          - tm;&5Э&fмилия &a✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '47':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg3MjJlMzM5MDhmZTBlMTQxNjRiZGI4MjMwNjI2MjE3YTNkZDc2N2UwODA5OTc4NmY2NDI3MTVhNTQyYjY3YiJ9fX0=
+        TITLE: '&5Нацу'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.natsu-global true
+          - tm;&5Нацу &a✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '48':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNjYzIzYWM3ZTRiZTUxZDg4NGM2MjAwNzZkYTlhOTRiMGJiZTAxN2MzYTc1MzA0MDMzYzA2YmQ4ZjQwZjc0In19fQ==
+        TITLE: '&8Ягами'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.yagami-global true
+          - tm;&8Ягами &a✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '49':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBjMjExNDhkMmM3YmMwOWEyYmYxN2NmZjFlNzQ0ZjRlNzNkOTk5MDQ5YTg5YjBiYzg5YzUwMGFiMDFmZmUyMCJ9fX0=
+        TITLE: '&4Эрза'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.erza-global true
+          - tm;&4Эрза &a✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '65':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmEzMjlkYjRlZWU0NjU4N2QxOTQ4ZDIyZTUwNTQ4NGYxZWM4MjZiYWExOTM4ZGVkYzUzMjBmYTYzZGYxYTVlIn19fQ==
+        TITLE: '&7Развратник'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.razvra-global true
+          - tm;&7Развратник &e✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '66':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjAzYzc4YTUzYTBlYjRjMDE2MjFiYjJkMWI1MjIzZWM4YzAwMDI2ZWZjZTY0ZDUxZjVmMzdjOWExMzA5M2U3NSJ9fX0=
+        TITLE: '&8Доска'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.doska-global true
+          - tm;&8Доска &e✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '67':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYwNTU0N2IwZTcyYzI1ZmE4ZTM2ODlkMzI2ZDllMmU4ZTQ3MDY2MTMwYjBkZTVkMzVhMjMwM2M3OWMyYTdlMyJ9fX0=
+        TITLE: '&7Блондинки <3'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.blond-global true
+          - tm;&7Блондинки <3 &e✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '68':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJlOTgxNjVkZWVmNGVkNjIxOTUzOTIxYzFlZjgxN2RjNjM4YWY3MWMxOTM0YTQyODdiNjlkN2EzMWY2YjgifX19
+        TITLE: '&7Игривая'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.igriv-global true
+          - tm;&7Игривая &e✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '69':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhkYTUwNTg1NGNmNzFjMTdhYmFiMmFhZjZiYTY0YzcyNmNlMGEwMmU4NjQwYmNjOTZiMmYzYjBiNmE4MzBkYSJ9fX0=
+        TITLE: '&7Аноним'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.anon-global true
+          - tm;&7Аноним &e✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '70':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMxNGU2OWU4M2U0ZjM2MjNkMTIxOGEyZGM1ODk4ZWMyNTBhNTdkNzY1YzIxNTVhZjY2ZDdiNzk2YTIyZDJjOCJ9fX0=
+        TITLE: '&8Брюнетки <3'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.brunet-global true
+          - tm;&8Брюнетки <3 &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '71':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2YyNGE2YzVlNGIxMDZlMmQ3MmE3ZDA2MGQ4MmEwOWFmZmM4MDQ1N2ZiNjc3MWY2Yjg5MTYwZWQzN2FmN2Y1In19fQ==
+        TITLE: '&cТрап'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.trap-global true
+          - tm;&cТрап &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '72':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIzOWExZThiMDZiMzQwMzllNDY0MDcxNjNkY2FlMTE0YmQwYjBjZDNhNGIxYjhhYzBhOGI1ZGJiZmRlYmQzYiJ9fX0=
+        TITLE: '&cДоминатор'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.domin-global true
+          - tm;&cДоминатор &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '73':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNiNGYzYjNjZWY2ODE3ZTcxZmViMGRhNDc5NDI1ZWI5ZDc5ZjFlZmQ1YWViNWFkN2M5ZTI2MTZiMTI0Y2U4NCJ9fX0=
+        TITLE: '&cНя'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.nya-global true
+          - tm;&cНя &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '74':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZhNjVlZmRhMzkxZjk0MTI5Yjk4MDM5MmE0MjQ0N2Q3YzljMjhlOWVmYTJlY2UyNmU2MzllY2RjZTBiYTRlYyJ9fX0=
+        TITLE: '&3Папик'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.papik-global true
+          - tm;&3Папик &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '75':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMyMjhhZWFmOTZmNWUzNmFkMWY3NWI3NThlZDMwNDIxMTc1YmJmMGIwZDJhNjU1NWUzMDY5ZDE0MzQ0OWJkYSJ9fX0=
+        TITLE: '&4Угнетатель'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.ygnetat-global true
+          - tm;&4Угнетатель &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '76':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdjZTExNGNiMWNmNTE1MjBmYjEzMmE2MmFjMjVkNjI2YmM0Y2QzNDc3NmIzZjllNmJhOGM3ZjVmYTczOGFkMiJ9fX0=
+        TITLE: '&9Школьница'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.school-global true
+          - tm;&9Школьница &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '77':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmMyYjliOWFlNjIyYmQ2OGFkZmY3MTgwZjgyMDZlYzQ0OTRhYmJmYTEzMGU5NGE1ODRlYzY5MmU4OTg0YWIyIn19fQ==
+        TITLE: '&cСтриптизёр'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.strip-global true
+          - tm;&cСтриптизёр &a✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '78':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGUyODYzYTZiZjgyY2MxNDE3N2M2MzM5MmM0ZmRjZGZkZTI5MDA3Y2E5MzBiNzljMTY1ZDJmNjUzYWU1YjU3NyJ9fX0=
+        TITLE: '&7Абобус'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.abobus-global true
+          - tm;&7Абобус &e✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '79':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGUwZDViYmY3YzgyYmRlYzQ4YmE1MmE1NTE1MDRiMmZmNzkyOWQ5MTJjMmExNjZkNWJjZGMxNmI0N2NlZTdmYiJ9fX0=
+        TITLE: '&7Бабник'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.babnik-global true
+          - tm;&7Бабник &e✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '80':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZjYzY2YTc0NmI2NTYzZDE1MzcyNWE2YTcyYjlhOTk2OThkYTBkYThjMzQ3YjE4ZTJkOTVjOGQxMzRiMjFlOCJ9fX0=
+        TITLE: '&7Мирный'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.mir-global true
+          - tm;&7Мирный &e✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '81':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUzODViYmM5OTMyZDliMDg4NzcxZTFjOTdhYjg1MDZhMGM4N2U2NDg3ZjJlNDNlNmRjZGIxZDVmNTI3ZmQ5NSJ9fX0=
+        TITLE: '&8Забивной'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.zabiv-global true
+          - tm;&8Забивной &e✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '82':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZkNjgzZTI0NDM4MzE0ZWM1MDhjYzcyY2NhMDQ4ZDE0YWM4ZmE5YmFmOWRkZjg0ZDA0YzY1NzgzN2UwZmFkMCJ9fX0=
+        TITLE: '&2Джастик Бобик'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.bobik-global true
+          - tm;&2Джастик Бобик &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '83':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWEzYzgzODdmN2M2YjlkMjUxZmNjODY4Y2NlOWJlN2M4YjVmYWNkODY2YmZkZTZkY2FiYTRiNTBkMThlODkifX19
+        TITLE: '&cДжуси'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.juice-global true
+          - tm;&cДжуси &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '84':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODgxNDFmNTI5NmJkZDNlYjBmMzU3NWUzMzJhYjNjZjExY2FkYjI1NjI5NzEwMTU2MDMwYzNjMWIxNmUxNzhmZiJ9fX0=
+        TITLE: '&3Позер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.pozer-global true
+          - tm;&3Позер &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '85':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NjYjU4ZDJmOTVkMTNiYmU0ZWI5Y2FmNGIyMjQ5OWJjNDc0NmJlNzE0NDA3N2ZjNDMxMDY5MGI4OTM3Mjc2MiJ9fX0=
+        TITLE: '&fАнонимус'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.anonimus-global true
+          - tm;&fАнонимус &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '86':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGZjMzg5MGI2ZTJjMGZmN2E5ZThiZmE0M2UzOWU4NzNkMzMwMzI2NDNmY2IwN2M2M2VjNTUzODg3NmQ4ODUwZCJ9fX0=
+        TITLE: '&cАраб'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.arab-global true
+          - tm;&cАраб &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '87':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTY3MTkxMTMyYzVjYTVjMTRjZDZhMjZhOTA3OGMzYzQ2Nzc5YjEzYzljMWJlZWZiMjUxNWQyNzVlOGM1YmRkZiJ9fX0=
+        TITLE: '&cШлёпа'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.floppy-global true
+          - tm;&cШлёпа &a✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '88':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ3ZDgxZTZlOGI5MmM2Mjk3MTE3Y2ViMzExOGI1ZTVmZGMzNTI3YWFjMzk4YzRjZDE4YzI2ZWFjYjkzOTNkZiJ9fX0=
+        TITLE: '&7Хипстер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hipster-global true
+          - tm;&7Хипстер &e✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '89':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmIzYWUxMjFkMmY2ZDRiM2YyOWFiY2MyODQzZTk1YjMzY2VmYWRmOTZkN2FkMmRmMmUzZjExZDhmMTc0MGRlNiJ9fX0=
+        TITLE: '&7Паркурист'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.parkur-global true
+          - tm;&7Паркурист &e✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '90':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDNkOWExYWJhNmIwZjQ5Yjc1MjU1MjNhNjYxZTRiMWRjNTEwNjI0MjZjZjZmMjBkMTEyMWI3OGIyNjhmZDgxZiJ9fX0=
+        TITLE: '&7Рэпер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.reper-global true
+          - tm;&7Рэпер &e✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '91':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVkNjJiOWIwZjQxY2Q1Mzk5MjFlNWE3ZTYwZTI1NjRjNTBjNGEyMWNiZGZmNzI3NThmMGNmMGE5NTZhMDc2OSJ9fX0=
+        TITLE: '&7Растаман'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.rastam-global true
+          - tm;&7Растаман &e✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '92':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzNlYzE4YmI4M2M3MmFlYmQyMTQxMTc1ZTJhNTRjM2IyMTc5MzJjZGI0MTZkOTEyNjQzNWIwNzc3MmI1YjhiMyJ9fX0=
+        TITLE: '&7Ванилька'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.vanil-global true
+          - tm;&7Ванилька &e✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '93':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTgxYWE3MWVjMTZhNWE4ZWZjYTNhNWM5MmRkZGExMjg1N2Q4ZjlhY2UxNWM2NGVlMjI0NTlkODI4NDg3OSJ9fX0=
+        TITLE: '&cГангстер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.gangsta-global true
+          - tm;&cГангстер &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '94':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JiNGI0YTFlYTA5YjZhYTNjNmM0NWUyY2MxOTZiNzI3M2QxZDNhYjc3NGI0MTgyZDVkNzE3NTNjZDBhODczMCJ9fX0=
+        TITLE: '&8Гот'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.got-global true
+          - tm;&8Гот &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '95':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRkZmUwOGIwNDE1YjhkNDdkOWEzMmVjNzg1ZTYxYWQ1ZmJlNTAzZDI3MjkxNTdkOTIzYWY2MWRjYjViZjM0NiJ9fX0=
+        TITLE: '&cСтиляга'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.stilga-global true
+          - tm;&cСтиляга &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '96':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlhZWRmNzNmNTRiN2RjYTdiYmNhZDRmY2MyYTZjYmZiOGYzYjcyZTY5Y2M3Yzc0MjhhYTc0NjdhNGZjNWIifX19
+        TITLE: '&cХакер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hacks-global true
+          - tm;&cХакер &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '97':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU2MzhjZGI1Y2U4MGIzODgwN2Q1MTAwNTgxYzAwZTM4OGY1ZTQ1ZWY4OWI2MjI2NWQzNzhiZDI5MGEzZjllNiJ9fX0=
+        TITLE: '&8Гопник'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.gopnek-global true
+          - tm;&8Гопник &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '98':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWM2ZjMyNTBjYzA2ZTg5MzhkMWM0ODQ5ODI1Yzk0MmZkMzY2Zjk2YmNiY2JjNmU4N2FhZjBlNzRhOTQxODRhMCJ9fX0=
+        TITLE: '&cХикикомори'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hikiko-global true
+          - tm;&cХикикомори &a✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '99':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWNjZGRiZTRjZTYwOTFkNmY1NTU2MjRkZjQyMWI5NzM5ODJhZjY2MTQ5ZjllZGM2MDk4N2UwMTg1MWRmNTE4YyJ9fX0=
+        TITLE: '&7Шелли'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.shelly-global true
+          - tm;&7Шелли &e✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '100':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNkMDFmZTNjOGE2Nzc3OWZjZDI1MzhhMjRhZjVkNTMwNDMxMmU4OWQ3ODgwYWMzOTFkMTk0YzRiNzdhYWExOCJ9fX0=
+        TITLE: '&7Кольт'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.kolt-global true
+          - tm;&7Кольт &e✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '101':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3ZDNmYzFkNDRkMGIyMmU4ODcwZDg1ZDFjY2FkYmZjYjZiZTM0MWUwNDc3OWFlNTA2Y2VkZjgyM2FkMjRkOCJ9fX0=
+        TITLE: '&7Джесси'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.jessy-global true
+          - tm;&7Джесси &e✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '102':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODlkMjE3OGE3ZDZkOWI3ZDA5YWRhNzMwNTczNzkyZjY4ZGM3NjdiZjYzNDBkNWU4YzdhMjczNGI5MGY3YmU4NSJ9fX0=
+        TITLE: '&8Булл'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.bull-global true
+          - tm;&8Булл &e✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '103':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGMyOWI2MDIxZDlhYWVmOTRiMWE1NDU3ZWE3ZTRmMDI4YjdiZjBmOGNkZWRkZGEwMjgxZTU5YTc5OTA1NTNjZCJ9fX0=
+        TITLE: '&9Барли'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.barley-global true
+          - tm;&9Барли &a✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '104':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ4ZmZlNmM5YTYxMDY4NWY5ZmVhM2M3OGY2MzllMDRhN2FkYTk0ODk3ZWI1M2MwOTIzOWVmNmJlNGFiYzViOSJ9fX0=
+        TITLE: '&2Роза'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.rose-global true
+          - tm;&2Роза &a✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '105':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4MmJjZWEyYjFjOTRlNzRjM2RmNGU4NGY5NjQzZTlkYmJhNzgyZGQ1ZmQxZGNiZWU2ZjU2ZmVjZTNmYmQ0NSJ9fX0=
+        TITLE: '&9Рико'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.rico-global true
+          - tm;&9Рико &a✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '106':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQxZjllMjBkOWU4YTVkMWNlYjU4NTI2MmJjMGFjNzZjMzY2MTk5ZTYzYWYwZGJkNTBjMWQ0ODE1YzJlN2IyZSJ9fX0=
+        TITLE: '&cНита'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.nita-global true
+          - tm;&cНита &a✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '107':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI2ZjcxMjkwMDhhMDhiYzIyYTNmMGQyNWFkYmE1N2I5MzkxMDBiYmI1NjU3NDk2ZDA1YjlhY2U4OTExZjUifX19
+        TITLE: '&cДинамайк'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.dinama-global true
+          - tm;&cДинамайк &a✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 0.5
+      '108':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRlMGFlZWNhZTZkNGVlZTZmYTQwYTFmZGQ2MzQ2MzM1MzNiMTZjZmYyMTZmNDA5ZTc0MGQ3NGZlZDg3MGEwZCJ9fX0=
+        TITLE: '&7Full master'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.fmaster-global true
+          - tm;&7Full master &e✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '109':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNlNWFjMGEyZTMwZDQxODhiMTAzYWE4ZWQyOGQ1OTNhYmU5ZDlhMWQ2MDUyY2NjZTM4Y2I5MmU4ZDQwZTI4OSJ9fX0=
+        TITLE: '&7Yes sir'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.yessir-global true
+          - tm;&7Yes sir &e✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '110':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVkZDlkMjM1ZmYyYjM0YWE2OGE0NDRlZjM4MmMxYTQ5YmI2NGViMTYzMzY1MTY0YzYzYWM2MGZhOTM3YWJhMyJ9fX0=
+        TITLE: '&7Niko-Niko'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.nikoni-global true
+          - tm;&7Niko-Niko &e✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '111':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UyZWMzNjIxYTRiODk2Yzc5NGI2YTFhNDIxNzlkYjFkYTQyMDQ2YjdkMzZiMTE1ZGZkOGNiODgzYWMzYTVlNSJ9fX0=
+        TITLE: '&7Big guy'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.bigguy-global true
+          - tm;&7Big guy &e✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '112':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZGMyZWZjZjFjNDMwMjZiMWVlMTFjZmJjMTQ4ZTJmODkwNTUzNjY2YjFiMjA5ZjVjZWUzMDdiMzUyZTRjNiJ9fX0=
+        TITLE: '&cWee Wee'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.weewee-global true
+          - tm;&cWee Wee &a✭✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '113':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDc1ZDUwZDM3YzkwYzAyMDE0OTFjNzBlOTY2MDA2N2Q2MGE2OTFhMTJhZThmNjM2Y2YyOTk1NGYzOGFkNTViMCJ9fX0=
+        TITLE: '&5Ladies first'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.lfirstd-global true
+          - tm;&5Ladies first &a✭✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '114':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjllNWZiMzEzNTEwYmJiMGIyMmMzNTAwYjQyNWUzMGZjZTM1YmQ5NzE3N2FiOGQyZmRkNjE5NDZjY2NkNGJmMCJ9fX0=
+        TITLE: '&cWOO'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.woo-global true
+          - tm;&cWOO &a✭✭;&fИз категории &fGachi
+        CHANCE: 0.5
+      '115':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIzYTg2OThjYzY4NzFhY2YxNzZiZmJkZjdjOTMwMzA5YmJkNjcxYmMwYjgwZTIxMzM2YjM0ZDIwZTY1NTg3MyJ9fX0=
+        TITLE: '&3VAN'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.van-global true
+          - tm;&3VAN &a✭✭;&fИз категории &fGachi
+        CHANCE: 0.5
+  epictitles:
+    OPEN_MESSAGES: []
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.5
+      USE_FROSTLORD: false
+      ROTATE_TIME: 2
+      ITEMS_SPEED: 16
+      PARTICLES_SPEED: 12
+    ITEMS:
+      '1':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODkwYTIyMjJmMWE3YWJmYzNlZjRmZDU3OGJiY2JlZWJhOTdjMWIwYjVmMDBjZjVlMjMzZDlhMDkwMzQxMWY0NyJ9fX0=
+        TITLE: '&6Царь'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.tsar-global true
+          - tm;&6Царь &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '2':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU3ZTA3ZmYwYTI3N2JkMzViMGY1MTc0OTA2YTkyMDQ1ZmEzNDg1M2Q3YzFmOTdjNzMxNjU5YTQyYTljMTcxIn19fQ==
+        TITLE: '&eЛегенда'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.legend-global true
+          - tm;&eЛегенда &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '3':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0MTM1ZmQwOTBmM2QzZDQ0OWRkOTNiZGY0MjYyMDdjN2YwZWEwZjM3ODQ4M2QxMWEyZjYyNWVmZDcxZTUxMiJ9fX0=
+        TITLE: '&eПовелитель'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.povel-global true
+          - tm;&eПовелитель &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '4':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjljMTM0ZTc1N2E0NWIxYTMzOWY0OGZmNDJhZjNjZGNkMWYzOGFmMjM1MDMxMmFlYWIzMTU2YmVmNDJiMyJ9fX0=
+        TITLE: '&cАГРО'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.agro-global true
+          - tm;&cАГРО &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '5':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWUyNWRiZTQ3NjY3ZDBjZTIzMWJhYTIyM2RlZTk1M2JiZmM5Njk2MDk3Mjc5ZDcyMzcwM2QyY2MzMzk3NjQ5ZSJ9fX0=
+        TITLE: '&eФармила'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.farm-global true
+          - tm;&eФармила &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '6':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzViZTQwNTRhYTJiMTc1MjFlMGFiMzFmOGE2MmYyZGU0MDQwMzE5NzZmMTUwOGI0YjE3MzM0N2EzNDhjOWU4OCJ9fX0=
+        TITLE: '&aСтроитель'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.stroi-global true
+          - tm;&aСтроитель &b✭✭✭;&fИз категории &aБазовые
+        CHANCE: 1
+      '7':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmUzMWNmNDI0NTg5MTEzOGQ1NmE2YTc4YmM0NzU0MmEwYzEyMmJjNDYxNWQwNDNjNjUzMWI2YWVlYmQ0NTgxMCJ9fX0=
+        TITLE: '&4&lКровосос'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.krovos-global true
+          - tm;&4&lКровосос &b✭✭✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '8':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2U4NjRjOTc0YmFlYzhjMjU0YzI4NmM5YzdhYWRmMDdkYzdlM2FhNWE4N2Y5Y2U2NzIxZmMwNjM1OTlkMTIxZiJ9fX0=
+        TITLE: '&b&lСферщик'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sphere-global true
+          - tm;&b&lСферщик &b✭✭✭;&fИз категории &bВселенная Аватара
+        CHANCE: 1
+      '9':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjhmNzUyOGQ3Y2QwYmQ3NzlhNDFmNTYwMzk3ZTBkNmUwOTRlMDA5OTg2NTVhYjMzZTRiNGZjNmJlNDM3ZGE4YiJ9fX0=
+        TITLE: '&cДэдпул'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.depool-global true
+          - tm;&cДэдпул &b✭✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '10':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdiNzgyZDE2NDE2NTM4YmM2ODE0ZDZmN2ZmNzY0MmZjZGE3MWExNzMzMGRiZmI0ZTc2MzI1Mzk1MzZjMGIzIn19fQ==
+        TITLE: '&8&lХоукай'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.howkai-global true
+          - tm;&8&lХоукай &b✭✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '11':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIxMWQ0ZTkzNjBhMDZmZDk2NDQ4NDA5ZjU0M2E2ZTM5OTIzOTY2YzIyZDQ0ODNjZTNkM2Q3ZGZjMjdjNjQzIn19fQ==
+        TITLE: '&2Стервятник'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sterv-global true
+          - tm;&2Стервятник &b✭✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '12':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmM2NzNjODE5ODVlMTQ5MTU4ZjZiMDYzZTZiZTA5MGFlZjU0MTUxZjBmM2FmZDdhODMyMjMwM2FiOTkyODBlOSJ9fX0=
+        TITLE: '&eЛоки'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.loki-global true
+          - tm;&eЛоки &b✭✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '13':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YwNDIwMjNjNDQwN2UxNjI4ZmU5YTI4MjVmOTgyYmYzYTYwNmNlMmE4MDBmMjYyODA4MDM0YWM0ZDU3NDE3NCJ9fX0=
+        TITLE: '&4Карнаж'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.carnage-global true
+          - tm;&4Карнаж &b✭✭✭;&fИз категории &cMARVEL
+        CHANCE: 1
+      '14':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQyNmQ4NzI2N2E0MmVlNmU0NzdiMjU4ZjdhOTMzMjEyNDAxZWQ3ZDYxMDJhZjZmYzY3Yjk4ZGU1OThlNWQyIn19fQ==
+        TITLE: '&3РЕЙ'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.ray-global true
+          - tm;&3РЕЙ &b✭✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '15':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTA4M2VmMTFhY2JhMTUzN2NjYzBlMDk3ZDg3Zjk3ZjA0MDY0ZjcxNjY2ZmMwYzljMzUzNTNmYWYyNWVmYmRiYiJ9fX0=
+        TITLE: '&7&lМандалорец'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.manlor-global true
+          - tm;&7&lМандалорец &b✭✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '16':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODJmMWQ1NDNlOWEwOGJhZDVkMzYxMjYyMzdiMTllOGMxZWZiYjNiOGFiODU0YWI0MjIwNGE3YjBkZWQzMzA1MSJ9fX0=
+        TITLE: '&7Оби&f-&bВан'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.obi-global true
+          - tm;&7Оби&f-&bВан &b✭✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '17':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2E5ZGIwODY2N2FhMmM5Mzg3OTE4ZjgzNzA0YmY4YzQxM2VlZDZmNDcxMjRhMTU5YTM2NDhkMTQ3ZTQ2YmYxIn19fQ==
+        TITLE: '&eЧубакка'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.chub-global true
+          - tm;&eЧубакка &b✭✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '18':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4MmY5YWFiNDQwMThhYzJjMTA4NTUyNDhhZmE1NzlhMTY3ZGM2OWJmMGMyZjJhYjRhZGIyYTkxNzFlY2JjNCJ9fX0=
+        TITLE: '&6C-3РО'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.cpo-global true
+          - tm;&6C-3РО &b✭✭✭;&fИз категории &fSTAR WARS
+        CHANCE: 1
+      '19':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQxZWU3MzBlNGNkZDFiN2M1YzBhY2IwMmE4OGJkZmFhMWIwOWZmMzRhOTg2ZGZhYmM3ZDNiM2I2ODJjNjE1In19fQ==
+        TITLE: '&6ЛОРД'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.lord-global true
+          - tm;&6ЛОРД &b✭✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '20':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2ODJiZWIwYmEyZWIwMDkzZmM2YmM2OWI1N2U3YWJhNzU2NzM4NWNmNmRjNGZhNTE5Y2JkYTAyZmMzNzIzMyJ9fX0=
+        TITLE: '&cИмператор'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.imper-global true
+          - tm;&cИмператор &b✭✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '21':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDlkYjQ3OGJjNDQxNDMxMWQ1NmE1ZjQxODg4ODdjNTIxMDI3Nzg0MGNhMmU4Yjc4ZDY1OTlkOWMzZTI0ODY2OCJ9fX0=
+        TITLE: '&eКрысолов'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.krisal-global true
+          - tm;&eКрысолов &b✭✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '22':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjI2NTY4MWYyZGNlM2E2MDQ2ZTFhY2UyNDRmYzY5NGUzNzI0Mjk4MTY4MTVlMWM2OWFjMDg1ZTdjOTlkMzQ2YSJ9fX0=
+        TITLE: '&4Разбойник'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.razb-global true
+          - tm;&4Разбойник &b✭✭✭;&fИз категории &8Средневековье
+        CHANCE: 1
+      '23':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGVjMmEyMzg0ZTg4N2IxYmIzNjc0OGI0NmU5OWZmMjFlZjI1MmI1NDI5YjNlZmY2YzUyMGE3ZjE0OWRlOGViOCJ9fX0=
+        TITLE: '&6Асуна'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.asuna-global true
+          - tm;&6Асуна &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '24':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFmNGQxMzg3MzcwYTgxNjMzOTdmMTM5Yzc4ZDE2YjZkZWY3ZTcxZTIxZDQxZWMyNzYyMDRlNzFlZWM3MzIifX19
+        TITLE: '&dСакура'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sakura-global true
+          - tm;&dСакура &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '25':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VhMmNiYjlmZDNiNWZjMjBjYTVkMDIwMTAwZGM5MjE5NWQ0ODJmMGFiNjZlYmQ3YmViMGIwODBkMzRkZWJjZiJ9fX0=
+        TITLE: '&fКанек&4и'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.kaneki-global true
+          - tm;&fКанек&4и &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '26':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDUzYjRmZjMyZTRkOTEyYWQ1ODk1YjZjMzdhMzUyZjYxYWY5ZTQxZDI0N2E4NzliNWY0OWE2MzUyZmM4NiJ9fX0=
+        TITLE: '&6Ичиго'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.ichigo-global true
+          - tm;&6Ичиго &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '27':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODVkMjkzODBmZDllNTE3NjNmZWI3ODc4MmMzZjkyMTMyODQyYmRkYTc3ZmIwYmYxZTc4NGViZGQwZjgzZGMyIn19fQ==
+        TITLE: '&cМегумин'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.megum-global true
+          - tm;&cМегумин &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '28':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA2ZTM0YzFjOTRjN2I4MjljNTlkMDFjNzQ1M2Q1ZjNlODI1OWYzODljMmFjYTJmYTMxNGRjYTQwODY5M2NlIn19fQ==
+        TITLE: '&eНаруто'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.naruto-global true
+          - tm;&eНаруто &b✭✭✭;&fИз категории &dАниме
+        CHANCE: 1
+      '36':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYzNmYyNzI0YWE2YWE0ZGU3YWM0NmMxOWYzYzg0NWZiMTQ4NDdhNTE4YzhmN2UwM2Q3OTJjODJlZmZiMSJ9fX0=
+        TITLE: '&5Вебкамщица'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.web-global true
+          - tm;&5Вебкамщица &b✭✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '37':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjcyNmU1YmMzOGFjYWE2YTAyOWVlZWRmNTE3ZjcwNGJiODBlOTg0N2ViOTU0ZjNjMDY3YjU4YTA0YmM4MWRhOSJ9fX0=
+        TITLE: '&c&lГачи мэн'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.gachi-global true
+          - tm;&c&lГачи мэн &b✭✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '38':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTA5OThlNDA2OWEzMjM0N2U1MTUwZmU5NGJhMGU3NWUwNzJkZTI1ZTQ1OTYxYjlmZDQyNTM0OTQ4NWIyMzYwNyJ9fX0=
+        TITLE: '&bБратик'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.brat-global true
+          - tm;&bБратик &b✭✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '39':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzYzMmNmYzQwOGY4NzQ0YjEwMTMzZjJmMjg4YjVkOTFhNWZjYzQ3ZDE2YzBiZDg1OTc1NjZmZmQ2NmQ1MTkzYyJ9fX0=
+        TITLE: '&dСестрёнка'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.sestr-global true
+          - tm;&dСестрёнка &b✭✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '40':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI5ZmI5ZjU5M2I2YWU1MzNkZmE4Y2U3OTYxNWZjYzM1ODk0YTQyY2JiNDFkZTU5OGQ2OTQ3NjczNTJmZSJ9fX0=
+        TITLE: '&eЛюблю (.Y.)'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.love-global true
+          - tm;&eЛюблю (.Y.) &b✭✭✭;&fИз категории &eПохотливые
+        CHANCE: 1
+      '41':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYyY2E5ZmNhNjg4NjJkN2IxOWZhOTAxY2NlODg5MzQyMWRhMjI0NjU3MmFlYzE1MzQ4ODczNzJkZGU0NWZiYyJ9fX0=
+        TITLE: '&9Краш'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.crash-global true
+          - tm;&9Краш &b✭✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '42':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdjZTExNGNiMWNmNTE1MjBmYjEzMmE2MmFjMjVkNjI2YmM0Y2QzNDc3NmIzZjllNmJhOGM3ZjVmYTczOGFkMiJ9fX0=
+        TITLE: '&bКрашиха'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.crashia-global true
+          - tm;&bКрашиха &b✭✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '43':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzg4OTMwZDZjMTM5NGJlNWE3YjRmNmJmODI2OTU2NmMxMjA3ZTYwNTViNWVmMjdkMDRjMTQ1YzUwMGRhMDE3OSJ9fX0=
+        TITLE: '&aМилфхантер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.milfh-global true
+          - tm;&aМилфхантер &b✭✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '44':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE5ZDZhYjFmNTQyMzc5YzcyYmU5MjIzOWI0NWEyYWUzNWVmNTAxOTAwYjU1ZDY2M2M0NGNhZjYyZmI2ZjhiZSJ9fX0=
+        TITLE: '&eМилфа'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.milf-global true
+          - tm;&eМилфа &b✭✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '45':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBhYmY4NjJjMjdhNDkzODQ2MDFmYTFmMDNlOTJmNzI5ZWFiZWIwNzBkMDkyMDg3ZTQ2MjhmMWY3Nzc4ZDI2MSJ9fX0=
+        TITLE: '&c&lКлоун'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.clown-global true
+          - tm;&c&lКлоун &b✭✭✭;&fИз категории &6Мемы
+        CHANCE: 1
+      '46':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjIyZTI2NDk4MWVlNTZkYThiNjBiODUxNDM1ZDdmM2YzYzI2ODRiYjQ2OTVhMmQ1NGU4ZTgzOWFkZmNhZGJkMCJ9fX0=
+        TITLE: '&dПанк'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.punk-global true
+          - tm;&dПанк &b✭✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '47':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE4NDMxMDk4ZDFlNDUwYzIzOTI4YTk0YTY1YTBkMGRiZWE5ZmQ0NGRkNGQ3OTA2ZDI4ODI1MDE1NThiNjZiZiJ9fX0=
+        TITLE: '&5Эмо'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.emo-global true
+          - tm;&5Эмо &b✭✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '48':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ2ODQxNmQ3MGRmMjcwMjBmYTcyZTgyM2UwN2M2YTFiNGQ0MmM5ZTk5MjZjMWUxYjg3N2ZiNWY1MjUxNTU3NyJ9fX0=
+        TITLE: '&eГламуррр'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.glamurr-global true
+          - tm;&eГламуррр &b✭✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '49':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFiMWUyZDdmNjc4N2Q2YTQ0NDM5NTllODk3OGZlMDgxNTM0ZjMzNjRjODY1MzljZjM2Yjk3OGNiNzZhZDkyMSJ9fX0=
+        TITLE: '&4Хулиган'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.hulgan-global true
+          - tm;&4Хулиган &b✭✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '50':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODgwMDg1Y2NiYmFlODQ3NDk1Mjc0ODc5ZDllNzQxMzRlNWEzNGIzNTU4ODc3ZjNlM2YyMDcyYTk5Zjg3ZjcyYSJ9fX0=
+        TITLE: '&aФонкер'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.fonker-global true
+          - tm;&aФонкер &b✭✭✭;&fИз категории &9Субкультуры
+        CHANCE: 1
+      '52':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBiMzExNzhjYmQ1NGZiY2I2ZWJlYTRkMDhkNzE1NDM1ZDJhYThkZTk4ZjI2OTUyODNkMTQ3YmQ5NmMwYzZlIn19fQ==
+        TITLE: '&5Фрэнк'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.frank-global true
+          - tm;&5Фрэнк &b✭✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '53':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQyY2MxN2YyZDczOGE1ZjdmMWRiZDhiY2Y4Zjc4YzAwZDI2MWM4NDNjMzU4MjE4YzA2MzNjZGFiNWYyMDkzNiJ9fX0=
+        TITLE: '&bЭдгар'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.edgar-global true
+          - tm;&bЭдгар &b✭✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '54':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThkYTJhOTBlYTQ5ZjVlYzUzZWRiZDIzMzliMTUzN2YxNzI0NDI2ZmM3NTY3MTczOTAzOTk2NzY3YmRiYTI2MCJ9fX0=
+        TITLE: '&dМортис'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.mortis-global true
+          - tm;&dМортис &b✭✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '55':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYjE1NjhmZGYxMDViMjcwODIwMWQzNGExZDNhYmI1ODNhOWNjZjhjNzMxNThlZjM2ZWU0OWFiMzdlZTAxYSJ9fX0=
+        TITLE: '&eДжин'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.jinn-global true
+          - tm;&eДжин &b✭✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '56':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmJlY2VlNzQxMGQ5ZTc5OTE3Yjg0Mjg4NjUwMDc3MmRkZjI2NjNkZjY5MmUzYjZjMjUwNzY4OWFhMWMzNWM2OSJ9fX0=
+        TITLE: '&bЛУ'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.lou-global true
+          - tm;&bЛУ &b✭✭✭;&fИз категории &eBrawl Stars
+        CHANCE: 1
+      '57':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQwMDU2NTdlZTAyYjM1YTM3OTdjZWQyMjM1OWM3ZDRiZWEwYjY1ZjdmZTk5ZTQ5YzFlNzRlMzU5Y2NmM2U3NCJ9fX0=
+        TITLE: '&4Wrong door'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.wdoor-global true
+          - tm;&4Wrong door &b✭✭✭;&fИз категории &fGachi
+        CHANCE: 1
+      '58':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4OWNmY2JhY2JlNTk4ZThhMWNkODYxMGI0OWZjYjYyNjQ0ZThjYmE5ZDQ5MTFkMTIxMTM0NTA2ZDhlYTFiNyJ9fX0=
+        TITLE: '&a300$'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.three-global true
+          - tm;&a300$ &b✭✭✭;&fИз категории &fGachi
+        CHANCE: 1
+      '59':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU4Njg1MjlmYmY0YmU2MjkzNzEyNzViMTEzOGRhYjkyOTU3NjAyMTcxNmVlNzM3ZGIxMjYzNGFhMTI1YWYzIn19fQ==
+        TITLE: '&eAAAAAAAH'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.aaah-global true
+          - tm;&eAAAAAAAH &b✭✭✭;&fИз категории &fGachi
+        CHANCE: 1
+      '60':
+        TYPE: COMMAND
+        ID: PLAYER_HEAD;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmEzZDNiM2Q2NTVkNGZlOGZiYTdjMWM0ZWE3OTlmYzZiZDJhZWFhMzA2MmJlNjRkZDk2OTcyMzdlNDllNWYxNCJ9fX0=
+        TITLE: '&dLike men'
+        COMMANDS:
+          - console;lp user {player} permission set moontitles.likemen-global true
+          - tm;&dLike men &b✭✭✭;&fИз категории &fGachi
+        CHANCE: 1
+BACKEND: MySQL
+MYSQL:
+  HOST: 185.207.214.148
+  USER: kmtArbYF
+  PASSWORD: gIYlR2p4JJ9w43RF
+  DATABASE: basa_cases
+  PORT: 3306
+CASES_LOCATIONS:
+- spawn;160;33;190;-180

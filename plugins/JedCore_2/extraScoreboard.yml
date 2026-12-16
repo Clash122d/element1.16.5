@@ -1,0 +1,6 @@
+list:
+  - ''
+  - '&7&l┍ &fУбийств: &c%statistic_player_kills% ⚔'
+  - '&7┇ &fСмертей: &4%statistic_deaths% ☢'
+  - '&7┇ &fМонеты: &6%vault_eco_balance_fixed% ⛀'
+  - '&7┗ &fЭлементы: &d%playerpoints_points% &d❖'

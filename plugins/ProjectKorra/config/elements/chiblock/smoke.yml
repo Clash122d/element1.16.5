@@ -1,0 +1,58 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+damage:
+- 3.0
+- 3.0
+- 3.0
+- 3.0
+- 3.0
+radius:
+- 4.0
+- 4.0
+- 4.0
+- 4.0
+- 4.0
+blindnessDuration:
+- 5
+- 5
+- 5
+- 5
+- 5
+projectileSpeed:
+- 0.8
+- 0.8
+- 0.8
+- 0.8
+- 0.8
+cooldown:
+- 20000
+- 20000
+- 20000
+- 20000
+- 20000
+item-data:
+  material: PAPER
+  name: <dark_purple>Дымовая завеса</dark_purple>
+  description:
+  - <gold>Уровень <level></gold>
+  - ""
+  - <green>СПОСОБНОСТЬ. </green><white>Запустите в противников</white>
+  - "<white>дымовую шашку, чтобы временно ослепить</white>"
+  - "<white>всех, кто попадет в радиус ее действия.</white>"
+  - ""
+  - <aqua>☠️ <white>Урон <aqua><damage> ед.
+  - <aqua>⌛ <white>Перезарядка <aqua><cooldown> сек.
+  - <aqua>⦞ <white>Дистанция <aqua>Дальняя
+  - <aqua>▶️▶️ <white>Скорость <aqua>Медленная
+  - <aqua>☢ <white>Эффекты Слепота <aqua><blindness_duration> сек.
+  customModelData: 10076
+model-data-if-not-learned: 10077

@@ -1,0 +1,192 @@
+confirmation-buy-boost: <white><b>⚔ <white><b>КУПИТЬ <light_purple><number><white>
+  БУСТОВ ПРОКАЧКИ ЗА <light_purple><price> ❖<white>?
+template:
+  title: <white><b>⚔ <white><b><u>БУСТЫ ПРОКАЧКИ
+  structure:
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . 1 2 3 4 5 6 7 .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - < G . . . . . G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates:
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  describing-item-templates: {}
+products:
+  '1':
+    amount: 1
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 1
+      display-name: <light_purple><b>КУПИТЬ 1 БУСТ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 1 буста даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>250 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_1
+  '2':
+    amount: 3
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 3
+      display-name: <light_purple><b>КУПИТЬ 3 БУСТА ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 3 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>750 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_3
+  '3':
+    amount: 5
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 5
+      display-name: <light_purple><b>КУПИТЬ 5 БУСТОВ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 5 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>1,250 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_5
+  '4':
+    amount: 10
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 10
+      display-name: <light_purple><b>КУПИТЬ 10 БУСТОВ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 10 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>2,500 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_10
+  '5':
+    amount: 20
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 20
+      display-name: <light_purple><b>КУПИТЬ 20 БУСТОВ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 20 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>5,000 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_20
+  '6':
+    amount: 30
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 30
+      display-name: <light_purple><b>КУПИТЬ 30 БУСТОВ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 30 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>7,500 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_30
+  '7':
+    amount: 50
+    icon:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+      amount: 50
+      display-name: <light_purple><b>КУПИТЬ 50 БУСТОВ ПРОКАЧКИ<reset> <light_purple>☉
+      lore:
+      - <dark_purple>Покупка 50 бустов даст вам <dark_purple><b><u>+%boost_to_give%<reset><dark_purple>
+        к скорости
+      - <dark_purple>накопления пассивного ☍ опыта.
+      - ''
+      - '<white><i> Ваша текущая скорость накопления:<reset> <yellow>%current_boost%
+        ☍ опыта<white>. '
+      - '<white><i> После покупки скорость будет:<reset> <red>%future_boost% ☍ опыта<white>. '
+      - ''
+      - '<light_purple>◈ <white>Цена: <light_purple>12,500 ❖'
+      - ''
+      - '<gray>▶ Кликните, чтобы купить. '
+      flags: []
+      enchantments: {}
+    commands:
+    - ep add %player% Клановый_Буст_50

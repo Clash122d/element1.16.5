@@ -1,0 +1,50 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.ser.std;
+
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JavaType;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JsonMappingException;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.JsonNode;
+import java.lang.reflect.Type;
+import java.io.IOException;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.core.type.WritableTypeId;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.core.JsonToken;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.jsontype.TypeSerializer;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.databind.SerializerProvider;
+import ru.cwcode.tkach.config.relocate.com.fasterxml.jackson.core.JsonGenerator;
+
+public abstract class StdScalarSerializer<T> extends StdSerializer<T>
+{
+    protected StdScalarSerializer(final Class<T> t) {
+        super(t);
+    }
+    
+    protected StdScalarSerializer(final Class<?> t, final boolean dummy) {
+        super(t);
+    }
+    
+    protected StdScalarSerializer(final StdScalarSerializer<?> src) {
+        super(src);
+    }
+    
+    @Override
+    public void serializeWithType(final T value, final JsonGenerator g, final SerializerProvider provider, final TypeSerializer typeSer) throws IOException {
+        final WritableTypeId typeIdDef = typeSer.writeTypePrefix(g, typeSer.typeId(value, JsonToken.VALUE_STRING));
+        this.serialize(value, g, provider);
+        typeSer.writeTypeSuffix(g, typeIdDef);
+    }
+    
+    @Deprecated
+    @Override
+    public JsonNode getSchema(final SerializerProvider provider, final Type typeHint) throws JsonMappingException {
+        return this.createSchemaNode("string", true);
+    }
+    
+    @Override
+    public void acceptJsonFormatVisitor(final JsonFormatVisitorWrapper visitor, final JavaType typeHint) throws JsonMappingException {
+        this.visitStringFormat(visitor, typeHint);
+    }
+}

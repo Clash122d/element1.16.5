@@ -1,0 +1,262 @@
+menu_title: '&7&l&nСТИХИЯ ЗВУКА'
+size: 44
+items:
+  "SoundBlock":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lSoundBlock &7/ &7&lЗвуковая блокировка"
+    lore:
+        - "&7Создаёт звуковую стену с 10 здоровьем, "
+        - "&7поглощающую урон способностей. "
+        - " "
+        - " &f&l☄ &fДлительность: &f6 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f20 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] SoundBlock"
+  "BurstBeam":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lBurstBeam &7/ &7&lВзрывной луч"
+    lore:
+        - "&7Звуковой луч, взрывающийся при попадании в цель.  "
+        - " "
+        - " &f&l★ &fПодготовка: &f5 &fсек."
+        - " &f&l☠ &fУрон: &f3 &fед."
+        - " &f&l⌛ &fПерезарядка: &f32 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] BurstBeam"
+  "NoiseBlast":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lNoiseBlast &7/ &7&lШумовые взрывы"
+    lore:
+        - "&7Концентрируйте шум в звуковой шар, "
+        - "&7способный взрывать.  "
+        - " "
+        - " &f&l☠ &fУрон: &f5 &fед."
+        - " &f&l⚡ &fРадиус: &f0.5 &fблок."
+        - " &f&l⌛ &fПерезарядка: &f10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] NoiseBlast"
+  "SonicVortex":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lSonicVortex &7/ &7&lСочнический вихрь"
+    lore:
+        - "&7Создаёт звуковой вихрь, поднимающий врагов. "
+        - " "
+        - " &f&l☠ &fУрон: &f0.5 &fед."
+        - " &f&l☄ &fДлительность: &f3.5 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f20 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] SonicVortex"
+  "SoundTherapy":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lSoundTherapy &7/ &7&lЗвуковое лечение"
+    lore:
+        - "&7Звуковая сфера лечит вас.  "
+        - " "
+        - " &f&l❤ &fЛечение: &f1 &fед."
+        - " &f&l☄ &fДлительность: &f6 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f20 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] SoundTherapy"
+  "HypersonicBeam":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lHypersonicBeam &7/ &7&lГиперзвуковой луч"
+    lore:
+        - "&7Гиперзвуковая частота пронизывает врагов, "
+        - "&7с высокой дальностью и низкой задержкой. "
+        - " "
+        - " &f&l☠ &fУрон: &f1.2 &fед."
+        - " &f&l⌛ &fПерезарядка: &f12 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ, затем зажмите Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] HypersonicBeam"
+  "DiaphragmRoar":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lDiaphragmRoar &7/ &7&lРёв диафрагмы"
+    lore:
+        - "&7Рычание подобное зверю отбрасывает"
+        - "&7врагов и наносит урон. "
+        - " "
+        - " &f&l☠ &fУрон: &f5.5 &fед."
+        - " &f&l⌛ &fПерезарядка: &f23 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем нажмите ЛКМ дважды. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DiaphragmRoar"
+  "Dissonance":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lDissonance &7/ &7&lДиссонанс"
+    lore:
+        - "&7Звук вызывает дрожь, накладывая "
+        - "&7на врагов негативные эффекты. "
+        - " "
+        - " &f&l☄ &fДлительность: &f15 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f18 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ по врагу."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] Dissonance"
+  "SoundTrap":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lSoundTrap &7/ &7&lЗвуковая ловушка"
+    lore:
+        - "&7Ловушка наносит огромный урон. "
+        - "&7Можно ставить несколько. "
+        - " "
+        - " &f&l☠ &fУрон: &f6 &fед."
+        - " &f&l⌛ &fПерезарядка: &f3 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ под себя. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] SoundTrap"
+  "AcousticImpact":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lAcousticImpact &7/ &7&lАкустический удар"
+    lore:
+        - "&7Звуковой удар пронизывает врагов изнутри. "
+        - " "
+        - " &f&l⌛ &fПерезарядка: &f6 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ по врагу. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] AcousticImpact"
+  "DissonanceTrap":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7&lDissonanceTrap &7/ &7&lДиссонансная ловушка"
+    lore:
+        - "&7Ловушка накладывает на врагов негативные эффекты. "
+        - " "
+        - " &f&l☠ &fУрон: &f3 &fед."
+        - " &f&l☄ &fДлительность: &f60 &fсек."
+        - " &f&l⌛ &fПерезарядка: &f11 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем ЛКМ под себя. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - "[openguimenu] DissonanceTrap"
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMzMDFhMTdjOTU1ODA3ZDg5ZjljNzJhMTkyMDdkMTM5M2I4YzU4YzRlNmU0MjBmNzE0ZjY5NmE4N2ZkZCJ9fX0=
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg3MWVhMWVhNjc2MzA3YzY1ODI1ZWQzMWMxMDEyMmUwNmNmZDBjYWFiNTI0ZjlkY2ViN2E2ZjUxZTZiNmVmNyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] sound_clearslot'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZkNTU0YWQ1ZTBkYzYwMWVmYmI5MjVkMTM0MjRjY2VhNTMyYzgzMWE5MGI5Y2E3M2Q1ZTkzYWI2ZGJjNWRhZiJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&7ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

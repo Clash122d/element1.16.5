@@ -1,0 +1,103 @@
+messages:
+  prefix: <gold>[<bold>РТП<reset><gold>] ► <white>
+  cooldown: Рандомная телепортация будет доступна через <yellow>{duration}<white>.
+block-blacklist:
+- WATER
+- LAVA
+- CACTUS
+- OAK_LEAVES
+- SPRUCE_LEAVES
+- BIRCH_LEAVES
+- JUNGLE_LEAVES
+- ACACIA_LEAVES
+- DARK_OAK_LEAVES
+- AIR
+- BEDROCK
+- FIRE
+- MAGMA_BLOCK
+sounds:
+  enabled: true
+  before: ENTITY_TNT_PRIMED
+  after: ENTITY_GENERIC_EXPLODE
+titles:
+  before:
+    title: <yellow>Телепортируем...
+    subtitle: <gray>ищем безопасное место...
+    times:
+      fade-in: 500 мсек
+      stay: 9 сек 500 мсек
+      fade-out: 1 сек
+  after:
+    title: <green>Вы телепортированы!
+    subtitle: ''
+    times:
+      fade-in: 500 мсек
+      stay: 3 сек 500 мсек
+      fade-out: 1 сек
+  error:
+    title: <red>Не удалось найти место :(
+    subtitle: ''
+    times:
+      fade-in: 500 мсек
+      stay: 3 сек 500 мсек
+      fade-out: 1 сек
+particles:
+  enabled: true
+  types:
+  - EXPLOSION_NORMAL
+  - CRIT
+rtps:
+  def:
+    message: '<white>Стандартная рандомная телепортация на координаты </white><green>X:
+      %x%, Y: %y%, Z: %z%</green><green>'
+    x-ranges:
+    - -1200:1200
+    z-ranges:
+    - -1200:1200
+    cooldown: 1 мин
+  portal:
+    message: '<white>Рандомная телепортация через портал на координаты </white><green>X:
+      %x%, Y: %y%, Z: %z%</green><green>'
+    x-ranges:
+    - -1200:1200
+    z-ranges:
+    - -1200:1200
+    cooldown: 0 мин
+  far:
+    message: '<white>Дальняя рандомная телепортация на координаты </white><green>X:
+      %x%, Y: %y%, Z: %z%</green><green>'
+    x-ranges:
+    - -2500:-1200
+    z-ranges:
+    - 1200:2500
+    cooldown: 1 мин
+  near:
+    message: '<white>Рандомная телепортация к игрокам на координаты <green>X: %x%,
+      Y: %y%, Z: %z%<white>. Игрок от вас в <green>%distance%<white> блоках.'
+    x-ranges:
+    - -2500:2500
+    z-ranges:
+    - -2500:2500
+    distance: 90:110
+    cooldown: 6 мин
+  world:
+    message: '<white>Рандомная телепортация на координаты </white><green>X: %x%, Y:
+      %y%, Z: %z%</green><green>'
+    ranges:
+      world:
+        x-ranges:
+        - -1200:1200
+        z-ranges:
+        - -1200:1200
+      world_the_end:
+        x-ranges:
+        - -1000:1000
+        z-ranges:
+        - -1000:1000
+      world_nether:
+        x-ranges:
+        - -1000:1000
+        z-ranges:
+        - -1000:1000
+    cooldown: 1 мин
+tries-per-tick: 2

@@ -1,0 +1,3 @@
+################# PKoffHandToggle #################
+config:
+    disable-bending-onjoin: false

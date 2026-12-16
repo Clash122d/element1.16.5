@@ -1,0 +1,416 @@
+#############################################
+#                                           #
+#               JetsAntiAFKPro              #
+#             Created by Jet315             #
+#                                           #
+#############################################
+
+# -- Plugin Settings --
+
+#The prefix that is shown before the plugin
+plugins_prefix: "&eAFK &7» "
+
+
+# -- AFK Settings  --
+
+#When a player is AFK, should we stop counting there playtime? (-1 to always count playtime, else specify the number of seconds for them to be AFK for before we stop counting playtime)
+afk_stop_counting_playtime: -1
+
+#How many seconds until the plugin should deem a player is 'afk' - used for things like the is_afk placeholder
+#Set to -1 for the player to never be deemed as afk
+seconds_until_afk: 120
+
+#If a player types/speaks, would you like this to reset the players AFK time to 0 (So speaking means players are not considered AFK)
+should_player_be_afk_if_speaks: false #false = If a player speaks, they will still be considered AFK if they do not move
+
+#Enable god mode for AFK players? (The 'seconds_until_afk' value is used as the number of seconds for enbling god mode, unless 'afk_stop_counting_playtime' is specified)
+enable_afk_god_mode: false
+
+#Would you like to enable the /afk command? This will override essentials - Requires server restart to take effect if you change this value
+enable_afk_command: false
+
+#The delay (in seconds) on being able to run the /afk command - The message the user receives is configurable in message.yml, set to -1 to disable
+afk_command_delay: 5
+
+#The papi placeholder %jetsantiafkpro_isafk% will return the following text if they are considered afk (by default, 2 minutes, or when the variable afk_stop_counting_playtime above is hit), or the non_afk_placeholder if they are not afk
+#This is good for Tab Lists plugins
+afk_placeholder: ""
+non_afk_placeholder: ""
+
+#Any world names listed here, if a player is in it, the AFK actions wont be executed against, world name must match exactly
+afk_exempt_worlds:
+  - example_world
+
+# -- Playtime Settings  --
+
+#Whether you want to counting playtime if the player is in vanish
+disable_playtime_in_vanish: false
+
+#Whether you want players playtime to be stored
+store_player_time: false
+
+#If this is false, doing /afk (or alias) will display the player's time in chat
+enable_player_time_gui: false
+
+#Any world names listed here, if a player is in it, the playtime will not be added to the player, world name must match exactly
+playtime_exempt_worlds:
+  - example_world
+
+
+
+# -- AFK Actions --
+#These actions are executed if the players time (in seconds) is equal to the number below
+#Action format:
+#  ACTION|Value
+#Possible Actions
+#  COMMAND                Example: COMMAND|kick %PLAYER% don't afk...     *Executes a command and replaces %PLAYER% with the players name
+#  TITLE                  Example: TITLE|Title Text;SubTitle Text         *Shows a title to the player and replaces %PLAYER% with the players name and ; to split title;subtitle - 1.8 MC Required TitleAPI
+#  SOUND                  Example: SOUND|BLOCK_LADDER_HIT:volume:pitch    *NOTE YOU WILL NEED TO USE THE CORRECT SOUND NAME FOR YOUR MC VERSION
+#  MESSAGE                Example: MESSAGE|Hey, %PLAYER%, wake up!        *Sends the message to a player, replace %PLAYER% with the players name - Other placeholders using PlaceholderAPI supported
+#  SERVER                 Example: SERVER|lobby                           *Players will be sent to a server called 'lobby'
+#  PERMISSION             Example: PERMISSION|antiafkpro.default          *Players will need the required permission, else the action will not continue
+#  BYPASSPERMISSION       Example: BYPASSPERMISSION|antiafkpro.default    *Players with this permission will not be effected by the action
+#  SLOTCOUNTGREATERTHAN   Example: SLOTCOUNTGREATERTHAN|30                *The action will only be executed if there is > 30 players on
+#  SLOTCOUNTERLESSTHAN    Example: SLOTCOUNTERLESSTHAN|30                 *The action will only be executed if there is < 30 players on
+#  PLAYTIMEGREATERTHAN    Example: PLAYTIMEGREATERTHAN|500                *The action will only be executed if the player has played for more than 500 seconds
+#  PLAYTIMELESSTHAN       Example: PLAYTIMELESSTHAN|500                   *The action will only be executed if the player has played for less than 500 seconds
+#  INWORLD                Example: INWORLD|pvpworld                       *The action will only be executed if they are in the pvpworld
+#  BROADCAST              Example: BROADCAST|Hello all!                   *Broadcast a message to everyone on the server
+#
+# If you want to repeat an action, say every 10 minutes reward a player, simply add a % after the number (see  playtime as an example)
+#MVdWPlaceholders Supported
+#Hex colour codes supported
+#
+actions:
+#
+#Actions that are executed when the player is AFK
+#
+  afk:
+    240: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    270: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    290: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    295: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    299: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    300: 
+      -  "BYPASSPERMISSION|antiafkpro.water"
+      -  "SERVER|Afkserver"
+    1140:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1170:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1190:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1195:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1199:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    1200:
+      -  "BYPASSPERMISSION|antiafkpro.chi"
+      -  "SERVER|Afkserver"
+    1440:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1470:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1490:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1495:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1499:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    1500:
+      -  "BYPASSPERMISSION|antiafkpro.earth"
+      -  "SERVER|Afkserver"
+    1740:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1770:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1790:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1795:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    1799:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    1800:
+      -  "BYPASSPERMISSION|antiafkpro.air"
+      -  "SERVER|Afkserver"
+    2040:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2070:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2090:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2095:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2099:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    2100:
+      -  "BYPASSPERMISSION|antiafkpro.lava"
+      -  "SERVER|Afkserver"
+    2340:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2370:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2390:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2395:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2399:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    2400:
+      -  "BYPASSPERMISSION|antiafkpro.lfire"
+      -  "SERVER|Afkserver"
+    2940: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2970: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2990: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2995: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    2999: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    3000: 
+      -  "BYPASSPERMISSION|antiafkpro.blood"
+      -  "SERVER|Afkserver"
+    3540: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    3570: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    3590: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    3595: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    3599: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    3600: 
+      -  "BYPASSPERMISSION|antiafkpro.avatar"
+      -  "SERVER|Afkserver"
+    4740: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    4770: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    4790: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    4795: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    4799: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    4800: 
+      -  "BYPASSPERMISSION|antiafkpro.sdux"
+      -  "SERVER|Afkserver"
+    5940: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    5970: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    5990: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    5995: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    5999: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    6000: 
+      -  "BYPASSPERMISSION|antiafkpro.ddux"
+      -  "SERVER|Afkserver"
+    10440: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    10470: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    10490: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    10495: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    10499: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    10500: 
+      -  "BYPASSPERMISSION|antiafkpro.great"
+      -  "SERVER|Afkserver"
+    20940: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e60 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    20970: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e30 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    20990: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e10 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    20995: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e5 секунд&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:1"
+    20999: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "MESSAGE|&c[&c&lАНТИ-АФК&c] ►&f Вы будете кикнуты через &e1 секунду&f из-за АФК."
+      -  "SOUND|BLOCK_NOTE_BLOCK_PLING:100:2"
+    21000: 
+      -  "BYPASSPERMISSION|antiafkpro.bypass"
+      -  "SERVER|Afkserver"
+#
+## Actions that are executed when the player plays for a certain time (store_player_time needs to be enabled for this)
+#
+  playtime:
+
+#
+## Actions that are executed when a player has returned from being AFK after X time
+#
+  return_from_afk:
+
+afk_ignore_opped_players: true #afk actions will not effect opped players
+
+# -- Message options --
+#When a player tries sending a message to a target player, if the target player is AFK, would you like warn the sender the target player is AFK?
+#Configure the message sent to the player under 'target_player_is_afk' in messages.yml
+target_player_afk_messages: [] ### To enable this, delete the [] and uncomment the lines underneath
+#  - "/message"
+#  - "/m"
+#  - "/msg"
+#  - "/pm"
+#  - "/w"
+#  - "/whisper"
+
+
+# -- Database properties --
+
+#Either you may use SQLite or MySQL (Can use MySQL to enable a single cross-server database to store players time in)
+#If you do not understand these settings, it's probably best not to change
+#There is currently no way to transfer data from one properties solution to another (I.E changing properties types after setting up the plugin will cause player data to start over)
+database:
+  sqlite:
+    use: true
+    db: "data"
+  mysql:
+    use: false
+    host: "localhost"
+    user: "root"
+    password: "pa55sw0rd"
+    port: "3306"
+    db: "antiafkpro"
+    ssl: false
+#Auto-save interval - Would you like to save data to the database periodically to prevent loss of data if the server crashes?
+#By default, data is saved when a player logs out or when the server is stopped
+#Number of seconds you would like to save data to the database, -1 to disable (suggested 300 if you want to enable this)
+auto_save_seconds: -1
+
+
+## Other settings that shouldn't be modified, but you have the option to
+
+#How often the plugin 'ticks' (counts playtime and checks whether a user is AFK) - This is all done Async so will NOT affect performance modifying this
+#If you do change it, the actions above must be divisible by this number (There is no logical reason to modify this)
+check_delay: 1

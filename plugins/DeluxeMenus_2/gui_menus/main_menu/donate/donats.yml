@@ -1,0 +1,1177 @@
+menu_title: '&f&l▸ &f&l&nПРИВИЛЕГИИ'
+size: 53
+items:
+  "vazno0":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE5NTE3ODQ5YjVmMjlmOWYxM2QyYzUzNDNiYmFkZGFjNGRiNzg3NmFlZjRmZTM1MjA2NGJlY2Q1YzdkNmE2YSJ9fX0=
+    slot: 47
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lКАК КУПИТЬ ДОНАТ? "
+    lore:
+        - " "
+        - "&71) &fЗайди на сайт &b&l&nEcDonate.ru"
+        - "&72) &fВыбери любой донат "
+        - "&73) &fУкажи период и свой ник на сервере "
+        - '&74) &fВыбери способ оплаты и нажми «&b&lОплатить&f» '
+        - " "
+        - "&fУдобные способы оплаты: "
+        - "&fПодходят для &bРоссии&f и любых &bдругих стран&f. "
+        - " "
+        - "&e▶ Кликни, чтобы получить ссылку на сайт. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "vazno1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1MGNjNjc1NDg2M2Q4YWRiNDVmNGQ2NzI1ZTE3ZjVjZTE0YjhiNzNhZDRmZjg4MmYyMzgxYmQzNDkyZTk1NiJ9fX0=
+    slot: 48
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lПОЧЕМУ ТВОЙ ДОНАТ ВАЖЕН? "
+    lore:
+        - " "
+        - "&fДонат — это пожертвование, "
+        - "&fпомогающее серверу &bразвиваться&f. "
+        - " "
+        - "&fПокупая донат, ты становишься героем,  "
+        - "&fподдерживающим проект. Сервер существует "
+        - "&fсуществует только благодаря пожертвованиям! "
+        - " "
+        - "&eВсе деньги полученные с доната идут на: "
+        - "&6Улучшение хостинга (меньше пинг и лаги); "
+        - "&6Защиту от читеров (меньше читеров); "
+        - "&6Защиту от дудос-атак (меньше лагов); "
+        - "&6Защиту от бот-атак (сервер не вылетает); "
+        - "&6Создание новых обновлений (масштабные вайпы); "
+        - "&6Создание новых разработок (делают игру комфортнее); "
+        - "&6Оплату рекламы (повышает онлайн); "
+        - "&6Быструю поддержку игроков (быстрая техподдержка);  "
+        - "&6Работу модерации (меньше токсиков и спамеров);  "
+        - "&6И прочие огромные серверные расходы...  "
+        - " "
+        - "&fКоманда сервера &lElementCraft&f благодарит"
+        - "&fтебя за помощь и вклад в проект! :)"
+        - " "
+        - "&e▶ Кликни, чтобы получить ссылку на сайт. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "vazno2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZkYzY1YTYyYTJkN2ExMTdiZGJmNWNkZDQxOTk0ODk1YjRhMzhiYTkxYzFjNzFhM2U3ZTU4Mzg4M2ZlZjQifX19
+    slot: 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lСОМНЕВАЕШЬСЯ В ПОКУПКЕ?"
+    lore:
+        - " "
+        - "&fНаш сервер работает более &b3 лет&f, и "
+        - "&fсвыше &b13 000&f игроков уже купили донат! "
+        - " "
+        - "&fПо статистике, &b97.4%&f игроков остались довольны "
+        - "&fпокупкой, поставив высокую оценку! "
+        - " "
+        - "&fВ нашем Дискорде есть тема для отзывов, где каждый  "
+        - "&fможет оставить мнение о купленном донате. "
+        - " "
+        - "&bТам уже 200+ отзывов!"
+        - "&fПосмотри их если сомневаешься в покупке. "
+        - " "
+        - "&e▶ Кликни, чтобы получить ссылку на Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзывы в Discord — &b&l&ndiscord.gg/vUDskNs37J&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "player":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0NjFjOGEwNjdiNWYyMWQxZjY5NmVhZTc1Yzg5M2FhZDY3YTdkZjgxMzAwODNkNGFhODVhMWE3ODk3MTQ0OCJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&7[Игрок]&f — первоначальный игровой статус" 
+    lore:
+        - "&7◜ &fТип статуса: &8Стандартный"
+        - "&7◟ &fДаёт &70%&f приемущества над игроками"
+        - " "
+        - "&f&lКоманды:"
+        - "&7&l › &fМинимальный набор команд — &7/help "
+        - " "
+        - "&f&lСтихии:"
+        - "&7&l › &fДоступ к стихии &71 обычная стихия "
+        - " "
+        - "&f&lВозможности:"
+        - "&7&l • &fПрефикс в табе и чате &7&n[Игрок]&7 %player_name%"
+        - " "
+        - "&7&l › &fТы можешь заприватить &71 регион "
+        - "&7&l › &fМаксимальный приват &735.000 блоков "
+        - "&7&l › &fТы можешь поставить &72 точки дома "
+        - "&7&l › &fТы можешь выставить на аукцион &73 предмета "
+        - "&7&l › &fМаксимальное время АФК &75 минут "
+        - "&7&l › &fЗадержка на телепорт &77 секунд "
+        - " "
+        - "&e▶ Сайт доната: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "water":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+    slot: 11
+    amount: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&9&n[Вождь Воды]&f — от &8&m39&f &3&n&l19&f р." 
+    lore:
+        - "&9◜ &fТип доната: &7Обычный"
+        - "&9◟ &fДаёт &95%&f приемущества над игроками"
+        - " "
+        - "&3&lКоманды:"
+        - "&9&l › &fКоманды привилегий &3ниже"
+        - "&9&l › &fНабор Вождя Воды — &3/kits "
+        - "&9&l › &fНовый параметр дуэлей — &3/duel (ник)"
+        - "&9&l › &fУзнать время до падения кометы — &3/comet time"
+        - "&9&l › &fВыделяющиеся титулы &9Пакку &fи &9Корра&f — &3/titles"
+        - " "
+        - "&3&lСтихии:"
+        - "&9&l › &fСтихии привилегий &3ниже "
+        - "&9&l › &fДоступ к стихии &3Воды "
+        - "&9&l › &fДоступ к стихии &3Растений "
+        - " "
+        - "&3&lВозможности:"
+        - "&9 • &fПрефикс в табе и чате &9&n[Вождь Воды]&3 %player_name%"
+        - " "
+        - "&9&l › &fТы можешь заприватить &32 региона "
+        - "&9&l › &fМаксимальный приват &340.000 блоков "
+        - "&9&l › &fТы можешь поставить &33 точки дома "
+        - "&9&l › &fТы можешь выставить на аукцион &35 предметов "
+        - "&9&l › &fМаксимальное время АФК &320 минут "
+        - "&9&l › &fЗадержка на телепорт &35 секунд "
+        - " "
+        - " &9&l◆ Цена:"
+        - "     &f30 дней&f – &8&m39&f &3&l19&f р."
+        - "     &f90 дней&f – &8&m79&f &3&l49&f р."
+        - "     &fНавсегда&f – &8&m109&f &3&l79&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "chi":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhiZThhYmQ2NmQwOWE1OGNlMTJkMzc3NTQ0ZDcyNmQyNWNhZDdlOTc5ZThjMjQ4MTg2NmJlOTRkM2IzMmYifX19
+    slot: 12
+    priority: 1
+    amount: 2
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&n[Циблокер]&f — от &8&m99&f &9&n&l79&f р." 
+    lore:
+        - "&b◜ &fТип доната: &7Обычный"
+        - "&b◟ &fДаёт &b9%&f приемущества над игроками"
+        - " "
+        - "&9&lКоманды:"
+        - "&b&l › &fКоманды привилегий &9ниже"
+        - "&b&l › &fНабор Циблокера — &9/kits "
+        - "&b&l › &fПортативный верстак — &9/craft "
+        - "&b&l › &fСмотреть чужую статистику — &9/duel stats (ник) "
+        - "&b&l › &fВыделяющийся титул &bАмон&f — &9/titles"
+        - " "
+        - "&9&lСтихии:"
+        - "&b&l › &fСтихии привилегий &9ниже "
+        - "&b&l › &fДоступ к стихии &9Ци "
+        - " "
+        - "&9&lВозможности:"
+        - "&b • &fПрефикс в табе и чате &b&n[Циблокер]&9 %player_name%"
+        - " "
+        - "&b&l › &fТы можешь заприватить &92 региона "
+        - "&b&l › &fМаксимальный приват &945.000 блоков "
+        - "&b&l › &fТы можешь поставить &93 точки дома "
+        - "&b&l › &fТы можешь выставить на аукцион &96 предметов "
+        - "&b&l › &fТы можешь создать &92 сборки стихий "
+        - "&b&l › &fДоход с убийств увеличен на &910% "
+        - "&b&l › &fМаксимальное время АФК &925 минут "
+        - "&b&l › &fЗадержка на телепорт &95 секунд "
+        - " "
+        - " &b&l◆ Цена:"
+        - "     &f30 дней&f – &8&m99&f &9&l79&f р."
+        - "     &f90 дней&f – &8&m149&f &9&l109&f р."
+        - "     &fНавсегда&f – &8&m199&f &9&l149&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "earth":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+    slot: 13
+    priority: 1
+    amount: 3
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&2&n[Царь Земли]&f — от &8&m129&f &a&n&l89&f р." 
+    lore:
+        - "&2◜ &fТип доната: &7Обычный"
+        - "&2◟ &fДаёт &213%&f приемущества над игроками"
+        - " "
+        - "&a&lКоманды:"
+        - "&2&l › &fКоманды привилегий &aниже"
+        - "&2&l › &fНабор Царя Земли — &a/kits "
+        - "&2&l › &fДальнее РТП — &a/rtp far "
+        - "&2&l › &fПоставить личное время  — &a/ptime (day,night,sunset) "
+        - "&2&l › &fНадеть предмет на голову — &a/hat "
+        - "&2&l › &fДоп. ежедневная награда — &a/reward "
+        - "&2&l › &fВыделяющиеся титулы &2Тоф &fи &2Буми&f — &a/titles"
+        - " "
+        - "&a&lСтихии:"
+        - "&2&l › &fСтихии привилегий &aниже "
+        - "&2&l › &fДоступ к стихии &aЗемли "
+        - "&2&l › &fДоступ к стихии &aМеталла "
+        - " "
+        - "&a&lВозможности:"
+        - "&2 • &fПрефикс в табе и чате &2&n[Царь Земли]&a %player_name%"
+        - " "
+        - "&2&l › &fТы можешь заприватить &a2 региона "
+        - "&2&l › &fМаксимальный приват &a50.000 блоков "
+        - "&2&l › &fТы можешь поставить &a3 точки дома "
+        - "&2&l › &fТы можешь выставить на аукцион &a7 предметов "
+        - "&2&l › &fТы можешь создать &a3 сборки стихий "
+        - "&2&l › &fДоход с убийств увеличен на &a20% "
+        - "&2&l › &fМаксимальное время АФК &a30 минут "
+        - "&2&l › &fЗадержка на телепорт &a4 секунды "
+        - " "
+        - " &2&l◆ Цена:"
+        - "     &f30 дней&f – &8&m129&f &a&l89&f р."
+        - "     &f90 дней&f – &8&m249&f &a&l149&f р."
+        - "     &fНавсегда&f – &8&m299&f &a&l190&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "air":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+    slot: 14
+    priority: 1
+    amount: 4
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&n[Сенсей Воздуха]&f — от &8&m179&f &7&n&l129&f р." 
+    lore:
+        - "&f◜ &fТип доната: &7Обычный"
+        - "&f◟ &fДаёт &f19%&f приемущества над игроками"
+        - " "
+        - "&7&lКоманды:"
+        - "&f&l › &fКоманды привилегий &7ниже"
+        - "&f&l › &fНабор Сенсея Воздуха — &7/kits "
+        - "&f&l › &fНовый параметр дуэлей — &7/duel (ник) "
+        - "&f&l › &fУлучшенный набор в &7Битве Стихий (18:00 МСК) "
+        - "&f&l › &fВозможность сделать — &7/suicide "
+        - "&f&l › &fПереименовать вещь в руке — &7/setname "
+        - "&f&l › &fДобавить описание к вещи в руке — &7/setlore "
+        - "&f&l › &fУзнать идентификатор предмета — &7/itemdb "
+        - "&f&l › &fВыделяющиеся титулы &fАппа &fи &fТензин&f — &7/titles"
+        - " "
+        - "&7&lСтихии:"
+        - "&f&l › &fСтихии привилегий &7ниже "
+        - "&f&l › &fДоступ к стихии &7Воздуха "
+        - "&f&l › &fДоступ к стихии &7Звука "
+        - " "
+        - "&7&lВозможности:"
+        - "&f • &fПрефикс в табе и чате &f&n[Сенсей Воздуха]&7 %player_name%"
+        - " "
+        - "&f&l › &fТы можешь заприватить &72 региона "
+        - "&f&l › &fМаксимальный приват &755.000 блоков "
+        - "&f&l › &fТы можешь поставить &74 точки дома "
+        - "&f&l › &fТы можешь выставить на аукцион &78 предметов "
+        - "&f&l › &fТы можешь создать &73 сборки стихий "
+        - "&f&l › &fДоход с убийств увеличен на &730% "
+        - "&f&l › &fМаксимальное время АФК &735 минут "
+        - "&f&l › &fЗадержка на телепорт &74 секунды "
+        - " "
+        - " &f&l◆ Цена:"
+        - "     &f30 дней&f – &8&m179&f &7&l129&f р."
+        - "     &f90 дней&f – &8&m299&f &7&l190&f р."
+        - "     &fНавсегда&f – &8&m399&f &7&l290&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "lava":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhNWExZTY5YjRmODEwNTYyNTc1MmJjZWUyNTM0MDY2NGIwODlmYTFiMmY1MjdmYTkxNDNkOTA2NmE3YWFkMiJ9fX0=
+    slot: 15
+    priority: 1
+    amount: 5
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&6&n[Маг Лавы]&f — от &8&m299&f &a&n&l190&f р."
+    lore:
+        - "&6◜ &fТип доната: &6Редкий"
+        - "&6◟ &fДаёт &627%&f приемущества над игроками"
+        - " "
+        - "&a&lКоманды:"
+        - "&6&l › &fКоманды привилегий &aниже"
+        - "&6&l › &fНабор Мага Лавы — &a/kits "
+        - "&6&l › &fCделать личную погоду — &a/pweather (sun/storm/clear) "
+        - "&6&l › &fОчистить свой инвентарь — &a/ci "
+        - "&6&l › &fПортативная наковальня — &a/anvil "
+        - "&6&l › &fСделать своё название сборкам — &a/b bind"
+        - "&6&l › &fСделать своё описание сборкам — &a/b bind"
+        - "&6&l › &fВыделяющиеся титулы &6Болин &fи &6Газан&f — &a/titles "
+        - " "
+        - "&a&lСтихии:"
+        - "&6&l › &fСтихии привилегий &aниже "
+        - "&6&l › &fДоступ к стихии &aЛавы "
+        - " "
+        - "&a&lВозможности:"
+        - "&6 • &fПрефикс в табе и чате &6&n[Маг Лавы]&a %player_name%"
+        - " "
+        - "&6&l › &fТы можешь заприватить &a3 региона "
+        - "&6&l › &fМаксимальный приват &a60.000 блоков "
+        - "&6&l › &fТы можешь поставить &a4 точки дома "
+        - "&6&l › &fТы можешь выставить на аукцион &a10 предметов "
+        - "&6&l › &fТы можешь создать &a4 сборки стихий "
+        - "&6&l › &fДоход с убийств увеличен на &a40% "
+        - "&6&l › &fМаксимальное время АФК &a40 минут "
+        - "&6&l › &fЗадержка на телепорт &a3 секунды "
+        - " "
+        - " &6&l◆ Цена:"
+        - "     &f30 дней&f – &8&m299&f &a&l190&f р."
+        - "     &f90 дней&f – &8&m399&f &a&l290&f р."
+        - "     &fНавсегда&f – &8&m599&f &a&l390&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "fire":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxNzkzM2M0MGZiZjkzNmFhOTI4ODUxM2VmZTE5YmRhNDYwMWVmYzBlNGVjYWQyZTAyM2IwYzFkMjg0NDRiIn19fQ==
+    slot: 16
+    priority: 1
+    amount: 6
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&n[Лорд Огня]&f — от &8&m399&f &e&n&l290&f р."
+    lore:
+        - "&c◜ &fТип доната: &6Редкий"
+        - "&c◟ &fДаёт &c35%&f приемущества над игроками"
+        - " "
+        - "&e&lКоманды:"
+        - "&c&l › &fКоманды привилегий &eниже"
+        - "&c&l › &fНовый параметр дуэлей — &e/duel (ник) "
+        - "&c&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) "
+        - "&c&l › &fНабор Лорда Огня — &e/kits "
+        - "&c&l › &fПоставить варп — &e/setwarp "
+        - "&c&l › &fУдалить свой варп — &e/delwarp "
+        - "&c&l › &fСписок своих варпов — &e/warpmylist "
+        - "&c&l › &fПортативный эндер-сундук — &e/ec"
+        - "&c&l › &fПосмотреть когда игрок был онлайн — &e/seen"
+        - "&c&l › &fВыделяющиеся титулы &cЗуко &fи &cОзай&f — &e/titles"
+        - " "
+        - "&e&lСтихии:"
+        - "&c&l › &fСтихии привилегий &eниже "
+        - "&c&l › &fДоступ к стихии &eОгня "
+        - "&c&l › &fДоступ к стихии &eМолнии "
+        - "&c&l › &fДоступ к &eспособностям Лорда Огня "
+        - " "
+        - "&e&lВозможности:"
+        - "&c • &fПрефикс в табе и чате &c&n[Лорд Огня]&e %player_name%"
+        - "&c • &fМожно зайти на &eзаполненный сервер "
+        - " "
+        - "&c&l › &fТы можешь заприватить &e3 региона "
+        - "&c&l › &fМаксимальный приват &e65.000 блоков "
+        - "&c&l › &fТы можешь поставить &e5 точки дома "
+        - "&c&l › &fТы можешь выставить на аукцион &e11 предметов "
+        - "&c&l › &fТы можешь поставить &e1 варп "
+        - "&c&l › &fТы можешь создать &e5 сборки стихий "
+        - "&c&l › &fТы можешь купить &e2 питомца "
+        - "&c&l › &fДоход с убийств увеличен на &e50% "
+        - "&c&l › &fМаксимальное время АФК &e50 минут "
+        - "&c&l › &fЗадержка на телепорт &e3 секунды "
+        - " "
+        - " &c&l◆ Цена:"
+        - "     &f30 дней&f – &8&m399&f &e&l290&f р."
+        - "     &f90 дней&f – &8&m599&f &e&l390&f р."
+        - "     &fНавсегда&f – &8&m799&f &e&l490&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "blood":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJmMzQ3NTI0N2VkMTNkN2VlNjQwODFhMmMwNzFkNjJkMzc4ZTY3ZjljNTM5NjQyNDRkYTVjZDNlOGNhY2FmIn19fQ==
+    slot: 20
+    priority: 1
+    amount: 7
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&4&n[Маг Крови]&f — от &8&m499&f &c&n&l349&f р."
+    lore:
+        - "&4◜ &fТип доната: &6Редкий"
+        - "&4◟ &fДаёт &443%&f приемущества над игроками"
+        - " "
+        - "&c&lКоманды:"
+        - "&4&l › &fКоманды привилегий &cниже"
+        - "&4&l › &fДоступ к мини-питомцам — &c/petshop "
+        - "&4&l › &fУлучшенный набор в &cБитве Стихий (18:00 МСК) "
+        - "&4&l › &fНабор Мага Крови — &c/kits "
+        - "&4&l › &fПосмотреть эндер-сундук игрока — &c/ec (ник) "
+        - "&4&l › &fСкопировать способности игрока — &c/b copy (ник) "
+        - "&4&l › &fОтключить телепортации к себе — &c/tptoggle "
+        - "&4&l › &fУзнать идентификатор предмета — &c/dura"
+        - "&4&l › &fУзнать высоту над уровнем моря — &c/depth"
+        - "&4&l › &fВыделяющиеся титулы &4&lХама &fи &4&lЯкон&f — &c/titles"
+        - " "
+        - "&c&lСтихии:"
+        - "&4&l › &fСтихии привилегий &cниже "
+        - "&4&l › &fДоступ к стихии &cКрови "
+        - " "
+        - "&c&lВозможности:"
+        - "&4 • &fПрефикс в табе и чате &4&n[Маг Крови]&c %player_name%"
+        - "&4 • &fОповещение при входе на сервер "
+        - "&4 • &fМожно зайти на &cзаполненный сервер "
+        - " "
+        - "&4&l › &fТы можешь заприватить &c3 региона "
+        - "&4&l › &fМаксимальный приват &c75.000 блоков "
+        - "&4&l › &fТы можешь поставить &c5 точек дома "
+        - "&4&l › &fТы можешь выставить на аукцион &c12 предметов "
+        - "&4&l › &fТы можешь поставить &c1 варп "
+        - "&4&l › &fТы можешь создать &c6 сборок стихий "
+        - "&4&l › &fТы можешь купить &c3 питомца "
+        - "&4&l › &fДоход с убийств увеличен на &c60% "
+        - "&4&l › &fМаксимальное время АФК &c60 минут "
+        - "&4&l › &fЗадержка на телепорт &c2 секунды "
+        - " "
+        - " &4&l◆ Цена:"
+        - "     &f30 дней&f – &8&m499&f &c&l349&f р."
+        - "     &f90 дней&f – &8&m799&f &c&l490&f р."
+        - "     &fНавсегда&f – &8&m1199&f &c&l749&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "avatar":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc0MDBlYTE5ZGJkODRmNzVjMzlhZDY4MjNhYzRlZjc4NmYzOWY0OGZjNmY4NDYwMjM2NmFjMjliODM3NDIyIn19fQ==
+    slot: 21
+    priority: 1
+    amount: 8
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&n[Аватар]&f — от &8&m899&f &6&n&l649&f р."
+    lore:
+        - "&b◜ &fТип доната: &5Эпический"
+        - "&b◟ &fДаёт &b55%&f приемущества над игроками"
+        - " "
+        - "&6&lКоманды:"
+        - "&b&l › &fКоманды привилегий &6ниже"
+        - "&b&l › &fНовый параметр дуэлей — &6/duel (ник) "
+        - "&b&l › &fУлучшенный набор в &6Битве Стихий (18:00 МСК) "
+        - "&b&l › &fНабор Аватара — &6/kits "
+        - "&b&l › &fCелать питомцу разноцветное имя — &6/petname "
+        - "&b&l › &fТелепортация к месту смерти — &6/back "
+        - "&b&l › &fРТП к игрокам — &6/rtp near "
+        - "&b&l › &fПолучить голову игрока — &6/skull"
+        - "&b&l › &fПортативная мусорка — &6/trash"
+        - "&b&l › &fОтредактировать книгу — &6/book"
+        - "&b&l › &fОткрытие шалкера в руках — &6Shift + ПКМ "
+        - "&b&l › &fВыделяющиеся титулы &b&lАанг &fи &b&lРоку&f — &6/titles"
+        - " "
+        - "&6&lСтихии:"
+        - "&b&l › &fСтихии привилегий &6ниже "
+        - "&b&l › &fДоступ к &6способностям Аватара "
+        - " "
+        - "&6&lВозможности:"
+        - "&b • &fПрефикс в табе и чате &b&n[Аватар]&6 %player_name%"
+        - "&b • &fОповещение при входе на сервер "
+        - "&b • &fМожно зайти на &6заполненный сервер "
+        - " "
+        - "&b&l › &fТы можешь заприватить &64 региона "
+        - "&b&l › &fМаксимальный приват &6100.000 блоков "
+        - "&b&l › &fТы можешь поставить &66 точек дома "
+        - "&b&l › &fТы можешь выставить на аукцион &613 предметов "
+        - "&b&l › &fТы можешь поставить &62 варпа "
+        - "&b&l › &fТы можешь создать &67 сборок стихий "
+        - "&b&l › &fТы можешь купить &63 питомца "
+        - "&b&l › &fДоход с убийств увеличен на &670% "
+        - "&b&l › &fМаксимальное время АФК &680 минут "
+        - "&b&l › &fЗадержка на телепорт &62 секунды "
+        - " "
+        - " &b&l◆ Цена:"
+        - "     &f30 дней&f – &8&m899&f &6&l649&f р."
+        - "     &f90 дней&f – &8&m1399&f &6&l890&f р."
+        - "     &fНавсегда&f – &8&m1999&f &6&l1190&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "light":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0=
+    slot: 22
+    priority: 1
+    amount: 9
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&n[Дух Света]&f — от &8&m1299&f &e&n&l749&f р."
+    lore:
+        - "&a◜ &fТип доната: &cМифический"
+        - "&a◟ &fДаёт &a62%&f приемущества над игроками"
+        - " "
+        - "&e&lКоманды:"
+        - "&a&l › &fКоманды привилегий &eниже"
+        - "&a&l › &fДоступ к уникальным питомцам — &e/petshop"
+        - "&a&l › &fПосмотреть инвентарь игрока — &e/invsee (ник)"
+        - "&a&l › &fНабор Духа Света — &e/kits "
+        - "&a&l › &fАвтопринятие запросов на тп — &e/tpauto (работает в PVP)"
+        - "&a&l › &fДоп. ежедневная награда — &e/reward "
+        - "&a&l › &fВыделяющийся титул &a&lРава&f — &e/titles"
+        - " "
+        - "&e&lСтихии:"
+        - "&a&l › &fСтихии привилегий &eниже "
+        - "&a&l › &fДоступ к стихии &eДуха Света "
+        - " "
+        - "&e&lВозможности:"
+        - "&a • &fПрефикс в табе и чате &a&n[Дух Света]&e %player_name%"
+        - "&a • &fОповещение при входе на сервер "
+        - "&a • &fМожно зайти на &eзаполненный сервер "
+        - " "
+        - "&a&l › &fТы можешь заприватить &e5 регионов "
+        - "&a&l › &fМаксимальный приват &e125.000 блоков "
+        - "&a&l › &fТы можешь поставить &e7 точек дома "
+        - "&a&l › &fТы можешь выставить на аукцион &e14 предметов "
+        - "&a&l › &fТы можешь поставить &e3 варпа "
+        - "&a&l › &fТы можешь создать &e8 сборок стихий "
+        - "&a&l › &fТы можешь купить &e5 питомцев "
+        - "&a&l › &fДоход с убийств увеличен на &e80% "
+        - "&a&l › &fМаксимальное время АФК &e100 минут "
+        - "&a&l › &fЗадержка на телепорт &e1 секунда "
+        - " "
+        - " &a&l◆ Цена:"
+        - "     &f30 дней&f – &8&m1299&f &e&l749&f р."
+        - "     &f90 дней&f – &8&m1799&f &e&l990&f р."
+        - "     &fНавсегда&f – &8&m2499&f &e&l1390&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "dark":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4Y2ZhZmE1ZjAzZjhhZWYwNDJhMTQzNzk5ZTk2NDM0MmRmNzZiN2MxZWI0NjFmNjE4ZTM5OGY4NGE5OWE2MyJ9fX0=
+    slot: 23
+    priority: 1
+    amount: 10
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&0&n[Дух Тьмы]&f - от &m1499&f &8&n&l1090&f р."
+    lore:
+        - "&0◜ &fТип доната: &cМифический"
+        - "&0◟ &fДаёт &875%&f приемущества над игроками"
+        - " "
+        - "&7&lКоманды:"
+        - "&0&l › &fКоманды привилегий &8ниже"
+        - "&0&l › &fНовый параметр дуэлей — &8/duel (ник) "
+        - "&0&l › &fУлучшенный набор в &8Битве Стихий (18:00 МСК) "
+        - "&0&l › &fНабор Духа Тьмы — &8/kits "
+        - "&0&l › &fЛетать без ограничений — &8/fly "
+        - "&0&l › &fНайти игроков по близости — &8/near "
+        - "&0&l › &fВыделяющийся титул &0&lВату&f — &8/titles"
+        - " "
+        - "&7&lСтихии:"
+        - "&0&l › &fСтихии привилегий &8ниже "
+        - "&0&l › &fДоступ к стихии &8Духа Тьмы "
+        - " "
+        - "&7&lВозможности:"
+        - "&0 • &fПрефикс в табе и чате &0&n[Дух Тьмы]&8 %player_name%"
+        - "&0 • &fОповещение при входе на сервер "
+        - "&0 • &fМожно зайти на &8заполненный сервер "
+        - " "
+        - "&0&l › &fТы можешь заприватить &86 регионов "
+        - "&0&l › &fМаксимальный приват &8150.000 блоков "
+        - "&0&l › &fТы можешь поставить &88 точек дома "
+        - "&0&l › &fТы можешь выставить на аукцион &815 предметов "
+        - "&0&l › &fТы можешь поставить &84 варпа "
+        - "&0&l › &fТы можешь создать &89 сборок стихий "
+        - "&0&l › &fТы можешь купить &88 питомцев "
+        - "&0&l › &fДоход с убийств увеличен на &890% "
+        - "&0&l › &fМаксимальное время АФК &8175 минут "
+        - "&0&l › &fЗадержка на телепорт &81 секунда "
+        - " "
+        - " &8&l◆ Цена:"
+        - "     &f30 дней&f – &8&m1499&f &7&l1090&f р."
+        - "     &f90 дней&f – &8&m2999&f &7&l1990&f р."
+        - "     &fНавсегда&f – &8&m3999&f &7&l2900&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "great":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDFiOTUzYzg4ODU5NGE1N2EzNzY1YjA4YjU5NzIxNTcyNmM2NTkwYTJmNzMwZjA0N2NiOTU1YTI5ZmRmYWI2In19fQ==
+    slot: 24
+    priority: 1
+    amount: 11
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&n[Великий]&f — от &8&m2999&f &b&n&l1790&f р."
+    lore:
+        - "&c◜ &fТип доната: &dЛегендарный"
+        - "&c◟ &fДаёт &c84%&f приемущества над игроками"
+        - " "
+        - "&b&lКоманды:"
+        - "&c&l › &fКоманды привилегий &bниже"
+        - "&c&l › &fДоступ к питомцу Иссушитель — &b/petshop"
+        - "&c&l › &fНовый параметр дуэлей — &b/duel (ник) "
+        - "&c&l › &fУлучшенный набор в &bБитве Стихий (18:00 МСК) "
+        - "&c&l › &fНабор Великого  — &b/kits "
+        - "&c&l › &fВыдать стихию игроку — &b/element grant (ник) "
+        - "&c&l › &fВосстановить голод — &b/feed "
+        - "&c&l › &fПочинить любую вещь — &b/repair (КД 30 минут) "
+        - "&c&l › &fНаписать в чат &nподчёркнутым&f — &b&&bnТекст"
+        - "&c&l › &fНаписать в чат &lжирным&f — &b&&blТекст"
+        - "&c&l › &fНаписать в чат &mзачёркнутым&f — &b&&bmТекст"
+        - "&c&l › &f&bДоступ к флагу в регионе — &cdangerous-magic "
+        - "&c&l › &f&b/rg flag [название РГ] dangerous-magic allow "
+        - "&c&l › &f&bФлаг даёт доступ использовать магию в рг каждому! "
+        - "&c&l › &fВыделяющийся титул &d&lМОМО&f — &b/titles"
+        - " "
+        - "&b&lСтихии:"
+        - "&c&l › &fСтихии привилегий &bниже "
+        - "&c&l › &fДоступ к стихии &bЭнергии "
+        - " "
+        - "&b&lВозможности:"
+        - "&c • &fПрефикс в табе и чате &c&n[Великий]&b %player_name%"
+        - "&c • &fОповещение при входе на сервер "
+        - "&c • &fМожно зайти на &bзаполненный сервер "
+        - " "
+        - "&c&l › &fТы можешь заприватить &b8 регионов "
+        - "&c&l › &fМаксимальный приват &b200.000 блоков "
+        - "&c&l › &fТы можешь поставить &b10 точек дома "
+        - "&c&l › &fТы можешь выставить на аукцион &b20 предметов "
+        - "&c&l › &fТы можешь поставить &b6 варпов "
+        - "&c&l › &fТы можешь создать &b9 сборок стихий "
+        - "&c&l › &fТы можешь купить &b12 питомцев "
+        - "&c&l › &fДоход с убийств увеличен на &b100% "
+        - "&c&l › &fМаксимальное время АФК &b350 минут "
+        - "&c&l › &fЗадержка на телепорт &b0 секунд "
+        - "&c&l › &fСтихию можно выдать максимум &b4 игрокам "
+        - " "
+        - " &c&l◆ Цена:"
+        - "     &f30 дней&f – &8&m2999&f &b&l1990&f р."
+        - "     &f90 дней&f – &8&m3999&f &b&l2890&f р."
+        - "     &fНавсегда&f – &8&m5999&f &b&l3900&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "theruler":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+    slot: 31
+    priority: 1
+    amount: 12
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&4&n[Властитель]&f — от &8&m4990&f &e&n&l2990&f р."
+    lore:
+        - "&4◜ &fТип доната: &dЛегендарный"
+        - "&4◟ &fДаёт &4100%&f приемущества над игроками"
+        - " "
+        - "&e&lКоманды:"
+        - "&4&l › &fКоманды привилегий &eниже"
+        - "&4&l › &fУлучшенный набор в &eБитве Стихий (18:00 МСК) "
+        - "&4&l › &fНабор Властителя — &e/kits "
+        - "&4&l › &fВыдать донат игроку — &e/donate grant (ник) "
+        - "&4&l › &fПочинить все вещи в инвентаре — &e/repair all (КД 60 минут) "
+        - "&4&l › &fСекретный чат Властителей — &e/cr "
+        - "&4&l › &fНакормить другого игрока — &e/feed (ник) "
+        - "&4&l › &fСлежка за личными сообщениями игроков — &e/socialspy "
+        - "&4&l › &fСделать фейковый ник — &e/nick (ник) "
+        - "&4&l › &fОтключить фейковый ник — &e/nick off "
+        - "&4&l › &fУзнать твинки игрока — &e/alts (ник)"
+        - "&4&l › &fСделать объявление на весь сервер — &e/bca (объявление)"
+        - "&4&l › &fВыделяющиеся титулы &4&lВЛАСТЬ&f, &e&lГОСПОДИН&f и &d&lДЕСПОТ&f — &e/titles"
+        - " "
+        - "&e&lСтихии:"
+        - "&4&l › &fСтихии привилегий &eниже "
+        - "&4&l › &fДоступ к &eулучшенным способностям Властителя "
+        - " "
+        - "&e&lВозможности:"
+        - "&4 • &fПрефикс в табе и чате &4&n[Властитель]&e %player_name%"
+        - "&4 • &fОповещение при входе на сервер "
+        - "&4 • &fМожно зайти на &eзаполненный сервер "
+        - "&4 • &fЕсли тебя убьют, с тебя &eне выпадут монеты"
+        - "&4 • &fНету задержки на &eчат, клан-чат и ЛС"
+        - " "
+        - "&4&l › &fТы можешь заприватить &e100 регионов "
+        - "&4&l › &fМаксимальный приват &e500.000 блоков "
+        - "&4&l › &fТы можешь поставить &e100 точек дома "
+        - "&4&l › &fТы можешь выставить на аукцион &e100 предметов "
+        - "&4&l › &fТы можешь поставить &e100 варпов "
+        - "&4&l › &fТы можешь создать &e9 сборок стихий "
+        - "&4&l › &fТы можешь купить &e20 питомцев "
+        - "&4&l › &fДоход с убийств увеличен на &e150% "
+        - "&4&l › &fМаксимальное время АФК &eнеограниченно "
+        - "&4&l › &fЗадержка на телепорт &e0 секунд "
+        - "&4&l › &fСтихию можно выдать максимум &e10 игрокам "
+        - "&4&l › &fДонат можно выдать максимум &e2 игрокам "
+        - " "
+        - " &4&l◆ Цена:"
+        - "     &f30 дней&f – &8&m4999&f &e&l2890&f р."
+        - "     &f90 дней&f – &8&m9999&f &e&l6490&f р."
+        - "     &fНавсегда&f – &8&m13999&f &e&l8900&f р."
+        - " "
+        - "&e▶ Сайт покупки: &l&nEcDonate.ru&f "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "loza36":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMGI3YTY3MDg3ZGE4ODRhMjVmYzU0N2VlMWJhM2Q5YmRjYmY3MjZiZGE2ZGViNzc0NGM2YzUyYzI2NGEifX19
+    slot: 50
+    priority: 1
+    update: true
+    enchantments:
+      - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lОСОБЕННОСТИ ДОНАТОВ"
+    lore:
+        - " "
+        - "&b  ▪ &fПри покупке привилегии ты получаешь все "
+        - "&b    &fвозможности и стихии привилегий ниже. "
+        - " "
+        - "&b  ▪ &fУ нас работает &bдоплата&f для привилегий. "
+        - " "
+        - "&b  ▪ &fПривилегии остаются&f после вайпов. "
+        - " "
+        - "&b  ▪ &fДонат приходит в течении &b15 секунд&f после оплаты. "
+        - " "
+        - "&e▶ Кликни, чтобы получить ссылку на сайт. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "testdonate":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg2ZDcxOWJlZGZlMzdlM2Q3NWM1NzIzZDc1ZTUwN2Y4ZDI0Nzg2MjViZDc4YjMxZjQyMjM0ZDFkNTE2NzZlYyJ9fX0=
+    slot: 49
+    priority: 1
+    update: true
+    enchantments:
+      - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&a&lИСПЫТАТЬ ДОНАТ БЕСПЛАТНО"
+    lore:
+        - "&fСтрашно, что донат, который хочешь"
+        - "&fкупить, может &cне понравиться&f?"
+        - " "
+        - "&fИли просто хочешь &eопробовать&f"
+        - "&fего перед покупкой?"
+        - " "
+        - "&7▶ Кликни, чтобы испытать любой донат бесплатно. "
+    left_click_commands:
+      - '[player] test donate'
+  "feed1":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &ezabfam"
+        - "&7║ &fКупил донат: &c&n[Великий]"
+        - "&7║ &fОценка: &a5.0"
+        - "&7║ &fЧаще всего играет: &bГриферский №1"
+        - " "
+        - "&f «с этим донатом ты можешь убивать"
+        - "&f любых игроков как мух…ОНА ТОП»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока zabfam — &b&l&nhttps://clck.ru/3Crfhz&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed2":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eALTACCOUNT"
+        - "&7║ &fКупил донат: &b&n[Аватар]"
+        - "&7║ &fОценка: &64.9"
+        - "&7║ &fЧаще всего играет: &bГриферский №3"
+        - " "
+        - "&f «Насчёт впечатлений я был в дичайшем"
+        - "&f восторге от покупки… рекомендую»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока ALTACCOUNT — &b&l&nhttps://clck.ru/3CrgDt&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed3":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eQSERF3"
+        - "&7║ &fКупил донат: &c&n[Великий]"
+        - "&7║ &fОценка: &64.6"
+        - "&7║ &fЧаще всего играет: &bГриферский №5 "
+        - " "
+        - "&f «Донат решил мои проблемы с ресами, деньгами, "
+        - "&f вниманием игроков, преимуществом в боях.»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока QSERF3 — &b&l&nhttps://clck.ru/3CrgEa&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed4":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eDimasic000001"
+        - "&7║ &fКупил донат: &a&n[Дух Света]"
+        - "&7║ &fОценка: &64.8"
+        - "&7║ &fЧаще всего играет: &bГриферский №2"
+        - " "
+        - "&f «я выделил способность lightbeam, очень "
+        - "&f сильная которая сносит всех на пвп» "
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока Dimasic000001 — &b&l&nhttps://clck.ru/3CrgEu&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed5":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eZamiminskaeML"
+        - "&7║ &fКупил донат: &6&n1 Кейс с донатом"
+        - "&7║ &fОценка: &a5.0"
+        - "&7║ &fЧаще всего играет: &bГриферский №1"
+        - " "
+        - "&f «Я купил донат кейс из которого мне выпал "
+        - "&f аватар меня трясло от радости. "
+        - "&f ВСЕМ СОВЕТУЮ!!!» "
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока ZamiminskaeML — &b&l&nhttps://clck.ru/3CrgF9&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed6":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eDevDark"
+        - "&7║ &fКупил донат: &4&n[Властитель]"
+        - "&7║ &fОценка: &a5.0"
+        - "&7║ &fЧаще всего играет: &bГриферский №1"
+        - " "
+        - "&f «Это лучший выбор для тех, кто хочет "
+        - "&f получить максимум возможностей на сервере.»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока DevDark — &b&l&nhttps://clck.ru/3CrgFR&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed7":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eTheFireZone"
+        - "&7║ &fКупил донат: &b&n[Циблокер]"
+        - "&7║ &fОценка: &64.8"
+        - "&7║ &fЧаще всего играет: &bГриферский №1"
+        - " "
+        - "&f «после покупки доната дела пошли в гору…"
+        - "&f не жалею что заданатил сюда.»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать его полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока TheFireZone — &b&l&nhttps://clck.ru/3CrgFc&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed8":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lОТЗЫВ ОТ ИГРОКА"
+    lore:
+        - " "
+        - "&7║ &fИгрок: &eEme1ia"
+        - "&7║ &fКупила донат: &a&n[Дух Света]"
+        - "&7║ &fОценка: &a5.0"
+        - "&7║ &fЧаще всего играет: &bГриферский №4"
+        - " "
+        - "&f «Когда я начала тестировать способности, "
+        - "&f я ощутила чувство... Какой-то могущественности...»"
+        - " "
+        - "&e▶ Кликни, чтобы прочитать её полный отзыв в Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзыв игрока Eme1ia — &b&l&nhttps://clck.ru/3CrgGA&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "feed9":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&b&lПОСМОТРЕТЬ ДРУГИЕ ОТЗЫВЫ"
+    lore:
+        - " "
+        - "&fВ нашем дискорде уже более"
+        - "&b200+ отзывов&f от игроков!"
+        - " "
+        - "&fЛюбой игрок там может оставить"
+        - "&fсвой отзыв на купленный донат!"
+        - " "
+        - "&e▶ Кликни, чтобы перейти в наш Discord. "
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fОтзывы в Discord — &b&l&ndiscord.gg/vUDskNs37J&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 36
+        - 46
+        - 44
+        - 52
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&lEcDonate.ru"
+    left_click_commands:
+      - '[message] &f'
+      - '[message] &f'
+      - '[message] &fСайт доната — &b&l&nEcDonate.ru&f     <-- &eКликни!'
+      - '[message] &f'
+      - '[message] &f'
+      - '[close]'
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Донатов"
+    left_click_commands:
+      - '[openguimenu] donate'

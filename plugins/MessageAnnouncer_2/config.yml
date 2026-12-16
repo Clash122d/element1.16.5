@@ -1,0 +1,584 @@
+# MessageAnnouncer v1.12.3 Main configuration
+announcer_enabled: true
+announcer_random: false
+announce_interval: 120
+sound:
+  enabled: false
+  sound_name: NOTE_PLING
+  volume: 10
+  pitch: 1
+interval_announcement_list:
+- q1
+- q43
+- q2
+- q3
+- q52
+- q4
+- q21
+- q5
+- q47
+- q6
+- q48
+- q39
+- q7
+- q8
+- q9
+- q22
+- q10
+- q11
+- q12
+- 45
+- q36
+- q13
+- q52
+- q14
+- q23
+- q15
+- q16
+- q17
+- q18
+- q35
+- q19
+- q20
+- q24
+- q26
+- q27
+- q34
+- q28
+- q29
+- q42
+- q30
+- q37
+- q38
+- q40
+- q25
+- q46
+- q47
+- q48
+- q53
+- q54
+announcements:
+  q1:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЧтобы &eотключить&f способности жми — &b&lShift + F"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q2:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПоявилась &eненужная&f вещица? Продай её на — &b&l/ah"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q3:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text":"&7║ &fХочешь &eбыть в курсе&f всех обновлений и изменений&f?","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text":"&7║ &fВступай в группу VK — &b&l&nvk.com/mcelement","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q4:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь &eвыделяться&f среди множеств других &eобычных&f игроков?"}'
+  - '{"text": "&7║ &fС новой &eпривилегией&f у тебя это &eполучится&f!"}'
+  - '{"text": "&7║ &fПиши — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q5:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fДля &eпривязки&f способностей пиши — &b&l/b"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q6:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fУвидел &eчитера&f или нарушителя?","clickEvent":{"action":"open_url","value":"hhttps://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fХочешь оставить жалобу на &eмодератора&f? ","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fПиши нам в VK — &b&l&nhttps://vk.com/mcelement","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q7:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПокупка &eдоната &fтолько на нашем сайте","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fУ нас есть только &eодин&f сайт","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fCайт — &b&n&lEcDonate.ru&b (кликни)","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q8:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &eДоминировать&f над врагами и противниками? &eЛегче простого&f!"}'
+  - '{"text": "&7║ &fНовые &eэпические стихии&f и &eкоманды&f помогут&f тебе!"}'
+  - '{"text": "&7║ &fПодробнее — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q9:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЧтобы &eкупить&f или &eпродать&f вещи, используй — &b&l/ah"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q10:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЗаходи &eна наш&f Discord — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q11:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПривилегию &eможно&f купить&f только","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fна нашем сайте — &b&n&lEcDonate.ru&b (кликни)","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q12:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь &eзавести&f себе &eпитомца&f который"}'
+  - '{"text": "&7║ &fпоможет в бою? Пиши — &b&l/pet"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q13:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЗаметил &eчитера&f? Хочешь &eпожаловаться&f на игрока?"}'
+  - '{"text": "&7║ &fПиши — &b&l/report (ник) (причина)"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q14:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНадоел &eигрок который пишет&f в личные сообщения?"}'
+  - '{"text": "&7║ &fКинь его в игнор! Команда — &b&l/ignore (ник)"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q15:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fС новой &eпривилегий&f тебе будет &eдоступно&f множество"}'
+  - '{"text": "&7║ &eпремиальных&f команд, возможностей&f и стихий&f."}'
+  - '{"text": "&7║ &fЭто будет &eвыделять&f тебя среди остальных &eигроков&f!"}'
+  - '{"text": "&7║ &fПиши — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q16:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНашёл какой-то &eбаг&f или &eнедоработку&f?","clickEvent":{"action":"open_url","value":"https://clck.ru/3EKuBD"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fСообщи об этом нам и &eполучи&f награду!","clickEvent":{"action":"open_url","value":"https://clck.ru/3EKuBD"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fНапиши в нашу форму — &b&l&nclck.ru/3EKuBD","clickEvent":{"action":"open_url","value":"https://clck.ru/3EKuBD"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q17:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь &eполучить новую&f стихию?"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q18:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПокупая &eлюбую&f привилегию, вы получаете абсолютно"}'
+  - '{"text": "&7║ &fвсе возможности, команды, способности и стихии"}'
+  - '{"text": "&7║ &fболее &eдешёвых&f привилегий. Пиши - &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q19:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь &eпонаблюдать &fза ходом дуэли друга?"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/spec (ник)"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q20:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fВыделись среди других игроков &eтитулом&f!"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/titles"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q21:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fВ Лавке Аватара можно &eприобрести&f"}'
+  - '{"text": "&7║ &fредкие вещи за &dЭлементы&f! Пиши — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q22:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНе забудь посмотреть &eуникальный&f ассортимент&f"}'
+  - '{"text": "&7║ &fтоваров Аватара! Команда — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q23:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &eПревосходная&f броня и инструменты, зачарования,"}'
+  - '{"text": "&7║ &fредкие ресурсы и &eмногое другое&f можно найти"}'
+  - '{"text": "&7║ &fв Лавке Аватара! Пиши — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q24:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЛавка Аватара: &eвсё что нужно&f для побед!&f"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q25:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fУ тебя есть свой активный &eYouTube канал&f?"}'
+  - '{"text": "&7║ &fТогда скорее &eотправляй заявку&f на Ютубера проекта!"}'
+  - '{"text": "&7║ &fСделай это в нашем Discord — &b&l&ndiscord.gg/AUsCaDUwTF","clickEvent":{"action":"open_url","value":"https://discord.gg/AUsCaDUwTF"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q26:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fВеликие могут &eвыдавать стихии&f всем игрокам!&f"}'
+  - '{"text": "&7║ &fКоманда — &b&l/element grant (ник)"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q27:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fВ Лавке Аватара есть &eсвитки&f дающие магические баффы!&f"}'
+  - '{"text": "&7║ &fПиши — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q28:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fКаждый один уровень зачарования &eЗащита&f на"}'
+  - '{"text": "&7║ &fброне, даёт Вам &e2,5%&f защиты от магии."}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q29:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fЗаглядывай в &eЛавку Аватара&f! Там есть &eТалисманы&f которые"}'
+  - '{"text": "&7║ &fдают постоянные баффы — &b&l/shop"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q30:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНа &eдуэлях&f есть Рейтинг и Лиги с &eвкусными&f наградами!"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/rating"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q31:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fИспользуй &eхэллоуинский промокод&f на скидку &e20% на сайте&f!&f","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fРаботает &eдо 4 ноября&f! Не упусти шанс &eвыгодно&f закупиться!","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fПромокод — &c&lSCARY24 &b&o(кликни сюда)","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q32:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fСейчас действует &eхэллоуинский промокод&f!&f","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &f&eСкидка 20%&f на всё! Успей использовать &eдо 4 ноября&f!","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fПромокод вводить на сайте — &c&lSCARY24 &b&o(кликни сюда)","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q33:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПроходи &eХэллоуинский Ивент&f с ценными наградами!"}'
+  - '{"text": "&7║ &fТелепортация — &b&l/warp halloween"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q34:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fДорогой игрок, если тебе &eнравится&f наш &eпроект&f, то"}'
+  - '{"text": "&7║ &fпожалуйста, &eпорекомендуй&f нас своим &eдрузьям&f! Спасибо!"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q35:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь &eпобеждать&f тех, кто &eвсегда&f побеждает тебя?"}'
+  - '{"text": "&7║ &fС новой &eпривилегией&f твои &eшансы&f вырастут &eв разы&f!"}'
+  - '{"text": "&7║ &fВводи команду — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q36:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fИменно &eтвой донат&f поможет &eсерверу&f жить, развиваться "}'
+  - '{"text": "&7║ &fи проводить &eинтереснейшие вайпы&f с &eкрутыми обновлениями&f!"}'
+  - '{"text": "&7║ &fСтань героем — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q37:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПредставь – ты &eобладаешь&f новой &eпривилегией&f, мощными &eстихиями&f"}'
+  - '{"text": "&7║ &fи уникальными &eкомандами&f. Если тебе это &eпо душе&f, то тебе"}'
+  - '{"text": "&7║ &fточно &eнужна&f новая привилегия! Пиши — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q38:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНовые &eстихии&f, уникальные &eспособности&f, классные &eпассивки&f."}'
+  - '{"text": "&7║ &eЭто всё&f, и больше, можно &eполучить&f благодаря новой привилегии!"}'
+  - '{"text": "&7║ &fПодробнее — &b&l/donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q39:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fУ тебя есть купленный &eДонат&f?","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fОставь о нём &eотзыв&f для других игроков!","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fСделай это в нашем Discord — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q40:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь почитать &eотзывы&f других игроков &eо Донате&f?","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fТогда скорее &eзаходи&f в наш Discord!","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fСсылка — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q41:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПолучи уникальную &eстихию&f Нового Года!"}'
+  - '{"text": "&7║ &fДля этого нужно выполнить &eзадания&f Новогоднего Элементаля!"}'
+  - '{"text": "&7║ &fПиши — &b&l/warp newyear"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q42:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fХочешь найти &eновых друзей&f для игры?","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fТогда заходи к нам в &eDiscord&f!","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fСсылка — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q43:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fНаш Discord &eэто то самое&f место где","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fвесело, интересно и комфортно &eвсем&f!","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fЗаходи прямо сейчас — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q44:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fВремя &eвыгодных&f донатов: работает &eлетний промокод&f!&f","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &f&eНе потеряй шанс&f использовать 20% скидку!","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7║ &fПромокод — &c&lLETO24 &b&o(кликни сюда)","clickEvent":{"action":"open_url","value":"https://EcDonate.ru"},"hoverEvent":{"action":"show_text","value":{"text":"Кликни
+    для открытия сайта!","color":"light_purple"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q45:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fСейчас проходит &eрозыгрыш Донатов&f в нашем Discord!","clickEvent":{"action":"open_url","value":"https://discord.gg/H3WdvuYAWM"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fУ тебя &eесть шанс&f победить и получить привилегию!","clickEvent":{"action":"open_url","value":"https://discord.gg/H3WdvuYAWM"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fЗаходи и участвуй — &b&l&ndiscord.gg/cEvMXpDAWK","clickEvent":{"action":"open_url","value":"https://discord.gg/H3WdvuYAWM"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q46:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПопробуй &eавтоматический&f поиск дуэли!"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/duelauto"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q47:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text":"&7║ &fУ тебя появилась &eпроблема&f?","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text":"&7║ &fХочешь &eсвязаться&f с администрацией сервера?","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text":"&7║ &fПиши нам в техподдержку VK — &b&l&nvk.com/mcelement","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q48:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПроходит набор на должность &eМодератора&f проекта!","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fНам нужны &eграмотные &fи &eамбициозные&f игроки! ","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fПодавай заявку в ВК — &b&l&nvk.com/mcelement","clickEvent":{"action":"open_url","value":"https://vk.com/mcelement"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q49:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fУспей опробовать новую &eСтихию Звука&f","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fОна доступна абсолютно всем игрокам до &n27 апреля&f! ","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7║ &fДля получения: &e/b -> Стихия воздуха -> Стихия звука&f.","clickEvent":{"action":"open_url","value":"https://discord.gg/cEvMXpDAWK"},"hoverEvent":{"action":"show_text","value":{"text":"Кликай!","color":"aqua"}}}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q50:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fИспытай любой &eдонат&f бесплатно!"}'
+  - '{"text": "&7║ &fПиши команду — &b&l/test donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q51:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &eСомневаешься&f, понравится ли тебе привилегия?"}'
+  - '{"text": "&7║ &fТы можешь &eпротестировать&f её бесплатно!"}'
+  - '{"text": "&7║ &fКоманда — &b&l/test donate"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q52:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fПригласи &eдрузей&f на сервер и получи награды!"}'
+  - '{"text": "&7║ &fПодробнее — &b&l/refmenu"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q53:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fТы можешь &eпригласить&f друзей на сервер и вы"}'
+  - '{"text": "&7║ &fвместе будете получать &eвыгодные&f бонусы!"}'
+  - '{"text": "&7║ &fПодробнее — &b&l/refmenu"}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  q54:
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7╔"}'
+  - '{"text": "&7║ &fДля честной сделки нужен &eГарант&f — модератор или выше."}'
+  - '{"text": "&7║ &fНапример, хочешь &eкупить&f донат за монеты? Гарант примет"}'
+  - '{"text": "&7║ &fмонеты и передаст их продавцу после &eуспешной&f сделки."}'
+  - '{"text": "&7╚"}'
+  - '{"text": "&7"}'
+  - '{"text": "&7"}'

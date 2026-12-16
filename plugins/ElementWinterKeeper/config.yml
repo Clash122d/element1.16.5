@@ -1,0 +1,1374 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_winterkeeper
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  template:
+    title: '<white>❅ <bold>Олаф: хранитель зимы'
+    structure:
+    - g g g . . . g g g
+    - . . . . . . . . .
+    - 1 2 3 4 5 6 7 8 9
+    - . . . . . . . . .
+    - g g g . . . g g g
+    custom-items:
+      g:
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <green> <aqua>❅ <green>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 3
+        item-templates: {}
+      n:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE2OGNjMGM1NzlmNDIzZjUwYzAwZmUyY2QwMjZmOTlkMDJlOWUzMTdmYTdmNTFiNjY4ZGI1MGY4NjFlMzU5In19fQ==
+        amount: 1
+        display-name: <red>Недоступно
+        lore:
+        - ' '
+        - ' <red>Задание будет открыто в течении 24 часов! '
+        - ' '
+        flags: []
+        enchantments: {}
+        item-templates: {}
+    item-templates: {}
+    describing-item-templates: {}
+  quests:
+    1:
+      1:
+        display-name: <gold>Снегопад I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Снегопад I
+          lore:
+          - ' '
+          - ' <aqua><white><b>До Нового Года осталось немного, но снега мало, '
+          - ' <aqua><white><b>без снега никакого праздника не будет! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> блок снега '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дар ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: SNOW_BLOCK
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowGift.1 true
+      2:
+        display-name: <gold>Снегопад II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Снегопад II
+          lore:
+          - ' '
+          - ' <aqua><white><b>До Нового Года осталось немного, но снега мало, '
+          - ' <aqua><white><b>без снега никакого праздника не будет! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> блока снега '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дар ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: SNOW_BLOCK
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowGift.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowGift.1
+      3:
+        display-name: <gold>Снегопад III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Снегопад III
+          lore:
+          - ' '
+          - ' <aqua><white><b>До Нового Года осталось немного, но снега мало, '
+          - ' <aqua><white><b>без снега никакого праздника не будет! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> блоков снега '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дар ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: SNOW_BLOCK
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowGift.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowGift.2
+    2:
+      1:
+        display-name: <gold>Каток I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Приглашение I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Никакая зима не может обойтись без катка. '
+          - ' <aqua><white><b>А для хорошего катка нужен хороший лёд! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> блок льда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная метель ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: ICE
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowStorm.1 true
+      2:
+        display-name: <gold>Каток II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Приглашение II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Никакая зима не может обойтись без катка. '
+          - ' <aqua><white><b>А для хорошего катка нужен хороший лёд! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> блока льда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная метель ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: ICE
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowStorm.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowStorm.1
+      3:
+        display-name: <gold>Каток III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Каток III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Никакая зима не может обойтись без катка. '
+          - ' <aqua><white><b>А для хорошего катка нужен хороший лёд! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> блоков льда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная метель ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: ICE
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowStorm.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowStorm.2
+    3:
+      1:
+        display-name: <gold>Крепкий ствол I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Крепкий ствол I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нам надо вырастить самую большую ёлку. '
+          - ' <aqua><white><b>Возможно придётся сделать целый лес! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> саженец '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дробовик ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: OAK_SAPLING
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowShotgun.1 true
+      2:
+        display-name: <gold>Крепкий ствол II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Крепкий ствол II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нам надо вырастить самую большую ёлку. '
+          - ' <aqua><white><b>Возможно придётся сделать целый лес! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> саженеца '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дробовик ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: OAK_SAPLING
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowShotgun.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowShotgun.1
+      3:
+        display-name: <gold>Крепкий ствол III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Крепкий ствол III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нам надо вырастить самую большую ёлку. '
+          - ' <aqua><white><b>Возможно придётся сделать целый лес! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> саженцов '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный дробовик ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: OAK_SAPLING
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowShotgun.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowShotgun.2
+    4:
+      1:
+        display-name: <gold>Надёжная сталь I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Надёжная сталь I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Для подготовки праздника нужно добыть сталь. '
+          - ' <aqua><white><b>Ты ведь опытный шахтёр, можешь помочь? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> блок железа '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный миниган ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: IRON_BLOCK
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowMinigun.1 true
+      2:
+        display-name: <gold>Надёжная сталь II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Надёжная сталь II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Для подготовки праздника нужно добыть сталь. '
+          - ' <aqua><white><b>Ты ведь опытный шахтёр, можешь помочь? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> блока железа '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный миниган ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: IRON_BLOCK
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowMinigun.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowMinigun.1
+      3:
+        display-name: <gold>Надёжная сталь III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Надёжная сталь III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Для подготовки праздника нужно добыть сталь. '
+          - ' <aqua><white><b>Ты ведь опытный шахтёр, можешь помочь? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> блоков железа '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный миниган ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: IRON_BLOCK
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowMinigun.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowMinigun.2
+    5:
+      1:
+        display-name: <gold>Дальний свет I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Дальний свет I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нужен свет, мнооого света, праздник должен сиять! '
+          - ' <aqua><white><b>Но факелы не подойдут. Что же делать? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> стержень энда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный рейлган ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: END_ROD
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowRailgun.1 true
+      2:
+        display-name: <gold>Дальний свет II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Дальний свет II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нужен свет, мнооого света, праздник должен сиять! '
+          - ' <aqua><white><b>Но факелы не подойдут. Что же делать? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> стерженя энда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный рейлган ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: END_ROD
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowRailgun.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowRailgun.1
+      3:
+        display-name: <gold>Дальний свет III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Дальний свет III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Нужен свет, мнооого света, праздник должен сиять! '
+          - ' <aqua><white><b>Но факелы не подойдут. Что же делать? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> стерженей энда '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежный рейлган ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: END_ROD
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowRailgun.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowRailgun.2
+    6:
+      1:
+        display-name: <gold>Мощный залп I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Мощный залп I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Все любят салюты. Но никто не любит добывать порох. '
+          - ' <aqua><white><b>Эта задача достаётся тебе. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> фейрверк '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная ракета ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: FIREWORK_ROCKET
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowRocket.1 true
+      2:
+        display-name: <gold>Мощный залп II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Мощный залп II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Все любят салюты. Но никто не любит добывать порох. '
+          - ' <aqua><white><b>Эта задача достаётся тебе. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> фейрверка '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная ракета ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: FIREWORK_ROCKET
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowRocket.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowRocket.1
+      3:
+        display-name: <gold>Мощный залп III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Мощный залп III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Все любят салюты. Но никто не любит добывать порох. '
+          - ' <aqua><white><b>Эта задача достаётся тебе. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> фейрверков '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная ракета ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: FIREWORK_ROCKET
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowRocket.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowRocket.2
+    7:
+      1:
+        display-name: <gold>Маскарад I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Маскарад I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Ни один праздник не может обойтись без костюмов. '
+          - ' <aqua><white><b>Ты не знаешь, из чего их можно пошить? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> шерсть '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная броня ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: WHITE_WOOL
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowArmor.1 true
+      2:
+        display-name: <gold>Маскарад II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Маскарад II
+          lore:
+          - ' '
+          - ' <aqua><white><b>Ни один праздник не может обойтись без костюмов. '
+          - ' <aqua><white><b>Ты не знаешь, из чего их можно пошить? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> шерсти '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная броня ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: WHITE_WOOL
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowArmor.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowArmor.1
+      3:
+        display-name: <gold>Маскарад III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Маскарад III
+          lore:
+          - ' '
+          - ' <aqua><white><b>Ни один праздник не может обойтись без костюмов. '
+          - ' <aqua><white><b>Ты не знаешь, из чего их можно пошить? '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> шерсти '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная броня ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: WHITE_WOOL
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowArmor.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowArmor.2
+    8:
+      1:
+        display-name: <gold>Приглашение I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Приглашение I
+          lore:
+          - ' '
+          - ' <aqua><white><b>У нас будет много гостей со всего света. '
+          - ' <aqua><white><b>Надо разослать им приглашения. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> пустую карту '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная армия ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: MAP
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowArmy.1 true
+      2:
+        display-name: <gold>Приглашение II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Приглашение II
+          lore:
+          - ' '
+          - ' <aqua><white><b>У нас будет много гостей со всего света. '
+          - ' <aqua><white><b>Надо разослать им приглашения. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> пустые карты '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная армия ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: MAP
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowArmy.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowArmy.1
+      3:
+        display-name: <gold>Приглашение III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Приглашение III
+          lore:
+          - ' '
+          - ' <aqua><white><b>У нас будет много гостей со всего света. '
+          - ' <aqua><white><b>Надо разослать им приглашения. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> пустых карт '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежная армия ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: MAP
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowArmy.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowArmy.2
+    9:
+      1:
+        display-name: <gold>Запретный плод I
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ2YWNmZWFjZjkwYjNhZmYyOGNhNjAzY2U2ZDdlZDczNDMzZDQ0NGE0ODRhOTgxZTU4ZGNmMzM5ZGEzMzdlMSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Запретный плод I
+          lore:
+          - ' '
+          - ' <aqua><white><b>Для праздника нужны особые угощения. '
+          - ' <aqua><white><b>Думаю, золотые яблоки всем понравятся! '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>1</aqua> золотое яблоко '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>1 зелье опыта;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежные яблоки ур. I».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: GOLDEN_APPLE
+        count: 1
+        commands-reward:
+        - give {PLAYER} experience_bottle 1
+        - lp user {PLAYER} permission set winterkeeper.SnowApple.1 true
+      2:
+        display-name: <gold>Запретный плод II
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU3MTUxMjA5MDU1M2NiYWExZDRjNGFhMzcwN2ZmYzYzNWYwNGYyMWZlYTAzNTIzZTY1NTlmMTU2YTEyY2M0YSJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Запретный плод II
+          lore:
+          - ' '
+          - ' <aqua><white><b>У нас будет много гостей со всего света. '
+          - ' <aqua><white><b>Надо разослать им приглашения. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>64</aqua> золотых яблок '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>32 зелья опыта;'
+          - '    <gray>— <white>1000 монет;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежные яблоки ур. II».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: GOLDEN_APPLE
+        count: 64
+        commands-reward:
+        - give {PLAYER} experience_bottle 32
+        - eco give {PLAYER} 1000
+        - lp user {PLAYER} permission set winterkeeper.SnowApple.2 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowApple.1
+      3:
+        display-name: <gold>Запретный плод III
+        icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ0MWVjYWQ5OTc4NTIwZDY0ZDkzODdiNWE1M2Y1YmMxNGE4YjIwM2E0NjQ5MTAwY2VjZWM0YWNkODJmY2YzNiJ9fX0=
+          amount: 1
+          display-name: <aqua>❅ <white>Запретный плод III
+          lore:
+          - ' '
+          - ' <aqua><white><b>У нас будет много гостей со всего света. '
+          - ' <aqua><white><b>Надо разослать им приглашения. '
+          - ' '
+          - '  <aqua>◉ <aqua><italic>Задача:'
+          - '     <white>Принести <aqua>640</aqua> золотых яблок '
+          - ' '
+          - '  <aqua>☆ <aqua><italic>Награда:'
+          - '    <gray>— <white>64 зелья опыта;'
+          - '    <gray>— <white>5000 монет;'
+          - '    <gray>— <white>10 элементов;'
+          - '    <gray>— <white>Способность стихии Зимы «Снежные яблоки ур. III».'
+          flags:
+          - HIDE_ENCHANTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          enchantments: {}
+          stored-enchantments: {}
+        item: GOLDEN_APPLE
+        count: 640
+        commands-reward:
+        - give {PLAYER} experience_bottle 64
+        - eco give {PLAYER} 5000
+        - p give {PLAYER} 10
+        - lp user {PLAYER} permission set winterkeeper.SnowApple.3 true
+        - lp user {PLAYER} permission unset winterkeeper.SnowApple.2
+  progress-text:
+  - ' '
+  - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+  - ' '
+  progress-completed-text:
+  - ' '
+  - '  <green>➥ Кликните, чтобы забрать награду!'
+  - ' '
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <green>Игрок не найден!
+  quest-completed: <green>Вы успешно выполнили квест {QUEST}!
+  no-snow-balls: <red>Недостаточно снежков для активации!
+abilities:
+  snow-gift:
+    levels:
+      2:
+        cooldown: 14000
+        prepare: 2000
+        item-chance:
+        - chance: 60
+          material: SNOWBALL
+          count: 16
+        - chance: 4
+          material: SPIDER_EYE
+          count: 1
+        - chance: 4
+          material: GLOWSTONE_DUST
+          count: 1
+        - chance: 4
+          material: NETHER_WART
+          count: 1
+        - chance: 4
+          material: REDSTONE
+          count: 1
+        - chance: 4
+          material: GUNPOWDER
+          count: 1
+        - chance: 4
+          material: MELON_STEM
+          count: 1
+        - chance: 4
+          material: SUGAR
+          count: 1
+        - chance: 4
+          material: COD
+          count: 1
+        - chance: 4
+          material: GLASS_BOTTLE
+          count: 1
+      3:
+        cooldown: 14000
+        prepare: 2000
+        item-chance:
+        - chance: 60
+          material: SNOWBALL
+          count: 16
+        - chance: 2
+          material: SPIDER_EYE
+          count: 1
+        - chance: 2
+          material: GLOWSTONE_DUST
+          count: 1
+        - chance: 2
+          material: NETHER_WART
+          count: 1
+        - chance: 2
+          material: REDSTONE
+          count: 1
+        - chance: 2
+          material: GUNPOWDER
+          count: 1
+        - chance: 2
+          material: MELON_STEM
+          count: 1
+        - chance: 2
+          material: SUGAR
+          count: 1
+        - chance: 2
+          material: COD
+          count: 1
+        - chance: 2
+          material: GLASS_BOTTLE
+          count: 1
+        - chance: 2
+          material: GOLD_INGOT
+          count: 1
+        - chance: 2
+          material: RABBIT_FOOT
+          count: 1
+        - chance: 2
+          material: GHAST_TEAR
+          count: 1
+        - chance: 2
+          material: END_CRYSTAL
+          count: 1
+        - chance: 2
+          material: SLIME_BALL
+          count: 1
+        - chance: 2
+          material: DIAMOND
+          count: 1
+        - chance: 2
+          material: EMERALD
+          count: 1
+        - chance: 2
+          material: DRAGON_BREATH
+          count: 1
+        - chance: 2
+          material: BLAZE_ROD
+          count: 1
+        - chance: 2
+          material: NETHER_STAR
+          count: 1
+      1:
+        cooldown: 14000
+        prepare: 2000
+        item-chance:
+        - chance: 60
+          material: SNOWBALL
+          count: 16
+        - chance: 30
+          material: SNOW_BLOCK
+          count: 1
+        - chance: 5
+          material: ICE
+          count: 1
+        - chance: 5
+          material: BLUE_ICE
+          count: 1
+    snow-storm:
+      levels:
+        3:
+          cooldown: 8000
+          radius: 6.0
+          snow-ball: 4
+        2:
+          cooldown: 8000
+          radius: 6.0
+          snow-ball: 4
+        1:
+          cooldown: 8000
+          radius: 6.0
+          snow-ball: 4
+    snow-minigun:
+      levels:
+        3:
+          cooldown: 8000
+          duration: 30000
+          snow-ball-take: 4
+        2:
+          cooldown: 8000
+          duration: 30000
+          snow-ball-take: 3
+        1:
+          cooldown: 8000
+          duration: 30000
+          snow-ball-take: 2
+    snow-railgun:
+      levels:
+        3:
+          cooldown: 20000
+          snow-ball: 8
+          damage: 20.0
+          distance: 32.0
+        2:
+          cooldown: 40000
+          snow-ball: 8
+          damage: 20.0
+          distance: 32.0
+        1:
+          cooldown: 60000
+          snow-ball: 8
+          damage: 20.0
+          distance: 32.0
+    snow-armor:
+      levels:
+        3:
+          cooldown: 120000
+          snow-ball: 16
+          duration: 90000
+        2:
+          cooldown: 120000
+          snow-ball: 8
+          duration: 90000
+        1:
+          cooldown: 120000
+          snow-ball: 4
+          duration: 90000
+    snow-army:
+      levels:
+        3:
+          cooldown: 90000
+          duration: 60000
+          snow-ball: 16
+          army-count: 8
+        2:
+          cooldown: 90000
+          duration: 60000
+          snow-ball: 16
+          army-count: 4
+        1:
+          cooldown: 90000
+          duration: 60000
+          snow-ball: 16
+          army-count: 2
+    snow-apple:
+      levels:
+        3:
+          cooldown: 60000
+          snow-ball: 16
+        2:
+          cooldown: 60000
+          snow-ball: 8
+        1:
+          cooldown: 60000
+          snow-ball: 4
+    snow-shotgun:
+      levels:
+        1:
+          cooldown: 2000
+          snow-ball: 2
+          shots: 4
+          knockback: 0.5
+        2:
+          cooldown: 2000
+          snow-ball: 2
+          shots: 6
+          knockback: 0.75
+        3:
+          cooldown: 2000
+          snow-ball: 2
+          shots: 8
+          knockback: 1.0
+    snow-rocket:
+      levels:
+        1:
+          cooldown: 16000
+          prepare: 1500
+          snow-ball: 8
+          damage: 8.0
+          radius: 4.0
+          distance: 32.0
+        2:
+          cooldown: 16000
+          prepare: 1500
+          snow-ball: 8
+          damage: 8.0
+          radius: 6.0
+          distance: 32.0
+        3:
+          cooldown: 16000
+          prepare: 1500
+          snow-ball: 8
+          damage: 8.0
+          radius: 8.0
+          distance: 32.0
+  snow-storm:
+    levels:
+      3:
+        cooldown: 8000
+        radius: 6.0
+        snow-ball: 4
+      2:
+        cooldown: 8000
+        radius: 6.0
+        snow-ball: 4
+      1:
+        cooldown: 8000
+        radius: 6.0
+        snow-ball: 4
+  snow-minigun:
+    levels:
+      3:
+        cooldown: 8000
+        duration: 30000
+        snow-ball-take: 4
+      2:
+        cooldown: 8000
+        duration: 30000
+        snow-ball-take: 3
+      1:
+        cooldown: 8000
+        duration: 30000
+        snow-ball-take: 2
+  snow-railgun:
+    levels:
+      3:
+        cooldown: 20000
+        snow-ball: 8
+        damage: 20.0
+        distance: 32.0
+      2:
+        cooldown: 40000
+        snow-ball: 8
+        damage: 20.0
+        distance: 32.0
+      1:
+        cooldown: 60000
+        snow-ball: 8
+        damage: 20.0
+        distance: 32.0
+  snow-shotgun:
+    levels:
+      3:
+        cooldown: 2000
+        snow-ball: 2
+        shots: 8
+        knockback: 1.0
+      2:
+        cooldown: 2000
+        snow-ball: 2
+        shots: 6
+        knockback: 0.75
+      1:
+        cooldown: 2000
+        snow-ball: 2
+        shots: 4
+        knockback: 0.5
+  snow-rocket:
+    levels:
+      3:
+        cooldown: 16000
+        prepare: 1500
+        snow-ball: 8
+        damage: 8.0
+        radius: 8.0
+        distance: 32.0
+      2:
+        cooldown: 16000
+        prepare: 1500
+        snow-ball: 8
+        damage: 8.0
+        radius: 6.0
+        distance: 32.0
+      1:
+        cooldown: 16000
+        prepare: 1500
+        snow-ball: 8
+        damage: 8.0
+        radius: 4.0
+        distance: 32.0
+  snow-armor:
+    levels:
+      3:
+        cooldown: 120000
+        snow-ball: 16
+        duration: 90000
+      2:
+        cooldown: 120000
+        snow-ball: 8
+        duration: 90000
+      1:
+        cooldown: 120000
+        snow-ball: 4
+        duration: 90000
+  snow-army:
+    levels:
+      3:
+        cooldown: 90000
+        duration: 60000
+        snow-ball: 16
+        army-count: 8
+      2:
+        cooldown: 90000
+        duration: 60000
+        snow-ball: 16
+        army-count: 4
+      1:
+        cooldown: 90000
+        duration: 60000
+        snow-ball: 16
+        army-count: 2
+  snow-apple:
+    levels:
+      3:
+        cooldown: 60000
+        snow-ball: 16
+      2:
+        cooldown: 60000
+        snow-ball: 8
+      1:
+        cooldown: 60000
+        snow-ball: 4

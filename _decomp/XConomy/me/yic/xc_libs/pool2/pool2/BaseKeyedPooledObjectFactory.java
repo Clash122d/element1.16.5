@@ -1,0 +1,34 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.yic.xc_libs.pool2.pool2;
+
+public abstract class BaseKeyedPooledObjectFactory<K, V> extends BaseObject implements KeyedPooledObjectFactory<K, V>
+{
+    @Override
+    public void activateObject(final K key, final PooledObject<V> p) throws Exception {
+    }
+    
+    public abstract V create(final K p0) throws Exception;
+    
+    @Override
+    public void destroyObject(final K key, final PooledObject<V> p) throws Exception {
+    }
+    
+    @Override
+    public PooledObject<V> makeObject(final K key) throws Exception {
+        return this.wrap(this.create(key));
+    }
+    
+    @Override
+    public void passivateObject(final K key, final PooledObject<V> p) throws Exception {
+    }
+    
+    @Override
+    public boolean validateObject(final K key, final PooledObject<V> p) {
+        return true;
+    }
+    
+    public abstract PooledObject<V> wrap(final V p0);
+}

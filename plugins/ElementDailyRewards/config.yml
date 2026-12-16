@@ -1,0 +1,572 @@
+max-time: 86400000
+reward-unlocked-message-cooldown: 300
+max-play-time: 60
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_dailyrewards
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  main-page-title: <white><bold>◎ ЕЖЕДНЕВНАЯ НАГРАДА
+  info-icon:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+    amount: 1
+    display-name: <yellow><bold>ИНФОРМАЦИЯ
+    lore:
+    - ' '
+    - '<dark_gray> — <white>Забирайте ежедневные награды каждые 24 часа. '
+    - '<dark_gray> — <white>С каждым днём Ваша награда будет всё лучше и лучше. '
+    - ' '
+    - ' <white>Следующая награда будет'
+    - ' <white>доступна через: <yellow>%time% '
+    - ' '
+    flags: []
+    enchantments: {}
+    durability: 0
+  next-reward-time: '%time%'
+  ready-for-reward: Награда доступна. Заберите её в течении %time%
+  rewards:
+    1:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #1 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Ожидайте открытия!'
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white><i>— <reset><gold>50 монет ⛀'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white><i>— <reset><gold>250 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>) '
+        - ' <white><i>— <reset><light_purple>5 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #1 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>Заберите награду! '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white><i>— <reset><gold>50 монет ⛀'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white><i>— <reset><gold>250 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>) '
+        - ' <white><i>— <reset><light_purple>5 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #1 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white><i>— <reset><gold>50 монет ⛀'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white><i>— <reset><gold>250 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>) '
+        - ' <white><i>— <reset><light_purple>5 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 50
+        2:
+        - eco give %player% 250
+        3:
+        - p give %player% 5
+    2:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #2 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 2 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>100 монет ⛀'
+        - ' <white>— <reset><light_purple>3 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><gold>500 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #2 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>100 монет ⛀'
+        - ' <white>— <reset><light_purple>3 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><gold>500 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #2 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>100 монет ⛀'
+        - ' <white>— <reset><light_purple>3 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><gold>500 монет ⛀ <white>(от <dark_green><u>[Царь Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 100
+        - p give %player% 3
+        2:
+        - eco give %player% 500
+        3:
+        - randomscrolls %player%
+    3:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #3 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 3 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>250 монет ⛀'
+        - ' <white>— <reset><light_purple>4 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #3 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>250 монет ⛀'
+        - ' <white>— <reset><light_purple>4 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #3 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>250 монет ⛀'
+        - ' <white>— <reset><light_purple>4 элемента ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 250
+        - p give %player% 4
+        2:
+        - p give %player% 5
+        3:
+        - randomscrolls %player%
+    4:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #4 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 4 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>500 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>10 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #4 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>500 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>10 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #4 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>500 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>10 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 500
+        - p give %player% 5
+        2:
+        - p give %player% 25
+        3:
+        - p give %player% 10
+    5:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #5 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 5 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>750 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #5 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>750 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #5 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>750 монет ⛀'
+        - ' <white>— <reset><light_purple>5 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 750
+        - p give %player% 5
+        2:
+        - randomscrolls %player%
+        3:
+        - p give %player% 15
+    6:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #6 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 6 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>1000 монет ⛀'
+        - ' <white>— <reset><aqua>Рандомный свиток'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #6 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>1000 монет ⛀'
+        - ' <white>— <reset><aqua>Рандомный свиток'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #6 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>1000 монет ⛀'
+        - ' <white>— <reset><aqua>Рандомный свиток'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>5 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>25 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 1000
+        - randomscrolls %player%
+        2:
+        - p give %player% 5
+        3:
+        - p give %player% 25
+    7:
+      locked:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q2MDUzNGUyMmUzNzE0NzVkNTQzNGQwZjQ5YWUwNThkMzk0MWIwM2E3YzUwYTZlZWYyOTYyMGM2OTI3NzhlMCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #7 <white>- <red><b>ЗАКРЫТА'
+        lore:
+        - ' <white>Для открытия, забирайте награды '
+        - ' <white>в течении 7 дней подряд. '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>1500 монет ⛀'
+        - ' <white>— <reset><light_purple>8 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>20 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<red>▶ Награда пока что недоступна. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      opened:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZlOGNmZjc1ZjdkNDMzMjYwYWYxZWNiMmY3NzNiNGJjMzgxZDk1MWRlNGUyZWI2NjE0MjM3NzlhNTkwZTcyYiJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #7 <white>- <green><b>ДОСТУПНА'
+        lore:
+        - ' <white>%time%  '
+        - ''
+        - '<yellow><i>Вы получите:'
+        - ' <white>— <reset><gold>1500 монет ⛀'
+        - ' <white>— <reset><light_purple>8 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>20 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<green>▶ Кликните, чтобы забрать награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      rewarded:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA5NzJjNDUzNmI1ZGFiYzgyNjE0ZjAzMjkwM2MzMjcxY2YyNmU2M2QxNTRjMGJmNzU2ZmMxNTkwNDg1ODJiNCJ9fX0=
+        amount: 1
+        display-name: '<yellow><b>НАГРАДА <yellow>ДЕНЬ #7 <white>- <gray><b>ПОЛУЧЕНА'
+        lore:
+        - ' <white>Заходите каждый день, и забирайте '
+        - ' <white>всё более лучшие награды! '
+        - ''
+        - '<yellow><i>Вы получили:'
+        - ' <white>— <reset><gold>1500 монет ⛀'
+        - ' <white>— <reset><light_purple>8 элементов ❖'
+        - ' '
+        - '<yellow><i>Дополнительно:'
+        - ' <white>— <reset><light_purple>15 элементов ❖ <white>(от <dark_green><u>[Царь
+          Земли]<reset><white>)  '
+        - ' <white>— <reset><light_purple>20 элементов ❖ <white>(от <green><u>[Дух
+          Света]<reset><white>) '
+        - ' <white>— <reset><aqua>Рандомный свиток <white>(от <green><u>[Дух Света]<reset><white>) '
+        - ' '
+        - '<gray>▶ Вы уже забрали эту награду. '
+        flags: []
+        enchantments: {}
+        durability: 0
+      commands:
+        1:
+        - eco give %player% 1500
+        - p give %player% 8
+        2:
+        - p give %player% 15
+        3:
+        - p give %player% 20
+        - randomscrolls %player%
+  first-day-ready-for-reward: времени.
+messages:
+  do-not-have-permissions: <white>Unknown command. Type "/help" for help.
+  only-player: <red>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  reward-received: <newline><yellow>[<b>НАГРАДА<reset><yellow>] ►<white> Вы <green>успешно<white>
+    забрали награду за <yellow>%day%<white> день!<newline>
+  reward-unlocked: <newline><white>  Вам доступна <yellow>ежедневная награда<white>!<newline><white>  Заберите
+    – <gold><b>/reward<newline>
+  play-time-required: <green>You must play %time% for use rewards
+  inventory-full: <yellow>[<b>НАГРАДА<reset><yellow>] ►<white> Ваш инвентарь <red>полон<white>!
+    Освободите место для получения награды!
+newbie-max-time: 2400000

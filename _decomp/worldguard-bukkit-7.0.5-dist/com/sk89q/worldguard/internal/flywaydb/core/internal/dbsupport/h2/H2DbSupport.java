@@ -1,0 +1,89 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.sk89q.worldguard.internal.flywaydb.core.internal.dbsupport.h2;
+
+import com.sk89q.worldguard.internal.flywaydb.core.internal.dbsupport.SqlStatementBuilder;
+import com.sk89q.worldguard.internal.flywaydb.core.internal.dbsupport.Schema;
+import java.sql.SQLException;
+import java.sql.ResultSet;
+import com.sk89q.worldguard.internal.flywaydb.core.internal.util.jdbc.JdbcUtils;
+import com.sk89q.worldguard.internal.flywaydb.core.internal.dbsupport.JdbcTemplate;
+import java.sql.Connection;
+import com.sk89q.worldguard.internal.flywaydb.core.internal.dbsupport.DbSupport;
+
+public class H2DbSupport extends DbSupport
+{
+    public H2DbSupport(final Connection connection) {
+        super(new JdbcTemplate(connection, 12));
+    }
+    
+    @Override
+    public String getDbName() {
+        return "h2";
+    }
+    
+    @Override
+    public String getCurrentUserFunction() {
+        return "USER()";
+    }
+    
+    @Override
+    protected String doGetCurrentSchema() throws SQLException {
+        ResultSet resultSet = null;
+        String schema = null;
+        try {
+            resultSet = this.jdbcTemplate.getMetaData().getSchemas();
+            while (resultSet.next()) {
+                if (resultSet.getBoolean("IS_DEFAULT")) {
+                    schema = resultSet.getString("TABLE_SCHEM");
+                    break;
+                }
+            }
+        }
+        finally {
+            JdbcUtils.closeResultSet(resultSet);
+        }
+        return schema;
+    }
+    
+    @Override
+    protected void doSetCurrentSchema(final Schema schema) throws SQLException {
+        this.jdbcTemplate.execute("SET SCHEMA " + schema, new Object[0]);
+    }
+    
+    @Override
+    public boolean supportsDdlTransactions() {
+        return false;
+    }
+    
+    @Override
+    public String getBooleanTrue() {
+        return "1";
+    }
+    
+    @Override
+    public String getBooleanFalse() {
+        return "0";
+    }
+    
+    @Override
+    public SqlStatementBuilder createSqlStatementBuilder() {
+        return new H2SqlStatementBuilder();
+    }
+    
+    public String doQuote(final String identifier) {
+        return "\"" + identifier + "\"";
+    }
+    
+    @Override
+    public Schema getSchema(final String name) {
+        return new H2Schema(this.jdbcTemplate, this, name);
+    }
+    
+    @Override
+    public boolean catalogIsSchema() {
+        return false;
+    }
+}

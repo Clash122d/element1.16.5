@@ -1,0 +1,2874 @@
+clan-chest-title-write: <white><b>⚔ <white><b><u>КЛАНОВЫЙ СУНДУК
+clan-chest-title-read: <white><b>⚔ <white><b><u>КЛАНОВЫЙ СУНДУК<reset> <gray>[ПРОСМОТР]
+loading-button:
+  material: BARRIER
+  amount: 1
+  display-name: Загрузка
+  lore: []
+  flags: []
+  enchantments: {}
+access-restricted-button:
+  material: BARRIER
+  amount: 1
+  display-name: <red>ДОСТУП ЗАПРЕЩЕН
+  lore: []
+  flags: []
+  enchantments: {}
+next-page-button-yes:
+  material: PLAYER_HEAD
+  head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQ5OTNiOGMxMzU4ODkxOWI5ZjhiNDJkYjA2NWQ1YWRmZTc4YWYxODI4MTViNGU2ZjBmOTFiYTY4M2RlYWM5In19fQ==
+  amount: 1
+  display-name: <gold><b>СЛЕДУЮЩАЯ СТРАНИЦА ›› (%current_page%, %total_pages%)
+  lore: []
+  flags: []
+  enchantments: {}
+next-page-button-no:
+  material: PLAYER_HEAD
+  head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQ5OTNiOGMxMzU4ODkxOWI5ZjhiNDJkYjA2NWQ1YWRmZTc4YWYxODI4MTViNGU2ZjBmOTFiYTY4M2RlYWM5In19fQ==
+  amount: 1
+  display-name: <gray><b>СЛЕДУЮЩАЯ СТРАНИЦА <reset><gray>(%current_page% из %total_pages%)
+    <gray><b>››
+  lore: []
+  flags: []
+  enchantments: {}
+previous-page-button-yes:
+  material: PLAYER_HEAD
+  head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRiZmVmMTRlODQyMGEyNTZlNDU3YTRhN2M4ODExMmUxNzk0ODVlNTIzNDU3ZTQzODUxNzdiYWQifX19
+  amount: 1
+  display-name: <gray><b>‹‹ <reset><gray>(%current_page% из %total_pages%) <gray><b>ПРЕДЫДУЩАЯ
+    СТРАНИЦА
+  lore: []
+  flags: []
+  enchantments: {}
+previous-page-button-no:
+  material: PLAYER_HEAD
+  head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRiZmVmMTRlODQyMGEyNTZlNDU3YTRhN2M4ODExMmUxNzk0ODVlNTIzNDU3ZTQzODUxNzdiYWQifX19
+  amount: 1
+  display-name: <gray><b>‹‹ <reset><gray>(%current_page% из %total_pages%) <gray><b>ПРЕДЫДУЩАЯ
+    СТРАНИЦА
+  lore: []
+  flags: []
+  enchantments: {}
+select-faction:
+  title: <white><b>⚔ <white><b><u>ВЫБЕРИТЕ ФРАКЦИЮ
+  structure:
+  - . . . L H B . . .
+  - . . . . . . . . .
+  - . W . E . A . F .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - < G . . . . . G G
+  custom-items:
+    L:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRhMDI3NDc3MTk3YzZmZDdhZDMzMDE0NTQ2ZGUzOTJiNGE1MWM2MzRlYTY4YzhiN2JjYzAxMzFjODNlM2YifX19
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ УРОВНИ
+      lore:
+      - ''
+      - <white> Каждый клан имеет <dark_green>уровни<white>, которые
+      - <white> можно повышать получая ☍ опыт.
+      - <white> Чем больше <dark_green>опыта<white> у клана, тем <dark_green>выше<white>
+        его уровень!
+      - ''
+      - <white> Новые функции и возможности открываются
+      - <white> на <dark_green>каждом<white> новом уровне.
+      - ''
+      - <white> Для <dark_green>ускорения<white> прокачки клана можно купить
+      - <white> специальные Бусты Прокачки или Клановые Уровни.
+      - ''
+      flags: []
+      enchantments: {}
+    H:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdkODg1YjMyYjBkZDJkNmI3ZjFiNTgyYTM0MTg2ZjhhNTM3M2M0NjU4OWEyNzM0MjMxMzJiNDQ4YjgwMzQ2MiJ9fX0=
+      amount: 1
+      display-name: <green><b>КАК ПРОКАЧИВАТЬ КЛАН?
+      lore:
+      - ''
+      - '<white> В зависимости от фракции способы '
+      - '<white> получения ☍ опыта меняются: '
+      - ''
+      - '<dark_gray> – <blue>Фракция Воды:<white> Нахождение в биоме Океан. '
+      - '<dark_gray> – <green>Фракция Земли:<white> Нахождение ниже 64 высоты. '
+      - '<dark_gray> – <gray>Фракция Воздуха:<white> Нахождение выше 96 высоты. '
+      - '<dark_gray> – <red>Фракция Огня:<white> Нахождение в Незере (аду). '
+      - ''
+      flags: []
+      enchantments: {}
+    B:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ3ODk5ZDUxMWJhM2EzYmZlMTQ1NDFhNmE0Yjc3YjAzM2U0NGFjZDk1Njg5NmU3YjY1Njc0MjliZjE4ZDgzYyJ9fX0=
+      amount: 1
+      display-name: <green><b>БАФФЫ ФРАКЦИЙ
+      lore:
+      - ''
+      - '<white> Баффы выдаются автоматически всем участникам клана! '
+      - ''
+      - ' <gray><blue>Фракция Воды:'
+      - '<dark_gray> – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray> – <white>Подводное дыхание
+      - ''
+      - ' <gray><green>Фракция Земли:'
+      - <dark_gray> – <white>Спешка I
+      - ''
+      - ' <gray><gray>Фракция Воздуха:'
+      - <dark_gray> – <white>Скорость I
+      - <dark_gray> – <white>Невесомость
+      - ''
+      - ' <gray><red>Фракция Огня:'
+      - <dark_gray> – <white>Огнестойкость на 50%
+      - ''
+      flags: []
+      enchantments: {}
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+    X:
+      material: CYAN_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gray> <gray><b>⚔ <gray>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 7
+  item-templates:
+    A:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+      amount: 1
+      display-name: <white><b>ФРАКЦИЯ ВОЗДУХА <white><u><b>≋
+      lore:
+      - ''
+      - '<white>Лидер фракции Воздуха<reset>: <white><b>≋<reset> <white><u>[Хозяин
+        Воздуха]<reset><yellow><b> %faction_leader_name%  '
+      - ''
+      - ' <gold>Изначальные бусты:'
+      - <dark_gray> – <yellow>Скорость I
+      - <dark_gray> – <yellow>Невесомость
+      - ''
+      - '<gray>▶ Кликните, чтобы выбрать эту фракцию для клана. '
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+      amount: 1
+      display-name: <blue><b>ФРАКЦИЯ ВОДЫ <blue><u><b>☯
+      lore:
+      - ''
+      - '<white>Лидер фракции Воды<reset>: <blue><b>☯<reset> <blue><u>[Хозяин Воды]<reset><aqua><b>
+        %faction_leader_name%  '
+      - ''
+      - ' <gold>Изначальные бусты:'
+      - <dark_gray> – <yellow>Быстрое плавание (Зажмите Shift в воде)
+      - <dark_gray> – <yellow>Подводное дыхание
+      - ''
+      - '<gray>▶ Кликните, чтобы выбрать эту фракцию для клана. '
+      flags: []
+      enchantments: {}
+    E:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+      amount: 1
+      display-name: <green><b>ФРАКЦИЯ ЗЕМЛИ <dark_green><u><b>■
+      lore:
+      - ''
+      - '<white>Лидер фракции Земли<reset>: <dark_green><b>■<reset> <dark_green><u>[Хозяин
+        Земли]<reset><yellow><b> %faction_leader_name%  '
+      - ''
+      - ' <gold>Изначальные бусты:'
+      - <dark_gray> – <yellow>Спешка I
+      - ''
+      - '<gray>▶ Кликните, чтобы выбрать эту фракцию для клана. '
+      flags: []
+      enchantments: {}
+    F:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM2ODdlMjVjNjMyYmNlOGFhNjFlMGQ2NGMyNGU2OTRjM2VlYTYyOWVhOTQ0ZjRjZjMwZGNmYjRmYmNlMDcxIn19fQ==
+      amount: 1
+      display-name: <red><b>ФРАКЦИЯ ОГНЯ <red><u><b>▲
+      lore:
+      - ''
+      - '<white>Лидер фракции Огня<reset>: <red><b>▲<reset> <red><u>[Хозяин Огня]<reset><dark_red><b>
+        %faction_leader_name%  '
+      - ''
+      - ' <gold>Изначальные бусты:'
+      - <dark_gray> – <yellow>Огнестойкость на 50%
+      - ''
+      - '<gray>▶ Кликните, чтобы выбрать эту фракцию для клана. '
+      flags: []
+      enchantments: {}
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  describing-item-templates: {}
+faction-leaders:
+  title: Лидеры фракций
+  structure:
+  - . . . . I . . . .
+  - . . . . . . . . .
+  - . W . E . A . F .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - < . . . . . . . .
+  custom-items:
+    I:
+      material: PAPER
+      amount: 1
+      display-name: О фракциях кланов
+      lore:
+      - <white>У каждой фракции есть свой лидер... Бла-бла, допишите тут короче
+      flags: []
+      enchantments: {}
+  item-templates:
+    <:
+      material: ARROW
+      amount: 1
+      display-name: Назад
+      lore: []
+      flags: []
+      enchantments: {}
+    W:
+      material: WATER_BUCKET
+      amount: 1
+      display-name: Фракция Воды
+      lore:
+      - <white>Лидирует клан '%clan_name%', имеющий %exp% опыта
+      - <white>Лидер клана и фракции - '%clan_leader%'
+      flags: []
+      enchantments: {}
+    E:
+      material: GRASS
+      amount: 1
+      display-name: Фракция Земли
+      lore:
+      - <white>Лидирует клан '%clan_name%', имеющий %exp% опыта
+      - <white>Лидер клана и фракции - '%clan_leader%'
+      flags: []
+      enchantments: {}
+    A:
+      material: ELYTRA
+      amount: 1
+      display-name: Фракция Воздуха
+      lore:
+      - <white>Лидирует клан '%clan_name%', имеющий %exp% опыта
+      - <white>Лидер клана и фракции - '%clan_leader%'
+      flags: []
+      enchantments: {}
+    F:
+      material: FIRE_CHARGE
+      amount: 1
+      display-name: Фракция Огня
+      lore:
+      - <white>Лидирует клан '%clan_name%', имеющий %exp% опыта
+      - <white>Лидер клана и фракции - '%clan_leader%'
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+clan-members:
+  title: <white><b>⚔ <white><b><u>УЧАСТНИКИ КЛАНА
+  structure:
+  - 1 . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . 2
+  - B G G < x > G G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates:
+    B:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+    <:
+      material: PAPER
+      amount: 1
+      display-name: Назад
+      lore: []
+      flags: []
+      enchantments: {}
+    '>':
+      material: PAPER
+      amount: 1
+      display-name: Назад
+      lore: []
+      flags: []
+      enchantments: {}
+    x:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzIzMzJiNzcwYTQ4NzQ2OTg4NjI4NTVkYTViM2ZlNDdmMTlhYjI5MWRmNzY2YjYwODNiNWY5YTBjM2M2ODQ3ZSJ9fX0=
+      amount: 1
+      display-name: <gold><b>ПРИГЛАСИТЬ В КЛАН
+      lore:
+      - ''
+      - <gold>▪ <white>Пригласите в клан других игроков!
+      - <gold>▪ <white>Быстрая команда — <gold><b>/clan invite (ник)
+      - ''
+      - '<gray>▶ Кликните, чтобы вывести команду. '
+      flags: []
+      enchantments: {}
+    M:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: '%lp_prefix%%player_name%'
+      lore:
+      - <white><i> Роль:<reset> %role%
+      - <white><i> Боевой рейтинг игрока:<reset> <red>%rkdr% ⚔
+      - <white><i> Сколько принёс опыта клану:<reset> <yellow>%exp_gained% ☍
+      - <white><i> Дата вступления в клан:<reset> %clan_join_date%
+      - <white><i> Замучен:<reset> %is_muted%
+      - <white><i> Онлайн:<reset> %is_online%
+      - ''
+      - '<gray>▶ Кликните, чтобы управлять участником. '
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+clan-member-control:
+  title: <white><b>⚔ <white><b><u>УПРАВЛЕНИЕ УЧАСТНИКОМ
+  structure:
+  - . . . . I . . . .
+  - . . . . . . . . .
+  - . Z . D . W . P .
+  - . . . . . . . . .
+  - G . . K . M . . G
+  - < G . . . . . G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+    X:
+      material: CYAN_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gray> <gray><b>⚔ <gray>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 7
+  item-templates:
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Участников клана
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+    Z:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmU5MDc2NzJhNDcwOTM4NTI1MDU4YzBlYTMxOWQ4YmU1YmEyOGQ5NzJjNTJmMmJkNTVkYmY0MTgyYjgifX19
+      amount: 1
+      display-name: <yellow><b>ВЫДАТЬ РОЛЬ<reset> <yellow>[Заместитель]
+      lore:
+      - ''
+      - '<yellow>▪ <white>Заместителю доступны все возможности и команды '
+      - '<yellow>▪ <white>Основателя, кроме: удаления клана, '
+      - '<yellow>▪ <white>передачи клана, выдачи заместителей. '
+      - ''
+      - '<gray>▶ Кликните, чтобы выдать эту роль. '
+      flags: []
+      enchantments: {}
+    D:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMGRhOTQ5NGI5NzRiZGJjYjc4ODYxZGY5NmFhNWFhYTVkYTM1YzY1ODcyMTcxOGFiMjZkYzJmZjY3ZDg3In19fQ==
+      amount: 1
+      display-name: <green><b>ВЫДАТЬ РОЛЬ<reset> <green>[Смотрящий]
+      lore:
+      - ''
+      - '<green>▪ <white>Смотрящий имеет все возможности ранга Боец, а '
+      - '<green>▪ <white>также он имеет доступ к клановому сундуку, может '
+      - '<green>▪ <white>мутить, и приглашать игроков или кикать их из клана. '
+      - ''
+      - '<gray>▶ Кликните, чтобы выдать эту роль. '
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTExNzkyYzhiOTA3ZDE0Mzg4NDJiOTI4ZjhlM2NkY2IzOGY1MjgwMmRmNDgzZmM2ZDVlMjQ3YWZhYjc0In19fQ==
+      amount: 1
+      display-name: <red><b>ВЫДАТЬ РОЛЬ<reset> <red>[Боец]
+      lore:
+      - ''
+      - '<red>▪ <white>Бойцу доступны все возможности участника. '
+      - '<red>▪ <white>Они имеют доступ к клановым войнам. '
+      - ''
+      - '<red>* <dark_gray>На основе рейтинга игроков Боец, и ролей '
+      - '<red>  <dark_gray>выше формируется общий рейтинг клана. '
+      - ''
+      - '<gray>▶ Кликните, чтобы выдать эту роль. '
+      flags: []
+      enchantments: {}
+    P:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI5NmI0NDQxM2FjZDNhZGJmZDNiODZjYWI0MGI0ZWQ5NTc2ODMyZWI5YTIzMThjOTIxYTFhNmZlNTU2ZWVmIn19fQ==
+      amount: 1
+      display-name: <gray><b>ВЫДАТЬ РОЛЬ<reset> <gray>[Участник]
+      lore:
+      - ''
+      - <gray>▪ <white>Участнику доступны только
+      - <gray>▪ <white>обычные базовые команды клана.
+      - ''
+      - '<gray>▶ Кликните, чтобы выдать эту роль. '
+      flags: []
+      enchantments: {}
+    K:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQ5YzkzZjhiOWYyZjhmOTFhYTQzNzc1NTFjMjczODAwMmE3ODgxNmQ2MTJmMzlmMTQyZmM5MWEzZDcxM2FkIn19fQ==
+      amount: 1
+      display-name: <red><b>КИКНУТЬ ИЗ КЛАНА
+      lore:
+      - ''
+      - <red>▪ <white>Кикните игрока из клана!
+      - ''
+      - '<gray>▶ Кликните, чтобы кикнуть этого игрока. '
+      flags: []
+      enchantments: {}
+    M:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGYxMzBmNDg1YzNmNzY5N2YzMjBkZGMxMTI4Y2QzZjE3Y2RiZDM3OTE3NjRmN2E3YmI5NWNmMjUyNzM4NTg4In19fQ==
+      amount: 1
+      display-name: <red><b>ЗАМУТИТЬ В КЛАНЕ
+      lore:
+      - ''
+      - '<red>▪ <white>Замутьте игрока - он не сможет писать в клановый чат. '
+      - ''
+      - '<gray>▶ Кликните, чтобы замутить этого игрока. '
+      flags: []
+      enchantments: {}
+    U:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZhMTVmMWZhZDc0NWYwNDQ3M2NmNzVkNGFlZjNhZDY0YWNhM2U3N2ViYWUyZDAwZGU4NDdlZDdlZmE0ZDkxNiJ9fX0=
+      amount: 1
+      display-name: <green><b>РАЗМУТИТЬ В КЛАНЕ
+      lore:
+      - ''
+      - <green>▪ <white>Размутьте игрока и он снова сможет писать в клановый чат!
+      - ''
+      - '<gray>▶ Кликните, чтобы размутить этого игрока. '
+      flags: []
+      enchantments: {}
+    I:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: '%lp_prefix%%player_name%'
+      lore:
+      - <white><i> Роль:<reset> %role%
+      - <white><i> Рейтинг игрока:<reset> <red>%rkdr% ⚔
+      - <white><i> Сколько принёс опыта клану:<reset> <yellow>%exp_gained% ☍
+      - <white><i> Дата вступления в клан:<reset> %clan_join_date%
+      - <white><i> Замучен:<reset> %is_muted%
+      - <white><i> Онлайн:<reset> %is_online%
+      - ''
+      - '<gray>▶ Кликните, чтобы управлять участником. '
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+confirmation:
+  title: '[здесь будет действие]'
+  structure:
+  - G G . . . . . G G
+  - G . . . . . . . G
+  - . . Y . . . N . .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - G G . . . . . G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <red><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates:
+    Y:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTc5YTVjOTVlZTE3YWJmZWY0NWM4ZGMyMjQxODk5NjQ5NDRkNTYwZjE5YTQ0ZjE5ZjhhNDZhZWYzZmVlNDc1NiJ9fX0=
+      amount: 1
+      display-name: <green><b>ПОДТВЕРДИТЬ
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 13
+    N:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0=
+      amount: 1
+      display-name: <red><b>ОТМЕНИТЬ
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  describing-item-templates: {}
+confirmation-title-kick: Кикнуть <player>?
+confirmation-buy-level: <white><b>⚔ <white><b>КУПИТЬ УРОВЕНЬ ЗА <light_purple>2500
+  ❖<white>?
+confirmation-disband-clan: <white><b>⚔ <white><b>УДАЛИТЬ КЛАН <gold><b><clan_display_name><white><b>?
+confirmation-transfer-clan: <white><b>⚔ <white><b>ПЕРЕДАТЬ КЛАН ИГРОКУ<gold><b> <target><white><b>?
+main-menu-without-clan:
+  title: Кланы
+  structure:
+  - . . . . H . . . .
+  - . . . . . . . . .
+  - . . . . C . . . .
+  - . . B . . . R . .
+  - . . . . . . . . .
+  - . . . K L P . . .
+  custom-items: {}
+  item-templates:
+    H:
+      material: PAPER
+      amount: 1
+      display-name: Помощь по клановой системе
+      lore:
+      - <white>Меню, которое поможет тебе разобраться с кланами на сервере!
+      flags: []
+      enchantments: {}
+    C:
+      material: CHEST
+      amount: 1
+      display-name: Создать клан
+      lore:
+      - <white>Создай и возглавь единое и сплочённое братство!
+      flags: []
+      enchantments: {}
+    B:
+      material: CHEST
+      amount: 1
+      display-name: Лучшие кланы сервера по опыту
+      lore:
+      - '<white>Быстрая команда: /clan top exp'
+      flags: []
+      enchantments: {}
+    R:
+      material: CHEST
+      amount: 1
+      display-name: ТОП кланов по рейтингу rKDR
+      lore:
+      - <white>Лучшие кланы сервера по рейтингу rKDR
+      - '<white>Быстрая команда: /clan top rating'
+      flags: []
+      enchantments: {}
+    K:
+      material: WATER_BUCKET
+      amount: 1
+      display-name: Информация о кланах сервера
+      lore:
+      - <white>Посмотри информацию о любом клане сервере!
+      - '<white>Команда: /clan info (название)'
+      flags: []
+      enchantments: {}
+    L:
+      material: WATER_BUCKET
+      amount: 1
+      display-name: Лидеры Фракций кланов
+      lore:
+      - <white>Здесь ты найдешь лидеров кланов по 4 фракциям.
+      flags: []
+      enchantments: {}
+    P:
+      material: WATER_BUCKET
+      amount: 1
+      display-name: Информация о игроках
+      lore:
+      - <white>Посмотри клановую информацию о любом игроке сервера!
+      - '<white>Команда: /clan player (ник игрока)'
+      flags: []
+      enchantments: {}
+clan-bank:
+  template:
+    title: <white><b>⚔ <white><b><u>КЛАНОВЫЙ БАНК
+    structure:
+    - . . . . . . . . .
+    - . . . . . . . . .
+    - . D . S . T . W .
+    - . . . . . . . . .
+    - G . . . . . . . G
+    - < G . . . . . G G
+    custom-items:
+      G:
+        material: ORANGE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gold> <gold><b>⚔ <gold>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+      X:
+        material: CYAN_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gray> <gray><b>⚔ <gray>
+        lore: []
+        flags: []
+        durability: 7
+        enchantments: {}
+    item-templates:
+      <:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться в Клановое Меню
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+      D:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM1NzFlYjQ5YjY2NWIzYTc5YWM5NTkzYmRmZjdjMWE4YjEwMmJjMGM3NDJiZWY3YWNiYjVjYTY2MDcwY2RmMSJ9fX0=
+        amount: 1
+        display-name: <green><b>ПОЛОЖИТЬ МОНЕТЫ В БАНК
+        lore:
+        - ''
+        - <green>▪ <white>Положите <gold>⛀<white> в клановый банк!
+        - <green>▪ <white>Это может сделать любой участник клана.
+        - <green>▪ <white>Быстрая команда — <green><b>/clan deposit (сумма)
+        - ''
+        - '<gray>▶ Кликните, чтобы пополнить банк. '
+        flags: []
+        enchantments: {}
+      S:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTVmZDY3ZDU2ZmZjNTNmYjM2MGExNzg3OWQ5YjUzMzhkNzMzMmQ4ZjEyOTQ5MWE1ZTE3ZThkNmU4YWVhNmMzYSJ9fX0=
+        amount: 1
+        display-name: <gold><b>СОСТОЯНИЕ БАНКА
+        lore:
+        - ''
+        - ' <green>Всего монет в банке<white>: <gold>%balance% ⛃ '
+        - ''
+        - '<red> Лимит банка<white>: <gold>%limit% ⛃ '
+        - ''
+        - '<white>Хранилище заполнено на: <yellow>%fill_percent% % '
+        flags: []
+        enchantments: {}
+      T:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmQ1YjU4ZDZlN2Q0Y2Q5ODdkMDgxYjkxZWZlMDllZTBkMjA3OGYwZGI0M2Y1MGQwYTZjZjNiMzI3NzBhZWE0ZiJ9fX0=
+        amount: 1
+        display-name: <gold><b>ИСТОРИЯ ТРАНЗАКЦИЙ
+        lore:
+        - '<white> Последние 10 транзакций:'
+        - ''
+        flags: []
+        enchantments: {}
+      W:
+        material: PLAYER_HEAD
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDE3NWZkZTk5ZDJhMmZhY2RiZjIxZThkNzJmOTJiMWU5YmRhNjY1YzM1MTdmNWU3Yzk0NGNlZjZhN2NiZjI3NyJ9fX0=
+        amount: 1
+        display-name: <red><b>СНЯТЬ МОНЕТЫ С БАНКА
+        lore:
+        - ''
+        - <red>▪ <white>Заберите <gold>⛀<white> из кланового банка!
+        - <red>▪ <white>Доступно только Заместителю и Основателю.
+        - <red>▪ <white>Быстрая команда — <red><b>/clan withdraw (сумма)
+        - ''
+        - '<gray>▶ Кликните, чтобы снять монеты с банка. '
+        flags: []
+        enchantments: {}
+    describing-item-templates: {}
+  plus-transaction-line-format: '<role> <player> <green>внёс <gold><abs_value> ⛀ <gray>|
+    <date>  '
+  minus-transaction-line-format: '<role> <player> <red>снял <gold><abs_value> ⛀ <gray>|
+    <date>  '
+exchange1:
+  template:
+    title: <white><b>⚔ <white><b><u>КЛАНОВЫЙ ОБМЕННИК<reset> <yellow>[1 УРОВЕНЬ]
+    structure:
+    - . . . . . . . . .
+    - . . . . . . . . .
+    - . . . . D . . . .
+    - . . . . . . . . .
+    - G . . . . . . . G
+    - < G . . . . . G G
+    custom-items:
+      G:
+        material: ORANGE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gold> <gold><b>⚔ <gold>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+      X:
+        material: CYAN_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gray> <gray><b>⚔ <gray>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 7
+    item-templates:
+      D:
+        material: DRAGON_HEAD
+        amount: 1
+        display-name: <white><b>Голова дракона
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Голову дракона на клановый опыт!
+        - ''
+        - <dark_purple> 1 Голова дракона<white> = <yellow>300 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+      <:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться в Клановое Меню
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+    describing-item-templates: {}
+  factions: {}
+exchange2:
+  template:
+    title: <white><b>⚔ <white><b><u>КЛАНОВЫЙ ОБМЕННИК<reset> <yellow>[2 УРОВЕНЬ]
+    structure:
+    - . . . . . . . . .
+    - . . . . . . . . .
+    - . . . D . x . . .
+    - . . . . . . . . .
+    - G . . . . . . . G
+    - < G . . . . . G G
+    custom-items:
+      G:
+        material: ORANGE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gold> <gold><b>⚔ <gold>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+      X:
+        material: CYAN_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gray> <gray><b>⚔ <gray>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 7
+    item-templates:
+      <:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться в Клановое Меню
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+      D:
+        material: DRAGON_HEAD
+        amount: 1
+        display-name: <white><b>Голова дракона
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Голову дракона на клановый опыт!
+        - ''
+        - <dark_purple> 1 Голова дракона<white> = <yellow>300 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+    describing-item-templates: {}
+  factions:
+    EARTH:
+      price: 500
+      item:
+        material: GOLDEN_APPLE
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+      icon:
+        material: GOLDEN_APPLE
+        amount: 1
+        display-name: <white><b>Золотое зачарованное яблоко
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Золотое яблоко на клановый опыт!
+        - ''
+        - <light_purple> 1 Золотое яблоко<white> = <yellow>500 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+        durability: 1
+    WATER:
+      price: 50
+      item:
+        material: SEA_LANTERN
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      icon:
+        material: SEA_LANTERN
+        amount: 1
+        display-name: <white><b>Морской фонарь
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Морской фонарь на клановый опыт!
+        - ''
+        - <dark_aqua> 1 Морской фонарь<white> = <yellow>50 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+    AIR:
+      price: 500
+      item:
+        material: ELYTRA
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      icon:
+        material: ELYTRA
+        amount: 1
+        display-name: <white><b>Элитры
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Элитры на клановый опыт!
+        - ''
+        - <gray> Элитры<white> = <yellow>500 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+    FIRE:
+      price: 100
+      item:
+        material: NETHER_STAR
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      icon:
+        material: NETHER_STAR
+        amount: 1
+        display-name: <white><b>Звёзда из Незера
+        lore:
+        - ''
+        - <gold>▪ <white>Обменяйте Звёзда из Незера на клановый опыт!
+        - ''
+        - <red> 1 Звёзда из Незера<white> = <yellow>100 ☍<white>
+        - ''
+        - '<gray>▶ Кликните, чтобы обменять. '
+        flags: []
+        enchantments: {}
+clan-possibilities-buffs-water:
+- баффы воды
+- вторая строка
+clan-possibilities-buffs-air:
+- баффы воды
+- вторая строка
+clan-possibilities-buffs-fire:
+- баффы воды
+- вторая строка
+clan-possibilities-buffs-earth:
+- баффы воды
+- вторая строка
+clan-levels:
+  template:
+    title: <white><b>⚔ <white><b><u>КЛАНОВЫЕ УРОВНИ
+    structure:
+    - G G G G G G G G G
+    - G а б в г д е ё G
+    - G ж з и й к л м G
+    - G н о п р с т G G
+    - G G G G G G G G G
+    - < G G G G G G G G
+    custom-items:
+      G:
+        material: ORANGE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gold> <gold><b>⚔ <gold>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+      X:
+        material: CYAN_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <gray> <gray><b>⚔ <gray>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 7
+    item-templates:
+      <:
+        material: RED_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <red>⋘ Вернуться в Клановое Меню
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 14
+    describing-item-templates: {}
+  levels:
+    1:
+      symbol: а
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 1 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Обычные клановые баффы:'
+        - ''
+        - ' <gray>  <blue>Фракция Воды:'
+        - '<dark_gray>    – <white>Быстрое плавание (Зажмите Shift в воде) '
+        - <dark_gray>    – <white>Подводное дыхание
+        - ''
+        - ' <gray>  <green>Фракция Земли:'
+        - <dark_gray>    – <white>Спешка I
+        - ''
+        - ' <gray>  <gray>Фракция Воздуха:'
+        - <dark_gray>    – <white>Скорость I
+        - <dark_gray>    – <white>Невесомость
+        - ''
+        - ' <gray>  <red>Фракция Огня:'
+        - <dark_gray>    – <white>Огнестойкость на 50%
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQ2NWNlODNmMWFhNWI2ZTg0ZjliMjMzNTk1MTQwZDViNmJlY2ViNjJiNmQwYzY3ZDFhMWQ4MzYyNWZmZCJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 1 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Обычные клановые баффы:'
+        - ''
+        - ' <gray>  <blue>Фракция Воды:'
+        - '<dark_gray>    – <white>Быстрое плавание (Зажмите Shift в воде) '
+        - <dark_gray>    – <white>Подводное дыхание
+        - ''
+        - ' <gray>  <green>Фракция Земли:'
+        - <dark_gray>    – <white>Спешка I
+        - ''
+        - ' <gray>  <gray>Фракция Воздуха:'
+        - <dark_gray>    – <white>Скорость I
+        - <dark_gray>    – <white>Невесомость
+        - ''
+        - ' <gray>  <red>Фракция Огня:'
+        - <dark_gray>    – <white>Огнестойкость на 50%
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjk0OWRmMzZhMWEzZjdjYjRjNjcwNjVhOWQ1MzUwMjU4YTNjNTFiMDJhMWEzNzdiODRhODI4NzZkNzdiIn19fQ==
+    2:
+      symbol: б
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 2 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому чату.'
+        - '   <green><i>Команда – /cc (сообщение)'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjEzYjc3OGM2ZTUxMjgwMjQyMTRmODU5YjRmYWRjNzczOGM3YmUzNjdlZTRiOWI4ZGJhZDc5NTRjZmYzYSJ9fX0=
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 2 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому чату.'
+        - '   <green><i>Команда – /cc (сообщение)'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQ1NGQxZjhmYmY5MWIxZTdmNTVmMWJkYjI1ZTJlMzNiYWY2ZjQ2YWQ4YWZiZTA4ZmZlNzU3ZDMwNzVlMyJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 2 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому чату.'
+        - '   <green><i>Команда – /cc (сообщение)'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThjY2ExZTBmYjVkOWJmNzdmNTI3MzU2ZThiZjRlNTNjYjRhNGM1NmYxMWU3NzlhYmFkYWU1NDFiYmVkYzYifX19
+    3:
+      symbol: в
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 3 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановым объявлениям.'
+        - '   <green><i>Команда – /clan bc (сообщение)'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDMxZjY2YmUwOTUwNTg4NTk4ZmVlZWE3ZTZjNjc3OTM1NWU1N2NjNmRlOGI5MWE0NDM5MWIyZTlmZDcyIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 3 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановым объявлениям.'
+        - '   <green><i>Команда – /clan bc (сообщение)'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFlNGVhNTliNTRjYzk5NDE2YmM5ZjYyNDU0OGRkYWMyYTM4ZWVhNmEyZGJmNmU0Y2NkODNjZWM3YWM5NjkifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 3 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановым объявлениям.'
+        - '   <green><i>Команда – /clan bc (сообщение)'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmU5MDc2NzJhNDcwOTM4NTI1MDU4YzBlYTMxOWQ4YmU1YmEyOGQ5NzJjNTJmMmJkNTVkYmY0MTgyYjgifX19
+    4:
+      symbol: г
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 4 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому дому.'
+        - '   <green><i>/clan sethome – поставить кланхом.'
+        - '   <green><i>/clan home – телепортация на кланхом.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTViYzQyYzY5ODQ2YzNkYTk1MzFhYzdkYmEyYjU1MzYzZjhmOTQ3MjU3NmUxN2Q0MjNiN2E5YjgxYzkxNTEifX19
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 4 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому дому.'
+        - '   <green><i>/clan sethome – поставить кланхом.'
+        - '   <green><i>/clan home – телепортация на кланхом.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGI1MjdiMjRiNWQyYmNkYzc1NmY5OTVkMzRlYWU1NzlkNzQxNGIwYTVmMjZjNGZmYTRhNTU4ZWNhZjZiNyJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 4 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому дому.'
+        - '   <green><i>/clan sethome – поставить кланхом.'
+        - '   <green><i>/clan home – телепортация на кланхом.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWYyZDI2MDFmOWMxYWNlZmZjYzgyMzY1N2UyMjU5ZDM1OGJiNTJiZDQ2MzEyYmYxYzc2ZWUyM2QzYjE3In19fQ==
+    5:
+      symbol: д
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 5 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому сундуку (9 ячеек).'
+        - '   <green><i>Команда – /clan chest'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjU2NWE4ODkyOGVlNWE5ZDY4NDNkOTgyZDc4ZWFlNmI0MWQ5MDc3ZjJhMWU1MjZhZjg2N2Q3OGZiIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 5 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому сундуку (9 ячеек).'
+        - '   <green><i>Команда – /clan chest'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODRjOGMzNzEwZGEyNTU5YTI5MWFkYzM5NjI5ZTljY2VhMzFjYTlkM2QzNTg2YmZlYTZlNmUwNjEyNGIzYyJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 5 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому сундуку (9 ячеек).'
+        - '   <green><i>Команда – /clan chest'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc5NzM1MzdiZDIxNjJhNzhhNTg2Mzk3YTFlZGE4NTk5ZjRjOTBkYzExYTFlN2Q2NTUyODg0ODM0MjkyNTFiZCJ9fX0=
+    6:
+      symbol: е
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 6 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому банку.'
+        - '   <green><i>Команда – /clan bank'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzVkYTFjYjZjNGMyMzcxMDIyNGI0ZjRlOGQ2ZmZjZjhiNGI1NWY3ZmU4OTFjMTIwNGFmNzQ4NWNmMjUyYTFkOCJ9fX0=
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 6 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому банку.'
+        - '   <green><i>Команда – /clan bank'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIxMTNjNjA0YTIyYjIyNGZiZDM1OTdmOTA0YTdmOTIyN2E3YzFhZTUzNDM5Yzk2OTk0YmZhMjNiNTJlYiJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 6 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому банку.'
+        - '   <green><i>Команда – /clan bank'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGY0OTYwZjU3ZGNjMTg1MmY5NzRhNDI4ODc3OGI0NTQ3NzY3OGIzYzM2NzFlMmNmYTgyMDUwMjI0NDNiNjkyMyJ9fX0=
+    7:
+      symbol: ё
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 7 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к выдаче ролей в клане.'
+        - '   <green><i>Команда – /clan manage (ник)'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWY0ZTdhNWNmNWI1YTRkMmZmNGZiMDQzM2IxYTY4NzUxYWExMmU5YTAyMWQzOTE4ZTkyZTIxOWE5NTNiIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 7 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к выдаче ролей в клане.'
+        - '   <green><i>Команда – /clan manage (ник)'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRiZGU3OWY4NGZjNWYzZjFmYmM1YmMwMTA3MTA2NmJkMjBjZDI2M2ExNjU0ZDY0ZDYwZDg0MjQ4YmE5Y2QifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 7 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к выдаче ролей в клане.'
+        - '   <green><i>Команда – /clan manage (ник)'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRmZDhjZmM0NDY1OGY2Yzc4YzM3NmIyNzUyZGYzYzYzNjEwYTVhZWQxOTRmMmVjYTNlNjczNmQ0N2NlNzIifX19
+    8:
+      symbol: ж
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 8 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 200.000 ⛀.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4MzQ0MGM2NDQ3YzE5NWFhZjc2NGUyN2ExMjU5MjE5ZTkxYzZkOGFiNmJkODlhMTFjYThkMmNjNzk5ZmE4In19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 8 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 200.000 ⛀.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJlZTEzNzFkOGYwZjVhOGI3NTljMjkxODYzZDcwNGFkYzQyMWFkNTE5ZjE3NDYyYjg3NzA0ZGJmMWM3OGE0In19fQ==
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 8 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 200.000 ⛀.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2FjYzgxYmQ1YTU5YTE4NjJhMmMwMWJlNzQxMjIzMWUxNWNlMDU3ZDQ1OGZiYzE4NDM1YjkzODU1OTNmNSJ9fX0=
+    9:
+      symbol: з
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 9 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjg5NzdhZGVkZmE2YzgxYTY3ZjgyNWVhMzdjNGQ1YWE5MGRmZTNjMmE3MmRkOTg3OTFmNDUyMWUxZGEzNiJ9fX0=
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 9 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM3OGYyZWQ3NzNjZDZiMjU1MTgxOTIxOGJmZjg3YzM3NGE0YjdkNmYzYjJjMjM2Nzg3ZWE3OTM2N2JmNmQxYyJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 9 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к клановому обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODViZGJkZGJiODFhZTdhODk0YjZkZjBhNWY4ZTIxYzIyZmJkMDY1ZGM4MjExYjQxNzM3ZTBhMWQwYzJjZmM2In19fQ==
+    10:
+      symbol: и
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 10 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 18 ячеек.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjU5ODdmNDNmZjU3ZDRkYWJhYTJkMmNlYjlmMDFmYzZlZTQ2ZGIxNjJhNWUxMmRmZGJiNTdmZDQ2ODEzMmI4In19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 10 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 18 ячеек.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFjMWQ0ODZhMmQyNDJkNTdiZDRhY2E0Y2NhOTgxNDViNjEyYWIyYTcwOGQ1OGVlNDVkMDMzNmE5OGZjMzEifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 10 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 18 ячеек.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDg4ZTEyNzA3Mjg0NDJhNDE2ZGY4ODVlODExODEyYjg3NGZlNzZiZDI5MjZjMWM0OTcyNzNkNTJmMjI3YmY3In19fQ==
+    11:
+      symbol: й
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 11 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 500.000 ⛀.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkyNTM2Yzc1M2Q3MzA4YzlhZmUzNzFlZDhhODUzYjVmOTg4Yjg0Yzk0M2RmZTliNmFhNjBmYWM3YWE0ZGJiIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 11 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 500.000 ⛀.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU5YTZiYTIxNDFmNmZiY2JkYWY5NDhkZjRlODYxMmY5ZGI2NDhiYjVjNGU5YzM1MjgzZmI2N2M3OSJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 11 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 500.000 ⛀.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzk1NDY4ZTE4MWUxNmJiMTUwMmZkM2VjNzk5MzczOWNhYmVjOWNkOTg2ODM1ZmQ4MmY5NGMzN2Q3NTUwNDEifX19
+    12:
+      symbol: к
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 12 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 36 ячеек.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGJlZGZlMzQ5YmMzMmNmZDk2MWFiZTQwYTg1NjE5N2I1OWU1ZDQ1ZTY5Y2U5NzE1NTg5ZGM4ZTgyMGJlMjlmIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 12 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 36 ячеек.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTljMTRiYTUzMjUxNTA3YzY3ZGRiYmYyMTFhZjg0MjQ1OTQ3MmRlM2YyYzEwYWYyZDQ5OTdkOWMwMWQyYmIifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 12 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 36 ячеек.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODAzNDliNDRjMTc3NDRkYzY2ODM5NDFmMWUyNWM5YzQyNmVlNTU5NDQ1NTc4OGE5NzgxMjYzY2FmZDU3YzAifX19
+    13:
+      symbol: л
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 13 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 700.000 ⛀.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNmYTNlMTgxZmMyZDgxZjQ2NTU1ODExZTc5NzU4NjU1ZDljYzhlZDhmNDM3M2YyMDNlZmM5ZDZiOTRmIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 13 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 700.000 ⛀.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk0MTJiYjdmNTYzYzhkZmQwNWI0MWM5MzhlODk3ZDhlM2M1NjBkNDRmYzIyY2E3NjRhZWVmMTBmYzNiZDVjZSJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 13 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 700.000 ⛀.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTI3OGE3NWNjNjQ5YjYxZDM4NDU4Mzg1ZWVhNmY5ZmYwNWNiOGU0MjI2YmExODE2MGM5Mzg0YzJiYSJ9fX0=
+    14:
+      symbol: м
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 14 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 45 ячеек.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2U4MTE3ZTY2YTc5YWU0NzA1NDlmMmFiMzRjOTY4OWZlOGM3ZTdhOTg2NjkxNzY1ODI1YWM5MTI3MjQwZCJ9fX0=
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 14 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 45 ячеек.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVlODhlMTVjOTM1YTcyMzRiNmNhOTU1Njk4ZDdjOGNlZmYyM2RlYTc2ZjdiNDI4NjJlNmRiYzlkODRiIn19fQ==
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 14 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 45 ячеек.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDgzNjY3YjgzZTdkYTRlMjFhYWVmNDg3MTBiMTRmNTY3NTBmOTIxODY2NTliOTliYThkZDMxMTViN2JlNjMifX19
+    15:
+      symbol: н
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 15 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Дополнительные клановые баффы:'
+        - ''
+        - ' <gray>  <blue>Фракция Воды:'
+        - '<dark_gray>    – <white>Ночное видение '
+        - '<dark_gray>    – <white>+10% к урону Стихией Воды '
+        - ''
+        - ' <gray>  <green>Фракция Земли:'
+        - <dark_gray>    – <white>Эффект удачи II
+        - '<dark_gray>    – <white>+10% к урону Стихией Земли '
+        - ''
+        - ' <gray>  <gray>Фракция Воздуха:'
+        - <dark_gray>    – <white>Скорость II
+        - <dark_gray>    – <white>Прыгучесть II
+        - '<dark_gray>    – <white>+10% к урону Стихией Воздуха '
+        - ''
+        - ' <gray>  <red>Фракция Огня:'
+        - '<dark_gray>    – <white>+20% к урону Стихией Огня '
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGY2MmMxMmJkZDY1MmViYzUzYWZlNjkyZmFkOWJhZDgzZGRjNjc5MjgxOGJmNDEzYjU0MTU0ZTg3ZTI5In19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 15 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Дополнительные клановые баффы:'
+        - ''
+        - ' <gray>  <blue>Фракция Воды:'
+        - '<dark_gray>    – <white>Ночное видение '
+        - '<dark_gray>    – <white>+10% к урону Стихией Воды '
+        - ''
+        - ' <gray>  <green>Фракция Земли:'
+        - <dark_gray>    – <white>Эффект удачи II
+        - '<dark_gray>    – <white>+10% к урону Стихией Земли '
+        - ''
+        - ' <gray>  <gray>Фракция Воздуха:'
+        - <dark_gray>    – <white>Скорость II
+        - <dark_gray>    – <white>Прыгучесть II
+        - '<dark_gray>    – <white>+10% к урону Стихией Воздуха '
+        - ''
+        - ' <gray>  <red>Фракция Огня:'
+        - '<dark_gray>    – <white>+20% к урону Стихией Огня '
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTQ3NjkzYjA0YTdlZGUxNTQxNTM5ZTVkMTM3OGM3NWYzOGQ0MWFlYzJiM2RkYzhjMTExNGRlMzI0NTgzMmM1In19fQ==
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 15 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Дополнительные клановые баффы:'
+        - ''
+        - ' <gray>  <blue>Фракция Воды:'
+        - '<dark_gray>    – <white>Ночное видение '
+        - '<dark_gray>    – <white>+10% к урону Стихией Воды '
+        - ''
+        - ' <gray>  <green>Фракция Земли:'
+        - <dark_gray>    – <white>Эффект удачи II
+        - '<dark_gray>    – <white>+10% к урону Стихией Земли '
+        - ''
+        - ' <gray>  <gray>Фракция Воздуха:'
+        - <dark_gray>    – <white>Скорость II
+        - <dark_gray>    – <white>Прыгучесть II
+        - '<dark_gray>    – <white>+10% к урону Стихией Воздуха '
+        - ''
+        - ' <gray>  <red>Фракция Огня:'
+        - '<dark_gray>    – <white>+20% к урону Стихией Огня '
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjc2OGI1M2IyZDI4NDdjMDdmNDQ2MTcyZjczYWI0NjYxNWMxY2JhOGY2YTE0ZjZlMjdhOTE3MTg3OTcyODYifX19
+    16:
+      symbol: о
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 16 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 1.000.000 ⛀.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWUzZTRiYzcxZTNhYzMzMDgzNjE4MWVkYTk2YmM2ZjEyOGU1YzUzMTNhYjk1MmM4ZmY2ZGVkNTQ5ZTEzYTUifX19
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 16 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 1.000.000 ⛀.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTlmNjJhNDY5YTIwNmFkZDczODg3YzczNjYzNzZhNmM0ZjMzNzdiMmY1Yjk3OTM1MWU5NmFjNjM0NTcyIn19fQ==
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 16 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Лимит кланового банка увеличен до 1.000.000 ⛀.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWVjNGVhMmQ5NjVmNzFkZGRkYzdhMTdhZGYzYTllZjQxYTNhNGZkNWI3MjEwM2U4ZGZhNmQyODg3MjI1ZCJ9fX0=
+    17:
+      symbol: п
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 17 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 54 ячеек.'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgxZjAyYzhhM2JiMzcwYWI1NTQyODE4MmZlODg4OGFlY2YwZDdmMTY5MjE0NjRjMWQzZTViMzFjZTFkIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 17 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 54 ячеек.'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VlYmUxYWI2Y2NlMjQ3ZWJkNzRhNjM0YTM5MWY4YjY0Y2E4ZTFmN2JmNzFlYmE0MjU2MmIzNjhhMTFkODQ4In19fQ==
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 17 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Клановый сундук увеличен до 54 ячеек.'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM1NjlhZTEzNjU1YTZjNjc1YzBmYTZkZWFkMGFlY2NhZGFmMzczNmYzOTNlZWMwMjA2NjJjZmY2YzE2NDYifX19
+    18:
+      symbol: р
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 18 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к улучшенному обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdkODk4ODNkZjdmZDQxZjQ5NmU5YTQxYjcyOTYzOTQ1NmIyOGRlY2FhZGQxMjFlOTMyZTQ4ZmJiOWRkODZjIn19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 18 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к улучшенному обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjExMmNlZTVmM2E2N2I2NDQ2ZjNlMmViY2Q5OGE3MzYxODliMWY1MmNlMmQ4M2M5NDJlMjJhN2Q2ZDJhZWEifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 18 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к улучшенному обменнику ресурсов.'
+        - '   <green><i>Команда – /clan exchange'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTVjZGY3MzJkOTJiNzNhNDlhYzk5YzVlY2FkYjYyNjhkMTI0MWNkNzcxMmNlYmUyNGQxODU4YjYxYTc0ODgifX19
+    19:
+      symbol: с
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 19 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к массовому телепорту в одну точку.'
+        - '   <green><i>Команда – /clan recall'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTVkNjg0OGFiYzVlNzE4MWVkYzFiYTE0ZjdlYjc1NTViZDhmYjZjOTcxMGM3YWU1MTYxZWY5YzNkNjZmNmQ4In19fQ==
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 19 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к массовому телепорту в одну точку.'
+        - '   <green><i>Команда – /clan recall'
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjU1ODMyOTVmODE1ZmJjYTUyMTI1ODliMjI5YWQ1NGMxYTM4MWNhYmRkYTg3NzNkY2QyNGVkM2FkN2QxZSJ9fX0=
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 19 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Доступ к массовому телепорту в одну точку.'
+        - '   <green><i>Команда – /clan recall'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGM3MWFlNGJjZTBjMGE2MzM3MDZhOWQyMWZmNmMyYTE3ZmE1ZjJlNzE5ZTliNjJmMGI4NjAyYjQ3M2I4MSJ9fX0=
+    20:
+      symbol: т
+      icon-unclaimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 20 <white>— <red>НЕДОСТУПЕН
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Все баффы других фракций (кроме доп. урона стихий).'
+        - ''
+        - '<red>∗ Для открытия этого уровня получите больше опыта. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZhZjgwNTlmOGI5YTFmOTlmYjE4MmZhZmYzMDU4ZTc3MTI1NDM0YTk1ODA1ZDg2ZWUxZWY4OTMyMWNlZTkifX19
+      icon-claimed:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 20 <white>— <green>ДОСТИГНУТ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Все баффы других фракций (кроме доп. урона стихий). '
+        - ''
+        - '<green>∗ Этот уровень уже достигнут! '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjBmN2NkODJlM2I0MTZiNjZiNTk2MzcxMWU0OWRmZjhmNTViMWMyNDE2MTFmZDExZDkxNzk0YzAxNmExYmIifX19
+      icon-current:
+        material: PLAYER_HEAD
+        amount: 1
+        display-name: <gold><b>УРОВЕНЬ 20 <white>— <yellow>ТЕКУЩИЙ
+        lore:
+        - ''
+        - ' <white>Необходимо опыта:<reset> <gold>%exp_required% ☍'
+        - ' <white>Опыт вашего клана:<reset> <yellow>%exp_has% ☍'
+        - ''
+        - '<yellow><i>Что даётся при достижениии:  '
+        - ''
+        - ' <gray>▸ <green>Все баффы других фракций (кроме доп. урона стихий).'
+        - ''
+        - '<gray>∗ Это Ваш текущий уровень. '
+        flags: []
+        enchantments: {}
+        head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNjN2U3MWYxZGI5OTU5ZWVkZWJiZWY3OTkxZTdjNjgwYzgxZTY0ZGUyOGI1OTZjMTY0NGVlZGQwNDcifX19
+clan-leader-panel:
+  title: <white><b>⚔ <white><b><u>УПРАВЛЕНИЕ КЛАНОМ
+  structure:
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . T . . . D . .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - < G . . . . . G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+    X:
+      material: CYAN_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gray> <gray><b>⚔ <gray>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 7
+  item-templates:
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+    T:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjJlNGFkODNjNDkzOGQ5ZTVmYzU4OWU2MGM4MDEwYmUyNDgwZTA4ZDgzNDUyOWNlYzBkYTEzYmRmMjUzODU1NSJ9fX0=
+      amount: 1
+      display-name: <red><b>ПЕРЕДАТЬ КЛАН
+      lore:
+      - ''
+      - '<red>▪ <white>Нажав сюда, Вы сможете передать клан другому игроку. '
+      - '<red>▪ <white>Тщательно обдумайте это решение! '
+      - ''
+      - '<gray>▶ Кликните, чтобы передать клан. '
+      flags: []
+      enchantments: {}
+    D:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwZmQxMDE5OWU4ZTRmY2RhYmNhZTRmODVjODU5MTgxMjdhN2M1NTUzYWQyMzVmMDFjNTZkMThiYjk0NzBkMyJ9fX0=
+      amount: 1
+      display-name: <red><b>УДАЛИТЬ КЛАН
+      lore:
+      - ''
+      - '<red>▪ <white>Нажав сюда, Вы удалите Ваш клан. '
+      - '<red>▪ <white>Тщательно обдумайте это решение! '
+      - ''
+      - '<gray>▶ Кликните, чтобы передать клан. '
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+clan-prefix:
+  title: Настройки префикс
+  structure:
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . T . . . D . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - < . . . . . . . .
+  custom-items: {}
+  item-templates:
+    <:
+      material: ARROW
+      amount: 1
+      display-name: Назад
+      lore: []
+      flags: []
+      enchantments: {}
+    E:
+      material: GREEN_GLAZED_TERRACOTTA
+      amount: 1
+      display-name: Включить префикс
+      lore: []
+      flags: []
+      enchantments: {}
+    D:
+      material: REDSTONE_BLOCK
+      amount: 1
+      display-name: Выключить префикс
+      lore: []
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+without-clan:
+  title: <white><b>⚔ КЛАНЫ
+  structure:
+  - K P ? B L X F W S
+  - . . . . . . . . .
+  - . . . . C . . . .
+  - . . . E . R . . .
+  - G . . . . . . . G
+  - G G . . . . . G G
+  custom-items:
+    K:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMGRhOTQ5NGI5NzRiZGJjYjc4ODYxZGY5NmFhNWFhYTVkYTM1YzY1ODcyMTcxOGFiMjZkYzJmZjY3ZDg3In19fQ==
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ФУНКЦИИ
+      lore:
+      - ''
+      - <white> У всех кланов есть полезные функции,
+      - <white> которые будут <dark_green>помогать<white> в игре.
+      - ''
+      - '<gold> Основные функции кланов:'
+      - <dark_gray> – <white>Клановый чат
+      - <dark_gray> – <white>Клановый дом
+      - <dark_gray> – <white>Банк клана
+      - <dark_gray> – <white>Сундук клана
+      - <dark_gray> – <white>Баффы клана
+      - '<dark_gray> – <white>PVP в клане (разрешить/запретить бить друг друга) '
+      - ''
+      flags: []
+      enchantments: {}
+    P:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRhMDI3NDc3MTk3YzZmZDdhZDMzMDE0NTQ2ZGUzOTJiNGE1MWM2MzRlYTY4YzhiN2JjYzAxMzFjODNlM2YifX19
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ УРОВНИ
+      lore:
+      - ''
+      - <white> Каждый клан имеет <dark_green>уровни<white>, которые
+      - <white> можно повышать получая ☍ опыт.
+      - <white> Чем больше <dark_green>опыта<white> у клана, тем <dark_green>выше<white>
+        его уровень!
+      - ''
+      - <white> Новые функции и возможности открываются
+      - <white> на <dark_green>каждом<white> новом уровне.
+      - ''
+      - <white> Для <dark_green>ускорения<white> прокачки клана можно купить
+      - <white> специальные Бусты Прокачки или Клановые Уровни.
+      - ''
+      flags: []
+      enchantments: {}
+    B:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ3ODk5ZDUxMWJhM2EzYmZlMTQ1NDFhNmE0Yjc3YjAzM2U0NGFjZDk1Njg5NmU3YjY1Njc0MjliZjE4ZDgzYyJ9fX0=
+      amount: 1
+      display-name: <green><b>БАФФЫ ФРАКЦИЙ
+      lore:
+      - ''
+      - '<white> Баффы выдаются автоматически всем участникам клана! '
+      - ''
+      - ' <gray><blue>Фракция Воды:'
+      - '<dark_gray> – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray> – <white>Подводное дыхание
+      - ''
+      - ' <gray><green>Фракция Земли:'
+      - <dark_gray> – <white>Спешка I
+      - ''
+      - ' <gray><gray>Фракция Воздуха:'
+      - <dark_gray> – <white>Скорость I
+      - <dark_gray> – <white>Невесомость
+      - ''
+      - ' <gray><red>Фракция Огня:'
+      - <dark_gray> – <white>Огнестойкость на 50%
+      - ''
+      flags: []
+      enchantments: {}
+    X:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTE4NjQxMDE2ZDFkN2NiNDA2YTg2M2RkZTgxZjZiYmQzMDM3MWNmNDZkOGYxNDIwY2Q1ZWM2Y2RiNjRlZjcifX19
+      amount: 1
+      display-name: <green><b>РЕЙТИНГ КЛАНОВ ПО ОПЫТУ
+      lore:
+      - ''
+      - <white> Чем <dark_green>больше<white> опыта у клана, тем выше
+      - <white> его место в <dark_green>рейтинге<white> по опыту.
+      - ''
+      - <white> У каждой фракции есть свой лидер с префиксом
+      - <white> <dark_green>Хозяин Фракции<white> и <dark_green><b><u>★<reset><white>
+        возле названия клана.
+      - ''
+      - <white> Чтобы <dark_green>стать<white> лидером, нужно иметь больше
+      - <white> всех опыта среди кланов <dark_green>Вашей<white> фракции.
+      flags: []
+      enchantments: {}
+    F:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2M0YzM5OWI1ZTc1MjJhMTdkMzVlYjUzZmU1ZWI3NjdhM2IzOGVhNmU1Y2QzM2I0NDM4MDIwZmM1YTg0OGEifX19
+      amount: 1
+      display-name: <green><b>БОЕВОЙ РЕЙТИНГ КЛАНОВ
+      lore:
+      - ''
+      - <white> У клана есть <dark_green>общий<white> боевой рейтинг, в который
+      - <white> входят <dark_green>только<white> личные боевые рейтинги игроков
+      - <white> с клановой ролью <dark_green>от<white> "Бойца" и выше.
+      - ''
+      - '<white> Повышайте свой рейтинг, <dark_green>убивая<white> больше игроков '
+      - <white> из других кланов и <dark_green>умирая<white> меньше.
+      - ''
+      - <white> Чем <dark_green>больше<white> боевого рейтинга у клана,
+      - <white> тем выше его <dark_green>место<white> в боевом рейтинге.
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjczNmFmMzRmNjUwM2NiMzZiOTY0MDIwNzU0NzYyNTZiZjZlMWNlZmRhZGI3MDFkOTI2OTE3MGQ4ZTc3YTYzZCJ9fX0=
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ВОЙНЫ
+      lore:
+      - ''
+      - <white> Каждый клан может вызвать другой клан на войну.
+      - ''
+      - <white> Участвуют игроки <dark_green>с ранга<white> "Боец" и выше.
+      - '<white> В войне участвуют от 3 игроков <dark_green>с каждой<white> стороны. '
+      - ''
+      - <white> Победители получают <dark_green>инвентарь<white> противников,
+      - <white> принимавших участие в войне.
+      flags: []
+      enchantments: {}
+    S:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTVhYjFmNTZkZGYxNmMxMTIwNWJjYmFkZDcyZTBhZjhkODczZWFjYzhmZGI1NWM4ZjE1ZTZhODFmNzFiOGEifX19
+      amount: 1
+      display-name: <green><b>СПИСОК КОМАНД
+      lore:
+      - ''
+      - '<yellow>Доступны сразу:'
+      - <gold>/clan<white> - клановое меню.
+      - <gold>/clan help<white> - помощь по кланам.
+      - <gold>/clan info (клан)<white> - информация о другом клане.
+      - <gold>/clan player (клан)<white> - клановая информация о игроке.
+      - <gold>/clan top exp<white> - ТОП кланов по опыту.
+      - <gold>/clan top rating<white> - ТОП кланов по рейтингу.
+      - <gold>/clanwar (клан)<white> - вызвать клан на войну.
+      - <gold>/clan ff<white> - вкл|выкл пвп в клане.
+      - <gold>/clan buff<white> - вкл|выкл клановые баффы для себя.
+      - <gold>/clan upgrade<white> - меню клановой прокачки.
+      - <gold>/clan mute (ник)<white> - замутить игрока в клане.
+      - <gold>/clan unmute (ник)<white> - разамутить игрока в клане.
+      - <gold>/clan invite (ник)<white> - пригласить игрока в клан.
+      - <gold>/clan kick (ник)<white> - кикнуть игрока из клана.
+      - ''
+      - '<yellow>Уровневые:'
+      - <gold>/cc (сообщение)<white> - клановый чат.
+      - <gold>/clan bc<white> - клановое объявление.
+      - <gold>/clan sethome<white> - поставить кланхом.
+      - <gold>/clan home<white> - телепортация в кланхом.
+      - <gold>/clan chest<white> - клановый сундук.
+      - <gold>/clan bank<white> - клановый банк.
+      - <gold>/clan deposit (сумма)<white> - положить монеты в клан.
+      - <gold>/clan withdraw (сумма)<white> - снять монеты с клана.
+      - <gold>/clan manage (ник)<white> - выдать роли игроку.
+      - <gold>/clan exchange<white> - клановый обменник.
+      - <gold>/clan recall<white> - тп всех соклановцев сразу.
+      flags: []
+      enchantments: {}
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates:
+    C:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU5NzdhOTk4NDFlMDIxNzEzZmFjNDhiOGJhZDJiMmRkMjQzZTkxY2QzYzM3OTQ1ZDlkNmYyMTNhYjRjMjI2NSJ9fX0=
+      amount: 1
+      display-name: <gold><b>СОЗДАТЬ КЛАН
+      lore:
+      - ''
+      - <gold>▪ <white>Создайте и возглавьте своё
+      - <gold>▪ <white>единое и сплочённое братство!
+      - ''
+      - '<gray>▶ Кликните, чтобы создать клан. '
+      flags: []
+      enchantments: {}
+    E:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhhYzYzMmU3YjJkMjBjOWNjZTVjYzllNjQ4NmE3ZGZkOTMzYWVlYjM1MTNmZWJkMjMyMDMxZTBlNzU4YjAwZSJ9fX0=
+      amount: 1
+      display-name: <gold><b>КЛАНЫ ПО РЕЙТИНГУ ОПЫТА ☍
+      lore:
+      - <reset><yellow><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+      - '%place_1%'
+      - '%place_2%'
+      - '%place_3%'
+      - '%place_4%'
+      - '%place_5%'
+      - <reset><gray><u>Ваш клан:<reset>
+      - '<yellow>Вы не состоите в клане '
+      - <reset><yellow><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+      - ''
+      - '<gray>▶ Кликните, чтобы посмотреть подробнее. '
+      flags: []
+      enchantments: {}
+    R:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBjMDAyM2JmOGQ4NzIxZTAyMjlkYWZkZmI5ZDgzZWVlYTRkNGI2ZTFmMmRkMTQ5MDEyMGMxY2MxMTdjYmM3OCJ9fX0=
+      amount: 1
+      display-name: <gold><b>КЛАНЫ ПО БОЕВОМУ РЕЙТИНГУ ⚔
+      lore:
+      - <reset><red><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+      - '%place_1%'
+      - '%place_2%'
+      - '%place_3%'
+      - '%place_4%'
+      - '%place_5%'
+      - <reset><gray><u>Ваш клан:<reset>
+      - '<yellow>Вы не состоите в клане '
+      - <reset><red><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+      - ''
+      - '<gray>▶ Кликните, чтобы посмотреть подробнее. '
+      flags: []
+      enchantments: {}
+    '?':
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdkODg1YjMyYjBkZDJkNmI3ZjFiNTgyYTM0MTg2ZjhhNTM3M2M0NjU4OWEyNzM0MjMxMzJiNDQ4YjgwMzQ2MiJ9fX0=
+      amount: 1
+      display-name: <green><b>КАК ПРОКАЧИВАТЬ КЛАН?
+      lore:
+      - ''
+      - '<white> В зависимости от фракции способы '
+      - '<white> получения ☍ опыта меняются: '
+      - ''
+      - '<dark_gray> – <blue>Фракция Воды:<white> Нахождение в биоме Океан. '
+      - '<dark_gray> – <green>Фракция Земли:<white> Нахождение ниже 64 высоты. '
+      - '<dark_gray> – <gray>Фракция Воздуха:<white> Нахождение выше 96 высоты. '
+      - '<dark_gray> – <red>Фракция Огня:<white> Нахождение в Незере (аду). '
+      - ''
+      - '<yellow>▶ Кликните, чтобы подробнее узнать о способах прокачки '
+      flags: []
+      enchantments: {}
+    L:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWViYzk4MTg3NGUzMmMwNGQ1ODMwMjk1NTQxMTMxNmUwMzUwNDU1YTQ3MmE3ZmE5MDA1NTc4YTJlNDkyZWRjMiJ9fX0=
+      amount: 1
+      display-name: <green><b>СПИСОК КЛАНОВЫХ УРОВНЕЙ
+      lore:
+      - ''
+      - '<yellow>▶ Кликните сюда, чтобы посмотреть  '
+      - '<yellow>  список клановых уровней и что они дают. '
+      - ''
+      flags: []
+      enchantments: {}
+  describing-item-templates: {}
+help-upgrade:
+  title: <white><b>⚔ <white><b><u>КАК ПРОКАЧИВАТЬ КЛАН?
+  structure:
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . W . E . A . F .
+  - . . . . . . . . .
+  - G . . . . . . . G
+  - < G . . . . . G G
+  custom-items:
+    A:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjAyODJmMmVlNTk5NTExYjRmYzc0NjExMWM5NzM2ZDdiNDkxZThiY2ZiNjQ4YThhMTU2MjkyODFlZTUifX19
+      amount: 1
+      display-name: <white><b>ФРАКЦИЯ ВОЗДУХА <white><u><b>≋
+      lore:
+      - <white><i>Как прокачивать?
+      - ''
+      - '<yellow>• <white><b>Пассивно:'
+      - '  <gold>Каждый участник клана, который находится <u>выше 96 высоты<reset><gold> '
+      - '  <gold>приносит клану опыт в размере 1 ☍ в минуту. '
+      - ''
+      - '<yellow>• <white><b>Активно<reset><white>:'
+      - '  <white><i>1)<reset> <gold>Каждый убитый <u>Шалкер<reset><gold> любым участником '
+      - '  <white><i>  <reset><gold>клана приносит опыт в размере 10 ☍.<reset> '
+      - ''
+      - '  <white><i>2)<reset><gold> Любой участник клана который сломает '
+      - '  <gold>   комету, принесёт клану 100 ☍ опыта.'
+      - ''
+      - '  <white><i>3)<reset><gold> Обменивая ресурсы в клановом обменнике '
+      - ''
+      - ''
+      - ' <yellow>▸ <light_purple>Покупая Бусты Прокачки и Клановые Уровни, '
+      - ' <light_purple>  Вы сможете быстрее прокачивать Ваш клан! <yellow>◂ '
+      - ''
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OTliZmFhM2EyYzYzYWQ4NWRkMzc4ZTY2ZDU3ZDlhOTdhM2Y4NmQwZDlmNjgzYzQ5ODYzMmY0ZjVjIn19fQ==
+      amount: 1
+      display-name: <blue><b>ФРАКЦИЯ ВОДЫ <blue><u><b>☯
+      lore:
+      - <white><i>Как прокачивать?
+      - ''
+      - '<yellow>• <white><b>Пассивно:'
+      - '  <gold>Каждый участник клана, который находится в биоме '
+      - '  <gold><u>Океан<reset><gold> приносит клану опыт в размере 1 ☍ в минуту. '
+      - ''
+      - '<yellow>• <white><b>Активно<reset><white>:'
+      - '  <white><i>1)<reset> <gold>Каждый убитый <u>Спрут<reset><gold> любым участником '
+      - '  <white><i>  <reset><gold>клана приносит опыт в размере 1 ☍.<reset> '
+      - ''
+      - '  <white><i>2)<reset><gold> Любой участник клана который сломает '
+      - '  <gold>   комету, принесёт клану 100 ☍ опыта.'
+      - ''
+      - '  <white><i>3)<reset><gold> Обменивая ресурсы в клановом обменнике '
+      - ''
+      - ''
+      - ' <yellow>▸ <light_purple>Покупая Бусты Прокачки и Клановые Уровни, '
+      - ' <light_purple>  Вы сможете быстрее прокачивать Ваш клан! <yellow>◂ '
+      - ''
+      flags: []
+      enchantments: {}
+    E:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZjODQ0N2E4YjZiMGUwYzdlNzYyOWM2ODk4ZWM5Yzc0OWE3YTBhMmI0NTJiOWMzODUyYzc4NDdiYjRkYzUifX19
+      amount: 1
+      display-name: <green><b>ФРАКЦИЯ ЗЕМЛИ <dark_green><u><b>■
+      lore:
+      - <white><i>Как прокачивать?
+      - ''
+      - '<yellow>• <white><b>Пассивно:'
+      - '  <gold>Каждый участник клана, который находится <u>ниже 64 высоты<reset><gold> '
+      - '  <gold>приносит клану опыт в размере 1 ☍ в минуту. '
+      - ''
+      - '<yellow>• <white><b>Активно<reset><white>:'
+      - '  <white><i>1)<reset> <gold>Каждый убитый <u>Голем<reset><gold> любым участником '
+      - '  <white><i>  <reset><gold>клана приносит опыт в размере 20 ☍.<reset> '
+      - ''
+      - '  <white><i>2)<reset><gold> Любой участник клана который сломает '
+      - '  <gold>   комету, принесёт клану 100 ☍ опыта.'
+      - ''
+      - '  <white><i>3)<reset><gold> Обменивая ресурсы в клановом обменнике '
+      - ''
+      - ''
+      - ' <yellow>▸ <light_purple>Покупая Бусты Прокачки и Клановые Уровни, '
+      - ' <light_purple>  Вы сможете быстрее прокачивать Ваш клан! <yellow>◂ '
+      - ''
+      flags: []
+      enchantments: {}
+    F:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM2ODdlMjVjNjMyYmNlOGFhNjFlMGQ2NGMyNGU2OTRjM2VlYTYyOWVhOTQ0ZjRjZjMwZGNmYjRmYmNlMDcxIn19fQ==
+      amount: 1
+      display-name: <red><b>ФРАКЦИЯ ОГНЯ <red><u><b>▲
+      lore:
+      - <white><i>Как прокачивать?
+      - ''
+      - '<yellow>• <white><b>Пассивно:'
+      - '  <gold>Каждый участник клана, который находится в <u>Незере (аду)<reset><gold> '
+      - '  <gold>приносит клану опыт в размере 1 ☍ в минуту. '
+      - ''
+      - '<yellow>• <white><b>Активно<reset><white>:'
+      - '  <white><i>1)<reset> <gold>Каждый убитый <u>Гаст<reset><gold> любым участником '
+      - '  <white><i>  <reset><gold>клана приносит опыт в размере 200 ☍.<reset> '
+      - ''
+      - '  <white><i>2)<reset><gold> Любой участник клана который сломает '
+      - '  <gold>   комету, принесёт клану 100 ☍ опыта.'
+      - ''
+      - '  <white><i>3)<reset><gold> Обменивая ресурсы в клановом обменнике '
+      - ''
+      - ''
+      - ' <yellow>▸ <light_purple>Покупая Бусты Прокачки и Клановые Уровни, '
+      - ' <light_purple>  Вы сможете быстрее прокачивать Ваш клан! <yellow>◂ '
+      - ''
+      flags: []
+      enchantments: {}
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+  item-templates:
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  describing-item-templates: {}
+help-levels:
+  title: <white><b>⚔ <white><b><u>КЛАНОВЫЕ УРОВНИ
+  structure:
+  - G G G G G G G G G
+  - G а б в г д е ё G
+  - G ж з и й к л м G
+  - G н о п р с т G G
+  - G G G G G G G G G
+  - < G G G G G G G G
+  custom-items:
+    G:
+      material: ORANGE_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <gold> <gold><b>⚔ <gold>
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 1
+    а:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 1
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Обычные клановые баффы:'
+      - ''
+      - ' <gray>  <blue>Фракция Воды:'
+      - '<dark_gray>    – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray>    – <white>Подводное дыхание
+      - ''
+      - ' <gray>  <green>Фракция Земли:'
+      - <dark_gray>    – <white>Спешка I
+      - ''
+      - ' <gray>  <gray>Фракция Воздуха:'
+      - <dark_gray>    – <white>Скорость I
+      - <dark_gray>    – <white>Невесомость
+      - ''
+      - ' <gray>  <red>Фракция Огня:'
+      - <dark_gray>    – <white>Огнестойкость на 50%
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQ2NWNlODNmMWFhNWI2ZTg0ZjliMjMzNTk1MTQwZDViNmJlY2ViNjJiNmQwYzY3ZDFhMWQ4MzYyNWZmZCJ9fX0=
+    б:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 2
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановому чату.'
+      - '   <green><i>Команда – /cc (сообщение)'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQ1NGQxZjhmYmY5MWIxZTdmNTVmMWJkYjI1ZTJlMzNiYWY2ZjQ2YWQ4YWZiZTA4ZmZlNzU3ZDMwNzVlMyJ9fX0=
+    в:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 3
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановым объявлениям.'
+      - '   <green><i>Команда – /clan bc (сообщение)'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFlNGVhNTliNTRjYzk5NDE2YmM5ZjYyNDU0OGRkYWMyYTM4ZWVhNmEyZGJmNmU0Y2NkODNjZWM3YWM5NjkifX19
+    г:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 4
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановому дому.'
+      - '   <green><i>/clan sethome – поставить кланхом.'
+      - '   <green><i>/clan home – телепортация на кланхом.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGI1MjdiMjRiNWQyYmNkYzc1NmY5OTVkMzRlYWU1NzlkNzQxNGIwYTVmMjZjNGZmYTRhNTU4ZWNhZjZiNyJ9fX0=
+    д:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 5
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановому сундуку (9 ячеек).'
+      - '   <green><i>Команда – /clan chest'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODRjOGMzNzEwZGEyNTU5YTI5MWFkYzM5NjI5ZTljY2VhMzFjYTlkM2QzNTg2YmZlYTZlNmUwNjEyNGIzYyJ9fX0=
+    е:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 6
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановому банку.'
+      - '   <green><i>Команда – /clan bank'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIxMTNjNjA0YTIyYjIyNGZiZDM1OTdmOTA0YTdmOTIyN2E3YzFhZTUzNDM5Yzk2OTk0YmZhMjNiNTJlYiJ9fX0=
+    ё:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 7
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к выдаче ролей в клане.'
+      - '   <green><i>Команда – /clan manage (ник)'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRiZGU3OWY4NGZjNWYzZjFmYmM1YmMwMTA3MTA2NmJkMjBjZDI2M2ExNjU0ZDY0ZDYwZDg0MjQ4YmE5Y2QifX19
+    ж:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 8
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Лимит кланового банка увеличен до 200.000 ⛀.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJlZTEzNzFkOGYwZjVhOGI3NTljMjkxODYzZDcwNGFkYzQyMWFkNTE5ZjE3NDYyYjg3NzA0ZGJmMWM3OGE0In19fQ==
+    з:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 9
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к клановому обменнику ресурсов.'
+      - '   <green><i>Команда – /clan exchange'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM3OGYyZWQ3NzNjZDZiMjU1MTgxOTIxOGJmZjg3YzM3NGE0YjdkNmYzYjJjMjM2Nzg3ZWE3OTM2N2JmNmQxYyJ9fX0=
+    и:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 10
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Клановый сундук увеличен до 18 ячеек.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFjMWQ0ODZhMmQyNDJkNTdiZDRhY2E0Y2NhOTgxNDViNjEyYWIyYTcwOGQ1OGVlNDVkMDMzNmE5OGZjMzEifX19
+    й:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 11
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Лимит кланового банка увеличен до 500.000 ⛀.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU5YTZiYTIxNDFmNmZiY2JkYWY5NDhkZjRlODYxMmY5ZGI2NDhiYjVjNGU5YzM1MjgzZmI2N2M3OSJ9fX0=
+    к:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 12
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Клановый сундук увеличен до 36 ячеек.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTljMTRiYTUzMjUxNTA3YzY3ZGRiYmYyMTFhZjg0MjQ1OTQ3MmRlM2YyYzEwYWYyZDQ5OTdkOWMwMWQyYmIifX19
+    л:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 13
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Лимит кланового банка увеличен до 700.000 ⛀.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk0MTJiYjdmNTYzYzhkZmQwNWI0MWM5MzhlODk3ZDhlM2M1NjBkNDRmYzIyY2E3NjRhZWVmMTBmYzNiZDVjZSJ9fX0=
+    м:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 14
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Клановый сундук увеличен до 45 ячеек.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVlODhlMTVjOTM1YTcyMzRiNmNhOTU1Njk4ZDdjOGNlZmYyM2RlYTc2ZjdiNDI4NjJlNmRiYzlkODRiIn19fQ==
+    н:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 15
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Дополнительные клановые баффы:'
+      - ''
+      - ' <gray>  <blue>Фракция Воды:'
+      - '<dark_gray>    – <white>Ночное видение '
+      - '<dark_gray>    – <white>+10% к урону Стихией Воды '
+      - ''
+      - ' <gray>  <green>Фракция Земли:'
+      - <dark_gray>    – <white>Эффект удачи II
+      - '<dark_gray>    – <white>+10% к урону Стихией Земли '
+      - ''
+      - ' <gray>  <gray>Фракция Воздуха:'
+      - <dark_gray>    – <white>Скорость II
+      - <dark_gray>    – <white>Прыгучесть II
+      - '<dark_gray>    – <white>+10% к урону Стихией Воздуха '
+      - ''
+      - ' <gray>  <red>Фракция Огня:'
+      - '<dark_gray>    – <white>+20% к урону Стихией Огня '
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTQ3NjkzYjA0YTdlZGUxNTQxNTM5ZTVkMTM3OGM3NWYzOGQ0MWFlYzJiM2RkYzhjMTExNGRlMzI0NTgzMmM1In19fQ==
+    о:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 16
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Лимит кланового банка увеличен до 1.000.000 ⛀.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTlmNjJhNDY5YTIwNmFkZDczODg3YzczNjYzNzZhNmM0ZjMzNzdiMmY1Yjk3OTM1MWU5NmFjNjM0NTcyIn19fQ==
+    п:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 17
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Клановый сундук увеличен до 54 ячеек.'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VlYmUxYWI2Y2NlMjQ3ZWJkNzRhNjM0YTM5MWY4YjY0Y2E4ZTFmN2JmNzFlYmE0MjU2MmIzNjhhMTFkODQ4In19fQ==
+    р:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 18
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к улучшенному обменнику ресурсов.'
+      - '   <green><i>Команда – /clan exchange'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjExMmNlZTVmM2E2N2I2NDQ2ZjNlMmViY2Q5OGE3MzYxODliMWY1MmNlMmQ4M2M5NDJlMjJhN2Q2ZDJhZWEifX19
+    с:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 19
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Доступ к массовому телепорту в одну точку.'
+      - '   <green><i>Команда – /clan recall'
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjU1ODMyOTVmODE1ZmJjYTUyMTI1ODliMjI5YWQ1NGMxYTM4MWNhYmRkYTg3NzNkY2QyNGVkM2FkN2QxZSJ9fX0=
+    т:
+      material: PLAYER_HEAD
+      amount: 1
+      display-name: <gold><b>УРОВЕНЬ 20
+      lore:
+      - '<yellow><i>Что даётся при достижениии:  '
+      - ''
+      - ' <gray>▸ <green>Все баффы других фракций (кроме доп. урона стихий). '
+      flags: []
+      enchantments: {}
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjBmN2NkODJlM2I0MTZiNjZiNTk2MzcxMWU0OWRmZjhmNTViMWMyNDE2MTFmZDExZDkxNzk0YzAxNmExYmIifX19
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  item-templates:
+    <:
+      material: RED_STAINED_GLASS_PANE
+      amount: 1
+      display-name: <red>⋘ Вернуться в Клановое Меню
+      lore: []
+      flags: []
+      enchantments: {}
+      durability: 14
+  describing-item-templates: {}
+confirmation-leave-clan: <white><b>⚔ <white><b><u>ПОКИНУТЬ КЛАН?

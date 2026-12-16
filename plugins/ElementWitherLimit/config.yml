@@ -1,0 +1,18 @@
+limit:
+  world: 8
+  world_nether: 4
+  world_the_end: 4
+  pvp: 0
+bucket:
+  enabled: true
+  world: world_the_end
+  x:
+    min: -98
+    max: 115
+  y:
+    min: -255
+    max: 255
+  z:
+    min: -78
+    max: 91
+  message: '&cНа основном острове разлив невозможен!'

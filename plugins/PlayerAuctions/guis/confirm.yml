@@ -1,0 +1,188 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+confirm:
+  # Should we enable the gui?
+  enabled: true
+  # What is the name of the gui?
+  name: "confirm"
+  # The title of the gui (Can use color codes)
+  title: "&f&l⛀ &f&l&nПОДТВЕРЖДЕНИЕ ПОКУПКИ"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 27
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # Where should the item the player is buying be?
+  slot-buying: 13
+  # What is the default amount an item should be at?
+  # If this number is higher than the item amount of the auction, it'll just be set to the auction amount instead.
+  default-amount: 64
+  # Should the previous menu that was opened be opened when this menu is closed?
+  open-previous: true
+  # Should the amount items be removed if there is not enough for that button. E.g. you're purchasing an item with 1x amount, it won't show any of the buttons.
+  # You can also put an item where the amount items are, and it'll only show if the amount item isn't there.
+  show-needed-amount-items: false
+
+  # Enter amounts through the GUI
+  enter:
+    # Should the feature be enabled?
+    # You will need ProtocolLib for this to work.
+    enabled: false
+    # What are the premade lines in the sign?
+    # %search% is the variable they have to enter the auction in, so please make sure that line doesn't contain anything else.
+    # If it doesn't contain the variable, then the plugin will just assume line 1 is user input. Colour codes will not work either.
+    lines:
+    - "%search%"
+    - "----------------"
+    - "Please enter"
+    - "an amount."
+
+    item:
+      material: "OAK_SIGN"
+      data: 0
+      name: "&bEnter an amount"
+      lore:
+      - "&eClick&b to enter an amount to purchase."
+      slot: 22
+      amount: 1
+      glowing: false
+
+  clickable-items:
+    accept:
+      name: "&a&lКУПИТЬ"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTc5YTVjOTVlZTE3YWJmZWY0NWM4ZGMyMjQxODk5NjQ5NDRkNTYwZjE5YTQ0ZjE5ZjhhNDZhZWYzZmVlNDc1NiJ9fX0="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы купить &a[amount]шт. &fза &a[price] "
+      - " "
+      slot: 11
+      amount: 1
+      glowing: false
+    deny:
+      name: "&c&lОТКАЗАТЬСЯ"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы &cотклонить&f эту покупку. "
+      - " "
+      slot: 15
+      amount: 1
+      glowing: false
+    add-1:
+      name: "&a&lДОБАВИТЬ X1"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQ2NWNlODNmMWFhNWI2ZTg0ZjliMjMzNTk1MTQwZDViNmJlY2ViNjJiNmQwYzY3ZDFhMWQ4MzYyNWZmZCJ9fX0="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы добавить x1."
+      - "&fТекущее количество: &ax[amount]"
+      - " "
+      slot: 0
+      amount: 1
+      glowing: false
+    add-8:
+      name: "&a&lДОБАВИТЬ X8"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJlZTEzNzFkOGYwZjVhOGI3NTljMjkxODYzZDcwNGFkYzQyMWFkNTE5ZjE3NDYyYjg3NzA0ZGJmMWM3OGE0In19fQ=="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы добавить x8."
+      - "&fТекущее количество: &ax[amount]"
+      - " "
+      slot: 9
+      amount: 8
+      glowing: false
+    add-16:
+      name: "&a&lДОБАВИТЬ X16"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTlmNjJhNDY5YTIwNmFkZDczODg3YzczNjYzNzZhNmM0ZjMzNzdiMmY1Yjk3OTM1MWU5NmFjNjM0NTcyIn19fQ=="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы добавить x16."
+      - "&fТекущее количество: &ax[amount]"
+      - " "
+      slot: 18
+      amount: 16
+      glowing: false
+    remove-1:
+      name: "&c&lУБРАТЬ X1"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQyNDU0ZTRjNjdiMzIzZDViZTk1M2I1YjNkNTQxNzRhYTI3MTQ2MDM3NGVlMjg0MTBjNWFlYWUyYzExZjUifX19"
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы убрать x1."
+      - "&fТекущее количество: &cx[amount]"
+      - " "
+      slot: 8
+      amount: 1
+      glowing: false
+    remove-8:
+      name: "&c&lУБРАТЬ X8"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4MzQ0MGM2NDQ3YzE5NWFhZjc2NGUyN2ExMjU5MjE5ZTkxYzZkOGFiNmJkODlhMTFjYThkMmNjNzk5ZmE4In19fQ=="
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы убрать x8."
+      - "&fТекущее количество: &cx[amount]"
+      - " "
+      slot: 17
+      amount: 8
+      glowing: false
+    remove-16:
+      name: "&c&lУБРАТЬ X16"
+      material: "PLAYER_HEAD"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWUzZTRiYzcxZTNhYzMzMDgzNjE4MWVkYTk2YmM2ZjEyOGU1YzUzMTNhYjk1MmM4ZmY2ZGVkNTQ5ZTEzYTUifX19"
+      data: 3
+      lore:
+      - " "
+      - "&fКликните, чтобы убрать x16."
+      - "&fТекущее количество: &cx[amount]"
+      - " "
+      slot: 26
+      amount: 16
+      glowing: false
+      # If you wish to disable any of these please set them the material to "AIR"
+      # this is the material of the next page item. valid material names: https://javadocs.olziedev.com/spigot/1.12.2/org/bukkit/Material.html
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE0ZjY4YzhmYjI3OWU1MGFiNzg2ZjlmYTU0Yzg4Y2E0ZWNmZTFlYjVmZDVmMGMzOGM1NGM5YjFjNzIwM2Q3YSJ9fX0= - Skull texture
+      #owner: Next - Skull owner
+
+  items:
+    1:
+      name: " "
+      material: "AIR"
+      data: 0
+      slot: 0
+      amount: 1
+      glowing: false
+    # What are the items that are placed into the GUI to make it more pretty?
+      # This is the name of the item.
+      # This is the item material.
+      # This is the data item
+      # You can add lores!
+      # example of what you can do:
+      # lore:
+      #   - "&bThis is a pane."
+      # What is the stack amount?
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # commands:
+      #   - "[server] msg %player% you clicked this item!"
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZmOGFmYjI3YmFmYzc3YzJiODI1OTljMmY3YjhmMWY2ODMxMGU2YWE5MDRmMDUxYjA3YWIxYzJiNmIifX19 - Skull texture
+      #owner: Glass - Skull owner

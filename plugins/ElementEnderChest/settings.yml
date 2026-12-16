@@ -1,0 +1,357 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_ender
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+messages:
+  ender-chest-title: <dark_gray>Эндер-сундук
+  successful-reload: §aConfiguration successful reloaded
+  bought-message: §aЯчейка в эндер-сундуке успешно разблокирована
+  not-enough-message: §cУ вас недостаточно опыта или элементов для покупки!
+  successful-give: §aЯчейка эндер-сундука успешно выдана игроку §b<player>
+  offline-open: §cВы не можете открывать сундук оффлайн игрока.
+  you-can-open-only-ordered: §cВы можете открывать слоты только по очереди!
+'yes':
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTc5YTVjOTVlZTE3YWJmZWY0NWM4ZGMyMjQxODk5NjQ5NDRkNTYwZjE5YTQ0ZjE5ZjhhNDZhZWYzZmVlNDc1NiJ9fX0=
+  display-name: <green><b>✔</b> Подтвердить покупку
+  lore: []
+'no':
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0=
+  display-name: <red><b>✕</b> Отклонить покупку
+  lore: []
+slots:
+  27:
+    elements: 10
+    levels: 10
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>10 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  28:
+    elements: 15
+    levels: 20
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>20 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  29:
+    elements: 20
+    levels: 30
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>30 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  30:
+    elements: 25
+    levels: 40
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>40 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  31:
+    elements: 30
+    levels: 50
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>50 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  32:
+    elements: 40
+    levels: 60
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>60 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  33:
+    elements: 50
+    levels: 75
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>75 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  34:
+    elements: 60
+    levels: 90
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>90 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  35:
+    elements: 70
+    levels: 105
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>105 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  36:
+    elements: 80
+    levels: 120
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>120 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  37:
+    elements: 90
+    levels: 135
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>135 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  38:
+    elements: 100
+    levels: 150
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>150 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  39:
+    elements: 115
+    levels: 170
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>170 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  40:
+    elements: 130
+    levels: 190
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>190 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  41:
+    elements: 145
+    levels: 210
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>210 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  42:
+    elements: 160
+    levels: 230
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>230 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  43:
+    elements: 175
+    levels: 250
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>250 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  44:
+    elements: 190
+    levels: 275
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>275 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  45:
+    elements: 205
+    levels: 300
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>300 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  46:
+    elements: 220
+    levels: 325
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>325 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  47:
+    elements: 235
+    levels: 340
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>340 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  48:
+    elements: 250
+    levels: 355
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>355 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  49:
+    elements: 260
+    levels: 370
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>370 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  50:
+    elements: 270
+    levels: 380
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>380 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  51:
+    elements: 280
+    levels: 390
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>390 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  52:
+    elements: 290
+    levels: 395
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>395 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+  53:
+    elements: 300
+    levels: 400
+    display-name: '<gold>Разблокировать слот за:'
+    lore:
+    - ' '
+    - ' <yellow><b>ЛКМ<reset> <white>- <green>400 ур. опыта'
+    - ' <yellow><b>ПКМ<reset> <white>- <light_purple><elements> элементов ❖</light_purple>  '
+    - ''
+    - <gray>(Действует до конца вайпа)       <white>
+    type: RED_STAINED_GLASS_PANE
+    data: 14
+locked-slot:
+  display-name: <red>Слот недоступен
+  lore:
+  - ' '
+  - <white>Сперва откройте предыдущий слот!      <white>
+  - ' '
+  type: RED_STAINED_GLASS_PANE

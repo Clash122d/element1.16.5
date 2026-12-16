@@ -1,0 +1,355 @@
+[19:15:27] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[19:15:46] [Server thread/INFO]: Enabling BAuction v${project.version}
+[19:15:46] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[19:15:46] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[19:15:46] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load db cfg
+[19:15:46] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load cfg
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load lang
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load logger
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load event manager
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load time util
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load econ
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load black list
+[19:15:46] [Server thread/INFO]: [DEBUG] enable load db
+[19:15:46] [Server thread/INFO]: [DEBUG] enable check version
+[19:15:46] [Server thread/INFO]: [DEBUG] enable init commands
+[19:15:46] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 9 предметов за 56 мс.
+[20:22:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:22:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 123
+[20:22:52] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6bmV0aGVycmFjayIsQ291bnQ6NjRifQ==', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=123.0, saleByThePiece=true, tags=[is_blocks, is_block, netherrack, is_solid], timeListedForSale=1752254572586, removalDate=1752297772586, uniqueName=XRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:0, material=NETHERRACK, amount=64, priceForOne=1.921875, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:22:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full Укажите сумму!
+[20:22:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:22:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 22
+[20:23:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 1
+[20:23:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 1
+[20:23:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 1
+[20:23:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 1
+[20:23:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 1
+[20:23:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 1 full full full
+[20:23:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 1 full
+[20:23:32] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6bmV0aGVycmFjayIsQ291bnQ6NjRifQ==', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=1.0, saleByThePiece=false, tags=[is_blocks, is_block, netherrack, is_solid], timeListedForSale=1752254612809, removalDate=1752297812809, uniqueName=RRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:1, material=NETHERRACK, amount=64, priceForOne=0.015625, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:23:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:23:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 1123 full
+[20:23:39] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6bmV0aGVycmFjayIsQ291bnQ6NjRifQ==', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=1123.0, saleByThePiece=false, tags=[is_blocks, is_block, netherrack, is_solid], timeListedForSale=1752254619624, removalDate=1752297819624, uniqueName=cRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:2, material=NETHERRACK, amount=64, priceForOne=17.546875, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:23:44] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 10
+[20:23:44] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6cmVkX3NodWxrZXJfYm94Iix0YWc6e0hpZGVGbGFnczoyLEJsb2NrRW50aXR5VGFnOntJdGVtczpbXSxpZDoic2h1bGtlcl9ib3gifSx0YWc6e2lOZWVkU2h1bGtlcktpdFRoZXJ1bGVyOjFifSxkaXNwbGF5OntOYW1lOid7InRleHQiOiLCpzfQndCw0LHQvtGAIMKnNMKnbNCS0JvQkNCh0KLQmNCi0JXQm9CsIMKnZjRlbHlsIiwiaXRhbGljIjpmYWxzZX0nLExvcmU6Wyd7InRleHQiOiLCp2HQntGC0LrRgNC+0LnRgtC1INC80LXQvdGPISIsIml0YWxpYyI6ZmFsc2V9J119fSxDb3VudDoxYn0=', sellerName='4elyl', sellerUuid=3e008bb3-6ee2-33fa-9c52-8e6022f45325, price=10.0, saleByThePiece=true, tags=[is_block, red_shulker_box, is_solid], timeListedForSale=1752254624274, removalDate=1752297824274, uniqueName=8Rc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:3, material=RED_SHULKER_BOX, amount=1, priceForOne=10.0, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:23:44] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 1123 full
+[20:23:44] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6cmVkX211c2hyb29tIixDb3VudDoxYn0=', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=1123.0, saleByThePiece=false, tags=[is_block, red_mushroom], timeListedForSale=1752254624999, removalDate=1752297824999, uniqueName=GRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:4, material=RED_MUSHROOM, amount=1, priceForOne=1123.0, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:23:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 10
+[20:23:46] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6ZW5jaGFudGVkX2dvbGRlbl9hcHBsZSIsQ291bnQ6MWJ9', sellerName='4elyl', sellerUuid=3e008bb3-6ee2-33fa-9c52-8e6022f45325, price=10.0, saleByThePiece=true, tags=[is_edible, enchanted_golden_apple], timeListedForSale=1752254626098, removalDate=1752297826098, uniqueName=WRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:5, material=ENCHANTED_GOLDEN_APPLE, amount=1, priceForOne=10.0, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:23:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 112
+[20:23:50] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6cmVkX211c2hyb29tIixDb3VudDoxYn0=', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=112.0, saleByThePiece=true, tags=[is_block, red_mushroom], timeListedForSale=1752254630545, removalDate=1752297830545, uniqueName=4Rc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:6, material=RED_MUSHROOM, amount=1, priceForOne=112.0, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:24:08] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 112
+[20:24:08] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6bmV0aGVycmFjayIsQ291bnQ6NjRifQ==', sellerName='Damalt', sellerUuid=ded6631b-6698-3902-92a0-5dc9ef9c46c9, price=112.0, saleByThePiece=true, tags=[is_blocks, is_block, netherrack, is_solid], timeListedForSale=1752254648728, removalDate=1752297848728, uniqueName=uRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:7, material=NETHERRACK, amount=64, priceForOne=1.75, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[20:24:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 112 64
+[20:24:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:24:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:24:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:24:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:24:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:24:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:24:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:25:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 123
+[20:25:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 123
+[20:25:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 123
+[20:25:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:28:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:28:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:28:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 103 full
+[20:29:16] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:30:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:30:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:30:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:30:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:30:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:30:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full 100
+[20:31:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:32:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:32:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:32:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell full Укажите сумму! 100
+[20:32:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell full
+[20:32:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 10 64
+[20:33:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 123 full
+[20:33:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 10 64
+[20:33:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 10 64
+[20:34:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:34:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 100
+[20:34:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:34:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:35:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:35:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:35:21] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:35:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:35:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 100
+[20:36:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 101
+[20:36:22] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:25] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:36:25] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah sell 101
+[20:36:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:36:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:36:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:37:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[20:37:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:37:15] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:57:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:57:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 99
+[20:57:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[20:57:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 99.50
+[20:58:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 99,4
+[20:58:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 0
+[20:58:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 9
+[20:58:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 0
+[20:58:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 9
+[20:58:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 4
+[20:59:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah sell 1
+[21:05:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=4elyl} use command ah 
+[21:27:40] [Server thread/INFO]: Disabling BAuction v${project.version}
+[21:27:40] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[21:27:40] [Server thread/INFO]: [DEBUG] disable disable logger
+[21:27:40] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[21:27:40] [Server thread/INFO]: [DEBUG] disable disable db
+[21:27:40] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

@@ -1,0 +1,85 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+level:
+  level-number: 1
+  world-name: level1
+  schematic-name: level1.schem
+  schematic-offset-x: 1000
+  schematic-offset-y: 100
+  schematic-offset-z: 0
+  max-distance: 16
+  available-commands:
+  - elementtraining
+  - training
+  - b elements
+  - b bind
+  - b choose
+  - choose
+  location-teleport:
+    x: 84.5
+    "y": 28.0
+    z: 74.5
+    yaw: -179.99437
+    pitch: 0.8999919
+  location-tasks:
+    x: 86.5
+    "y": 30.0
+    z: 74.5
+    yaw: -278.24298
+    pitch: 40.349953
+  location-portal-pos-1:
+    x: 81.5
+    "y": 27.0
+    z: 62.5
+    yaw: -88.19294
+    pitch: 81.749954
+  location-portal-pos-2:
+    x: 87.5
+    "y": 38.0
+    z: 62.5
+    yaw: -232.49326
+    pitch: 82.35008
+  available-elements:
+    earth:
+    - EarthKick
+    fire:
+    - FireBall
+    air:
+    - AirBlade
+    water:
+    - SnowballStrike
+  stage1-title: '%img_train7%'
+  npc-name: Аватар Аанг
+  npc-skin: https://s.namemc.com/i/3f685349f5fb6da1.png
+  location-npc:
+    x: 84.5
+    "y": 27.0
+    z: 65.5
+    yaw: 0.0
+    pitch: 0.0
+  elements-translation:
+    earth: <green>Стихию Земли
+    fire: <red>Стихию Огня
+    air: <gray>Стихию Воздуха
+    water: <blue>Стихию Воды
+  messages-choice-element:
+    - ""
+    - ' <gray>╔'
+    - ' <gray>║              <white>Ты выбрал <element>'
+    - ' <gray>║ <white>Открывай <aqua>Книгу Стихий <white>в инвентаре и привязывай'
+    - ' <gray>║ <white>                    способности!'
+    - ' <gray>╚'
+    - ""
+  stage2-title: '%img_train5%'
+  stage3-title: '%img_train6%'
+  arrow-hud-slot-selected-ability: ':offset_-43:%img_train2%:offset_-28:'
+  stage4-title: '%img_train3%'

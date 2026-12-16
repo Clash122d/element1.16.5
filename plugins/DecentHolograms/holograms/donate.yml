@@ -1,0 +1,54 @@
+location: spawn:200.543:39.0:221.395
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: 'Цены на привилегии (1 месяц):'
+    height: 0.3
+  - content: '&9&n[Вождь Воды]&f — 19 руб.'
+    height: 0.3
+  - content: '&b&n[Циблокер]&f — 79 руб.'
+    height: 0.3
+  - content: '&2&n[Царь Земли]&f — 89 руб.'
+    height: 0.3
+  - content: '&f&n[Сенсей Воздуха]&f — 129 руб.'
+    height: 0.3
+  - content: '&6&n[Маг Лавы]&f — 190 руб.'
+    height: 0.3
+  - content: '&c&n[Лорд Огня]&f — 290 руб.'
+    height: 0.3
+  - content: '&4&n[Маг Крови]&f — 349 руб.'
+    height: 0.3
+  - content: '&b&n[Аватар]&f — 649 руб.'
+    height: 0.3
+  - content: '&a&n[Дух Света]&f — 749 руб.'
+    height: 0.3
+  - content: '&0&n[Дух Тьмы]&f — 1090 руб.'
+    height: 0.3
+  - content: '&c&n[Великий]&f — 1990 руб.'
+    height: 0.3
+  - content: '&4&n[Властитель]&f — 2890 руб.'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: 'Цены на кейсы с донатом:'
+    height: 0.3
+  - content: '&61 кейс&f — 149 руб. &7(149 р/шт)'
+    height: 0.3
+  - content: '&63 кейса&f — 290 руб. &7(96 р/шт)'
+    height: 0.3
+  - content: '&eРекомендуем:'
+    height: 0.3
+  - content: '&65 кейсов&f — 390 руб. &7(78 р/шт)'
+    height: 0.3
+  - content: '&615 кейсов&f — 790 руб. &7(52 р/шт)'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: 'Покупай на сайте: &b&lEcDonate.ru'
+    height: 0.3
+  actions: {}

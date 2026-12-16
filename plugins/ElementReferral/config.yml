@@ -1,0 +1,219 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_referral
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+menu:
+  main-page:
+    template:
+      title: <white><b>▸ <white><b>РЕФЕРАЛЬНАЯ СИСТЕМА
+      structure:
+      - B B W W H W W B B
+      - B . . . . . . . B
+      - W . . m . i . . W
+      - B . . . . . . . B
+      - d B W W W W W B B
+      custom-items:
+        H:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThmN2YxNjIzNWRmMjI3YTZhMTk4ZGM5YTAxNDlmZmM2NmU5Y2ZmMGUwN2ZhYzIzODE3YzBiOWU4MTI2Y2NiOSJ9fX0=
+          amount: 1
+          display-name: <gold><b>НАГРАДЫ
+          lore:
+          - <white>Приглашайте <yellow>друзей<white> на сервер, чтобы
+          - <white>вместе получать дополнительные бонусы!
+          - ''
+          - <white>Приглашенный тобой игрок будет получать
+          - <white>дополнительно <gold>5000 золота <white>за
+          - <white>выполнение любых заданий из списка <green>/tasks<white>.
+          - ''
+          - <white>Ты будешь получать <gold>5000 золота<white> каждый раз,
+          - <white>когда любой приглашённый тобой игрок выполняет задание
+          - <white>из списка <green>/tasks<white>.
+          - ''
+          - <white>Можно пригласить до <red>5 <white>игроков
+          - <white>и получать в <red>5<white> раз больше наград!
+          flags: []
+          enchantments: {}
+          item-templates: {}
+        d:
+          material: GRAY_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <red>⋘ Вернуться в Главное Меню
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 7
+          item-templates: {}
+        W:
+          material: WHITE_STAINED_GLASS_PANE
+          durability: 0
+          amount: 1
+          display-name: ' &f&l⚡ '
+          flags:
+          - HIDE_DESTROYS
+          - HIDE_PLACED_ON
+          - HIDE_POTION_EFFECTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          enchantments: {}
+          stored-enchantments: {}
+          lore: []
+        B:
+          material: BLUE_STAINED_GLASS_PANE
+          durability: 3
+          amount: 1
+          display-name: ' &b&l⚡ '
+          flags:
+          - HIDE_DESTROYS
+          - HIDE_PLACED_ON
+          - HIDE_POTION_EFFECTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          enchantments: {}
+          stored-enchantments: {}
+          lore: []
+          item-templates: {}
+          describing-item-templates: {}
+      item-templates: {}
+      describing-item-templates: {}
+    extended-items:
+      m:
+        main:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQ0NTM0NjY3ZDQyMTMwODU5MzdkOGQ0ZGM1YzRhM2JlMjljZDhiZTk0MDdlYTNlNDVkZGY0NGYwMjAwMTRmIn19fQ==
+          amount: 1
+          display-name: <gold><b>ВЫ ПРИГЛАСИЛИ
+          lore:
+          - '<white>Приглашённые игроки: <yellow>{COUNT}/{MAX}'
+          - ' '
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_DESTROYS
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        loading:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQ0NTM0NjY3ZDQyMTMwODU5MzdkOGQ0ZGM1YzRhM2JlMjljZDhiZTk0MDdlYTNlNDVkZGY0NGYwMjAwMTRmIn19fQ==
+          amount: 1
+          display-name: <gold><b>ВЫ ПРИГЛАСИЛИ
+          lore:
+          - ' '
+          - <white>Загрузка, секунду...
+          - ' '
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_DESTROYS
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      i:
+        expired:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ3MzE4YzIxYzJhNTM2OTMyMjJjZDYwMTkxNTE4YThlMmE4ODU5NTZkZDA4MjNiNjE0MmM5Y2U3N2QxMzgxMSJ9fX0=
+          amount: 1
+          display-name: <gold><b>ВАШЕ ПРИГЛАШЕНИЕ
+          lore:
+          - <gray>Вы не являетесь приглашённым игроком
+          - ' '
+          - <white>Но вы можете приглашать других игроков,
+          - <white>чтобы вместе получать дополнительное <yellow>золото<white>!
+          - ' '
+          - '<white>Приглашенный вами игрок должен использовать:'
+          - <aqua>/ref <ваш ник>
+          flags:
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          - HIDE_UNBREAKABLE
+          - HIDE_DESTROYS
+          - HIDE_ATTRIBUTES
+          - HIDE_ENCHANTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        active:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ3MzE4YzIxYzJhNTM2OTMyMjJjZDYwMTkxNTE4YThlMmE4ODU5NTZkZDA4MjNiNjE0MmM5Y2U3N2QxMzgxMSJ9fX0=
+          display-name: <gold><b>ВАС ПРИГЛАСИЛ
+          lore:
+          - '<white>Вы были приглашены игроком: <yellow>{NAME}'
+          - '<white>Пригласивший заработал вам: <gold>{EARNED_GOLDS} ⛀'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_DESTROYS
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+          amount: 1
+        inactive:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ3MzE4YzIxYzJhNTM2OTMyMjJjZDYwMTkxNTE4YThlMmE4ODU5NTZkZDA4MjNiNjE0MmM5Y2U3N2QxMzgxMSJ9fX0=
+          display-name: <gold><b>ВАШЕ ПРИГЛАШЕНИЕ
+          lore:
+          - ' '
+          - <white>Ваше приглашение неактивно, используйте
+          - <aqua>/ref <ник>
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_DESTROYS
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+          amount: 1
+        loading:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ3MzE4YzIxYzJhNTM2OTMyMjJjZDYwMTkxNTE4YThlMmE4ODU5NTZkZDA4MjNiNjE0MmM5Y2U3N2QxMzgxMSJ9fX0=
+          display-name: <gold><b>ВАС ПРИГЛАСИЛ
+          lore:
+          - ' '
+          - <white>Загрузка, секунду...
+          - ' '
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_DESTROYS
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+          - HIDE_POTION_EFFECTS
+          - HIDE_PLACED_ON
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+          amount: 1
+  player-format: <gold>{PLAYER}
+  m-icon-append:
+  - ' '
+  - '<white>Для удаления приглашения используйте:'
+  - <red>/refdel (ник)
+  - ' '
+  - '<white>Приглашенные заработали вам: <gold>{EARNED_GOLDS} ⛀'
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+max-referral-creation-time: 86400000
+max-referrals-count: 5
+main-page-back-commands:
+- bc {PLAYER} кликнул назад!

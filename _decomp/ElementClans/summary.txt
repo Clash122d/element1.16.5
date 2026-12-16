@@ -1,0 +1,46 @@
+Summary for /run/media/clash/UTASHI/media/c_l_a_s_h/UTASHI/сборки ек/ElementCraft/plugins/ElementClans.jar
+Decompiled with CFR 0.152
+
+
+ru.elementcraft.clans.model.menu.impl.ClanMemberControlMenu
+----------------------------
+
+createInformationButton(ru.elementcraft.clans.model.menu.impl.ClanMemberControlMenu$Session ru.elementcraft.commons.paper.configuration.configurate.type.ItemConfiguration )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+ru.elementcraft.clans.model.menu.impl.ClanMembersMenu
+----------------------------
+
+createItem(ru.elementcraft.clans.model.PlayerDataSnapshot ru.elementcraft.commons.paper.configuration.configurate.type.MenuTemplate boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+ru.elementcraft.clans.view.MenuService
+----------------------------
+
+openClanCreationMenu$lambda$11(org.bukkit.entity.Player me.lucko.helper.promise.Promise ru.elementcraft.clans.view.MenuService ru.elementcraft.clans.controller.DataService$ReadSession )
+  Unable to fully structure code
+openFactionsLeadersMenu$lambda$21(ru.elementcraft.clans.view.MenuService ru.elementcraft.clans.controller.DataService$ReadSession )
+  Unable to fully structure code
+
+
+ru.elementcraft.clans.controller.ClanWarController
+----------------------------
+
+sendQuery$lambda$26$lambda$24(java.util.UUID ru.elementcraft.clans.controller.ClanWarController java.lang.String ru.elementcraft.clans.controller.DataService$ReadSession )
+  Unable to fully structure code
+
+
+ru.elementcraft.clans.commands.ClanCommand
+----------------------------
+
+top_exp$lambda$26(ru.elementcraft.clans.commands.ClanCommand ru.elementcraft.commons.__libraries__.panda_std.Option org.bukkit.entity.Player )
+  Unable to fully structure code
+  Could not resolve type clashes
+top_rating$lambda$31(ru.elementcraft.clans.commands.ClanCommand ru.elementcraft.commons.__libraries__.panda_std.Option org.bukkit.entity.Player )
+  Unable to fully structure code
+player$lambda$38(ru.elementcraft.clans.commands.ClanCommand ru.elementcraft.commons.paper.LocalOfflinePlayer org.bukkit.entity.Player )
+  Unable to fully structure code

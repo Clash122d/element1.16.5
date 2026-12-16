@@ -1,0 +1,48 @@
+[19:37:51] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[19:38:14] [Server thread/INFO]: Enabling BAuction v1.3.3
+[19:38:14] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[19:38:14] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load db cfg
+[19:38:14] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load cfg
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load lang
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load logger
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load event manager
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load time util
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load econ
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load black list
+[19:38:14] [Server thread/INFO]: [DEBUG] enable load db
+[19:38:14] [Server thread/INFO]: [DEBUG] enable check version
+[19:38:14] [Server thread/INFO]: [DEBUG] enable init commands
+[19:38:14] [bauc File Db loader/INFO]: &e▶ &fУспешно загружено 0 предметов за 16 мс.
+[20:08:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_iaakfo} use command ah 
+[20:30:16] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[20:30:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[20:31:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah sell 1 1
+[20:31:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[20:42:22] [Server thread/INFO]: [DEBUG] CraftPlayer{name=sovereignTV} use command ah 
+[21:02:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:02:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:08] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[21:04:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaznacheev} use command ah 
+[22:31:30] [Server thread/INFO]: Disabling BAuction v1.3.3
+[22:31:30] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[22:31:30] [Server thread/INFO]: [DEBUG] disable disable logger
+[22:31:30] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[22:31:30] [Server thread/INFO]: [DEBUG] disable disable db
+[22:31:30] [Server thread/INFO]: saved 0 items, 3 users and 0 unsold items in 2 ms
+[22:31:30] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

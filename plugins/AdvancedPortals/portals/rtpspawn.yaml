@@ -1,0 +1,17 @@
+args:
+  name:
+  - rtpspawn
+  triggerblock:
+  - AIR
+  command:
+  - '#rtp portal @player'
+maxLoc:
+  posX: 186
+  posY: 28
+  posZ: 206
+  worldName: spawn
+minLoc:
+  posX: 173
+  posY: 26
+  posZ: 220
+  worldName: spawn

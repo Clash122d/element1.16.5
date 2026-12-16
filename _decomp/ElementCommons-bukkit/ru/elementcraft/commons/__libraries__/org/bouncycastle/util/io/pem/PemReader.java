@@ -1,0 +1,58 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.bouncycastle.util.io.pem;
+
+import java.util.List;
+import ru.elementcraft.commons.__libraries__.org.bouncycastle.util.encoders.Base64;
+import java.util.ArrayList;
+import java.io.IOException;
+import java.io.Reader;
+import java.io.BufferedReader;
+
+public class PemReader extends BufferedReader
+{
+    private static final String BEGIN = "-----BEGIN ";
+    private static final String END = "-----END ";
+    
+    public PemReader(final Reader in) {
+        super(in);
+    }
+    
+    public PemObject readPemObject() throws IOException {
+        String s;
+        for (s = this.readLine(); s != null && !s.startsWith("-----BEGIN "); s = this.readLine()) {}
+        if (s != null) {
+            final String substring = s.substring("-----BEGIN ".length());
+            final int index = substring.indexOf(45);
+            if (index > 0 && substring.endsWith("-----") && substring.length() - index == 5) {
+                return this.loadObject(substring.substring(0, index));
+            }
+        }
+        return null;
+    }
+    
+    private PemObject loadObject(final String str) throws IOException {
+        final String string = "-----END " + str;
+        final StringBuffer sb = new StringBuffer();
+        final ArrayList list = new ArrayList();
+        String line;
+        while ((line = this.readLine()) != null) {
+            if (line.indexOf(":") >= 0) {
+                final int index = line.indexOf(58);
+                list.add(new PemHeader(line.substring(0, index), line.substring(index + 1).trim()));
+            }
+            else {
+                if (line.indexOf(string) != -1) {
+                    break;
+                }
+                sb.append(line.trim());
+            }
+        }
+        if (line == null) {
+            throw new IOException(string + " not found");
+        }
+        return new PemObject(str, list, Base64.decode(sb.toString()));
+    }
+}

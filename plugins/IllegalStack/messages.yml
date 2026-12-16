@@ -1,0 +1,135 @@
+PluginPrefix: ''
+ChestRemoved: §cС моба §e~entity~ §cудалён сундук
+ChestPrevented: §cИгроку §f~player~ §cне удалось поставить сундук на моба §e~entity~
+StaffChestPunishment: §cИгрок §f~player~ §cнаказан за попытку поставить сундук на
+  моба. Моб §e~entity~ §cудалён, инвентарь игрока очищен, а сам игрок кикнут
+BookRemoved: §cУ игрока §f~author~ §cнайдена и удалена книга с недопустимыми данными
+TooManyPages: §cУ игрока §f~name~ §cнайдена и удалена книга с очень большим количеством
+  страниц
+SignRemoved: §cНайдена табличка с недопустимыми данными
+SignRemovedOnPlace: §cИгрок §f~name~ §cустановил табличку с недопустимыми данными.
+  Возможно, это exploit-машина
+SignKickPlayerMsg: §cЮникод на табличках недоступен
+ShulkerClick: §cИгрок §f~name~ §cпопытался положить шалкеры друг в друга
+ShulkerPlace: §cУдалены застаканные игроком §f~player~ §cшалкеры
+ItemFrameRemoveOnExtend: §cС поршня удалена рамка
+ItemFrameRemoveOnRetract: §cС поршня удалена рамка
+PistonRetractionDupe: §cПредотвращена попытка дюпа
+NetherPortalBlock: §cСущность не может войти или покинуть ад
+EndPortalBlock: §cСущность не может войти или покинуть мир энд
+MinecartGlitch1: §cОбнаружена и удалена вагонетка с ошибкой
+MinecartGlitch2: §cПредотвращена попытка установить блок в вагонетку
+HeadInsideSolidBlock: §cИгрок §f~player~ §cпопытался попасть головой в блок, пока
+  находился в транспорте
+HeadInsideSolidBlock2: §cИгрок §f~player~ §cпопытался попасть головой в блок
+MinecartMount: §cПредотвращена попытка сущности сесть в транспорт
+ZeroTickGlitch: §cПредотвращена попытка глитча с нулевым тиком
+NamedItemRemovalHopper: §cНайден и удалён недопустимый предмет в воронке
+NamedItemRemovalPlayer: §cУ игрока §f~name~ §cнайден и удалён недопустимый предмет
+ItemTypeRemovedPlayer: §cУ игрока §f~name~ §cнайден и удалён недопустимый предмет
+ItemTypeRemovedPlayerOnPlace: §cИгрок §f~name~ §cпопытался установить недопустимый
+  предмет
+ItemTypeRemovedPlayerOnDrop: §cИгрок §f~name~ §cпопытался выкинуть недопустимый предмет
+ItemTypeRemoved: §cУ игрока §f~player~ §cнайден и удалён недопустимый предмет
+SilkTouchBookBlocked: §cПредотвращено ломание блока недопустимым шёлковым касанием
+PistonHeadRemoval: §cУдалено основание поршня без стержня
+IllegalStackLogin: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackOffhand: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackPlayerBody: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackItemScan: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackOnClick: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackShorten: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+IllegalStackUnstack: §cУ игрока §f~name~ §cудалён недопустимый стак предметов
+InvalidPotionRemoved: §cУ игрока §f~name~ §cудалено недопустимое зелье
+UnbreakableItemCleared: §cУдалён флаг нерущимости с предмета §e~item~§c, найденного
+  у игрока §f~name~
+CustomAttribsRemoved: §cУдалены недопустимые атрибуты с предмета §e~item~§c, найденного
+  у игрока §f~name~
+CustomAttribsRemoved2: §cУдалён предмет §e~item~ §cс недопустимыми атрибутами, который
+  был найден у игрока §f~name~
+CustomAttribsRemoved3: §cУдалён предмет §e~item~ §cс недопустимыми атрибутами, который
+  был найден у игрока §f~name~
+GlideActivateMaxBuild: §cИгрок §f~name~ §cпопытался использовать элитры на недопустимой
+  высоте
+GlideAboveMaxBuild: §cИгрок §f~name~ §cпопытался использовать элитры на недопустимой
+  высоте
+CorrectedPlayerLocation: §cИсправлена ошибка телепортации жемчугом эндера для игрока
+  §f~player~
+StoppedPushableArmorStand: §cПредотавращён подъём стойки для брони с помощью поршня
+StoppedPushableEntity: §cПредотвращено перемещение стойки для брони или кристалла
+  энда
+RemovedRenamedItem: §cУдалён переименованный предмет §e~item~ §cиз инвентаря игрока
+  §f~name~
+BlockedTripwireDupe: §cИгрок §f~name~ §cпопытался привязать поводок к люку
+GenericItemRemoval: §cПредмет §e~item~ §cудалён защитой §e~protection~
+PlayerTrappedPortalMsg: §cИзвините, §f~name~§c, но у данного портала нет открытого
+  выхода. Если бы Вы прошли через него, то оказались бы в ловушке
+PlayerCommandSleepMsg: §cНельзя вводить команды, пока спишь
+PlayerDisabledBookMsg: §cУ нас отключено редактирование книг игроков
+PlayerKickMsgFishing: §cУ нас запрещён авто-кликер
+PlayerKickMsgFishMod: §cИзмените место рыбалки, чтобы Вас не кикнуло
+PlayerSwimExploitMsg: §cНельзя торговать с жителем, пока он плавает
+PlayerCMIShulkerNest: §cНельзя класть шалкеры друг в друга
+PlayerDisabledHorseChestMsg: §cУ нас отключены сундуки на лошодях, мулах и ламах
+PlayerDisabledRidingChestedMsg: §cУ нас отключено приручение животных, которые могут
+  носить сундуки
+PlayerKickForChestMsg: §cВаши попытки бессмысленны
+PlayerNearbyNotification: §cОбнаружен ближайший exploit §e~prot~
+PlayerNetherBlock: §cНельзя находиться за бедроком
+PlayerEnchantBlocked: §cНедостаточно прав
+PlayerRepairBlocked: §cНедостаточно прав
+PlayerSpawnEggBlock: §cНедостаточно прав
+StaffMsgChangedSpawnerType: §cИгрок §f~player~ §cиспользовал §e~type~ §cдля изменения
+  типа спавнера
+StaffMsgEndGatewayVehicleRemoved: §cИгрок §f~name~ §cпопытался проехать на §e~vehicle~
+  §cчерез портал в энд
+StaffMsgBlockedPortalLogin: §aЗаблокированный портал успешно сломан
+StaffMsgBlockedPortal: §cИгрок §f~player~ §cне смог пройти через заблокированный портал
+StaffMsgDropperExploit: §cОбнаружен exploit воронки или выбрасывателя
+StaffMsgSpawnerReset: §cСпавнер §e~type~ §cсброшен до спавнера свнией, т.к. его сломал
+  игрок §f~name~
+StaffMsgCreativeBlock: §cИгрок §f~name~ §cпопытался загрузить недопустимый предмет
+  в панель инстурментов в креативе
+StaffMsgNetherBlock: §cИгрок §f~name~ §cпопытался попасть за бедрок
+StaffMsgNetherFix: §cИгрок §f~name~ §cтелепортирован с бедрока
+StaffMsgUnderNether: §cИгрок §f~name~ §cпопытался попасть за бедрок
+StaffMsgNetherCart: §cИгрок §f~name~ §cпопытался попасть за бедрок
+StaffMsgBookRemoved: §cУ игрока §f~name~ §cнайдена и удалена недопустимая книга
+StaffProtectionToggleMsg: §cЗащита §e~protection~ §cпереключена на §e~status~ §cигроком
+  §f~name~
+StaffInvalidProtectionMsg: §cДля добавления значений необходимо указать допустимое
+  имя защиты
+StaffOptionUpdated: §aОпция успешно обновлена
+StaffSingleWordsOnly: §cДанная защита не поддерживает аргументы из нескольких слов
+StaffStringUpdated: §aЗначение обновлено строковым значением §e~value~
+StaffEnchantBypass: §cИспользуйте ЛКМ держа предмет в руке, который Вы хотите добавить
+  в белый список зачарованных вещей
+StaffEnchantBypassCancel: §7Добавление предмета в белый список выключено
+StaffEnchantBypassAdded: §aПредмет §e~itemdata~ §aдобавлен в белый список зачарованных
+  вещей
+StaffSpamFishingNotice: §cИгрок §f~player~ §cспамит удочкой
+StaffAutoFishingNotice: §cИгрок §f~player~ §cвозможно использует авто-рыбалку
+StaffBadShulkerRemoved: §cУ игрока §f~name~ §cудалён шалкер с чрезмерным количеством
+  вещей
+StaffBadShulkerInWorld: §cУдалён шалкер с чрезмерным количеством вещей
+StaffNoItem: §cНеобходимо держать предмет в основной руке, чтобы исправить его чары
+StaffNoEnchants: §cУ данного предмета нет чар, которые можно исправить
+StaffEnchantFixed: §aИсправлено §e~amount~ §aчар на предмете §e~item~
+StaffNoNBTAPI: '§cДля §e~prot~ необходим NBT-API§7: §e§ohttps://www.spigotmc.org/resources/nbt-api.7939/'
+StaffEnchantNotFixed: §cУ данного предмета нет чар, которые можно исправить
+StaffEndPortalProtected: §cПредотвращено ломание портала в мир энд с помощью раздатчика
+StaffMsgNoPerm: §cНедостаточно прав
+StaffMsgBedExplosion: §cПредотвращено использование кровати в качестве взрывного устройства
+DestroyedEnchantedItem: §cУ игрока §f~player~ §cудалён недопустимо зачарованный предмет
+IllegalEnchantLevel: §cУ игрока §f~player~ §cисправлен недопустимо зачарованный предмет
+IllegalEnchantType: §cУ игрока §f~player~ §cне удалось исправить недопустимо зачарованный
+  предмет
+PluginTeleportText: §6Click to teleport here
+StaffMsgDispenerFlint: Detected a downward facing dispenser from dispensing flint
+  and steel which would crash the server @
+IllegalStackDurability: 'Fixed durability on: ~item~ triggered by player: ~name~.'
+StaffMsgSpawnerOnSpawnReset: A ~type~ spawner was reset to a pig spawner when it tried
+  to spawn a creature. @
+VexEjected: Found a vex trapped in a boat, it has been set free @
+BlockedStringDupe: Removed a string that would have been broken by water..  Possible
+  string dupe @

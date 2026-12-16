@@ -1,0 +1,24 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package kotlin.reflect.jvm.internal.impl.load.java.components;
+
+import kotlin.reflect.jvm.internal.impl.load.java.lazy.LazyJavaResolverContext;
+import kotlin.jvm.functions.Function0;
+
+class JavaAnnotationDescriptor$$Lambda$0 implements Function0
+{
+    private final LazyJavaResolverContext arg$0;
+    private final JavaAnnotationDescriptor arg$1;
+    
+    public JavaAnnotationDescriptor$$Lambda$0(final LazyJavaResolverContext arg$0, final JavaAnnotationDescriptor arg$2) {
+        this.arg$0 = arg$0;
+        this.arg$1 = arg$2;
+    }
+    
+    @Override
+    public Object invoke() {
+        return type_delegate$lambda$1(this.arg$0, this.arg$1);
+    }
+}

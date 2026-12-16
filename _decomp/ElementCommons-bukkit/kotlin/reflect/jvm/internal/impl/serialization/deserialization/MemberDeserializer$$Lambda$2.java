@@ -1,0 +1,26 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
+
+import kotlin.reflect.jvm.internal.impl.protobuf.MessageLite;
+import kotlin.jvm.functions.Function0;
+
+class MemberDeserializer$$Lambda$2 implements Function0
+{
+    private final MemberDeserializer arg$0;
+    private final MessageLite arg$1;
+    private final AnnotatedCallableKind arg$2;
+    
+    public MemberDeserializer$$Lambda$2(final MemberDeserializer arg$0, final MessageLite arg$2, final AnnotatedCallableKind arg$3) {
+        this.arg$0 = arg$0;
+        this.arg$1 = arg$2;
+        this.arg$2 = arg$3;
+    }
+    
+    @Override
+    public Object invoke() {
+        return getAnnotations$lambda$11(this.arg$0, this.arg$1, this.arg$2);
+    }
+}

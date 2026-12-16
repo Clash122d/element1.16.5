@@ -1,0 +1,24 @@
+main-menu:
+  title: ElementStaffTime - Календарь
+  structure:
+  - 1 . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . 2
+  custom-items: {}
+  item-templates: {}
+  describing-item-templates: {}
+day-menu:
+  title: ElementStaffTime - {DATE}
+  structure:
+  - 1 . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . .
+  - . . . . . . . . 2
+  custom-items: {}
+  item-templates: {}
+  describing-item-templates: {}

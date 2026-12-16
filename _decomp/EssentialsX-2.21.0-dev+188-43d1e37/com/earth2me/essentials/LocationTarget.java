@@ -1,0 +1,21 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.earth2me.essentials;
+
+import org.bukkit.Location;
+
+public class LocationTarget implements ITarget
+{
+    private final Location location;
+    
+    LocationTarget(final Location location) {
+        this.location = location;
+    }
+    
+    @Override
+    public Location getLocation() {
+        return this.location;
+    }
+}

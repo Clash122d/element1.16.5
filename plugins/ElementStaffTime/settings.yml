@@ -1,0 +1,14 @@
+timezone: Europe/Moscow
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_stafftime
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+ignored-servers:
+- Lobby
+- Auth
+permission-to-record: stafftime.record

@@ -1,0 +1,48 @@
+settings:
+  max_global_kill_amount: 4
+  max_global_kill_time: 60000
+  max_local_kill_amount: 10
+  max_local_kill_time: 21600000
+  max_global_ability_usage_amount: 908
+  max_global_ability_usage_time: 3600000
+  max_global_ability_usage_cooldown: 86400000
+  max_local_ability_usage_amount: 60
+  max_local_ability_usage_time: 60000
+  max_local_ability_usage_cooldown: 600000
+  ignored_abilities:
+    - "Tremorsense"
+    - "Illumination"
+    - "WallRun"
+    - "EarthSurf"
+    - "Strike"
+    - "WaterSpout"
+    - "Agility"
+  rewards:
+    kills:
+      first:
+        - "points give %player% 2000"
+      second:
+        - "points give %player% 1500"
+      third:
+        - "points give %player% 1000"
+      other:
+        - ""
+    ability_usages:
+      first:
+        - "points give %player% 2000"
+      second:
+        - "points give %player% 1500"
+      third:
+        - "points give %player% 1000"
+      other:
+        - ""
+messages:
+  command_main: "&a/elementstatsfortop &7- &fthis command"
+  command_reload: "&a/elementstatsfortop reload &7- &freload configuration"
+  command_save: "&a/elementstatsfortop save &7- &fsave players to database"
+  command_reward: "&a/elementstatsfortop reward &7- &fsend reward to players"
+  do_not_have_permissions: "&cYou don't have enough permissions!"
+  only_player: "&cOnly player can do this!"
+  configuration_reloaded: "&aConfiguration successfully reloaded!"
+  players_saved: "&aPlayers successfully saved!"
+  reward_successfully: "&aReward successfully applied for players."

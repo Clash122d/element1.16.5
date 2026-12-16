@@ -1,0 +1,530 @@
+ProjectKorra Debug: Paste this on http://pastie.org and put it in your bug report thread.
+====================
+
+
+Date Created: 2024/12/10 15:36:29
+Java Version: null
+Bukkit Version: git-Paper-8e33f9c (MC: 1.12.2)
+
+ProjectKorra (Core) Information
+====================
+Version: 1.8.7
+Author: [ProjectKorra]
+
+Supported Plugins
+====================
+WorldGuard v6.2.2-SNAPSHOT;
+
+Plugins Hooking Into ProjectKorra (Core)
+====================
+VulcanPK v1.0
+ElementWinterKeeper v-SNAPSHOT
+Christmas v1.0
+ElementPKLogger v-SNAPSHOT
+ElementGrant v-SNAPSHOT
+ElementMission v-SNAPSHOT
+ElementComets v-SNAPSHOT
+ElementDummy v-SNAPSHOT
+ElementStatsForTop v-SNAPSHOT
+ElementShopGiver v-SNAPSHOT
+JedCore v2.7.2-Spigot1.12.2-PK1.8.7
+Spirits vmodified
+Dragon v1.0
+Energy v${project.version}
+ElementPromo v-SNAPSHOT
+ElementQuests v-SNAPSHOT
+ElementAbilityCollector v-SNAPSHOT
+ElementTestDonate v-SNAPSHOT
+Duels v3.5.2
+ElementWGAddons v-SNAPSHOT
+ProjectAddons v1.1.1
+ElementClans v-SNAPSHOT
+ElementEvents v-SNAPSHOT
+ElementMetrics v-SNAPSHOT
+
+Ability Information
+====================
+AcrobatStance - STOCK
+Acrobatics - STOCK
+AirAgility - STOCK
+AirBlast - STOCK
+AirBurst - STOCK
+AirSaturation - STOCK
+AirScooter - STOCK
+AirShield - STOCK
+AirShieldAdm - STOCK
+AirSpout - STOCK
+AirStream - STOCK
+AirSuction - STOCK
+AirSweep - STOCK
+AirSwipe - STOCK
+AvatarState - STOCK
+Blaze - STOCK
+Blaze - STOCK
+Blaze - STOCK
+Bottlebending - STOCK
+Catapult - STOCK
+ChiSaturation - STOCK
+Collapse - STOCK
+Collapse - STOCK
+Combustion - STOCK
+DensityShift - STOCK
+EarthArmor - STOCK
+EarthBlast - STOCK
+EarthDome - STOCK
+EarthDome - STOCK
+EarthDomeHidden - STOCK
+EarthGrab - STOCK
+EarthPillars - STOCK
+EarthSmash - STOCK
+EarthTunnel - STOCK
+EarthTunnelAdm - STOCK
+Extraction - STOCK
+FastSwim - STOCK
+FerroControl - STOCK
+FireBlast - STOCK
+FireBlast - STOCK
+FireBurst - STOCK
+FireJet - STOCK
+FireKick - STOCK
+FireShield - STOCK
+FireSpin - STOCK
+FireWheel - STOCK
+Flight - STOCK
+GracefulDescent - STOCK
+HealingWaters - STOCK
+HeatControl - STOCK
+HighJump - STOCK
+HydroSink - STOCK
+IceBlast - STOCK
+IceBullet - STOCK
+IceSpike - STOCK
+IceSpike - STOCK
+IceSpike - STOCK
+IceWave - STOCK
+Illumination - STOCK
+Immobilize - STOCK
+JetBlast - STOCK
+JetBlaze - STOCK
+LavaFlow - STOCK
+LavaFlowAdm - STOCK
+LavaSurge - STOCK
+LavaSurgeWall - STOCK
+LavaSurgeWave - STOCK
+Lightning - STOCK
+MetalClips - STOCK
+OctopusForm - STOCK
+OctopusFormAdm - STOCK
+Paralyze - STOCK
+PhaseChange - STOCK
+PhaseChangeAdm - STOCK
+PlantRegrowth - STOCK
+QuickStrike - STOCK
+RaiseEarth - STOCK
+RaiseEarth - STOCK
+RapidPunch - STOCK
+Shockwave - STOCK
+Shockwave - STOCK
+Smokescreen - STOCK
+Suffocate - STOCK
+Surge - STOCK
+Surge - STOCK
+SurgeAdm - STOCK
+SurgeAdm - STOCK
+SwiftKick - STOCK
+Tornado - STOCK
+TornadoAdm - STOCK
+Torrent - STOCK
+Torrent - STOCK
+Tremorsense - STOCK
+Twister - STOCK
+WallOfFire - STOCK
+WarriorStance - STOCK
+WaterArms - STOCK
+WaterArms - STOCK
+WaterArms - STOCK
+WaterArms - STOCK
+WaterBubble - STOCK
+WaterManipulation - STOCK
+WaterSpout - STOCK
+WaterSpout - STOCK
+WaterSpoutAdm - STOCK
+AbilityControl - UNOFFICAL
+Accretion - UNOFFICAL
+AcousticImpact - UNOFFICAL
+Afterglow - UNOFFICAL
+Agility - UNOFFICAL
+Agility - UNOFFICAL
+AirBlade - UNOFFICAL
+AirBreath - UNOFFICAL
+AirCocoon - UNOFFICAL
+AirCocoon - UNOFFICAL
+AirDash - UNOFFICAL
+AirFlow - UNOFFICAL
+AirFlowReverse - UNOFFICAL
+AirGlide - UNOFFICAL
+AirLift - UNOFFICAL
+AirPressureHigh - UNOFFICAL
+AirPressureLow - UNOFFICAL
+AirPunch - UNOFFICAL
+AirSaws - UNOFFICAL
+AirSlam - UNOFFICAL
+AirSpin - UNOFFICAL
+AirSpray - UNOFFICAL
+AirWheel - UNOFFICAL
+Alleviate - UNOFFICAL
+AquaFit - UNOFFICAL
+ArcSpark - UNOFFICAL
+ArcticArmor - UNOFFICAL
+Awakening - UNOFFICAL
+BackShadow - UNOFFICAL
+Backstab - UNOFFICAL
+BlackIce - UNOFFICAL
+BloodLet - UNOFFICAL
+BloodPuppet - UNOFFICAL
+BloodRip - UNOFFICAL
+BloodShards - UNOFFICAL
+Bloodbending - UNOFFICAL
+Boil - UNOFFICAL
+Bola - UNOFFICAL
+BoomBurst - UNOFFICAL
+Bulldoze - UNOFFICAL
+Bulwark - UNOFFICAL
+Burrow - UNOFFICAL
+BurstBeam - UNOFFICAL
+Camouflage - UNOFFICAL
+CandyCannon - UNOFFICAL
+CandyCannon - UNOFFICAL
+CandyCannon - UNOFFICAL
+CandyDash - UNOFFICAL
+ChestPalm - UNOFFICAL
+ColorScreen - UNOFFICAL
+ColorSlap - UNOFFICAL
+ColorSwipe - UNOFFICAL
+Combustion - UNOFFICAL
+CombustionAdm - UNOFFICAL
+CookieDisc - UNOFFICAL
+Corruption - UNOFFICAL
+Crevice - UNOFFICAL
+Crumble - UNOFFICAL
+Crush - UNOFFICAL
+CrystalPrison - UNOFFICAL
+CrystalPrisonAdm - UNOFFICAL
+DaggerThrow - UNOFFICAL
+DarkAlliance - UNOFFICAL
+DarkBeam - UNOFFICAL
+DarkBeam - UNOFFICAL
+DiaphragmRoar - UNOFFICAL
+Dig - UNOFFICAL
+Discharge - UNOFFICAL
+Dissonance - UNOFFICAL
+DissonanceTrap - UNOFFICAL
+Dodging - UNOFFICAL
+DragonFire - UNOFFICAL
+DragonSpin - UNOFFICAL
+DragonsBolt - UNOFFICAL
+DragonsBreath - UNOFFICAL
+DragonsComet - UNOFFICAL
+DragonsJet - UNOFFICAL
+DragonsScales - UNOFFICAL
+DragonsSlam - UNOFFICAL
+Drain - UNOFFICAL
+Drain - UNOFFICAL
+DustDevils - UNOFFICAL
+EarthDisc - UNOFFICAL
+EarthKick - UNOFFICAL
+EarthLine - UNOFFICAL
+EarthMole - UNOFFICAL
+EarthPillar - UNOFFICAL
+EarthRift - UNOFFICAL
+EarthSense - UNOFFICAL
+EarthShard - UNOFFICAL
+EarthSurf - UNOFFICAL
+Earthquake - UNOFFICAL
+ElementSphere - UNOFFICAL
+ElementSphere Air - UNOFFICAL
+ElementSphere Earth - UNOFFICAL
+ElementSphere Fire - UNOFFICAL
+ElementSphere Stream - UNOFFICAL
+ElementSphere Water - UNOFFICAL
+EnergyBeam - UNOFFICAL
+EnergyBlast - UNOFFICAL
+EnergyBlast - UNOFFICAL
+EnergyDash - UNOFFICAL
+EnergyFists - UNOFFICAL
+EnergyHole - UNOFFICAL
+EnergyRage - UNOFFICAL
+EnergySphere - UNOFFICAL
+EnergyState - UNOFFICAL
+EnergyTp - UNOFFICAL
+Enlightenment - UNOFFICAL
+Erupt - UNOFFICAL
+Escape - UNOFFICAL
+Explode - UNOFFICAL
+ExplosiveGrowthAdm - UNOFFICAL
+FireBall - UNOFFICAL
+FireBlade - UNOFFICAL
+FireBreath - UNOFFICAL
+FireComet - UNOFFICAL
+FireDisc - UNOFFICAL
+FireDisc - UNOFFICAL
+FireDrive - UNOFFICAL
+FireJab - UNOFFICAL
+FireShots - UNOFFICAL
+FireShotsAdm - UNOFFICAL
+FireSpear - UNOFFICAL
+FireSpray - UNOFFICAL
+FireSwirl - UNOFFICAL
+FireVortex - UNOFFICAL
+FireVortexAdm - UNOFFICAL
+Fissure - UNOFFICAL
+FlameRush - UNOFFICAL
+Flatulate - UNOFFICAL
+Float - UNOFFICAL
+FlyingKick - UNOFFICAL
+FrostBlast - UNOFFICAL
+FrostBreath - UNOFFICAL
+FrostBreathAdm - UNOFFICAL
+FrostCuffs - UNOFFICAL
+FrostTrap - UNOFFICAL
+GaleGust - UNOFFICAL
+GaleGustAdm - UNOFFICAL
+GoldDigger - UNOFFICAL
+HealingWaters - UNOFFICAL
+HydroTherapy - UNOFFICAL
+HypersonicBeam - UNOFFICAL
+IceCatapult - UNOFFICAL
+IceClaws - UNOFFICAL
+IceSpit - UNOFFICAL
+IceWall - UNOFFICAL
+IgneousShift - UNOFFICAL
+IgneousShift - UNOFFICAL
+Infest - UNOFFICAL
+Intoxicate - UNOFFICAL
+Jab - UNOFFICAL
+LandLaunch - UNOFFICAL
+Landslide - UNOFFICAL
+LavaDisc - UNOFFICAL
+LavaFlux - UNOFFICAL
+LavaLine - UNOFFICAL
+LavaStream - UNOFFICAL
+LavaTendril - UNOFFICAL
+LavaTendril - UNOFFICAL
+LavaThrow - UNOFFICAL
+LeafStorm - UNOFFICAL
+LightBeam - UNOFFICAL
+LightBeam - UNOFFICAL
+LightningBurst - UNOFFICAL
+Lumberjack - UNOFFICAL
+Maelstrom - UNOFFICAL
+MagmaBlast - UNOFFICAL
+MagmaMelt - UNOFFICAL
+MagmaSlap - UNOFFICAL
+Meditate - UNOFFICAL
+MetalArmor - UNOFFICAL
+MetalFragments - UNOFFICAL
+MetalHook - UNOFFICAL
+MetalShots - UNOFFICAL
+MetalStrips - UNOFFICAL
+MetalWhip - UNOFFICAL
+Miner - UNOFFICAL
+Mirage - UNOFFICAL
+Mist - UNOFFICAL
+MudSurge - UNOFFICAL
+Nightmare - UNOFFICAL
+NinjaStance - UNOFFICAL
+NoiseBlast - UNOFFICAL
+Onslaught - UNOFFICAL
+Orb - UNOFFICAL
+Pandemonium - UNOFFICAL
+Phase - UNOFFICAL
+PlantArmor - UNOFFICAL
+PlantBlast - UNOFFICAL
+Possess - UNOFFICAL
+PowerVines - UNOFFICAL
+PowerfulSplash - UNOFFICAL
+Pressure - UNOFFICAL
+PressurePoint - UNOFFICAL
+QuickSand - UNOFFICAL
+RagingFire - UNOFFICAL
+Rapidgrowth - UNOFFICAL
+Ravager - UNOFFICAL
+RazorLeaf - UNOFFICAL
+Redirect - UNOFFICAL
+Rejuvenate - UNOFFICAL
+RockSlide - UNOFFICAL
+RockWrecker - UNOFFICAL
+Safeguard - UNOFFICAL
+Sanctuary - UNOFFICAL
+SandBlast - UNOFFICAL
+SandSurge - UNOFFICAL
+SantasHelpers - UNOFFICAL
+Shackle - UNOFFICAL
+Shadow - UNOFFICAL
+Shatter - UNOFFICAL
+Shelter - UNOFFICAL
+SideStep - UNOFFICAL
+SinisterAura - UNOFFICAL
+Skate - UNOFFICAL
+Skyrocket - UNOFFICAL
+SnowApple - UNOFFICAL
+SnowArmor - UNOFFICAL
+SnowArmy - UNOFFICAL
+SnowBall - UNOFFICAL
+SnowGift - UNOFFICAL
+SnowGlobe - UNOFFICAL
+SnowMinigun - UNOFFICAL
+SnowRailgun - UNOFFICAL
+SnowRocket - UNOFFICAL
+SnowShotgun - UNOFFICAL
+SnowStorm - UNOFFICAL
+SnowStorm - UNOFFICAL
+SnowStorm - UNOFFICAL
+SonicBlast - UNOFFICAL
+SonicVortex - UNOFFICAL
+SoundBlock - UNOFFICAL
+SoundTherapy - UNOFFICAL
+SoundTrap - UNOFFICAL
+SpiritBeam - UNOFFICAL
+Stalagmites - UNOFFICAL
+Strike - UNOFFICAL
+SummonSelf - UNOFFICAL
+SwiftStream - UNOFFICAL
+Tailwind - UNOFFICAL
+Toss - UNOFFICAL
+Transfusion - UNOFFICAL
+Vanish - UNOFFICAL
+WakeFishing - UNOFFICAL
+WallRun - UNOFFICAL
+WaterBlast - UNOFFICAL
+WaterBlock - UNOFFICAL
+WaterFlow - UNOFFICAL
+WaterGimbal - UNOFFICAL
+Wish - UNOFFICAL
+WishfulThinking - UNOFFICAL
+Zephyr - UNOFFICAL
+
+Collection Sizes
+====================
+HorizontalVelocityTracker: instances size=0
+Preset: presets size=0
+Preset: externalPresets size=1
+MetalClips: ENTITY_CLIPS_COUNT size=0
+MetalClips: TARGET_TO_ABILITY size=0
+MetalClips: METAL_ITEMS size=12
+MetalClips: SPHERES size=4
+LavaFlow: TEMP_LAVA_BLOCKS size=0
+LavaFlow: TEMP_LAND_BLOCKS size=0
+LavaFlow: TEMP_AIR_BLOCKS size=0
+LavaSurgeWall: AFFECTED_BLOCKS size=0
+LavaSurgeWall: WALL_BLOCKS size=0
+LavaSurge: ALL_FALLING_BLOCKS size=0
+DensityShift: SAND_BLOCKS size=0
+DensityShift: SAND_ID_ENTITIES size=0
+EarthTunnel: AIR_BLOCKS size=0
+Ripple: BLOCKS size=0
+RaiseEarth: ALL_AFFECTED_BLOCKS size=0
+EarthGrab: ABILITY_MAP size=0
+EarthGrab: CROPS size=7
+Tremorsense: BLOCKS size=0
+GeneralMethods: NON_BREAKABLE_SET size=3
+GeneralMethods: NON_OPAQUE_SET size=59
+GeneralMethods: INTERACTABLE_MATERIALS_SET size=40
+GeneralMethods: BLOCK_CACHE size=2
+BendingManager: events size=0
+FireBlastCharged: EXPLOSIONS size=0
+HeatControl: COOKABLE_SET size=7
+HeatControl: MELTED_BLOCKS size=0
+FireDamageTimer: INSTANCES size=0
+FireDamageTimer: TIMES size=0
+BlazeArc: MATERIALS size=10
+BlazeArc: IGNITED_BLOCKS size=0
+BlazeArc: IGNITED_TIMES size=0
+BlazeArc: REPLACED_BLOCKS size=0
+Illumination: BLOCKS size=0
+TempBlockManager: BLOCKS size=0
+RevertChecker: EARTH_REVERT_QUEUE size=0
+RevertChecker: AIR_REVERT_QUEUE size=0
+ExternalAbilityStarter: STARTERS size=2
+TempArmorStand: tempStands size=0
+TempPotionEffect: instances size=0
+PrioritizedEffectApplier: REGISTERED_IGNORE_EFFECTS size=1
+TempArmor: INSTANCES size=0
+TempArmor: ORIGINAL size=0
+BlockSource: PLAYER_SOURCES size=0
+MovementHandler: HANDLERS size=0
+ParticleEffect: NAME_MAP size=49
+ParticleEffect: ID_MAP size=49
+PotionEffectUtils: HARMFUL_EFFECT size=9
+PassiveHandler: FOOD size=5
+DamageHandler: ARMOR_PERCENTAGE_BY_ENTITY size=0
+DamageHandler: BEING_DAMAGED size=0
+ConfigManager: disabledWorlds size=2
+PKListener: BENDING_ENTITY_DEATH size=0
+PKListener: BENDING_PLAYER_DEATH size=0
+PKListener: RIGHT_CLICK_INTERACT size=0
+PKListener: JUMPS size=1
+BendingPlayer: PLAYERS size=1
+Smokescreen: SNOWBALLS size=0
+Smokescreen: BLINDED_TIMES size=0
+Smokescreen: BLINDED_TO_ABILITY size=0
+Element: ALL_ELEMENTS size=32
+PKCommand: instances size=22
+Commands: invincible size=0
+AirSuction: ORIGINS size=0
+FlightMultiAbility: flying size=0
+FlightMultiAbility: requestedMap size=0
+FlightMultiAbility: requestTime size=0
+AirBlast: ORIGINS size=0
+BendingPlayerManager: STORED_PLAYERS size=2
+FireAbility: TEMP_FIRE size=0
+FireAbility: IGNITABLE_MATERIALS size=57
+ElementalAbility: POSITIVE_EFFECTS size=13
+ElementalAbility: NEUTRAL_EFFECTS size=1
+ElementalAbility: NEGATIVE_EFFECTS size=9
+PassiveManager: PASSIVES size=17
+PassiveManager: PASSIVE_CLASSES size=17
+ComboManager: RECENTLY_USED size=0
+ComboManager: COMBO_ABILITIES size=57
+ComboManager: AUTHORS size=28
+ComboManager: DESCRIPTIONS size=56
+ComboManager: INSTRUCTIONS size=56
+MultiAbilityManager: playerAbilities size=0
+MultiAbilityManager: playerSlot size=0
+MultiAbilityManager: playerBoundAbility size=0
+MultiAbilityManager: multiAbilityList size=6
+EarthAbility: PREVENT_EARTHBENDING size=0
+EarthAbility: MOVED_EARTH size=0
+EarthAbility: TEMP_AIR_LOCATIONS size=0
+EarthAbility: PREVENT_PHYSICS size=0
+CoreAbility: INSTANCES size=7
+CoreAbility: INSTANCES_BY_PLAYER size=7
+CoreAbility: INSTANCES_BY_CLASS size=11
+CoreAbility: ABILITIES_BY_NAME size=328
+CoreAbility: ABILITIES_BY_CLASS size=359
+CoreAbility: ADDON_PLUGINS size=10
+PhaseChange: PLAYER_BY_BLOCK size=0
+PhaseChange: PLAYER_BY_TEMP_BLOCK size=0
+SurgeWall: SOURCE_BLOCKS size=0
+SurgeWall: AFFECTED_BLOCKS size=0
+SurgeWall: WALL_BLOCKS size=0
+WaterArmsWhip: GRABBED_ENTITIES size=0
+WaterArmsSpear: ICE_BLOCKS size=0
+WaterSpoutWave: FROZEN_BLOCKS size=0
+Bloodbending: TARGETED_ENTITIES size=0
+WaterManipulation: AFFECTED_BLOCKS size=0
+IceWave: FROZEN_BLOCKS size=0
+WaterSpout: AFFECTED_BLOCKS size=0
+Torrent: FROZEN_BLOCKS size=0
+
+CoreAbility Debugger
+====================
+Class->UUID's in memory: 7
+Abilities in memory:
+FastSwim: 2
+AirAgility: 2
+LandLaunch: 2
+Camouflage: 2
+Dodging: 2
+DarkAlliance: 2
+Skate: 2

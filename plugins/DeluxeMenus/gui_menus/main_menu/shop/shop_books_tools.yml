@@ -1,0 +1,634 @@
+menu_title: '&f&l▸ &f&l&nКНИГИ ЗАЧАРОВАНИЯ'
+size: 53
+items:
+  "sword":
+    material: iron_sword
+    slot: 3
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lОРУЖИЕ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] shop_books_wep'
+  "chestplate":
+    material: iron_chestplate
+    slot: 4
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lБРОНЯ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] shop_books_arm'
+  "pickaxe":
+    material: golden_pickaxe
+    slot: 5
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lИНСТРУМЕНТЫ"
+    lore:
+        - " "
+        - "&7▶ &7Вы на этой категории. "
+    left_click_commands:
+      - '[openguimenu] shop_books_tools'
+  "book1":
+    material: ENCHANTED_BOOK
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Эффективность VII "
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] give %player_name% enchanted_book 1 DIG_SPEED:7'
+      - '[console] ep add %player_name% Книга_Эффективность_5'
+  "book3":
+    material: ENCHANTED_BOOK
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Удача III "
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] give %player_name% enchanted_book 1 LOOT_BONUS_BLOCKS:3'
+      - '[console] ep add %player_name% Книга_Удача_3'
+  "book6":
+    material: ENCHANTED_BOOK
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Бур II (на кирку и лопату)"
+        - " "
+        - "&eОписание:"
+        - "&fУровень I — ломает область 3х3х1 "
+        - "&fУровень II — ломает область 3х3х2"
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] customenchantments giveBook %player_name% drill 2'
+      - '[console] ep add %player_name% Книга_Бур_2'
+  "book7":
+    material: ENCHANTED_BOOK
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Притяжение"
+        - " "
+        - "&eОписание:"
+        - "&fВсе добытые ресурсы сразу попадают в инвентарь."
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] customenchantments giveBook %player_name% magnetize 1'
+      - '[console] ep add %player_name% Книга_Притяжение_1'
+  "book8":
+    material: ENCHANTED_BOOK
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Автоплавка"
+        - " "
+        - "&eОписание:"
+        - "&fРуда и блоки сразу переплавляется при добыче."
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] customenchantments giveBook %player_name% autosmelt 1'
+      - '[console] ep add %player_name% Книга_Автоплавка_1'
+  "book2":
+    material: ENCHANTED_BOOK
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Шёлковое касание "
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] give %player_name% enchanted_book 1 SILK_TOUCH:1'
+      - '[console] ep add %player_name% Книга_Шёлковое_касание_1'
+  "book9":
+    material: ENCHANTED_BOOK
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Бонус опыт III"
+        - " "
+        - "&eОписание:"
+        - "&fТы получаешь +30% опыта если предмет"
+        - "&fс этим зачарованием лежит в руке."
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] customenchantments giveBook %player_name% experience_bonus 3'
+      - '[console] ep add %player_name% Книга_Бонус_опыт_3'
+  "book4":
+    material: ENCHANTED_BOOK
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Прочность III "
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] give %player_name% enchanted_book 1 unbreaking:3'
+      - '[console] ep add %player_name% Книга_Прочность_3'
+  "book10":
+    material: ENCHANTED_BOOK
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Неразрушимость I"
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] customenchantments giveBook %player_name% tool_save 1'
+      - '[console] ep add %player_name% Книга_Нерушимость_1'
+  "book5":
+    material: ENCHANTED_BOOK
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Починка "
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - '[console] give %player_name% enchanted_book 1 mending:1'
+      - '[console] ep add %player_name% Книга_Починка_1'
+  "book11":
+    material: ENCHANTED_BOOK
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Приманка III"
+        - " "
+        - "&d◈ &fЦена: &d49 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 49'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 49'
+      - '[console] give %player_name% enchanted_book 1 lure:3'
+      - '[console] ep add %player_name% Книга_Приманка_3'
+  "book12":
+    material: ENCHANTED_BOOK
+    slot: 41
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Везучий рыбак III"
+        - " "
+        - "&d◈ &fЦена: &d49 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 49'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 49'
+      - '[console] give %player_name% enchanted_book 1 luck_of_the_sea:3'
+      - '[console] ep add %player_name% Книга_Везучий_рыбак_3'
+  "book15":
+    material: ENCHANTED_BOOK
+    slot: 38
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Аккуратный сбор III (на мотыгу)"
+        - " "
+        - "&eОписание:"
+        - "&fНе ломает не выросшие растения при"
+        - "&fиспользовании инструмента."
+        - " "
+        - "&d◈ &fЦена: &d99 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 99'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 99'
+      - '[console] customenchantments giveBook %player_name% safe_gather 3'
+      - '[console] ep add %player_name% Книга_Аккуратный_сбор_3'
+  "book16":
+    material: ENCHANTED_BOOK
+    slot: 42
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Самосев IV (на мотыгу)"
+        - " "
+        - "&eОписание:"
+        - "&fПри сборе урожая есть шанс сразу"
+        - "&fпосадить росток заново."
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] customenchantments giveBook %player_name% auto_planting 4'
+      - '[console] ep add %player_name% Книга_Самосев_4'
+  "book17":
+    material: ENCHANTED_BOOK
+    slot: 40
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lЧародейская книга"
+    lore:
+        - "&6Фильтрация I"
+        - " "
+        - "&eОписание:"
+        - "&fУбирает выпадение указанных предметов"
+        - "&fчерез /setfilter."
+        - " "
+        - "&d◈ &fЦена: &d179 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 179'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 179'
+      - '[console] customenchantments giveBook %player_name% drop_filter 1'
+      - '[console] ep add %player_name% Книга_Фильтрация_1'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 53
+        - 52
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+        - 48
+        - 49
+        - 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

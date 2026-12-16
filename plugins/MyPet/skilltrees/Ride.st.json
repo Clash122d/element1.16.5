@@ -1,0 +1,100 @@
+{
+  "ID": "Ride",
+  "Order": 3,
+  "Name": "Транспортировщик",
+  "Icon": {
+    "Material": "saddle",
+    "Glowing": true
+  },
+  "Description": [
+    "- <yellow><bold>Верховая езда",
+    "- <red><bold>Дальняя атака",
+    "- <yellow><bold>Маленький инвентарь",
+    "- <yellow><bold>Подбирание предметов",
+    "- <blue><bold>Скорость",
+    "- <red><bold>Шипы"
+  ],
+  "MobTypes": [
+    "*"
+  ],
+  "Skills": {
+    "Backpack": {
+      "Upgrades": {
+        "12": {
+          "rows": "+2",
+          "drop": false
+        },
+        "25": {
+          "rows": "+1",
+          "drop": false
+        }
+      }
+    },
+    "Behavior": {
+      "Upgrades": {
+        "8": {
+          "Aggro": false,
+          "Duel": true,
+          "Farm": false,
+          "Friend": false,
+          "Raid": false
+        },
+        "17": {
+          "Aggro": false,
+          "Duel": true,
+          "Farm": false,
+          "Friend": true,
+          "Raid": false
+        }
+      }
+    },
+    "Control": {
+      "Upgrades": {
+        "27": {
+          "Active": true
+        }
+      }
+    },
+    "Pickup": {
+      "Upgrades": {
+        "20": {
+          "Range": "+1",
+          "Exp": true
+        }
+      }
+    },
+    "Ranged": {
+      "Upgrades": {
+        "5": {
+          "Damage": "+2.5",
+          "Rate": "+25",
+          "Projectile": "Snowball"
+        }
+      }
+    },
+    "Ride": {
+      "Upgrades": {
+        "40": {
+          "Active": true,
+          "Speed": "+5",
+          "JumpHeight": "+1.25"
+        }
+      }
+    },
+    "Sprint": {
+      "Upgrades": {
+        "30": {
+          "Active": true
+        }
+      }
+    },
+    "Thorns": {
+      "Upgrades": {
+        "50": {
+          "Reflection": "+20",
+          "Chance": "+50"
+        }
+      }
+    }
+  }
+}

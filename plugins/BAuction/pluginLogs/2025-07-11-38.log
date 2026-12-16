@@ -1,0 +1,81 @@
+[17:43:07] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[17:43:25] [Server thread/INFO]: Enabling BAuction v${project.version}
+[17:43:25] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[17:43:25] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[17:43:25] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load db cfg
+[17:43:25] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load cfg
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load lang
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load logger
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load event manager
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load time util
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load econ
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load black list
+[17:43:25] [Server thread/INFO]: [DEBUG] enable load db
+[17:43:25] [Server thread/INFO]: [DEBUG] enable check version
+[17:43:25] [Server thread/INFO]: [DEBUG] enable init commands
+[17:43:25] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 1 предметов за 59 мс.
+[18:20:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Damalt} use command ah 
+[18:25:08] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:25:15] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah help
+[18:25:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:26:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:26:14] [Server thread/SEVERE]: 
+java.lang.IllegalStateException: sell item already exist: SellItem{item='e2lkOiJtaW5lY3JhZnQ6b2FrX2xvZyIsQ291bnQ6MzJifQ==', sellerName='notikj', sellerUuid=e7c5b273-187b-38ff-8cb6-e4bc6453a772, price=50000.0, saleByThePiece=true, tags=[is_blocks, oak_log, is_block, is_flammable, is_solid, is_fuel, is_burnable], timeListedForSale=1752247574648, removalDate=1752290774648, uniqueName=XRc8GW4uTkSieaVxLItYbyFf2J6vMgP710wq:6:0, material=OAK_LOG, amount=32, priceForOne=1562.5, sellFor=[], server='g-1'}
+	at org.by1337.bauction.db.kernel.FileDataBase.validateAndAddItem(FileDataBase.java:146)
+	at org.by1337.bauction.command.impl.SellCmd.execute(SellCmd.java:85)
+	at org.by1337.blib.command.CommandExecutor.execute(CommandExecutor.java:21)
+	at org.by1337.blib.command.Command.process(Command.java:158)
+	at org.by1337.blib.command.Command.process(Command.java:127)
+	at org.by1337.blib.command.Command.process(Command.java:110)
+	at org.by1337.bauction.Main.onCommand0(Main.java:368)
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:163)
+	at org.bukkit.craftbukkit.v1_16_R3.CraftServer.dispatchCommand(CraftServer.java:801)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.handleCommand(PlayerConnection.java:2287)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.c(PlayerConnection.java:2127)
+	at net.minecraft.server.v1_16_R3.PlayerConnection.a(PlayerConnection.java:2080)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:49)
+	at net.minecraft.server.v1_16_R3.PacketPlayInChat.a(PacketPlayInChat.java:7)
+	at net.minecraft.server.v1_16_R3.PlayerConnectionUtils.lambda$ensureMainThread$1(PlayerConnectionUtils.java:52)
+	at net.minecraft.server.v1_16_R3.TickTask.run(SourceFile:18)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeTask(IAsyncTaskHandler.java:131)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandlerReentrant.executeTask(SourceFile:23)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.executeNext(IAsyncTaskHandler.java:109)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.bb(MinecraftServer.java:1329)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.executeNext(MinecraftServer.java:1322)
+	at net.minecraft.server.v1_16_R3.IAsyncTaskHandler.awaitTasks(IAsyncTaskHandler.java:119)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.sleepForTick(MinecraftServer.java:1298)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.w(MinecraftServer.java:1151)
+	at net.minecraft.server.v1_16_R3.MinecraftServer.lambda$a$0(MinecraftServer.java:292)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[18:26:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000 full
+[18:26:25] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:26:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:26:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:27:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:27:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:29:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:29:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:29:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:29:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:29:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah sell 50000
+[18:29:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:30:25] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah 
+[18:32:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah search дерево
+[18:32:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah search доск
+[18:32:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah search доски
+[18:32:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=notikj} use command ah search дубовые доски
+[18:35:54] [Server thread/INFO]: Disabling BAuction v${project.version}
+[18:35:54] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[18:35:54] [Server thread/INFO]: [DEBUG] disable disable logger
+[18:35:54] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[18:35:54] [Server thread/INFO]: [DEBUG] disable disable db
+[18:35:54] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

@@ -1,0 +1,80 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.kyori.adventure.text.serializer.legacy;
+
+import net.kyori.examination.ExaminableProperty;
+import java.util.stream.Stream;
+import java.util.Objects;
+import net.kyori.adventure.text.format.TextColor;
+import net.kyori.adventure.text.format.TextDecoration;
+import net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.examination.Examinable;
+
+public final class LegacyFormat implements Examinable
+{
+    static final LegacyFormat RESET;
+    private final NamedTextColor color;
+    private final TextDecoration decoration;
+    private final boolean reset;
+    
+    LegacyFormat(final NamedTextColor color) {
+        this.color = color;
+        this.decoration = null;
+        this.reset = false;
+    }
+    
+    LegacyFormat(final TextDecoration decoration) {
+        this.color = null;
+        this.decoration = decoration;
+        this.reset = false;
+    }
+    
+    private LegacyFormat(final boolean reset) {
+        this.color = null;
+        this.decoration = null;
+        this.reset = reset;
+    }
+    
+    public TextColor color() {
+        return this.color;
+    }
+    
+    public TextDecoration decoration() {
+        return this.decoration;
+    }
+    
+    public boolean reset() {
+        return this.reset;
+    }
+    
+    @Override
+    public boolean equals(final Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (other == null || this.getClass() != other.getClass()) {
+            return false;
+        }
+        final LegacyFormat that = (LegacyFormat)other;
+        return this.color == that.color && this.decoration == that.decoration && this.reset == that.reset;
+    }
+    
+    @Override
+    public int hashCode() {
+        int result = Objects.hashCode(this.color);
+        result = 31 * result + Objects.hashCode(this.decoration);
+        result = 31 * result + Boolean.hashCode(this.reset);
+        return result;
+    }
+    
+    @Override
+    public Stream<? extends ExaminableProperty> examinableProperties() {
+        return Stream.of((ExaminableProperty[])new ExaminableProperty[] { ExaminableProperty.of("color", this.color), ExaminableProperty.of("decoration", this.decoration), ExaminableProperty.of("reset", this.reset) });
+    }
+    
+    static {
+        RESET = new LegacyFormat(true);
+    }
+}

@@ -1,0 +1,2004 @@
+Thread:
+  BaseSpeed: 50
+  MaxSpeed: 50
+  MidificatorTPS: 10
+  StartTPS: 19
+  DebugShowSpeed: false
+Properties:
+  UpdateChecker: true
+  Statistics: false
+  BendingPreview: false
+  BendingAffectFallingSand:
+    Normal: false
+    NormalStrengthMultiplier: 1.0
+    TNT: false
+    TNTStrengthMultiplier: 1.0
+  GlobalCooldown: 500
+  TogglePassivesWithAllBending: true
+  SeaLevel: 62
+  ChooseCooldown: 0
+  HorizontalCollisionPhysics:
+    Enabled: true
+    DamageOnBarrierBlock: false
+    WallDamageMinimumDistance: 5.0
+    WallDamageCap: 5.0
+  RegionProtection:
+    AllowHarmlessAbilities: true
+    RespectWorldGuard: true
+    RespectGriefPrevention: true
+    RespectFactions: true
+    RespectTowny: true
+    RespectPreciousStones: true
+    RespectLWC: true
+    Residence:
+      Flag: bending
+      Respect: true
+    Kingdoms: true
+    CacheBlockTime: 5000
+  Air:
+    CanBendWithWeapons: true
+    Particles: spell
+    PlaySound: true
+    Sound:
+      Sound: ENTITY_CREEPER_HURT
+      Volume: 1
+      Pitch: 2
+  Water:
+    DynamicSourcing: true
+    CanBendWithWeapons: true
+    IceBlocks:
+    - ICE
+    - PACKED_ICE
+    - BLUE_ICE
+    PlantBlocks:
+    - OAK_SAPLING
+    - SPRUCE_SAPLING
+    - BIRCH_SAPLING
+    - JUNGLE_SAPLING
+    - ACACIA_SAPLING
+    - DARK_OAK_SAPLING
+    - OAK_LEAVES
+    - SPRUCE_LEAVES
+    - BIRCH_LEAVES
+    - JUNGLE_LEAVES
+    - ACACIA_LEAVES
+    - DARK_OAK_LEAVES
+    - DEAD_BUSH
+    - DANDELION
+    - POPPY
+    - RED_MUSHROOM
+    - BROWN_MUSHROOM
+    - CACTUS
+    - PUMPKIN
+    - RED_MUSHROOM_BLOCK
+    - BROWN_MUSHROOM_BLOCK
+    - MELON
+    - VINE
+    - LILY_PAD
+    - SUNFLOWER
+    - LILAC
+    - TALL_GRASS
+    - LARGE_FERN
+    - ROSE_BUSH
+    - PEONY
+    - WHEAT
+    - SUGAR_CANE
+    - PUMPKIN_STEM
+    - MELON_STEM
+    SnowBlocks:
+    - SNOW
+    NightFactor: 1.5
+    FullMoonFactor: 1.75
+    PlaySound: true
+    WaterSound:
+      Sound: BLOCK_WATER_AMBIENT
+      Volume: 1
+      Pitch: 1
+    IceSound:
+      Sound: ITEM_FLINTANDSTEEL_USE
+      Volume: 1
+      Pitch: 1
+    PlantSound:
+      Sound: BLOCK_GRASS_STEP
+  Earth:
+    DynamicSourcing: true
+    RevertEarthbending: true
+    SafeRevert: true
+    RevertCheckTime: 300000
+    CanBendWithWeapons: true
+    EarthBlocks:
+    - DIRT
+    - PODZOL
+    - MYCELIUM
+    - GRASS_BLOCK
+    - FARMLAND
+    - STONE
+    - GRANITE
+    - DIORITE
+    - ANDESITE
+    - COBBLESTONE
+    - GRAVEL
+    - NETHERRACK
+    - CRIMSON_NYLIUM
+    - WARPEN_NYLIUM
+    - BASALT
+    - BLACKSTONE
+    - STONE_SLAB
+    - BROWN_WOOL
+    MetalBlocks:
+    - QUARTZ_BLOCK
+    SandBlocks:
+    - SAND
+    - SANDSTONE
+    - RED_SANDSTONE
+    - RED_SAND
+    MetalPowerFactor: 1.5
+    PlaySound: true
+    EarthSound:
+      Sound: ENTITY_GHAST_SHOOT
+      Volume: 1
+      Pitch: 1
+    MetalSound:
+      Sound: ENTITY_IRON_GOLEM_HURT
+      Volume: 1
+      Pitch: 1.25
+    SandSound:
+      Sound: BLOCK_SAND_BREAK
+      Volume: 1
+      Pitch: 1
+    LavaSound:
+      Sound: BLOCK_LAVA_AMBIENT
+      Volume: 1
+      Pitch: 1
+  Fire:
+    CanBendWithWeapons: true
+    DayFactor: 1.25
+    PlaySound: true
+    FireGriefing: false
+    RevertTicks: 12000
+    FireSound:
+      Sound: BLOCK_FIRE_AMBIENT
+      Volume: 1
+      Pitch: 1
+    CombustionSound:
+      Sound: ENTITY_FIREWORK_ROCKET_BLAST
+      Volume: 1
+      Pitch: 0
+    LightningSound:
+      Sound: ENTITY_LIGHTNING_BOLT_THUNDER
+      Volume: 1
+      Pitch: 0
+  Chi:
+    CanBendWithWeapons: true
+  DisabledWorlds:
+  - TestWorld
+  - TestWorld2
+  DefaultIgnoreArmorPercent: 0.5
+  PerItemProtectionPercent: 0.025
+Abilities:
+  Avatar:
+    AvatarState:
+      Enabled: true
+      Cooldown: 590000
+      Duration: 60000
+      PotionEffects:
+        Regeneration:
+          Enabled: true
+          Power: 2
+        Speed:
+          Enabled: false
+          Power: 2
+        DamageResistance:
+          Enabled: true
+          Power: 2
+        FireResistance:
+          Enabled: false
+          Power: 1
+      PowerMultiplier: 2
+      PlaySound: true
+      Sound:
+        Sound: BLOCK_ANVIL_LAND
+        Volume: 1
+        Pitch: 1.5
+      Air:
+        AirBlast:
+          Push:
+            Entities: 4.5
+            Self: 4.0
+        AirSpout:
+          Height: 26
+        AirSuction:
+          Push: 3.5
+        AirSwipe:
+          Cooldown: 1000
+          Damage: 4.5
+          Push: 1.0
+          Range: 24
+          Radius: 3
+        AirBurst:
+          ChargeTime: 1000
+          Damage: 3
+        AirShield:
+          IsAvatarStateToggle: true
+        Suffocate:
+          Cooldown: 0
+          ChargeTime: 1000
+          Damage: 3
+          Range: 16
+        AirStream:
+          Range: 60
+          EntityHeight: 21
+          EntityDuration: 20000
+        AirSweep:
+          Damage: 6
+          Range: 21
+          Knockback: 4
+        Twister:
+          Range: 24
+          Height: 12
+      Earth:
+        Catapult:
+          MaxDistance: 80
+          Cooldown: 0
+        LavaFlow:
+          ShiftCooldown: 1500
+          ClickLavaCooldown: 1500
+          ClickLandCooldown: 1500
+          ShiftPlatformRadius: 2
+          ClickRadius: 10
+          ShiftRadius: 12
+        MetalClips:
+          Cooldown: 2000
+          Range: 20
+          CrushDamage: 3
+        RaiseEarth:
+          Column:
+            Height: 8
+          Wall:
+            Height: 8
+            Width: 8
+        Collapse:
+          Column:
+            Height: 12
+          Wall:
+            Height: 12
+        EarthArmor:
+          Cooldown: 2000
+          GoldHearts: 6
+        EarthBlast:
+          Cooldown: 500
+          Damage: 5
+        EarthGrab:
+          Cooldown: 0
+          Height: 6
+          Radius: 6
+        Shockwave:
+          Range: 20
+          Cooldown: 0
+          ChargeTime: 1500
+          Damage: 5
+          Knockback: 2
+        EarthSmash:
+          SelectRange: 16
+          GrabRange: 16
+          ChargeTime: 1500
+          Cooldown: 0
+          Damage: 7
+          Knockback: 4.5
+          FlightSpeed: 1.0
+          FlightTimer: 10000
+          ShootRange: 30
+        EarthTunnel:
+          Radius: 0.5
+      Fire:
+        Blaze:
+          Ring:
+            Range: 14
+        FireJet:
+          IsAvatarStateToggle: true
+        Lightning:
+          ChargeTime: 1500
+          Damage: 6
+          Cooldown: 1000
+        FireBurst:
+          ChargeTime: 1
+          Damage: 3
+          Cooldown: 0
+        FireBlast:
+          Charged:
+            ChargeTime: 1500
+            Damage: 5
+        FireKick:
+          Damage: 5
+          Range: 9
+        FireSpin:
+          Damage: 5
+          Range: 9
+          Knockback: 3
+        FireWheel:
+          Damage: 5
+          Range: 35
+          Height: 3
+          Speed: 0.75
+          FireTicks: 4
+        WallOfFire:
+          Height: 6
+          Width: 6
+          Duration: 8000
+          Damage: 2
+          FireTicks: 2
+      Water:
+        OctopusForm:
+          AttackRange: 3
+          Radius: 4
+          Damage: 4
+          Knockback: 2
+        Surge:
+          Wall:
+            Radius: 4
+          Wave:
+            Radius: 20
+        Torrent:
+          InitialDamage: 4
+          SuccessiveDamage: 1.5
+          MaxHits: 3
+          Push: 1.5
+        WaterManipulation:
+          Damage: 5
+        IceBlast:
+          Damage: 4
+          Range: 30
+        IceSpike:
+          Damage: 4
+          Range: 30
+          Push: 0.9
+          Height: 7
+          SlowPower: 3
+          SlowDuration: 90
+          Field:
+            Damage: 3
+            Radius: 8
+            Push: 1.2
+          Blast:
+            Range: 30
+            Damage: 3
+            SlowPower: 3
+            SlowDuration: 90
+        IceBullet:
+          Damage: 4
+          Range: 16
+          MaxShots: 45
+          ShootTime: 12000
+        IceWave:
+          Damage: 4
+        WaterSpout:
+          Height: 20
+          Wave:
+            FlightTime: 5000
+  Air:
+    Passive:
+      Factor: 0.3
+      AirAgility:
+        Enabled: true
+        JumpPower: 3
+        SpeedPower: 2
+      AirSaturation:
+        Enabled: true
+      GracefulDescent:
+        Enabled: true
+    AirBlast:
+      Enabled: true
+      Speed: 25
+      Range: 20
+      Radius: 2
+      SelectRange: 10
+      SelectParticles: 4
+      Particles: 6
+      Cooldown: 500
+      Push:
+        Self: 2.5
+        Entities: 3.5
+      CanFlickLevers: false
+      CanOpenDoors: false
+      CanPressButtons: false
+      CanCoolLava: true
+    AirBurst:
+      Enabled: true
+      FallThreshold: 10
+      PushFactor: 1.5
+      ChargeTime: 1750
+      Damage: 0
+      Cooldown: 0
+      SneakParticles: 10
+      ParticlePercentage: 50
+      AnglePhi: 10
+      AngleTheta: 10
+    AirScooter:
+      Enabled: true
+      Speed: 0.675
+      Interval: 100
+      Radius: 1
+      Cooldown: 7000
+      Duration: 0
+      MaxHeightFromGround: 7
+    AirShield:
+      Enabled: true
+      Cooldown: 3000
+      Duration: 20000
+      Radius: 7
+      Streams: 5
+      Speed: 10
+      Particles: 5
+      Power: 1
+      RedParticlesChance: 0
+    AirShieldAdm:
+      Enabled: true
+      Cooldown: 6000
+      Duration: 20000
+      Radius: 7
+      Streams: 5
+      Speed: 10
+      Particles: 5
+      Power: 4.3
+      RedParticlesChance: 25
+    AirSpout:
+      Enabled: true
+      Cooldown: 4000
+      Duration: 0
+      Height: 16
+      Interval: 100
+    AirSuction:
+      Enabled: true
+      Speed: 25
+      Range: 20
+      SelectRange: 10
+      Radius: 2
+      Push: 2.5
+      Cooldown: 500
+      Particles: 6
+      SelectParticles: 6
+    AirSwipe:
+      Enabled: true
+      Damage: 2
+      Range: 14
+      Radius: 2
+      Push: 0.5
+      Arc: 16
+      Speed: 25
+      Cooldown: 1500
+      ChargeFactor: 3
+      MaxChargeTime: 2500
+      Particles: 3
+      StepSize: 4
+    Flight:
+      Enabled: true
+      Cooldown: 0
+      BaseSpeed: 1.2
+      Duration: 0
+    Suffocate:
+      Enabled: true
+      ChargeTime: 500
+      Cooldown: 0
+      Range: 20
+      Damage: 2
+      DamageInitialDelay: 2
+      DamageInterval: 1
+      SlowPotency: 1
+      SlowDelay: 0.5
+      SlowInterval: 1.25
+      BlindPotentcy: 30
+      BlindDelay: 2
+      BlindInterval: 1.5
+      CanBeUsedOnUndeadMobs: true
+      RequireConstantAim: true
+      RequireConstantAimRadius: 5
+      AnimationRadius: 2.0
+      AnimationParticleAmount: 1
+      AnimationSpeed: 1.0
+    Tornado:
+      Enabled: true
+      Cooldown: 3000
+      Duration: 15000
+      Radius: 10
+      Height: 20
+      Range: 25
+      Speed: 1
+      NpcPushFactor: 1
+      PlayerPushFactor: 1
+      RedParticlesChance: 0
+      ParticleCount: 1
+    TornadoAdm:
+      Enabled: true
+      Cooldown: 6000
+      Duration: 20000
+      Radius: 25
+      Height: 45
+      Range: 25
+      Speed: 1.5
+      NpcPushFactor: 3.5
+      PlayerPushFactor: 3.5
+      RedParticlesChance: 20
+      ParticleCount: 3
+    Twister:
+      Enabled: true
+      Speed: 0.35
+      Range: 16
+      Height: 8
+      Radius: 3.5
+      RemoveDelay: 1500
+      Cooldown: 10000
+      DegreesPerParticle: 7
+      HeightPerParticle: 1.25
+    AirStream:
+      Enabled: true
+      Speed: 0.5
+      Range: 40
+      EntityDuration: 4000
+      EntityHeight: 14
+      Cooldown: 7000
+    AirSweep:
+      Enabled: true
+      Speed: 1.4
+      Range: 14
+      Damage: 3
+      Knockback: 3.5
+      Cooldown: 6000
+  Water:
+    Passive:
+      FastSwim:
+        Enabled: true
+        Cooldown: 0
+        Duration: 0
+        SpeedFactor: 0.7
+      Hydrosink:
+        Enabled: true
+    Bloodbending:
+      Enabled: false
+      CanOnlyBeUsedAtNight: false
+      CanBeUsedOnUndeadMobs: true
+      ThrowFactor: 2
+      Range: 10
+      HoldTime: 0
+      Cooldown: 3000
+      CanOnlyBeUsedDuringFullMoon: false
+      CanBloodbendOtherBloodbenders: true
+    HealingWaters:
+      Enabled: true
+      Cooldown: 0
+      Range: 5
+      Interval: 750
+      ChargeTime: 1000
+      Power: 1
+      HealingDuration: 70
+      Duration: 0
+      EnableParticles: true
+    IceBlast:
+      Enabled: true
+      Damage: 3
+      Range: 20
+      DeflectRange: 3
+      CollisionRadius: 1.5
+      Interval: 20
+      Cooldown: 1500
+    IceSpike:
+      Enabled: true
+      Cooldown: 2000
+      Damage: 2
+      Range: 20
+      Push: 0.7
+      Height: 6
+      Speed: 25
+      SlowCooldown: 5000
+      SlowPower: 2
+      SlowDuration: 70
+      Field:
+        Damage: 2
+        Radius: 6
+        Push: 1
+        Cooldown: 2000
+      Blast:
+        Range: 20
+        Damage: 1
+        CollisionRadius: 1.5
+        DeflectRange: 3
+        Cooldown: 500
+        SlowCooldown: 5000
+        SlowPower: 2
+        SlowDuration: 70
+        Interval: 20
+    OctopusForm:
+      Enabled: true
+      Range: 10
+      AttackRange: 2.5
+      Radius: 3
+      Damage: 2
+      Knockback: 1.75
+      FormDelay: 40
+      Cooldown: 0
+      Duration: 0
+      UsageCooldown: 0
+      AngleIncrement: 45
+      ShiftActivation: false
+      RedParticlesChance: 0
+    OctopusFormAdm:
+      Enabled: true
+      Range: 10
+      AttackRange: 2.5
+      Radius: 4
+      Damage: 3
+      Knockback: 1.75
+      FormDelay: 40
+      Cooldown: 30000
+      Duration: 20000
+      UsageCooldown: 0
+      AngleIncrement: 45
+      ShiftActivation: true
+      RedParticlesChance: 25
+    PhaseChange:
+      Enabled: true
+      SourceRange: 7
+      Freeze:
+        Cooldown: 500
+        Radius: 3
+        Depth: 1
+        ControlRadius: 25
+      Melt:
+        Cooldown: 2000
+        Speed: 8.0
+        Radius: 7
+        AllowFlow: true
+    PhaseChangeAdm:
+      Enabled: true
+      SourceRange: 7
+      Freeze:
+        Cooldown: 500
+        Radius: 8
+        Depth: 1
+        ControlRadius: 35
+      Melt:
+        Cooldown: 2000
+        Speed: 8.0
+        Radius: 11
+        AllowFlow: true
+    Surge:
+      Enabled: true
+      Wave:
+        Radius: 3
+        Range: 20
+        SelectRange: 12
+        HorizontalPush: 1
+        VerticalPush: 0.2
+        MaxFreezeRadius: 7
+        Cooldown: 500
+        Interval: 30
+        IceRevertTime: 60000
+        HitBox: 0
+        Damage: 0
+      Wall:
+        Range: 5
+        Radius: 2
+        Cooldown: 0
+        Duration: 0
+        Interval: 30
+    SurgeAdm:
+      Enabled: true
+      Wave:
+        Radius: 6
+        Range: 20
+        SelectRange: 12
+        HorizontalPush: 1
+        VerticalPush: 0.2
+        MaxFreezeRadius: 7
+        Cooldown: 10000
+        Interval: 30
+        IceRevertTime: 60000
+        HitBox: 2
+        Damage: 1
+      Wall:
+        Range: 5
+        Radius: 2
+        Cooldown: 0
+        Duration: 0
+        Interval: 30
+    Torrent:
+      Enabled: true
+      Range: 25
+      SelectRange: 16
+      InitialDamage: 3
+      DeflectDamage: 1
+      SuccessiveDamage: 1
+      MaxLayer: 3
+      MaxHits: 2
+      Push: 1
+      Angle: 20
+      Radius: 3
+      MaxUpwardForce: 0.2
+      Interval: 30
+      Cooldown: 0
+      Revert: true
+      RevertTime: 60000
+      Wave:
+        Radius: 12
+        Knockback: 1.5
+        Height: 1
+        GrowSpeed: 0.5
+        Interval: 30
+        Cooldown: 0
+    Plantbending:
+      RegrowTime: 180000
+    WaterArms:
+      Enabled: true
+      Arms:
+        InitialLength: 4
+        SourceGrabRange: 12
+        MaxAttacks: 10
+        MaxAlternateUsage: 50
+        MaxIceShots: 8
+        Cooldown: 20000
+        AllowPlantSource: true
+        Lightning:
+          Enabled: true
+          Damage: 10.0
+          KillUser: false
+        Cooldowns:
+          UsageCooldown:
+            Enabled: false
+            Pull: 200
+            Punch: 200
+            Grapple: 200
+            Grab: 200
+            Freeze: 200
+            Spear: 200
+      Whip:
+        MaxLength: 12
+        MaxLengthWeak: 8
+        NightAugments:
+          MaxLength:
+            Normal: 16
+            FullMoon: 20
+        Pull:
+          Multiplier: 0.15
+        Punch:
+          PunchDamage: 0.5
+          MaxLength: 8
+          NightAugments:
+            MaxLength:
+              Normal: 11
+              FullMoon: 13
+        Grapple:
+          RespectRegions: false
+        Grab:
+          HoldTime: 3500
+      Freeze:
+        Range: 20
+        Damage: 2
+      Spear:
+        Range: 30
+        Damage: 3
+        DamageEnabled: true
+        Sphere: 2
+        Duration: 4500
+        Length: 18
+        NightAugments:
+          Range:
+            Normal: 45
+            FullMoon: 60
+          Sphere:
+            Normal: 3
+            FullMoon: 6
+          Duration:
+            Normal: 7000
+            FullMoon: 12000
+    WaterBubble:
+      Enabled: true
+      Cooldown:
+        Shift: 0
+        Click: 0
+      Radius: 4.0
+      Speed: 0.5
+      ClickDuration: 2000
+      MustStartAboveWater: false
+    WaterManipulation:
+      Enabled: true
+      Damage: 3.0
+      Range: 25
+      SelectRange: 16
+      CollisionRadius: 1.5
+      DeflectRange: 3
+      Speed: 35
+      Push: 0.3
+      Cooldown: 1000
+    WaterSpout:
+      Enabled: true
+      Cooldown: 0
+      Duration: 0
+      Height: 16
+      Interval: 50
+      BlockSpiral: true
+      Particles: false
+      Width: 1
+      MaxSpeedPerTick: 0.9
+      MaxSpeedViolationsPerSecond: 24
+      Wave:
+        Particles: false
+        Enabled: true
+        AllowPlantSource: true
+        Radius: 3.8
+        WaveRadius: 1.5
+        SelectRange: 6
+        AnimationSpeed: 1.2
+        ChargeTime: 500
+        FlightTime: 2500
+        Speed: 1.3
+        Cooldown: 6000
+    WaterSpoutAdm:
+      Enabled: true
+      Cooldown: 0
+      Duration: 0
+      Height: 33
+      Interval: 50
+      BlockSpiral: true
+      Particles: false
+      Width: 3
+      MaxSpeedPerTick: 0.9
+      MaxSpeedViolationsPerSecond: 24
+    IceWave:
+      Enabled: true
+      Damage: 3
+      Cooldown: 6000
+      ThawRadius: 10
+      RevertSphere: true
+      RevertSphereTime: 30000
+    IceBullet:
+      Enabled: true
+      Damage: 2
+      Radius: 2.5
+      Range: 12
+      MaxShots: 30
+      AnimationSpeed: 1
+      ShootTime: 10000
+      Cooldown: 10000
+  Earth:
+    Passive:
+      Duration: 2500
+      DensityShift:
+        Enabled: true
+      FerroControl:
+        Enabled: true
+    Catapult:
+      Enabled: true
+      Cooldown: 7000
+      StageTimeMult: 2.0
+      Angle: 45
+      CancelWithAngle: false
+    Collapse:
+      Enabled: true
+      SelectRange: 20
+      Radius: 7
+      Speed: 8
+      Column:
+        Height: 6
+        Cooldown: 500
+      Wall:
+        Height: 6
+        Cooldown: 500
+    EarthArmor:
+      Enabled: true
+      SelectRange: 10
+      GoldHearts: 4
+      Cooldown: 7500
+      MaxDuration: 17500
+    EarthBlast:
+      Enabled: true
+      CanHitSelf: false
+      SelectRange: 10
+      Range: 30
+      Speed: 35
+      Revert: true
+      Damage: 3
+      Push: 0.3
+      Cooldown: 500
+      DeflectRange: 3
+      CollisionRadius: 1.5
+    EarthDome:
+      Enabled: true
+      Cooldown: 10000
+      Radius: 2
+      Range: 14
+      Height: 3
+    EarthGrab:
+      Enabled: true
+      SelectRange: 7
+      DragSpeed: 0.8
+      Cooldown: 5000
+      Range: 14
+      TrapHitInterval: 400
+      TrapHP: 3
+      DamageThreshold: 4
+    EarthTunnel:
+      Enabled: true
+      Cooldown: 0
+      MaxRadius: 1
+      Range: 10
+      Radius: 0.25
+      Revert: true
+      DropLootIfNotRevert: false
+      Interval: 30
+    EarthTunnelAdm:
+      Enabled: true
+      Cooldown: 0
+      MaxRadius: 1
+      Range: 25
+      Radius: 0.8
+      Revert: false
+      DropLootIfNotRevert: false
+      Interval: 0.1
+    Extraction:
+      Enabled: true
+      SelectRange: 5
+      Cooldown: 500
+      TripleLootChance: 10
+      DoubleLootChance: 30
+    LavaFlow:
+      Enabled: true
+      ShiftCooldown: 20000
+      ClickLavaCooldown: 10000
+      ClickLandCooldown: 500
+      ShiftCleanupDelay: 10000
+      ClickLavaCleanupDelay: 7000
+      ClickLandCleanupDelay: 20000
+      ClickRange: 10.0
+      ShiftRadius: 7.0
+      ShiftPlatformRadius: 1.5
+      ClickRadius: 5.0
+      ClickLavaCreateSpeed: 0.045
+      ClickLandCreateSpeed: 0.1
+      ShiftFlowSpeed: 0.01
+      ShiftRemoveSpeed: 3.0
+      ClickLavaStartDelay: 1500
+      ClickLandStartDelay: 0
+      UpwardFlow: 2
+      DownwardFlow: 4
+      AllowNaturalFlow: false
+      RedParticlesChance: 0
+      ParticleDensity: 0.11
+      RevertMaterial: STONE
+    LavaFlowAdm:
+      Enabled: true
+      ShiftCooldown: 60000
+      ClickLavaCooldown: 15000
+      ClickLandCooldown: 500
+      ShiftCleanupDelay: 5000
+      ClickLavaCleanupDelay: 7000
+      ClickLandCleanupDelay: 20000
+      ClickRange: 10.0
+      ShiftRadius: 30.0
+      ShiftPlatformRadius: 1.5
+      ClickRadius: 8.0
+      ClickLavaCreateSpeed: 0.045
+      ClickLandCreateSpeed: 0.1
+      ShiftFlowSpeed: 0.02
+      ShiftRemoveSpeed: 3.0
+      ClickLavaStartDelay: 1500
+      ClickLandStartDelay: 0
+      UpwardFlow: 2
+      DownwardFlow: 4
+      AllowNaturalFlow: false
+      RedParticlesChance: 25
+      ParticleDensity: 0.11
+      RevertMaterial: STONE
+    EarthSmash:
+      Enabled: true
+      AllowGrab: true
+      AllowFlight: true
+      GrabRange: 16
+      SelectRange: 12
+      ChargeTime: 1500
+      Cooldown: 3000
+      ShootRange: 25
+      Damage: 5
+      Knockback: 3.5
+      Knockup: 0.15
+      FlightSpeed: 0.72
+      FlightTimer: 3000
+      RemoveTimer: 30000
+      RequiredBendableBlocks: 11
+      MaxBlocksToPassThrough: 3
+      ShootAnimationInterval: 25
+      FlightAnimationInterval: 0
+      LiftAnimationInterval: 30
+      GrabDetectionRadius: 2.5
+      FlightDetectionRadius: 3.5
+    MetalClips:
+      Enabled: true
+      Damage: 2
+      CrushDamage: 1
+      Range: 10
+      MagnetRange: 20
+      MagnetPower: 0.6
+      Cooldown: 6000
+      CrushCooldown: 2000
+      MagnetCooldown: 1000
+      Duration: 10000
+      ThrowEnabled: true
+    RaiseEarth:
+      Enabled: true
+      Speed: 10
+      Column:
+        SelectRange: 20
+        Height: 6
+        Cooldown: 500
+      Wall:
+        SelectRange: 20
+        Height: 6
+        Width: 6
+        Cooldown: 500
+    Shockwave:
+      Enabled: true
+      FallThreshold: 12
+      ChargeTime: 2500
+      Cooldown: 6000
+      Damage: 4
+      Knockback: 1.1
+      Range: 15
+      Angle: 40
+    Tremorsense:
+      Enabled: true
+      MaxDepth: 10
+      Radius: 5
+      LightThreshold: 7
+      Cooldown: 1000
+      StickyRange: 3
+    EarthPillars:
+      Enabled: true
+      Cooldown: 8000
+      Radius: 9
+      Power: 1.2
+      Damage:
+        Enabled: true
+        Value: 2
+      FallThreshold: 12
+  Fire:
+    Blaze:
+      Enabled: true
+      Arc: 14
+      Range: 7
+      Speed: 15
+      Cooldown: 500
+      Ring:
+        Range: 7
+        Angle: 10
+        Cooldown: 1000
+    Combustion:
+      Enabled: true
+      Cooldown: 10000
+      BreakBlocks: false
+      Power: 1.0
+      Damage: 4
+      Radius: 4
+      Range: 35
+      Speed: 25
+    FireBlast:
+      Enabled: true
+      Speed: 20
+      Range: 20
+      CollisionRadius: 1.5
+      Push: 0.3
+      Damage: 3
+      Cooldown: 1500
+      Dissipate: false
+      FireTicks: 0
+      SmokeParticleRadius: 0.3
+      FlameParticleRadius: 0.275
+      Charged:
+        ChargeTime: 3000
+        CollisionRadius: 2
+        Damage: 4
+        DamageRadius: 4
+        DamageBlocks: true
+        ExplosionRadius: 1
+        Range: 20
+        FireTicks: 0
+    FireBurst:
+      Enabled: true
+      Damage: 2
+      Ignite: true
+      ChargeTime: 3500
+      Cooldown: 0
+      Range: 14
+      AnglePhi: 10
+      AngleTheta: 10
+      ParticlesPercentage: 5
+    FireJet:
+      Enabled: true
+      Speed: 0.8
+      Duration: 2000
+      Cooldown: 7000
+    FireManipulation:
+      Enabled: false
+      Stream:
+        Cooldown: 12000
+        Range: 50
+        Damage: 2
+        Speed: 0.75
+        Particles: 50
+      Shield:
+        Cooldown: 6000
+        Range: 4
+        Damage: 1
+        MaxDuration: 5000
+        Particles: 12
+    FireShield:
+      Enabled: true
+      Shield:
+        Radius: 3
+        Duration: 0
+        Cooldown: 0
+      Disc:
+        Radius: 1.5
+        Duration: 1000
+        Cooldown: 500
+      Interval: 100
+      FireTicks: 2
+    HeatControl:
+      Enabled: true
+      Cook:
+        Interval: 1000
+      Extinguish:
+        Cooldown: 5000
+        Radius: 6
+      Melt:
+        Range: 15
+        Radius: 5
+      Solidify:
+        MaxRadius: 0
+        Range: 0
+        Revert: false
+        RevertTime: 120000
+    Illumination:
+      Enabled: true
+      Passive: true
+      Range: 8
+      Cooldown: 500
+      LightThreshold: 7
+    Lightning:
+      Enabled: true
+      Damage: 4.0
+      Range: 20.0
+      ChargeTime: 2500
+      Cooldown: 500
+      StunChance: 0.2
+      StunDuration: 30.0
+      MaxArcAngle: 2.5
+      SubArcChance: 0.00125
+      ChainArcRange: 6.0
+      ChainArcChance: 0.5
+      MaxChainArcs: 2
+      WaterArcs: 4
+      WaterArcRange: 20.0
+      SelfHitWater: true
+      SelfHitClose: false
+      ArcOnIce: false
+    WallOfFire:
+      Enabled: true
+      Range: 3
+      Height: 4
+      Width: 4
+      Duration: 5000
+      Damage: 1
+      Cooldown: 11000
+      Interval: 250
+      DamageInterval: 500
+      FireTicks: 0
+      MaxAngle: 50
+    FireKick:
+      Enabled: true
+      Range: 7.0
+      Damage: 3.0
+      Cooldown: 6000
+      Speed: 1
+    FireSpin:
+      Enabled: true
+      Range: 7
+      Damage: 3.0
+      Knockback: 3.0
+      Cooldown: 5000
+      Speed: 0.3
+    FireWheel:
+      Enabled: true
+      Range: 20.0
+      Damage: 4.0
+      Speed: 0.55
+      Cooldown: 6000
+      FireTicks: 2.5
+      Height: 2
+    JetBlast:
+      Enabled: true
+      Speed: 1.2
+      Cooldown: 12000
+      Duration: 5000
+    JetBlaze:
+      Enabled: true
+      Speed: 1.1
+      Damage: 4
+      Cooldown: 6000
+      FireTicks: 2.5
+      Duration: 5000
+  Chi:
+    Passive:
+      Acrobatics:
+        Enabled: true
+        FallReductionFactor: 0.5
+      FallReductionFactor: 0.5
+      ChiAgility:
+        Enabled: false
+        JumpPower: 1
+        SpeedPower: 1
+      ChiSaturation:
+        Enabled: true
+        ExhaustionFactor: 0.3
+      BlockChi:
+        Chance: 25
+        Duration: 1000
+    Immobilize:
+      Enabled: true
+      ParalyzeDuration: 3500
+      Cooldown: 15000
+    AcrobatStance:
+      Enabled: true
+      Cooldown: 0
+      ChiBlockBoost: 2
+      Speed: 1
+      Jump: 1
+    HighJump:
+      Enabled: true
+      Height: 1.3
+      Cooldown: 3000
+    Paralyze:
+      Enabled: true
+      Cooldown: 10000
+      Duration: 1500
+    RapidPunch:
+      Enabled: true
+      Damage: 1
+      Cooldown: 7000
+      Punches: 3
+      Interval: 500
+    Smokescreen:
+      Enabled: true
+      Cooldown: 25000
+      Radius: 4
+      Duration: 12
+    WarriorStance:
+      Enabled: true
+      Cooldown: 0
+      Strength: 1
+      Resistance: -3
+    QuickStrike:
+      Enabled: true
+      Damage: 2
+      Cooldown: 3000
+      ChiBlockChance: 10
+    SwiftKick:
+      Enabled: true
+      Damage: 2
+      ChiBlockChance: 15
+      Cooldown: 4000
+Storage:
+  engine: MySQL
+  MySQL:
+    host: 185.207.214.148
+    port: 3306
+    pass: gIYlR2p4JJ9w43RF
+    db: basa_pk
+    user: kmtArbYF
+debug: true
+ExtraAbilities:
+  Prride:
+    FireDrive:
+      Cooldown: 6000
+      Duration: 2100
+      Damage: 3
+      Speed: 0.9
+      BlueFireDrive:
+        Enabled: true
+        Speed: 1.1
+    Spirits:
+      Abilities:
+        Neutral:
+          Float:
+            Disabled: false
+            Cooldown: 7000
+            FloatDuration: 4500
+            FloatPower: 1
+        Light:
+          Safeguard:
+            Disabled: false
+            Cooldown: 35000
+            Duration: 20000
+          LightBeam:
+            Disabled: false
+            Cooldown: 7000
+            ChargeTime: 4000
+            Duration: 2000
+            Damage: 0.6
+            Range: 20
+          Wish:
+            Disabled: false
+            Cooldown: 7000
+            ChargeTime: 4500
+            WaitDuration: 15000
+            HealAmount: 4
+          Enlightenment:
+            Enabled: true
+            Cooldown: 10000
+            ChargeTime: 3.8
+            EnlightenRadius: 1.5
+            EffectAmplifier: 3
+            EffectDuration: 12
+            AbsorptionHealth: 3
+            Forcefield:
+              Enabled: true
+              ShieldRadius: 3.5
+              Damage: 3
+              Repel: 0.4
+        Dark:
+          Onslaught:
+            Disabled: false
+            Cooldown: 7500
+            Duration: 1
+            Damage: 3
+            Speed: 0.4
+            EffectAmplifier: 1
+            EffectDuration: 1.5
+          Shadow:
+            Disabled: false
+            Cooldown: 5000
+            Duration: 500
+            CollisionRadius: 1
+            TeleportRange: 20
+          BackShadow:
+            Disabled: false
+            Cooldown: 30000
+            Radius: 20
+          DarkBeam:
+            Disabled: false
+            Cooldown: 7000
+            ChargeTime: 4000
+            Duration: 2000
+            Damage: 0.6
+            Range: 20
+          Corruption:
+            Disabled: false
+            Cooldown: 12000
+            Radius: 6
+            Duration: 15
+            EffectDuration: 2
+            EffectAmplifier: 1
+      Combos:
+        Dark:
+          Nightmare:
+            Enabled: true
+            Disabled: false
+            Cooldown: 16000
+            Radius: 5
+            Damage: 3
+            EffectAmplifier: 4
+            EffectDuration: 8000
+          Pandemonium:
+            Enabled: true
+            Cooldown: 18000
+            Duration: 10500
+            Radius: 10
+            Pull: 0.02
+            EffectAmplifier: 0
+            EffectDuration: 3
+        Light:
+          Sanctuary:
+            Enabled: true
+            Cooldown: 18000
+            Duration: 9500
+            Radius: 8
+            Repel: 0.3
+            Damage: 3
+            EffectDuration: 2.5
+            EffectAmplifier: 1
+          Awakening:
+            Disabled: false
+            Cooldown: 26000
+            Duration: 14000
+            Damage: 2
+            Radius: 6
+            HealAmount: 0.5
+            AttackChance: 0.012
+            EnableParticles: true
+        Neutral:
+          Skyrocket:
+            Disabled: true
+            Cooldown: 12000
+            RegenTime: 6000
+            Speed: 5
+            Damage: 3
+            Radius: 2.5
+      Passives:
+        Dark:
+          DarkAlliance:
+            Enabled: true
+          SinisterAura:
+            Enabled: true
+            Cooldown: 500
+            Range: 3
+            EffectAmplifier: 1
+            EffectDuration: 3
+            Chance: 0.01
+        Light:
+          WishfulThinking:
+            Enabled: true
+            EffectDuration: 6
+            EffectAmplifier: 0
+            Chance: 0.01
+          Afterglow:
+            Enabled: true
+            Cooldown: 8000
+            HealAmount: 3
+            Damage: 4
+            Duration: 20000
+    Bulldoze:
+      Enabled: true
+      Cooldown: 5000
+      BulldozeSpeed: 1.1
+      BulldozeRadius: 2.35
+      SelectRange: 10
+      MaxRange: 20
+      RangeIncrement: 0.2
+      Changeable: false
+      Revert: true
+      RevertTime: 30000
+    RockWrecker:
+      Enabled: true
+      Cooldown: 6000
+      FormTime:
+        Prime: 3000
+        Full: 6500
+      SelectRange: 18
+      Range: 20
+      Speed: 1.1
+      Damage:
+        StartingDamage: 2
+        PrimeDamage: 3
+        FullDamage: 4
+      Knockback: 3.5
+      Revert:
+        Revert: true
+        RevertTime: 12000
+      CreateLavaPool: true
+    Stalagmites:
+      Enabled: true
+      Cooldown: 5000
+      Speed: 1.0
+      Range: 18
+      RevertTime: 7000
+      Knockback: 1.2
+      MinWidth: 5
+      MaxWidth: 5
+      MinHeight: 0
+      MaxHeight: 6
+    MetalStrips:
+      Enabled: true
+      Cooldown: 12000
+      Range: 18
+      Speed: 1.2
+      StripTime: 20000
+      MagnetizeRadius: 6
+      SelectRange:
+        Target: 12
+        Entity: 6
+      MagnetizeSpeed: 0.65
+      DecreaseArmor: 10
+      BlockDamageRadius: 1.35
+      Revert: true
+      RevertTime: 20000
+      MetalMaterials:
+      - IRON_INGOT
+      - IRON_NUGGET
+    SandSurge:
+      Enabled: true
+      Cooldown: 5000
+      SelectRange: 12
+      SurgeWidth: 6
+      Launch: 8
+      LaunchSpeed: 1.2
+      Damage: 1.5
+      BlindDuration: 75
+      BlindAmplifier: 1
+      ThrowSpeed: 1.1
+      CollisionRadius: 1.3
+    AirCocoon:
+      Soar:
+        Enabled: true
+        Cooldown: 7000
+        SoarDuration: 800
+        SoarSpeed: 1.5
+      Cooldown: 7000
+      Duration: 8000
+      CollisionRadius: 2
+    Earthquake:
+      Cooldown: 10000
+      MaxRadius: 24
+      MinRadius: 6
+      MaxDurationInSeconds: 5
+      QuakeDamage: 0.5
+      SpewDamage: 1
+      CanBendWithOtherAbilities: true
+      Damage: 3
+      BlockDamage: 2
+      SpewDirt: true
+    MagmaRush:
+      Cooldown: 6500
+      Range: 20
+      Speed: 1
+      Damage: 3
+      FireTicks: 50
+      SelectRange: 10
+      LavaPool:
+        Enabled: true
+        HoldDuration: 10000
+      EnableHeavyLavaParticles: true
+      PlantArmor:
+        Cooldown: 15000
+        Duration: 60000
+        AbsorptionHearts: 2
+      Ensnare:
+        Cooldown: 7000
+        Duration: 2500
+        Radius: 15
+  StrangeOne101:
+    BloodRip:
+      ChargeTime: 4000
+      Range: 8.0
+      Cooldown: 10000
+      BloodSource:
+        Enabled: true
+        MaxTime: 5000
+      CanKill: true
+      MaxDamage: 9.0
+  Hiro3:
+    Air:
+      AirWheel:
+        Cooldown: 5000
+        Duration: 15000
+        maxHeightFromGround: 7
+        PushFactor: 0.25
+        DamageEnable: true
+        Damage: 1
+    Chi:
+      Bola:
+        Cooldown: 4000
+        MaxShotTime: 4000
+        TimeBetweenShots: 500
+        Range: 20
+        Speed: 1.25
+        FirstSlowness: 1
+        FirstDuration: 5
+        FirstDamage: 2
+        SecondSlowness: 3
+        SecondDuration: 5
+        SecondDamage: 4
+        ThirdSlowness: 6
+        ThirdDuration: 5
+        ThirdDamage: 6
+    Water:
+      Mist:
+        Radius: 7
+        Duration: 14000
+        Cooldown: 5000
+        ChargeTime: 2000
+        BlindnessOn: true
+        ParticlePercentage: 50
+        MixedMist: false
+        BlueCharge: false
+    HackathonPack:
+      Earth:
+        EarthRift:
+          Enable: true
+          Cooldown: 5000
+          Amount: 15
+          HeightRepeat: 2
+          SelectRange: 50
+        Crush:
+          Enable: true
+          Cooldown: 5000
+          Damage: 3
+          MaximumBlockAmount: 40
+          MaximumDepth: 30
+          Revert:
+            Enable: true
+            Latency: 30
+      Air:
+        AirPressure:
+          High:
+            Enable: true
+            Cooldown: 5000
+            ParticlePerTick: 2
+          Low:
+            Enable: true
+            Cooldown: 5000
+            ParticlePerTick: 2
+        AirSpray:
+          Enable: true
+          Cooldown: 5000
+          Duration: 3000
+          Range: 18
+          Damage: 1
+          ParticlePerTick: 2
+          AlignmentPower: 0.2
+          SeperationPower: 1
+          CohesionPower: 0.1
+          PlayerDirectionPower: 0.1
+          KnockbackPower: 0.05
+        AirFlow:
+          Reverse:
+            Enable: true
+            Cooldown: 5000
+            Duration: 10000
+            ChargeTime: 500
+            Range: 10
+            ParticlePerTick: 1
+            ParticleSpawnAreaSize: 3
+          Enable: true
+          Cooldown: 5000
+          Duration: 10000
+          ChargeTime: 500
+          Range: 20
+          ParticlePerTick: 1
+          ParticleSpawnAreaSize: 3
+        AirSpin:
+          Enable: true
+          Cooldown: 7000
+          Range: 12
+    Earth:
+      EarthMole:
+        Cooldown: 5000
+        Speed: 0.5
+        Duration: 10000
+      Toss:
+        Cooldown: 5000
+        BlockSelectRange: 15
+        EntitySelectRadius: 10
+        LimitedAmountOfEntities:
+          isEnabled: false
+          MaxEntityNumber: 10
+    Fire:
+      FireSpray:
+        Cooldown: 15000
+        Duration: 2000
+        Range: 18
+        Damage: 3
+        ParticlePerTick: 2
+      RagingFire:
+        Cooldown: 3000
+        Duration: 4000
+        Radius: 15
+        MaxBlockLimit: 20
+        Damage: 3
+        Height: 3
+  xLumos:
+    FrostCuffs:
+      Cooldown: 8000
+      Duration: 7000
+      Damage: 2.0
+      Range: 15.0
+      SourceRange: 10.0
+    BloodLet:
+      Cooldown: 3000
+      SelectRange: 12.0
+    AirLift:
+      Cooldown: 14000
+      SelectRange: 10.0
+      Duration: 2500
+      Damage: 1.0
+    SideStep:
+      Cooldown: 25000
+      Duration: 20000
+      DodgeDistance: 1.5
+      DodgeSpeed: 1.5
+    FireVortexAdm:
+      Duration: 10500
+      Cooldown: 33000
+      HitRadius: 8.0
+      Damage: 2.5
+      Height: 22
+      RedParticlesChance: 45
+      ShowDamageCircle: true
+    FireVortex:
+      Duration: 10500
+      Cooldown: 20000
+      HitRadius: 6.0
+      Damage: 0.5
+      Height: 8
+      RedParticlesChance: 0
+      ShowDamageCircle: false
+    Mirage:
+      Duration: 4000
+      Cooldown: 20000
+    CrystalPrison:
+      Cooldown: 14000
+      Duration: 4000
+      RevertTime: 6000
+      selectRange: 10.0
+      Improved: false
+      CubeSize: 6
+      Emeralds: 1
+    CrystalPrisonAdm:
+      Cooldown: 180000
+      Duration: 8000
+      RevertTime: 8000
+      selectRange: 10.0
+      Improved: true
+      CubeSize: 6
+      Emeralds: 1
+    Redirect:
+      Cooldown: 14000
+      Damage: 1.0
+      Strikes: 0.6
+      Charge: 3000
+      HitRadius: 4.0
+      Duration: 8000
+    FrostTrap:
+      Duration: 9000
+      RevertTime: 9000
+      Cooldown: 15000
+      HitRadius: 4.0
+      Damage: 1.0
+    ChestPalm:
+      Cooldown: 6000
+      Damage: 2.0
+      Duration: 4000
+      KnockbackDistance: 1.5
+    MetalShots:
+      Cooldown: 3000
+      hitRadius: 2.0
+      Damage: 3.0
+      MetalCords: 3
+      Range: 10.0
+    DustDevils:
+      Cooldown: 18000
+      Duration: 10000
+      Damage: 1.0
+      Range: 15.0
+      HitRadius: 1.5
+    HydroTherapy:
+      Cooldown: 20000
+      DefaultCharge: 3000
+      SelectRange: 6.0
+      HealDuration: 100
+    MetalWhip:
+      Cooldown: 2000
+      HitRadius: 2.5
+      Damage: 3.5
+      Range: 28.0
+    Flatulate:
+      Cooldown: 6000
+    Transfusion:
+      Cooldown: 12000
+      SelectRange: 8.0
+      Duration: 4000
+      Amplifier: 0
+    DragonFire:
+      Cooldown: 8000
+      DefaultCharge: 3000
+      Damage: 4.0
+      Range: 20.0
+    PressurePoint:
+      Cooldown: 6000
+      Damage: 2.0
+      Duration: 6000
+    ColorScreen:
+      Cooldown: 12000
+      DefaultCharge: 1000
+      Duration: 8000
+    ColorSlap:
+      Cooldown: 25000
+      Offset: 5
+      Damage: 5.0
+      RevertTime: 30
+      MaxLength: 12
+      Width: 10
+    ColorSwipe:
+      Cooldown: 60000
+      HitRadius: 2.0
+      Damage: 7.5
+      Range: 20.0
+      Radius: 2.0
+    DragonSpin:
+      Duration: 7500
+      Cooldown: 40000
+      HitRadius: 6.0
+      Damage: 2.0
+      Height: 9
+    Invoke:
+      Cooldown: 180000
+      Duration: 4000
+      ChargingTime: 2000
+  DreamerBoy:
+    Water:
+      Combos:
+        WaterBlock:
+          Radius: 2
+          KnockBack: 2
+          Range: 7
+          Cooldown: 8000
+          Duration:
+            IsThereAnyDuration: false
+            Duration: 3000
+      IceCatapult:
+        Cooldown: 10000
+        Jump: 2
+        Damage: 2
+        Radius: 5
+        StunDuration: 2000
+      Shatter:
+        Cooldown: 10000
+        Duration: 3000
+        Damage: 2
+        Burst:
+          Radius: 8
+          Damage: 2
+          Knockback: 2
+    Earth:
+      EarthDisc:
+        Cooldown: 3500
+        Range: 25
+        Damage: 2
+        Speed: 1.3
+        Knockback: 2
+        AbilityCollisionRadius: 2
+        EntityCollisionRadius: 1.7
+        SelectRange: 10
+        Burst:
+          Damage: 1
+          Knockback: 1
+          MaximumRadius: 4
+      Burrow:
+        Cooldown: 10000
+        Duration: 5000
+        Jump: 1
+    Fire:
+      Boil:
+        Cooldown: 8000
+        Range: 32
+        Radius: 6
+        Damage: 1
+        DamageTick: 1
+  NickC1211:
+    PlantBlast:
+      Cooldown: 2000
+      Range: 22
+      Damage: 4
+  Sammycocobear:
+    FireSwirl:
+      cooldown: 2000
+      distance: 25.0
+      damage: 5.0
+      speed: 0.7
+      hitbox: 1
+  Aceliip:
+    Pressure:
+      Cooldown: 2000
+      Range: 30
+      Damage: 10
+  xXILegendIXx:
+    BoomBurst:
+      Enabled: true
+      Cooldown: 35000
+      Range: 35
+      Speed: 1
+      Damage: 12
+  xNuminousx:
+    FireBlade:
+      Damage: 5
+      Range: 25
+      Cooldown: 4000
+      Hitbox: 1.0
+    FireJab:
+      Cooldown: 5000
+      Range: 10
+      Speed: 1.2
+      Damage: 5
+      Controllable: true
+      Ignite: true
+      FireTicks: 2
+  Viridescent_:
+    Blood:
+      BloodShards:
+        NUMOFSHARDS: 4
+        DAMAGERPERSHARD: 2.5
+        RANGE: 40
+        SPEED: 5
+        COOLDOWN: 5000
+    Earth:
+      Landslide:
+        COOLDOWN: 6000
+        RANGE: 80
+        SOURCE_RANGE: 4
+        SPEED: 5
+        DAMAGE: 2
+        knockBackX: 1
+        knockBackY: 1
+  SummonSelf:
+    Cooldown: 10000
+    Range: 15
+    Radius: 2
+    Speed: 1
+    Damage: 3
+    Velocities:
+      Target:
+        Push: 1.5
+        Lift: 0.5
+      User:
+        Push: 2
+        Lift: 0
+  Manu:
+    Air:
+      AirDash:
+        cooldown: 6000
+        maxRange: 5
+        increment: 0.1
+  Vulcan:
+    Abilities:
+      Erupt:
+        range: 20
+        hitbox: 1
+        speed: 1.5
+        cooldown: 3000
+        radius: 4
+        duration: 5000
+        height: 6
+        sourcerange: 10
+        damage: 0.5
+        shots: 4
+      LavaTendrilShot:
+        range: 10
+        hitbox: 1
+        speed: 1
+        cooldown: 3000
+        damage: 2
+        riseduration: 250
+      LavaTendril:
+        sourcerange: 10
+        cooldown: 3000
+      LavaStream:
+        range: 20
+        hitbox: 1
+        speed: 1
+        cooldown: 3000
+        damage: 2
+        sourcerange: 10
+        radius: 2.5
+      LavaPool:
+        range: 10
+        cooldown: 3000
+        radius: 2
+        duration: 2000
+      LavaLine:
+        range: 20
+        hitbox: 1.5
+        speed: 1
+        cooldown: 3000
+        damage: 2
+        sourcerange: 10
+        width: 1.5
+        duration: 3000
+      IgneousShift:
+        range: 10
+        cooldown: 3000
+        radius: 2
+        duration: 4000
+      MagmaMelt:
+        maxheight: 30
+        speed: 1
+        cooldown: 3000
+        radius: 4
+        durationmagma: 5000
+        durationgrow: 5000
+        revertduration: 60000

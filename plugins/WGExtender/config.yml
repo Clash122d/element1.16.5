@@ -1,0 +1,41 @@
+claim:
+  vertexpand: false
+  blocklimits:
+    enabled: true
+    limits:
+      default: 35000
+      water: 40000
+      chi: 45000
+      earth: 50000
+      air: 55000
+      lava: 60000
+      lfire: 65000
+      blood: 75000
+      avatar: 100000
+      sdux: 125000
+      ddux: 150000
+      great: 200000
+      theruler: 500000
+regionprotect:
+  flow:
+    lava: true
+    water: true
+    other: false
+  fire:
+    spread:
+      toregion: true
+      inregion: true
+    burn: false
+  explosion:
+    block: false
+    entity: false
+autoflags:
+  enabled: true
+  flags:
+    tnt: allow
+restrictcommands:
+  enabled: false
+  commands: []
+extendedwewand: false
+misc:
+  pvpmode: allow

@@ -1,0 +1,649 @@
+menu:
+  main:
+    template:
+      title: <white><b><u>ЗАПРОС НА ДУЭЛЬ
+      structure:
+      - 'a a # # i # # d d'
+      - 'a a # k # r # d d'
+      - 'a a # # p # # d d'
+      custom-items:
+        '#':
+          material: WHITE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: '<white><b>⚡ '
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      item-templates: {}
+      describing-item-templates: {}
+    extended-items:
+      r:
+        no_permission:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Выбрать арену
+          lore:
+          - <red>У вас не достаточно прав
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Выбор арены
+          lore:
+          - '<white>Выбранная арена: <aqua>{ARENA}'
+          - ''
+          - <white>Кликните, чтобы изменить набор.
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      d:
+        main:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <red><b>ОТМЕНИТЬ ЗАПРОС
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 14
+          stored-enchantments: {}
+      c:
+        no_permission:
+          material: CHEST
+          amount: 1
+          display-name: <aqua>Использовать свой инвентарь
+          lore:
+          - <red>У вас не достаточно прав
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: CHEST
+          amount: 1
+          display-name: <aqua>Использовать свой инвентарь
+          lore:
+          - '<aqua>Свой инвентарь: {OWN_INVENTORY}'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      b:
+        no_permission:
+          material: DIAMOND
+          amount: 1
+          display-name: <aqua>Использовать ставки на предметы
+          lore:
+          - <red>У вас не достаточно прав
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: DIAMOND
+          amount: 1
+          display-name: <aqua>Использовать ставки на предметы
+          lore:
+          - '<aqua>Ставки на предметы: {ITEM_BETTING}'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      a:
+        main:
+          material: LIME_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <green><b>ОТПРАВИТЬ ЗАПРОС
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 5
+          stored-enchantments: {}
+      p:
+        main:
+          material: SPECTRAL_ARROW
+          amount: 1
+          display-name: <aqua>Выбор параметра
+          lore:
+          - '<white>Параметр: <aqua>{PARAMETER}'
+          - ''
+          - <white>Кликните, чтобы изменить набор.
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      k:
+        no_permission:
+          material: SHIELD
+          amount: 1
+          display-name: <aqua>Выбрать кит
+          lore:
+          - <red>У вас не достаточно прав
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: SHIELD
+          amount: 1
+          display-name: <aqua>Выбор набора
+          lore:
+          - '<white>Выбранный набор: <aqua>{KIT}'
+          - ''
+          - <white>Кликните, чтобы изменить набор.
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      i:
+        main:
+          material: OAK_SIGN
+          amount: 1
+          display-name: <aqua>Информация о поединке
+          lore:
+          - ' '
+          - '<white>Соперник: <aqua>{OPPONENT}'
+          - '<white>Набор: <aqua>{KIT}'
+          - '<white>Параметр: <aqua>{PARAMETER}'
+          - '<white>Арена: <aqua>{ARENA}'
+          - '<white>Ставка: <aqua>⛀{BET}'
+          - ' '
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+  arenas:
+    template:
+      title: <white><b><u>ВЫБОР АРЕНЫ
+      structure:
+      - 1 . . . . . . . .
+      - . . . . . . . . .
+      - . . . . . . . . 2
+      - . . < . . . > . .
+      custom-items: {}
+      item-templates: {}
+      describing-item-templates: {}
+    extended-items:
+      <:
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Назад
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      '>':
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Вперед
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+  kits:
+    template:
+      title: <white><b><u>ВЫБОР НАБОРА
+      structure:
+      - 1 . . . . . . . .
+      - . . . . . . . . .
+      - . . . . . . . . 2
+      - . . < . . . > . .
+      custom-items: {}
+      item-templates: {}
+      describing-item-templates: {}
+    extended-items:
+      <:
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Назад
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      '>':
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <aqua>Вперед
+          lore: []
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+  parameters:
+    menu:
+      template:
+        title: <white><b><u>ВЫБОР ПАРАМЕТРА ДУЭЛИ
+        structure:
+        - 1 . . . . . . . .
+        - . . . . . . . . .
+        - . . . . . . . . 2
+        - . . < . . . > . .
+        custom-items: {}
+        item-templates: {}
+        describing-item-templates: {}
+      extended-items:
+        <:
+          main:
+            material: PAPER
+            amount: 1
+            display-name: <aqua>Назад
+            lore: []
+            flags:
+            - HIDE_ATTRIBUTES
+            - HIDE_UNBREAKABLE
+            - HIDE_PLACED_ON
+            - HIDE_ENCHANTS
+            - HIDE_DESTROYS
+            - HIDE_POTION_EFFECTS
+            enchantments: {}
+            durability: 0
+            stored-enchantments: {}
+        '>':
+          main:
+            material: PAPER
+            amount: 1
+            display-name: <aqua>Вперед
+            lore: []
+            flags:
+            - HIDE_ATTRIBUTES
+            - HIDE_UNBREAKABLE
+            - HIDE_PLACED_ON
+            - HIDE_ENCHANTS
+            - HIDE_DESTROYS
+            - HIDE_POTION_EFFECTS
+            enchantments: {}
+            durability: 0
+            stored-enchantments: {}
+    data:
+      DOUBLE_MAX_HEARTS:
+        no_permission:
+          material: FERMENTED_SPIDER_EYE
+          amount: 1
+          display-name: <dark_red><b>Параметр – <u>ДВОЙНЫЕ СЕРДЦА
+          lore:
+          - '<white>Здоровье в дуэли повышается до 40 ХП. '
+          - ' '
+          - '<white>Доступно от: <dark_gray><u>[Дух Тьмы]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: FERMENTED_SPIDER_EYE
+          amount: 1
+          display-name: <dark_red><b>Параметр – <u>ДВОЙНЫЕ СЕРДЦА
+          lore:
+          - '<white>Здоровье в дуэли повышается до 40 ХП. '
+          - ' '
+          - '<white>Доступно от: <dark_gray><u>[Дух Тьмы]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      DOUBLE_ABILITY_DAMAGE:
+        no_permission:
+          material: BLAZE_POWDER
+          amount: 1
+          display-name: <red><b>Параметр – <u>СПОСОБНОСТИ НАНОСЯТ X2 УРОН
+          lore:
+          - '<white>Все способности наносят на 100% больше урона. '
+          - ' '
+          - '<white>Доступно от: <aqua><u>[Аватар]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: BLAZE_POWDER
+          amount: 1
+          display-name: <red><b>Параметр – <u>СПОСОБНОСТИ НАНОСЯТ X2 УРОН
+          lore:
+          - '<white>Все способности наносят на 100% больше урона. '
+          - ' '
+          - '<white>Доступно от: <aqua><u>[Аватар]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      VOID_MAGIC:
+        no_permission:
+          material: PAPER
+          amount: 1
+          display-name: <white><b>Параметр – <u>БЕЗ МАГИИ
+          lore:
+          - '<white>В дуэли полностью отключена вся магия. '
+          - ' '
+          - '<white>Доступно от: <red><u>[Великий]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: PAPER
+          amount: 1
+          display-name: <white><b>Параметр – <u>БЕЗ МАГИИ
+          lore:
+          - '<white>В дуэли полностью отключена вся магия. '
+          - ' '
+          - '<white>Доступно от: <red><u>[Великий]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      NONE:
+        no_permission:
+          material: ARROW
+          amount: 1
+          display-name: <green><b>Параметр – <u>СТАНДАРТНЫЙ
+          lore:
+          - '<white>Самый обычный и классический бой с магией. '
+          - ' '
+          - '<white>Доступно: <gray><u>всем<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: ARROW
+          amount: 1
+          display-name: <green><b>Параметр – <u>СТАНДАРТНЫЙ
+          lore:
+          - '<white>Самый обычный и классический бой с магией. '
+          - ' '
+          - '<white>Доступно: <gray><u>всем<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      FIXED_ABILITY_COOLDOWN:
+        no_permission:
+          material: CLOCK
+          amount: 1
+          display-name: <yellow><b>Параметр – <u>КД СПОСОБНОСТЕЙ 20 СЕК
+          lore:
+          - '<white>КД каждой способности равняется 20 секундам. '
+          - ' '
+          - '<white>Доступно от: <white><u>[Сенсей Воздуха]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: CLOCK
+          amount: 1
+          display-name: <yellow><b>Параметр – <u>КД СПОСОБНОСТЕЙ 20 СЕК
+          lore:
+          - '<white>КД каждой способности равняется 20 секундам. '
+          - ' '
+          - '<white>Доступно от: <white><u>[Сенсей Воздуха]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      LIMITED_ABILITIES:
+        no_permission:
+          material: BLAZE_ROD
+          amount: 1
+          display-name: <gold><b>Параметр – <u>ЕДИНОРАЗОВЫЕ СПОСОБНОСТИ
+          lore:
+          - '<white>Каждую споосбность можно использовать лишь 1 раз. '
+          - ' '
+          - '<white>Доступно от: <blue><u>[Вождь Воды]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: BLAZE_ROD
+          amount: 1
+          display-name: <gold><b>Параметр – <u>ЕДИНОРАЗОВЫЕ СПОСОБНОСТИ
+          lore:
+          - '<white>Каждую споосбность можно использовать лишь 1 раз. '
+          - ' '
+          - '<white>Доступно от: <blue><u>[Вождь Воды]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+      RANDOM_ABILITIES:
+        no_permission:
+          material: NETHER_STAR
+          amount: 1
+          display-name: <aqua><b>Параметр – <u>РАНДОМНЫЕ СПОСОБНОСТИ
+          lore:
+          - '<white>Вам привязываются рандомные способности на всю дуэль. '
+          - ' '
+          - '<white>Доступно от: <red><u>[Лорд Огня]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+        main:
+          material: NETHER_STAR
+          amount: 1
+          display-name: <aqua><b>Параметр – <u>РАНДОМНЫЕ СПОСОБНОСТИ
+          lore:
+          - '<white>Вам привязываются рандомные способности на всю дуэль. '
+          - ' '
+          - '<white>Доступно от: <red><u>[Лорд Огня]<reset><white>.'
+          flags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_PLACED_ON
+          - HIDE_ENCHANTS
+          - HIDE_DESTROYS
+          - HIDE_POTION_EFFECTS
+          enchantments: {}
+          durability: 0
+          stored-enchantments: {}
+    display-names:
+      DOUBLE_MAX_HEARTS: <dark_red>ДВОЙНЫЕ СЕРДЦА
+      DOUBLE_ABILITY_DAMAGE: <red>СПОСОБНОСТИ НАНОСЯТ X2 УРОН
+      VOID_MAGIC: <white>БЕЗ МАГИИ
+      NONE: <green>СТАНДАРТНЫЙ
+      FIXED_ABILITY_COOLDOWN: <yellow>КД СПОСОБНОСТЕЙ 20 СЕК
+      LIMITED_ABILITIES: <gold>ЕДИНОРАЗОВЫЕ СПОСОБНОСТИ
+      RANDOM_ABILITIES: <aqua>РАНДОМНЫЕ СПОСОБНОСТИ
+    ordering:
+    - NONE
+    - LIMITED_ABILITIES
+    - FIXED_ABILITY_COOLDOWN
+    - RANDOM_ABILITIES
+    - DOUBLE_ABILITY_DAMAGE
+    - DOUBLE_MAX_HEARTS
+    - VOID_MAGIC
+messages:
+  can-bend-types:
+    DUELS: <red>Способность в дуэли выключена.

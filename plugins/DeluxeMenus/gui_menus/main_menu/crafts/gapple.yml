@@ -1,0 +1,57 @@
+menu_title: '&f&l▸ &f&l&nКРАФТ ЗОЛОТОГО ЯБЛОКА'
+size: 45
+items:
+  "craft1":
+    material: golden_apple
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lЗОЛОТОЕ ЯБЛОКО"
+  "recipes1":
+    material: gold_ingot
+    slots: 
+      - 10-12
+      - 21
+      - 19
+      - 28-30
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+  "recipes2":
+    material: apple
+    slots: 
+      - 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+  "black":
+    material: gray_stained_glass_pane
+    data: 0
+    slots:
+      - 0-9
+      - 13-18
+      - 22-23
+      - 25-27
+      - 31-35
+      - 37-44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: red_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Крафты"
+    left_click_commands:
+      - '[openguimenu] crafts'

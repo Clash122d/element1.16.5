@@ -1,0 +1,5 @@
+# BlockSyntax by SainttX
+
+invalidCommandMessage: "&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!"
+whitelistedPlugins:
+- "worldguard"

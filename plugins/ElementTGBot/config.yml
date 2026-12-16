@@ -1,0 +1,93 @@
+vk:
+  group-id: 0
+  token: token
+  refresh-time: 60
+  every-day-report-at-hour: 23
+  min-work-hour: 9
+  max-work-hour: 23
+  max-admin-last-message: 900000
+  max-update-time-between-messages: 1800000
+  debug: true
+telegram:
+  token: token
+  cooldown-time: 2500
+  important-message-chats:
+  - chat-id: 0
+    chat-replay-id: 1
+  allowed-chats:
+  - chat-id: 0
+    chat-replay-id: 1
+  vk-new-message-chats:
+  - chat-id: 0
+    chat-replay-id: 1
+  groups:
+  - users:
+    - 753849411
+    allowed-commands:
+    - alert .*
+    - bungee .*
+    help:
+    - '`/bungee - bungee`'
+    - '`/alert - alert`'
+  allowed-forums:
+  - message-destination:
+      chat-id: 0
+      chat-replay-id: 1
+    allowed-commands:
+    - alert .*
+    - bungee .*
+    help:
+    - '`/bungee - bungee`'
+    - '`/alert - alert`'
+  - message-destination:
+      chat-id: 1
+      chat-replay-id: 2
+    allowed-commands:
+    - alert2 .*
+    - bungee2 .*
+    help:
+    - '`/bungee2 - bungee`'
+    - '`/alert2 - alert`'
+  linked-users:
+    0: aac15fd1-7dce-4f42-a7e3-e008488a0bfc
+  ignored-ping-servers:
+  - lobby
+  vk-stats-inform-chats:
+  - chat-id: 0
+    chat-replay-id: 1
+messages:
+  command-not-found: Command not found!
+  execute-cooldown: Wait %time% seconds before sending message!
+  command-reloaded: Configuration successfully reloaded!
+  do-not-have-permissions: Do not have permissions!
+  player-not-found: Player not found!
+  ip-registration: 'Ip on registration: %ip%'
+  ip-on-last-login: 'Ip on last login: %ip%'
+  ip-on-last-join: 'Ip on last join: %ip%'
+  ip-none: none
+  important-message: '`Found new important conversations with amount of %count%!`'
+  error-command: An error occurred while executing the command
+  pinging: Pinging...
+  calculating-statistics: Calculating statistics for {NAME}...
+  calculating-auth-ip: Calculating ip address for {NAME}...
+  ping-result-format: '{SERVER} - {STATUS}'
+  stats-nickname: 'Nickname: {NAME}'
+  stats-group: 'Group: {GROUP}'
+  stats-online: 'Online last 24 hour: {ONLINE}'
+  stats-ban: 'Latest bans in 24 hour: {COUNT}'
+  stats-mute: 'Latest mute in 24 hour: {COUNT}'
+  stats-kick: 'Latest kick in 24 hour: {COUNT}'
+  daily-vk-stats: 'Ежедневная статистика техподдержки за {DAY}:'
+  weekly-vk-stats: 'Еженедельная статистика техподдержки за {WEEK}:'
+  average-vk-stats-user: 'Среднее время ответа сотрудника {USER}: {TIME}'
+  handled-vk-stats-user: 'Обработано обращений: {COUNT}'
+  total-average-vk-stats: 'Общее среднее время ответа отдела техподдержки: {TIME}'
+  total-handled-vk-stats: 'Обработано обращений: {COUNT}'
+  vk-stats-none: Отсутствует
+  vk-dialog-non-work-time: |-
+    Добрый вечер… или уже ночь? 😯
+
+    К сожалению, сейчас нас нет на месте. Мы доступны каждый день с 9:00 до 23:00 МСК.
+
+    Мы зафиксировали Ваше обращение и уже с утра Вам поможем 👌
+  vk-sent-message-format: "{NAME} \n\n {TEXT}"

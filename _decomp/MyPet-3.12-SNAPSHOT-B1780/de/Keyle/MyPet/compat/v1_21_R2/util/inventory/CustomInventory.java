@@ -1,0 +1,350 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package de.Keyle.MyPet.compat.v1_21_R2.util.inventory;
+
+import org.bukkit.inventory.InventoryHolder;
+import net.minecraft.world.inventory.Container;
+import net.minecraft.server.level.EntityPlayer;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.PacketPlayOutOpenWindow;
+import net.minecraft.network.chat.IChatBaseComponent;
+import net.minecraft.world.inventory.Containers;
+import org.bukkit.craftbukkit.v1_21_R2.event.CraftEventFactory;
+import org.bukkit.craftbukkit.v1_21_R2.inventory.CraftContainer;
+import org.bukkit.craftbukkit.v1_21_R2.entity.CraftPlayer;
+import org.bukkit.entity.Player;
+import java.util.Iterator;
+import java.util.Collection;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.server.PluginDisableEvent;
+import org.bukkit.craftbukkit.v1_21_R2.entity.CraftHumanEntity;
+import net.minecraft.world.entity.player.EntityHuman;
+import de.Keyle.MyPet.util.nbt.TagBase;
+import de.Keyle.MyPet.util.nbt.TagList;
+import de.Keyle.MyPet.util.nbt.TagByte;
+import de.Keyle.MyPet.util.nbt.TagCompound;
+import java.util.LinkedList;
+import net.minecraft.world.level.World;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.item.EntityItem;
+import org.bukkit.craftbukkit.v1_21_R2.CraftWorld;
+import org.bukkit.Location;
+import org.bukkit.inventory.Inventory;
+import org.bukkit.craftbukkit.v1_21_R2.inventory.CraftItemStack;
+import org.apache.commons.lang.StringUtils;
+import de.Keyle.MyPet.api.Util;
+import org.bukkit.plugin.Plugin;
+import de.Keyle.MyPet.MyPetApi;
+import org.bukkit.Bukkit;
+import java.util.ArrayList;
+import org.bukkit.craftbukkit.v1_21_R2.inventory.CraftInventory;
+import org.bukkit.entity.HumanEntity;
+import java.util.List;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.core.NonNullList;
+import de.Keyle.MyPet.api.util.Compat;
+import org.bukkit.event.Listener;
+import net.minecraft.world.IInventory;
+
+@Compat("v1_21_R2")
+public class CustomInventory implements IInventory, Listener, de.Keyle.MyPet.api.util.inventory.CustomInventory
+{
+    private String inventoryName;
+    private final NonNullList<ItemStack> items;
+    private int size;
+    private int stackSize;
+    private final List<HumanEntity> transaction;
+    private CraftInventory bukkitInventory;
+    
+    public CustomInventory() {
+        this.inventoryName = "";
+        this.items = (NonNullList<ItemStack>)NonNullList.a(64, (Object)ItemStack.j);
+        this.size = 0;
+        this.stackSize = 64;
+        this.transaction = new ArrayList<HumanEntity>();
+        this.bukkitInventory = null;
+        Bukkit.getPluginManager().registerEvents((Listener)this, (Plugin)MyPetApi.getPlugin());
+    }
+    
+    public CustomInventory(final int size, final String name) {
+        this();
+        this.setSize(size);
+        this.setName(name);
+    }
+    
+    public int b() {
+        return this.size;
+    }
+    
+    public void setSize(int size) {
+        size /= (int)9.0;
+        size *= 9;
+        this.size = Util.clamp(size, 9, 54);
+        for (int i = this.items.size(); i < this.size; ++i) {
+            this.items.set(i, (Object)ItemStack.j);
+        }
+    }
+    
+    public String getName() {
+        return this.inventoryName;
+    }
+    
+    public void setName(String name) {
+        if (name != null) {
+            name = StringUtils.left(name, 64);
+            this.inventoryName = name;
+        }
+    }
+    
+    public ItemStack a(final int i) {
+        if (i < this.size) {
+            return (ItemStack)this.items.get(i);
+        }
+        return ItemStack.j;
+    }
+    
+    public void a(final int i, final ItemStack itemStack) {
+        if (i < this.items.size()) {
+            this.items.set(i, (Object)itemStack);
+        }
+        else {
+            this.items.add(i, (Object)itemStack);
+        }
+        this.e();
+    }
+    
+    public int addItem(org.bukkit.inventory.ItemStack itemAdd) {
+        if (itemAdd == null) {
+            return 0;
+        }
+        itemAdd = itemAdd.clone();
+        for (int i = 0; i < this.b(); ++i) {
+            final CraftItemStack craftItem = CraftItemStack.asCraftMirror(this.a(i));
+            if (ItemStackComparator.compareItem(itemAdd, (org.bukkit.inventory.ItemStack)craftItem)) {
+                if (craftItem.getAmount() < craftItem.getMaxStackSize()) {
+                    while (craftItem.getAmount() < craftItem.getMaxStackSize() && itemAdd.getAmount() > 0) {
+                        craftItem.setAmount(craftItem.getAmount() + 1);
+                        itemAdd.setAmount(itemAdd.getAmount() - 1);
+                    }
+                    if (itemAdd.getAmount() == 0) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (itemAdd.getAmount() > 0) {
+            for (int i = 0; i < this.b(); ++i) {
+                if (this.a(i).f()) {
+                    if (itemAdd.getAmount() <= itemAdd.getMaxStackSize()) {
+                        this.a(i, CraftItemStack.asNMSCopy(itemAdd.clone()));
+                        itemAdd.setAmount(0);
+                        break;
+                    }
+                    final CraftItemStack itemStack = (CraftItemStack)itemAdd.clone();
+                    itemStack.setAmount(itemStack.getMaxStackSize());
+                    this.a(i, CraftItemStack.asNMSCopy((org.bukkit.inventory.ItemStack)itemStack));
+                    itemAdd.setAmount(itemAdd.getAmount() - itemStack.getMaxStackSize());
+                    if (itemAdd.getAmount() == 0) {
+                        break;
+                    }
+                }
+            }
+        }
+        return itemAdd.getAmount();
+    }
+    
+    public Inventory getBukkitInventory() {
+        if (this.bukkitInventory == null) {
+            this.bukkitInventory = new CraftInventory(this) {
+                public String getTitle() {
+                    return CustomInventory.this.inventoryName;
+                }
+                
+                public String getName() {
+                    return CustomInventory.this.inventoryName;
+                }
+            };
+        }
+        return (Inventory)this.bukkitInventory;
+    }
+    
+    public void dropContentAt(final Location loc) {
+        final World world = (World)((CraftWorld)loc.getWorld()).getHandle();
+        for (int i = 0; i < this.b(); ++i) {
+            ItemStack is = this.b(i);
+            if (is != null && !is.f()) {
+                is = is.v();
+                final EntityItem itemEntity = new EntityItem(world, loc.getX(), loc.getY(), loc.getZ(), is);
+                itemEntity.i = 20;
+                world.b((Entity)itemEntity);
+            }
+        }
+    }
+    
+    public ItemStack a(final int slot, final int subtract) {
+        if (slot >= this.size || ((ItemStack)this.items.get(slot)).f()) {
+            return ItemStack.j;
+        }
+        if (((ItemStack)this.items.get(slot)).L() <= subtract) {
+            final ItemStack itemStack = (ItemStack)this.items.get(slot);
+            this.items.set(slot, (Object)ItemStack.j);
+            return itemStack;
+        }
+        final ItemStack splittedStack = ((ItemStack)this.items.get(slot)).a(subtract);
+        if (((ItemStack)this.items.get(slot)).L() == 0) {
+            this.items.set(slot, (Object)ItemStack.j);
+        }
+        return splittedStack;
+    }
+    
+    public List<ItemStack> getContents() {
+        final List<ItemStack> itemStack = new LinkedList<ItemStack>();
+        for (int i = 0; i < this.b(); ++i) {
+            itemStack.add(i, (ItemStack)this.items.get(i));
+        }
+        return itemStack;
+    }
+    
+    public TagCompound save(final TagCompound compound) {
+        final List<TagCompound> itemList = new ArrayList<TagCompound>();
+        for (int i = 0; i < this.items.size(); ++i) {
+            final ItemStack itemStack = (ItemStack)this.items.get(i);
+            if (!itemStack.f()) {
+                final TagCompound item = ItemStackNBTConverter.itemStackToCompound(itemStack);
+                item.getCompoundData().put("Slot", new TagByte((byte)i));
+                itemList.add(item);
+            }
+        }
+        compound.getCompoundData().put("Items", new TagList(itemList));
+        return compound;
+    }
+    
+    public void load(final TagCompound nbtTagCompound) {
+        final TagList items = nbtTagCompound.getAs("Items", TagList.class);
+        for (int i = 0; i < items.size(); ++i) {
+            final TagCompound itemCompound = items.getTagAs(i, (Class<? extends TagCompound>)TagCompound.class);
+            if (itemCompound.containsKey("Count")) {
+                itemCompound.put("count", itemCompound.get("Count"));
+            }
+            final ItemStack itemStack = ItemStackNBTConverter.compoundToItemStack(itemCompound);
+            this.a(itemCompound.getAs("Slot", TagByte.class).getByteData(), itemStack);
+        }
+    }
+    
+    public boolean a(final EntityHuman entityHuman) {
+        return true;
+    }
+    
+    public void onOpen(final CraftHumanEntity who) {
+        this.transaction.add((HumanEntity)who);
+    }
+    
+    public void onClose(final CraftHumanEntity who) {
+        this.transaction.remove(who);
+        if (this.items.size() > this.size) {
+            for (int counterOutside = this.items.size() - 1; counterOutside >= this.size; --counterOutside) {
+                if (!((ItemStack)this.items.get(counterOutside)).f()) {
+                    for (int counterInside = 0; counterInside < this.size; ++counterInside) {
+                        if (((ItemStack)this.items.get(counterInside)).f()) {
+                            this.items.set(counterInside, (Object)this.items.get(counterOutside));
+                            this.items.set(counterOutside, (Object)ItemStack.j);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    @EventHandler
+    void onPluginDisable(final PluginDisableEvent event) {
+        if (event.getPlugin().equals((Object)MyPetApi.getPlugin())) {
+            this.close();
+        }
+    }
+    
+    public void close() {
+        if (this.transaction.size() > 0) {
+            for (final HumanEntity humanEntity : new ArrayList(this.transaction)) {
+                humanEntity.closeInventory();
+            }
+        }
+    }
+    
+    public void open(final Player player) {
+        final EntityPlayer entityPlayer = ((CraftPlayer)player).getHandle();
+        Container container = (Container)new CraftContainer(this.getBukkitInventory(), (EntityHuman)entityPlayer, entityPlayer.nextContainerCounter());
+        container = CraftEventFactory.callInventoryOpenEvent(entityPlayer, container);
+        if (container != null) {
+            Containers<?> customSize = (Containers<?>)Containers.a;
+            switch (this.b()) {
+                case 18: {
+                    customSize = (Containers<?>)Containers.b;
+                    break;
+                }
+                case 27: {
+                    customSize = (Containers<?>)Containers.c;
+                    break;
+                }
+                case 36: {
+                    customSize = (Containers<?>)Containers.d;
+                    break;
+                }
+                case 45: {
+                    customSize = (Containers<?>)Containers.e;
+                    break;
+                }
+                case 54: {
+                    customSize = (Containers<?>)Containers.f;
+                    break;
+                }
+            }
+            entityPlayer.f.b((Packet)new PacketPlayOutOpenWindow(container.l, (Containers)customSize, (IChatBaseComponent)IChatBaseComponent.c(this.getName())));
+            entityPlayer.a(entityPlayer.cd = container);
+        }
+    }
+    
+    public List<HumanEntity> getViewers() {
+        return this.transaction;
+    }
+    
+    public InventoryHolder getOwner() {
+        return null;
+    }
+    
+    public int ao_() {
+        return this.stackSize;
+    }
+    
+    public void setMaxStackSize(final int i) {
+        this.stackSize = i;
+    }
+    
+    public Location getLocation() {
+        return null;
+    }
+    
+    public ItemStack b(final int i) {
+        if (!((ItemStack)this.items.get(i)).f()) {
+            final ItemStack itemstack = (ItemStack)this.items.get(i);
+            this.items.set(i, (Object)ItemStack.j);
+            return itemstack;
+        }
+        return ItemStack.j;
+    }
+    
+    public void e() {
+    }
+    
+    public void a() {
+    }
+    
+    public boolean isNotEmpty() {
+        return !this.c();
+    }
+    
+    public boolean c() {
+        return this.items.size() == 0;
+    }
+}

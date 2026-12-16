@@ -1,0 +1,334 @@
+debug: false
+
+vulcan:
+  bypasses:
+    Agility: [ speed, jump, elytra ]
+    WallRun: [ speed, jump ]
+    Flatulate: [ flight, jump ]
+    Skyrocket: [ flight, jump, elytra ]
+    Catapult: [ speed, jump, flight ]
+    PlantArmor: [ flight, jump ]
+    Surge: [ elytra ]
+    Phase: [ invalid ]
+    AirBlast: [ flight, jump ]
+    AirCocoon: [ elytra ]
+    AirScooter: [ groundspoof, flight ]
+    DaggerThrow: [ fastbow ]
+    DragonsJet: [ speed, strafe ]
+
+active-ability-handler:
+  abilityEndDelays:
+    Catapult: 3
+    Agility: 2
+    Phase: 2
+    Skyrocket: 2
+
+command-blocker:
+  Phase:
+    blocked: [/spec, /spectate, /duel, /duel accept, /ee, /clan war, /b c, /b copy]
+    message: "§cЭту команду нельзя использовать во время Phase."
+  EarthGrab:
+    blocked: [/spec, /spectate, /duel, /duel accept]
+    message: "§cЭту команду нельзя использовать во время EarthGrab."
+  Shadow:
+    blocked: [/spec, /spectate, /duel, /duel accept, /ee, /clan war, /b c, /b copy]
+    message: "§cЭту команду нельзя использовать во время Shadow."
+  Vanish:
+    blocked: [/spec, /spectate, /duel, /duel accept, /ee, /clan war, /b c, /b copy]
+    message: "§cЭту команду нельзя использовать во время Vanish."
+  ElementSphere:
+    blocked: [/spec, /spectate, /duel, /duel accept, /ee, /clan war, /b c, /b copy]
+    message: "§cЭту команду нельзя использовать во время ElementSphere."
+  PlantArmor:
+    blocked: [/spec, /spectate, /duel, /duel accept, /ee, /clan war, /b c, /b copy]
+    message: "§cЭту команду нельзя использовать во время PlantArmor."
+  SafeGuard:
+    blocked: [/spec, /spectate, /duel, /duel accept]
+    message: "§cЭту команду нельзя использовать во время SafeGuard."
+  EarthArmor:
+    blocked: [/spec, /spectate, /duel, /duel accept]
+    message: "§cЭту команду нельзя использовать во время EarthArmor."
+  Float:
+    blocked: [/spec, /spectate, /duel, /duel accept, /b c]
+    message: "§cЭту команду нельзя использовать во время Float."
+  SpiritBeam:
+    blocked: [/rtp]
+    message: "§cЭту команду нельзя использовать во время SpiritBeam."
+  WaterArms:
+    blocked: [/b copy]
+    message: "§cЭту команду нельзя использовать во время WaterArms."
+    
+placeholderapi:
+    activeElement:
+        air: "&7&nВоздух&r"
+        water: "&9&nВода&r"
+        fire: "&c&nОгонь&r"
+        earth: "&a&nЗемля&r"
+        chi: "&6&nЦи&r"
+        none: "&8&nНе выбрана&r"
+
+cheats:
+  waterspout:
+    height: 50
+    width: 3
+
+blacklist:
+  combustion:
+    blocks:
+      - GOLD_ORE
+      - IRON_ORE
+      - COAL_ORE
+      - REDSTONE_ORE
+      - EMERALD_ORE
+      - LAPIS_ORE
+      - DIAMOND_ORE
+      - NETHER_QUARTZ_ORE
+      - IRON_BLOCK
+      - DIAMOND_BLOCK
+      - LAPIS_BLOCK
+      - GOLD_BLOCK
+      - COAL_BLOCK
+      - REDSTONE_BLOCK
+      - EMERALD_BLOCK
+      - QUARTZ_BLOCK
+      - SLIME_BLOCK
+      - SKELETON_SKULL
+      - SKELETON_SKULL
+      - TNT
+      - ENCHANTING_TABLE
+      - DROPPER
+      - OBSERVER
+      - HOPPER
+      - DISPENSER
+      - BEACON
+      - JUKEBOX
+      - ITEM_FRAME
+      - SPAWNER
+      - BOOKSHELF
+      - BARRIER
+  rockwrecker:
+    blocks:
+      - GOLD_ORE
+      - IRON_ORE
+      - COAL_ORE
+      - REDSTONE_ORE
+      - EMERALD_ORE
+      - LAPIS_ORE
+      - DIAMOND_ORE
+      - NETHER_QUARTZ_ORE
+      - IRON_BLOCK
+      - DIAMOND_BLOCK
+      - LAPIS_BLOCK
+      - GOLD_BLOCK
+      - COAL_BLOCK
+      - REDSTONE_BLOCK
+      - EMERALD_BLOCK
+      - QUARTZ_BLOCK
+      - SLIME_BLOCK
+      - SKELETON_SKULL
+      - SKELETON_SKULL
+      - TNT
+      - ENCHANTING_TABLE
+      - DROPPER
+      - OBSERVER
+      - HOPPER
+      - DISPENSER
+      - BEACON
+      - JUKEBOX
+      - ITEM_FRAME
+      - SPAWNER
+      - BOOKSHELF
+      - BARRIER
+  awakening:
+    blocks:
+      - GOLD_ORE
+      - IRON_ORE
+      - COAL_ORE
+      - REDSTONE_ORE
+      - EMERALD_ORE
+      - LAPIS_ORE
+      - DIAMOND_ORE
+      - NETHER_QUARTZ_ORE
+      - IRON_BLOCK
+      - DIAMOND_BLOCK
+      - LAPIS_BLOCK
+      - GOLD_BLOCK
+      - COAL_BLOCK
+      - REDSTONE_BLOCK
+      - EMERALD_BLOCK
+      - QUARTZ_BLOCK
+      - SLIME_BLOCK
+      - SKELETON_SKULL
+      - SKELETON_SKULL
+      - TNT
+      - ENCHANTING_TABLE
+      - DROPPER
+      - OBSERVER
+      - HOPPER
+      - DISPENSER
+      - BEACON
+      - JUKEBOX
+      - ITEM_FRAME
+      - SPAWNER
+      - BOOKSHELF
+      - BARRIER
+  corruption:
+    blocks:
+      - GOLD_ORE
+      - IRON_ORE
+      - COAL_ORE
+      - REDSTONE_ORE
+      - EMERALD_ORE
+      - LAPIS_ORE
+      - DIAMOND_ORE
+      - NETHER_QUARTZ_ORE
+      - IRON_BLOCK
+      - DIAMOND_BLOCK
+      - LAPIS_BLOCK
+      - GOLD_BLOCK
+      - COAL_BLOCK
+      - REDSTONE_BLOCK
+      - EMERALD_BLOCK
+      - QUARTZ_BLOCK
+      - SLIME_BLOCK
+      - SKELETON_SKULL
+      - SKELETON_SKULL
+      - TNT
+      - ENCHANTING_TABLE
+      - DROPPER
+      - OBSERVER
+      - HOPPER
+      - DISPENSER
+      - BEACON
+      - JUKEBOX
+      - ITEM_FRAME
+      - SPAWNER
+      - BOOKSHELF
+      - BEDROCK
+      - BARRIER
+  dragonscomet:
+    blocks:
+      - GOLD_ORE
+      - IRON_ORE
+      - COAL_ORE
+      - REDSTONE_ORE
+      - EMERALD_ORE
+      - LAPIS_ORE
+      - DIAMOND_ORE
+      - NETHER_QUARTZ_ORE
+      - IRON_BLOCK
+      - DIAMOND_BLOCK
+      - LAPIS_BLOCK
+      - GOLD_BLOCK
+      - COAL_BLOCK
+      - REDSTONE_BLOCK
+      - EMERALD_BLOCK
+      - QUARTZ_BLOCK
+      - SLIME_BLOCK
+      - SKELETON_SKULL
+      - SKELETON_SKULL
+      - TNT
+      - ENCHANTING_TABLE
+      - DROPPER
+      - OBSERVER
+      - HOPPER
+      - DISPENSER
+      - BEACON
+      - JUKEBOX
+      - ITEM_FRAME
+      - SPAWNER
+      - BOOKSHELF
+      - BEDROCK
+      - BARRIER
+
+whitelist:
+  lavaline:
+    blocks:
+      - SHORT_GRASS
+      - TALL_GRASS
+      - AIR
+      - DIRT
+      - MYCELIUM
+      - GRASS_BLOCK
+      - STONE
+      - GRAVEL
+      - CLAY
+      - NETHERRACK
+      - COBBLESTONE
+      - STONE_SLAB
+      - QUARTZ_BLOCK
+      - SAND
+      - SANDSTONE
+      - RED_SAND
+      - RED_SANDSTONE
+  lavastream:
+    blocks:
+      - AIR
+      - DIRT
+      - MYCELIUM
+      - GRASS_BLOCK
+      - STONE
+      - GRAVEL
+      - CLAY
+      - NETHERRACK
+      - COBBLESTONE
+      - STONE_SLAB
+      - QUARTZ_BLOCK
+      - SAND
+      - SANDSTONE
+      - RED_SAND
+      - RED_SANDSTONE
+  lavatendril:
+    blocks:
+      - AIR
+      - DIRT
+      - MYCELIUM
+      - GRASS_BLOCK
+      - STONE
+      - GRAVEL
+      - CLAY
+      - NETHERRACK
+      - COBBLESTONE
+      - STONE_SLAB
+      - GRASS_PATH
+      - QUARTZ_BLOCK
+      - SAND
+      - SANDSTONE
+      - RED_SAND
+      - RED_SANDSTONE
+  erupt:
+    blocks:
+      - AIR
+      - DIRT
+      - MYCELIUM
+      - GRASS_BLOCK
+      - STONE
+      - GRAVEL
+      - CLAY
+      - NETHERRACK
+      - COBBLESTONE
+      - STONE_SLAB
+      - GRASS_PATH
+      - QUARTZ_BLOCK
+      - SAND
+      - SANDSTONE
+      - RED_SAND
+      - RED_SANDSTONE
+  magmamelt:
+    blocks:
+      - AIR
+      - DIRT
+      - MYCELIUM
+      - GRASS_BLOCK
+      - STONE
+      - GRAVEL
+      - CLAY
+      - NETHERRACK
+      - COBBLESTONE
+      - STONE_SLAB
+      - GRASS_PATH
+      - QUARTZ_BLOCK
+      - SAND
+      - SANDSTONE
+      - RED_SAND
+      - RED_SANDSTONE

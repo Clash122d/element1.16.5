@@ -1,0 +1,174 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+menu-shape:
+  type: !<chest>
+    size: 45
+  name: "&f&lДОНАТ-БИРЖА"
+  shape:
+  - 'XX.....XX'
+  - 'X...I...X'
+  - '...B.S...'
+  - 'X.......X'
+  - 'XX.....XX'
+  ingredientMap:
+    "X": !<simple>
+      name: <white>
+      description:
+      - ""
+      amount: 1
+      type: LIGHT_BLUE_STAINED_GLASS_PANE
+      customModelData: 0
+    "I": !<head>
+      name: <green>Что такое Донат-Биржа?
+      description:
+      - "<white>Это место обмена монет на донат между игроками!"
+      - ""
+      - "<white>Например, один игрок говорит:"
+      - "<white>— Я заработал монет, хочу донат!"
+      - "<white>А другой отвечает:"
+      - "<white>— Куплю тебе донат, а ты отдашь монеты!"
+      - ""
+      - "<red>1. Хочешь донат?"
+      - "<white>В меню «Создать заказ на покупку доната»"
+      - "<white>выбери донат и укажи, сколько монет отдашь."
+      - "<white>Чем больше монет, тем быстрее найдутся покупатели."
+      - ""
+      - "<red>2. Хочешь заработать монет?"
+      - "<white>В меню «Заказы игроков на донат»"
+      - "<white>выбери заказ и купи игроку донат"
+      - "<white>за &eбиржа-коины ◊&f. И ты получишь его монеты! "
+      - ""
+      - "<white>Биржа-коины это валюта для выполнения заказов."
+      - "<white>1₽ = &e1◊ биржа-коин&f"
+      - ""
+      - "<white>Их можно купить на сайте: &b&lEcDonate.ru"
+      - "<white>Твой баланс биржа-коинов: &e<coins-balance>◊&f"
+      amount: 1
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ5Y2M1OGFkMjVhMWFiMTZkMzZiYjVkNmQ0OTNjOGY1ODk4YzJiZjMwMmI2NGUzMjU5MjFjNDFjMzU4NjcifX19
+if-selected: <red>
+if-not-selected: <dark_gray>
+buy-menu-ingredient: !<BuyMenuIngredient>
+  menu-item: !<simple>
+    name: <aqua>Заказы игроков на донат
+    description:
+    - ""
+    - "<white>Тут другие игроки просят"
+    - "<white>купить им донат."
+    - ""
+    - "<white>Ты можешь выбрать чей-то"
+    - "<white>заказ и выполнить его."
+    - "<white>За это ты получишь его монеты!"
+    - ""
+    - "<yellow>▶ Кликни, чтобы открыть. "
+    amount: 1
+    type: GOLD_INGOT
+    customModelData: 0
+  menuChar: B
+sell-menu-ingredient: !<SellMenuIngredient>
+  menu-item: !<simple>
+    name: <aqua>Создать заказ на покупку доната
+    description:
+    - ""
+    - "<white>Накопил монет?"
+    - "<white>Ты можешь заказать донат и"
+    - "<white>кто-то другой купит его тебе!"
+    - ""
+    - "<white>Ты дашь ему монеты - он даст тебе донат."
+    - ""
+    - "<yellow>▶ Кликни, чтобы открыть. "
+    amount: 1
+    type: TOTEM_OF_UNDYING
+    customModelData: 0
+  menuChar: S
+user-sells-menu-ingredient: !<UserSellsMenuIngredient>
+  menu-item: !<simple>
+    name: <aqua>Мои заказы на донат
+    description:
+    - ""
+    - "<aqua>▪ <white>Кол-во активных заказов: <aqua><user-orders>"
+    - ""
+    - "<yellow>▶ Кликни, чтобы открыть. "
+    amount: 1
+    type: COMPASS
+    customModelData: 0
+  menuChar: U
+update-menu-ingredient: !<UpdateMenuIngredient>
+  menu-item: !<head>
+    name: "&b&lКАТЕГОРИИ"
+    description:
+    - <selected>⏩ <yellow><category>
+    - ""
+    - "<aqua>[ЛКМ]<white> - Обновить"
+    - "<aqua>[ПКМ]<white> - Сортировать"
+    amount: 1
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc2MWVhNzE5MTMxMzdlYjk4NmVkODYxZDFhOWRhMWM3MDAyMmFiNWFjZDU3Yjg4NDk5YWI4MGNjNGUwYmQyNCJ9fX0=
+    customModelData: 0
+  menuChar: '@'
+info-menu-ingredient: !<InfoMenuIngredient>
+  menu-item: !<simple>
+    name: "<aqua>Информация"
+    description:
+    - ""
+    - "<aqua>▪ <white>Биржа-коины: <gold><coins-balance> ⛀"
+    - "<aqua>▪ <white>Монет: <gold><money-balance> ⛀"
+    - ""
+    amount: 1
+    type: BOOK
+    customModelData: 0
+  menuChar: I
+close-menu-ingredient: !<CloseMenuIngredient>
+  menu-item: !<simple>
+    name: <red>⋘ Вернуться в меню Биржи
+    amount: 1
+    type: GRAY_STAINED_GLASS_PANE
+    customModelData: 0
+  menuChar: X
+next-page-menu-ingredient: !<ArrowPageMenuIngredient>
+  menu-item: !<extra>
+    name: <white>
+    description:
+      - ""
+    amount: 1
+    type: LIGHT_BLUE_STAINED_GLASS_PANE
+    customModelData: 0
+    extras:
+    - !<state>
+      states:
+        hasNextPage:true: !<head>
+          name: <green>Следующая страница
+          amount: 1
+          texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI3MWE0NzEwNDQ5NWUzNTdjM2U4ZTgwZjUxMWE5ZjEwMmIwNzAwY2E5Yjg4ZTg4Yjc5NWQzM2ZmMjAxMDVlYiJ9fX0=
+          customModelData: 0
+    - !<bind>
+      actions:
+        LEFT: !<nextPage> {}
+  menuChar: '>'
+prev-page-menu-ingredient: !<ArrowPageMenuIngredient>
+  menu-item: !<extra>
+    name: <white>
+    description:
+      - ""
+    amount: 1
+    type: LIGHT_BLUE_STAINED_GLASS_PANE
+    customModelData: 0
+    extras:
+    - !<state>
+      states:
+        hasPrevPage:true: !<head>
+          name: <red>Предыдущая страница
+          amount: 1
+          texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjllYTFkODYyNDdmNGFmMzUxZWQxODY2YmNhNmEzMDQwYTA2YzY4MTc3Yzc4ZTQyMzE2YTEwOThlNjBmYjdkMyJ9fX0=
+          customModelData: 0
+    - !<bind>
+      actions:
+        LEFT: !<prevPage> {}
+  menuChar: <

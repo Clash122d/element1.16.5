@@ -1,0 +1,17 @@
+Abilities:
+  FireDisc:
+    Damage: 2
+    Range: 25
+    Cooldown: 1500
+    Controllable: true
+    RevertCutBlocks: true
+    DropCutBlocks: false
+    Cuttable_Blocks:
+    - OAK_LOG
+    - SPRUCE_LOG
+    - BIRCH_LOG
+    - JUNGLE_LOG
+    - ACACIA_LOG
+    - DARK_OAK_LOG
+    - CRIMSON_STEM
+    - WARPED_STEM

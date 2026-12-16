@@ -1,0 +1,144 @@
+update-period: 1 ч 20 мин
+messages:
+  no-permission: <white>Unknown command. Type "/help" for help.
+  successful-sell: '<green><bold>СКУПЩИК<reset><green>: <white>Вы <green>успешно<white>
+    продали мне <dark_gray>x{amount}<gray>{material} <white>за <gold>{money} ⛀'
+  all-buy-success: '<green><bold>СКУПЩИК<reset><green>: <white>Вы <green>успешно<white>
+    продали мне предметов на <gold>{money} ⛀'
+  all-buy-failure: '<green><bold>СКУПЩИК<reset><green>: <white>Извините, но <red>у
+    Вас нет<white> предметов для продажи.'
+  not-enough-resources: '<green><bold>СКУПЩИК<reset><green>: <white>Извините, но <red>у
+    Вас нету<white> такого количества предметов.'
+gui:
+  title: <dark_green><bold>СКУПЩИК
+  item-lore:
+  - ''
+  - '<green>Цены:'
+  - ' <white>Цена за x1: <gold>{price_1} ⛀ <dark_gray>(ЛКМ)'
+  - ' <white>Цена за x64: <gold>{price_64} ⛀ <dark_gray>(ПКМ)'
+  - ' <white>Цена за Всё: <gold>{price_all} ⛀ <dark_gray>(СКМ)'
+  - ''
+  - '<green>Куплено:'
+  - ' <white>За последний час: <yellow>{hour_amount}'
+  - ' <white>На сумму: <gold>{hour_money} ⛀'
+  sell-everything-button:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2UyZWI0NzUxZTNjNTBkNTBmZjE2MzUyNTc2NjYzZDhmZWRmZTNlMDRiMmYwYjhhMmFhODAzYjQxOTM2M2NhMSJ9fX0=
+    display-name: <green><underlined>ПРОДАТЬ ВСЁ
+    amount: 1
+    lore:
+    - '<white>Кликните, чтобы продать '
+    - '<white>все предметы из инвентаря! '
+    flags: []
+    enchantments: {}
+  information-button:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjNiNDc4YjJkZGQ4N2IwZDhkN2JkOWQ5Nzc0MTYwNWFlODA2MTRjMmIyZWI2MGUwYWExZjNlMzg3Y2Q1OGQ2ZCJ9fX0=
+    display-name: <green><underlined>ИНФОРМАЦИЯ
+    amount: 1
+    lore:
+    - ' '
+    - <green>Скупщик<white> – это персонаж, которому
+    - <white>можно быстро продать ненужные
+    - <white>вам ресурсы и предметы.
+    - '<white>Предметы и цены у скупщика '
+    - <white>постоянно обновляются.
+    - ''
+    - '<white>Следующее обновление через:'
+    - ' <dark_gray>– <green><underlined>{remaining_time}'
+    - ' '
+    flags: []
+    enchantments: {}
+  history-button:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI4NjU0Y2FkNzU2NDNmN2RkMWI3YzI1ODBjNzA3ZjM0YmNlMDg0MmIzYmM2OGRlODg5MTM2YWI0ZTc4ZjUzMyJ9fX0=
+    display-name: <green><underlined>ПОСЛЕДНИЕ 10 СДЕЛОК
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  history-lore:
+  - <gray>Название<dark_gray> xКол-во<gray> <gold>Получено ⛀ <gray>| Дата и время
+  - ''
+  history-entry: <gray>{material} <dark_gray>x{amount} <gold>{money} ⛀ <gray>| {date}
+  border1:
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 5
+  border2:
+    material: BROWN_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 13
+  border3:
+    material: CYAN_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 7
+lots:
+  BONE: 0.40:0.60
+  FEATHER: 0.65:0.85
+  ENDER_PEARL: 1.0:2.0
+  FERMENTED_SPIDER_EYE: 0.9:1.1
+  BLAZE_ROD: 1.0:2.0
+  ROTTEN_FLESH: 0.40:0.60
+  GOLDEN_APPLE: 4.5:5.5
+  STRING: 0.5:1.0
+  INK_SAC: 0.15:0.25
+  GOLD_INGOT: 1.0:2.0
+  BEETROOT: 0.45:0.90
+  WHEAT: 0.35:0.60
+  CARROT: 0.50:0.80
+  SUGAR_CANE: 0.25:0.45
+  CACTUS: 0.40:0.60
+  POTATO: 0.35:0.75
+  PAPER: 0.40:0.60
+  REDSTONE: 0.25:0.45
+  IRON_NUGGET: 0.09:0.10
+  COOKED_BEEF: 0.20:0.30
+  SPIDER_EYE: 0.10:0.30
+  MELON: 0.85:1.15
+  COOKED_CHICKEN: 0.20:0.30
+  SAND: 0.05:0.09
+  FLINT: 0.05:0.08
+  GOLD_NUGGET: 0.09:0.10
+  GLOWSTONE: 0.70:2.0
+  APPLE: 0.20:0.40
+  CLAY: 0.05:0.08
+material-translations:
+  BONE: <gray>Кость
+  FEATHER: <gray>Перо
+  ENDER_PEARL: <gray>Эндер-жемчуг
+  FERMENTED_SPIDER_EYE: <gray>Маринованный паучий глаз
+  BLAZE_ROD: <gray>Огненный стержень
+  ROTTEN_FLESH: <gray>Гнилая плоть
+  GOLDEN_APPLE: <gray>Золотое яблоко
+  STRING: <gray>Нить
+  INK_SAC: <gray>Чернильный мешок
+  GOLD_INGOT: <gray>Золотой слиток
+  BEETROOT: <gray>Свекла
+  WHEAT: <gray>Пшеница
+  CARROT: <gray>Морковь
+  SUGAR_CANE: <gray>Сахарный тростник
+  CACTUS: <gray>Кактус
+  POTATO: <gray>Картошка
+  PAPER: <gray>Бумага
+  REDSTONE: <gray>Красный камень
+  IRON_NUGGET: <gray>Железный самородок
+  COOKED_BEEF: <gray>Жареная говядина
+  SPIDER_EYE: <gray>Паучий глаз
+  MELON: <gray>Арбуз
+  COOKED_CHICKEN: <gray>Жареная курица
+  SAND: <gray>Песок
+  FLINT: <gray>Кремень
+  GOLD_NUGGET: <gray>Золотой самородок
+  GLOWSTONE: <gray>Светокамень
+  APPLE: <gray>Яблоко
+  CLAY: <gray>Глина

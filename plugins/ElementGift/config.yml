@@ -1,0 +1,1039 @@
+gifts:
+  gifts:
+    kitsbuy:
+      menu-template:
+        title: <white><b>❤ БЛАГОДАРНОСТЬ
+        structure:
+        - r r . w w w . r r
+        - r . . . . . . . r
+        - . . . . t . . . .
+        - r w . . . . . w r
+        - r r w . . . w r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+            display-name: '&c&lСпасибо за вашу покупку!'
+            lore:
+            - ''
+            - '&fВы приобрели &bНабор Новичка&f. Вам доступны:'
+            - ''
+            - '&a10 &fГемов;'
+            - ''
+            - '&a32 &fАлмаза;'
+            - '&a64 &fУгля;'
+            - '&a64 &fДревесины;'
+            - '&a64 &fСтейка;'
+            - '&a64 &fСтекла;'
+            - '&a64 &fШерсти;'
+            - '&a64 &fКниги;'
+            - ''
+            - '&f&lС уважением, создатель проекта – notikj &c❣&f '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: ORANGE_STAINED_GLASS_PANE
+            durability: 14
+            display-name: ' &c&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates: {}
+        describing-item-templates: {}
+      gift-given: <br><gray>╔<br><gray>║ <white>Благодарим вас за приобретение <rainbow>“Набор
+        новичка”!</rainbow><br><gray>║ <white>Ваши <green>Гемы</green> начислены и
+        доступны вам в книге магии.<br><gray>║ <gold>Ресурсы</gold> <white>добавлены
+        в ваш инвентарь!<br><gray>║ <white>Желаем вам приятной игры!</white><br><gray>╚<br>
+      gift-given-drop: <br><gray>╔<br><gray>║ <white>Благодарим вас за приобретение
+        <rainbow>“Набор новичка”!</rainbow><br><gray>║ <white>Ваши <green>Гемы</green>
+        начислены и доступны вам в книге магии.<br><gray>║ <gold>Ресурсы</gold> <white>добавлены
+        в ваш инвентарь!<br><gray>║ Желаем вам приятной игры!</white><br><gray>╚<br>
+      no-inventory-space-icon:
+        material: PLAYER_HEAD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      reward-commands:
+      - korra givegems {PLAYER} {ELEMENTS}
+      - give {PLAYER} minecraft:light_gray_shulker_box 1 {BlockEntityTag:{Items:[{id:"minecraft:diamond",Count:32b,Slot:0},{id:"minecraft:coal",Count:64b,Slot:1},{id:"minecraft:oak_log",Count:64b,Slot:2},{id:"minecraft:cooked_beef",Count:64b,Slot:3},{id:"minecraft:glass",Count:64b,Slot:4},{id:"minecraft:white_wool",Count:64b,Slot:5},{id:"minecraft:book",Count:64b,Slot:6},{id:"minecraft:paper",Count:1b,Slot:7,tag:{display:{Name:'{"text":"Информация","color":"gray","italic":false}',Lore:['{"text":"§fВам
+        были выданы §aГемы§f, Чтобы их потратить,","color":"gray"}','{"text":"§fоткройте
+        книгу заклинаний и §bвыбирите стихию","color":"gray"}','{"text":"§fкоторую
+        хотите прокачать. Наведите на нужное","color":"gray"}','{"text":"§fзаклинание
+        и нажмите ПКМ. Каждый §aГем §fпрокачает","color":"gray"}','{"text":"§a1 уровень§f,
+        вне зависимости от стоимости в опыте","color":"gray"}']}}}]},display:{Name:'{"text":"Набор
+        новичка","color":"gray","italic":false}'}}
+      shulker-item:
+        material: PLAYER_HEAD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+    gemsbuy:
+      menu-template:
+        title: <white><b>❤ БЛАГОДАРНОСТЬ
+        structure:
+        - r r . w w w . r r
+        - r . . . . . . . r
+        - . . . . t . . . .
+        - r w . . . . . w r
+        - r r w . . . w r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+            display-name: '&c&lСпасибо за вашу покупку!'
+            lore:
+            - ''
+            - '&fВы приобрели набор &aГемов&f. Ваши гемы уже начислены. Вы можете
+              потратить'
+            - '&fих зайдя в &bмагическую книгу &fи выбрав стихию, которую хотите прокачать.'
+            - '&fЧтобы потратить &aГем &fнажмите по нужному скиллу правой кнопкой
+              мыши.'
+            - ''
+            - '&f&lС уважением, создатель проекта – notikj &c❣&f '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: ORANGE_STAINED_GLASS_PANE
+            durability: 14
+            display-name: ' &c&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates: {}
+        describing-item-templates: {}
+      gift-given: <br><gray>╔<br><gray>║ <white>Благодарим вас за приобретение <rainbow>“Набора
+        Гемов”.</rainbow><br><gray>║ <white>Ваши <green>Гемы</green> начислены и доступны
+        вам в книге магии.<br><gray>║ <white>Чтобы прокачать способность за <green>Гем</green>,
+        нажмите<br><gray>║ <white>правую клавишу мыши на иконке <gold>1UP</gold> в
+        книге магии.</white><br><gray>╚<br>
+      gift-given-drop: <br><gray>╔<br><gray>║ <white>Благодарим вас за приобретение
+        <rainbow>“Набора Гемов”.</rainbow><br><gray>║ <white>Ваши <green>Гемы</green>
+        начислены и доступны вам в книге магии.<br><gray>║ <white>Чтобы прокачать
+        способность за <green>Гем</green>, нажмите<br><gray>║ <white>правую клавишу
+        мыши на иконке <gold>1UP</gold> в книге магии.</white><br><gray>╚<br>
+      no-inventory-space-icon:
+        material: PLAYER_HEAD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+      reward-commands: []
+      shulker-item:
+        material: PLAYER_HEAD
+        amount: 1
+        lore: []
+        flags: []
+        enchantments: {}
+    thx_reward_two:
+      menu-template:
+        title: <white><b>❤ БЛАГОДАРНОСТЬ
+        structure:
+        - r r . w w w . r r
+        - r . . . . . . . r
+        - . . . t . i . . .
+        - r w . . . . . w r
+        - r r w . . . w r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+            display-name: '&c&lСпасибо за вашу покупку!'
+            lore:
+            - ''
+            - '&fВаш донат помогает серверу &eразвиваться&f, выпуская '
+            - '&fбомбовые &eобновления&f и ежедневно улучшая вашу игру! '
+            - ''
+            - '&fУверен, новая привилегия будет давать вам море кайфа каждый день
+              :) '
+            - '&dКстати, не забудьте о подарке лично от меня справа —>'
+            - ''
+            - '&f&lС уважением, создатель проекта – notikj &c❣&f '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: RED_STAINED_GLASS_PANE
+            durability: 14
+            display-name: ' &c&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates:
+          i:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDUzNjhmNTYzNWZmNmMzNDA3ZjBmMzU2YzViNmUwOTQ3YmNkNWUzODQ5MGM5YWE4YjhiNTgyYTRmMjFhZTNjYiJ9fX0=
+            display-name: '&d&lА ВАМ ТУТ ПРИЯТНОСТИ…'
+            lore:
+            - '&fЗа покупку доната вы получаете подарки '
+            - '&fкоторые сделают вас ещё круче! '
+            - ' '
+            - '&f ▸ &fПодарки: '
+            - ' &d❖ {ELEMENTS} Элементов &8(тратьте в /shop и /titles) '
+            - ' &e⭐ {ITEMS} Ценностей &8(это рандом. вещи из /shop в шалкере) '
+            - ''
+            - '&7▶ &7Кликните, чтобы забрать подарки. '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+        describing-item-templates: {}
+      no-inventory-space-icon:
+        material: BARRIER
+        amount: 1
+        display-name: '&c&lНУЖНО МЕСТО ДЛЯ ПОДАРКА!'
+        lore:
+        - ' '
+        - '&fЧтобы открыть подарок, освободите 1 слот в инвентаре!'
+        - '&fНенужные предметы можно выбросить прямо из этого меню. '
+        - ' '
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          DURABILITY: 1
+      reward-commands:
+      - points give {PLAYER} {ELEMENTS}
+      shulker-item:
+        material: YELLOW_SHULKER_BOX
+        amount: 1
+        display-name: '  &e⭐ &f&lЦенности &e⭐  '
+        lore: []
+        flags: []
+        enchantments: {}
+      gift-given: <br><yellow><b>Подарок успешно выдан! Приятной игры :3 <br>
+      gift-given-drop: <br><green>Ваш инвентарь был полон при получении подарка...<br><green><b>Но
+        подарок успешно выдан, посмотрите под ноги!<br>
+    thx_reward_one:
+      menu-template:
+        title: <white><b>❤ БЛАГОДАРНОСТЬ
+        structure:
+        - r r . w w w . r r
+        - r . . . . . . . r
+        - . . . t . i . . .
+        - r w . . . . . w r
+        - r r w . . . w r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+            display-name: '&c&lСпасибо за вашу покупку!'
+            lore:
+            - ''
+            - '&fВаш донат помогает серверу &eразвиваться&f, выпуская '
+            - '&fбомбовые &eобновления&f и ежедневно улучшая вашу игру! '
+            - ''
+            - '&fУверен, новая привилегия будет давать вам море кайфа каждый день
+              :) '
+            - '&dКстати, не забудьте о подарке лично от меня справа —>'
+            - ''
+            - '&f&lС уважением, создатель проекта – notikj &c❣&f '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: RED_STAINED_GLASS_PANE
+            durability: 14
+            display-name: ' &c&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates:
+          i:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDUzNjhmNTYzNWZmNmMzNDA3ZjBmMzU2YzViNmUwOTQ3YmNkNWUzODQ5MGM5YWE4YjhiNTgyYTRmMjFhZTNjYiJ9fX0=
+            display-name: '&d&lА ВАМ ТУТ ПРИЯТНОСТИ…'
+            lore:
+            - '&fЗа покупку доната вы получаете подарок '
+            - '&fкоторый сделает вас ещё круче! '
+            - ' '
+            - '&f ▸ &fПодарок: '
+            - ' &d❖ {ELEMENTS} Элементов &8(тратьте в /shop и /titles) '
+            - ''
+            - '&7▶ &7Кликните, чтобы забрать подарок. '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+        describing-item-templates: {}
+      no-inventory-space-icon:
+        material: BARRIER
+        amount: 1
+        display-name: '&c&lНУЖНО МЕСТО ДЛЯ ПОДАРКА!'
+        lore:
+        - ' '
+        - '&fЧтобы открыть подарок, освободите 1 слот в инвентаре!'
+        - '&fНенужные предметы можно выбросить прямо из этого меню. '
+        - ' '
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          DURABILITY: 1
+      reward-commands:
+      - points give {PLAYER} {ELEMENTS}
+      shulker-item:
+        material: YELLOW_SHULKER_BOX
+        amount: 1
+        display-name: '  &e⭐ &f&lЦенности &e⭐  '
+        lore: []
+        flags: []
+        enchantments: {}
+      gift-given: <br><yellow><b>Подарок успешно выдан! Приятной игры :3 <br>
+      gift-given-drop: <br><green>Ваш инвентарь был полон при получении подарка...<br><green><b>Но
+        подарок успешно выдан, посмотрите под ноги!<br>
+    thx_reward_none:
+      menu-template:
+        title: <white><b>❤ БЛАГОДАРНОСТЬ
+        structure:
+        - r r . w w w . r r
+        - r . . . . . . . r
+        - . . . . t . . . .
+        - r w . . . . . w r
+        - r r w . . . w r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg2OWJkZDlhOGY3N2VlZmY3NWQ4ZjY3ZWQwMzIyYmQ5YzE2ZGQ0OTQ5NzIzMTRlZDcwN2RkMTBhMzEzOWE1OCJ9fX0=
+            display-name: '&c&lСпасибо за вашу покупку!'
+            lore:
+            - ''
+            - '&fВаш донат помогает серверу &eразвиваться&f, выпуская '
+            - '&fбомбовые &eобновления&f и ежедневно улучшая вашу игру! '
+            - ''
+            - '&fУверен, новая привилегия будет давать вам море кайфа каждый день
+              :) '
+            - ''
+            - '&f&lС уважением, создатель проекта – notikj &c❣&f '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: ORANGE_STAINED_GLASS_PANE
+            durability: 14
+            display-name: ' &c&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates:
+          i:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDUzNjhmNTYzNWZmNmMzNDA3ZjBmMzU2YzViNmUwOTQ3YmNkNWUzODQ5MGM5YWE4YjhiNTgyYTRmMjFhZTNjYiJ9fX0=
+            display-name: '&d&lА ВАМ ТУТ ПРИЯТНОСТИ…'
+            lore:
+            - '&fЗа покупку доната вы получаете подарок '
+            - '&fкоторый сделает вас ещё круче! '
+            - ' '
+            - '&f ▸ &fПодарок: '
+            - ' &d❖ {ELEMENTS} Элементов &8(тратьте в /shop и /titles) '
+            - ''
+            - '&7▶ &7Кликните, чтобы забрать подарок. '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+        describing-item-templates: {}
+      no-inventory-space-icon:
+        material: BARRIER
+        amount: 1
+        display-name: '&c&lНУЖНО МЕСТО ДЛЯ ПОДАРКА!'
+        lore:
+        - ' '
+        - '&fЧтобы открыть подарок, освободите 1 слот в инвентаре!'
+        - '&fНенужные предметы можно выбросить прямо из этого меню. '
+        - ' '
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          DURABILITY: 1
+      reward-commands:
+      - points give {PLAYER} {ELEMENTS}
+      shulker-item:
+        material: YELLOW_SHULKER_BOX
+        amount: 1
+        display-name: '  &e⭐ &f&lЦенности &e⭐  '
+        lore: []
+        flags: []
+        enchantments: {}
+    thx_bug_reward:
+      menu-template:
+        title: <white><b>НАГРАДА ЗА НАХОЖДЕНИЕ БАГА
+        structure:
+        - r r . . . . . r r
+        - r . . . . . . . r
+        - . . . . i . . . .
+        - r . . . . . . . r
+        - r r . . . . . r r
+        custom-items:
+          t:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIyZjAzNTdjODc0NWI4YWI0ZDZlZGY3OTc0MGQ5MmMyZTJlY2U4YTUzOWFlOWRkNjU5MmRkOGU5NmUyZTM5NCJ9fX0=
+            display-name: '&b&lНАГРАДА'
+            lore:
+            - ''
+            - '&fБлагодарим вас за поиск багов на нашем проекте! '
+            - '&fИменно вы тот самый игрок, который помогает '
+            - '&fулучшать и развивать наш с вами проект. Мы это ценим ❤'
+            - ' '
+            - '&f ▸ &fНаграда: '
+            - ' &d❖ {ELEMENTS} Элементов &8(тратьте в /shop и /titles) '
+            - ''
+            - '&f&lС уважением, Администрация Проекта ElementCraft! '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+          r:
+            material: LIGHT_BLUE_STAINED_GLASS_PANE
+            durability: 3
+            display-name: ' &b&l◈ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+          w:
+            material: WHITE_STAINED_GLASS_PANE
+            durability: 0
+            display-name: ' &f&l❤ '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            lore: []
+            enchantments: {}
+        item-templates:
+          i:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIyZjAzNTdjODc0NWI4YWI0ZDZlZGY3OTc0MGQ5MmMyZTJlY2U4YTUzOWFlOWRkNjU5MmRkOGU5NmUyZTM5NCJ9fX0=
+            display-name: '&b&lНАГРАДА'
+            lore:
+            - '&fБлагодарим вас за поиск багов на проекте! '
+            - ''
+            - '&fИменно &eвы тот самый&f игрок, который помогает '
+            - '&fулучшать и развивать наш с вами проект. '
+            - '&cМы это ценим ❤&f'
+            - ' '
+            - '&f ▸ &fНаграда: '
+            - ' &d❖ {ELEMENTS} Элементов &8(тратьте в /shop и /titles) '
+            - ''
+            - '&7▶ &7Кликните, чтобы забрать награду. '
+            flags:
+            - HIDE_ATTRIBUTES
+            amount: 1
+            enchantments: {}
+        describing-item-templates: {}
+      no-inventory-space-icon:
+        material: BARRIER
+        amount: 1
+        display-name: '&c&lНУЖНО МЕСТО ДЛЯ ПОДАРКА!'
+        lore:
+        - ' '
+        - '&fЧтобы открыть подарок, освободите 1 слот в инвентаре!'
+        - '&fНенужные предметы можно выбросить прямо из этого меню. '
+        - ' '
+        flags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        enchantments:
+          DURABILITY: 1
+      reward-commands:
+      - points give {PLAYER} {ELEMENTS}
+      shulker-item:
+        material: YELLOW_SHULKER_BOX
+        amount: 1
+        display-name: '  &e⭐ &f&lЦенности &e⭐  '
+        lore: []
+        flags: []
+        enchantments: {}
+shulkers:
+  items:
+  - material: DIAMOND_SWORD
+    amount: 1
+    display-name: '&9&l⚔ &9&lМеч Сокки &9&l⚔'
+    enchantments:
+      DURABILITY: 5
+      DAMAGE_ALL: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_SWORD
+    amount: 1
+    display-name: '&4✴ &c&lДракон Созина &4✴'
+    enchantments:
+      DURABILITY: 5
+      DAMAGE_ALL: 5
+      LOOT_BONUS_MOBS: 3
+      SWEEPING_EDGE: 3
+    lore: []
+    flags: []
+  - material: DIAMOND_SWORD
+    amount: 1
+    display-name: '&b&l⚡ &f&lМеч &b&lАватара &b&l⚡'
+    enchantments:
+      DURABILITY: 5
+      DAMAGE_ALL: 7
+      LOOT_BONUS_MOBS: 5
+      SWEEPING_EDGE: 3
+    lore: []
+    flags: []
+  - material: BOW
+    amount: 1
+    display-name: '&2&l✦ &a&lЛук Наёмника &2&l✦'
+    enchantments:
+      DURABILITY: 5
+      ARROW_DAMAGE: 5
+    lore: []
+    flags: []
+  - material: BOW
+    amount: 1
+    display-name: '&4➷ &c&lЛук Вашир &4➹'
+    enchantments:
+      DURABILITY: 5
+      ARROW_DAMAGE: 5
+      ARROW_FIRE: 1
+      ARROW_INFINITE: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_AXE
+    amount: 1
+    display-name: '&f&l∅ &3&lОстрый Дикарь &f&l∅'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 5
+      LOOT_BONUS_BLOCKS: 3
+    lore: []
+    flags: []
+  - material: DIAMOND_AXE
+    amount: 1
+    display-name: '&a◐ &2&lТопор Тоф &a◑'
+    enchantments:
+      DURABILITY: 3
+      DIG_SPEED: 7
+    lore: []
+    flags: []
+  - material: DIAMOND_AXE
+    amount: 1
+    display-name: '&b&l⚡ &f&lТопор &b&lАватара &b&l⚡'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 10
+      LOOT_BONUS_BLOCKS: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_PICKAXE
+    amount: 1
+    display-name: '&5✾ &d&lЛотосовое Касание &5✾'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 4
+      SILK_TOUCH: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_PICKAXE
+    amount: 1
+    display-name: '&a☘ &e&lУдачливая Тиенхай &a☘'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 5
+      LOOT_BONUS_BLOCKS: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_PICKAXE
+    amount: 1
+    display-name: '&6㊛ &f&lКирка Воздушного Пера &6㊛'
+    enchantments:
+      DURABILITY: 3
+      DIG_SPEED: 7
+      SILK_TOUCH: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_PICKAXE
+    amount: 1
+    display-name: '&b&l⚡ &f&lКирка &b&lАватара &b&l⚡'
+    enchantments:
+      DURABILITY: 10
+      DIG_SPEED: 10
+      LOOT_BONUS_BLOCKS: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_SHOVEL
+    amount: 1
+    display-name: '&6&l◍ &a&lЛопата Народа Земли &6&l◍'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 5
+      LOOT_BONUS_BLOCKS: 3
+    lore: []
+    flags: []
+  - material: DIAMOND_SHOVEL
+    amount: 1
+    display-name: '&c☀ &e&lПустыня Си Вонг &c☀'
+    enchantments:
+      DURABILITY: 3
+      DIG_SPEED: 7
+    lore: []
+    flags: []
+  - material: DIAMOND_SHOVEL
+    amount: 1
+    display-name: '&b&l⚡ &f&lЛопата &b&lАватара &b&l⚡'
+    enchantments:
+      DURABILITY: 5
+      DIG_SPEED: 10
+      LOOT_BONUS_BLOCKS: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_HELMET
+    amount: 1
+    display-name: '&e¤ &4&lШлем Хозяина Огня &e¤'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_CHESTPLATE
+    amount: 1
+    display-name: '&e¤ &4&lКираса Хозяина Огня &e¤'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_LEGGINGS
+    amount: 1
+    display-name: '&e¤ &4&lПоножи Хозяина Огня &e¤'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_BOOTS
+    amount: 1
+    display-name: '&e¤ &4&lБотинки Хозяина Огня &e¤'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+    lore: []
+    flags: []
+  - material: DIAMOND_HELMET
+    amount: 1
+    display-name: '&b☄ &f&lШлем &b&lАватара &b☄'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+      WATER_WORKER: 1
+      OXYGEN: 3
+      THORNS: 5
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_CHESTPLATE
+    amount: 1
+    display-name: '&b☄ &f&lКираса &b&lАватара &b☄'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+      THORNS: 5
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_LEGGINGS
+    amount: 1
+    display-name: '&b☄ &f&lПоножи &b&lАватара &b☄'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      DURABILITY: 5
+      THORNS: 5
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: DIAMOND_BOOTS
+    amount: 1
+    display-name: '&b☄ &f&lТяги &b&lАватара &b☄'
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      PROTECTION_FALL: 5
+      DEPTH_STRIDER: 3
+      DURABILITY: 5
+      THORNS: 5
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: COAL
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: DIAMOND
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: IRON_INGOT
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: GOLD_INGOT
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: EMERALD
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: GLOWSTONE_DUST
+    amount: 32
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: GUNPOWDER
+    amount: 4
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: SLIME_BALL
+    amount: 8
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: BLAZE_ROD
+    amount: 4
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: GHAST_TEAR
+    amount: 8
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: END_PORTAL_FRAME
+    amount: 12
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: ENDER_PEARL
+    amount: 16
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: ENDER_EYE
+    amount: 8
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: END_CRYSTAL
+    amount: 9
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: SHULKER_SHELL
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: TOTEM_OF_UNDYING
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: ELYTRA
+    amount: 1
+    durability: -32768
+    flags:
+    - HIDE_UNBREAKABLE
+    lore: []
+    enchantments: {}
+  - material: EXPERIENCE_BOTTLE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: TNT
+    amount: 16
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: BEACON
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: GOLDEN_APPLE
+    durability: 1
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DAMAGE_ALL: 5
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DAMAGE_UNDEAD: 5
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DAMAGE_ARTHROPODS: 5
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      FIRE_ASPECT: 2
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      LOOT_BONUS_MOBS: 3
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      ARROW_DAMAGE: 5
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      ARROW_FIRE: 1
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      ARROW_INFINITE: 1
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DURABILITY: 3
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 4
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      PROTECTION_FALL: 4
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      PROTECTION_EXPLOSIONS: 4
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      PROTECTION_PROJECTILE: 4
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      PROTECTION_FIRE: 4
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DURABILITY: 3
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DIG_SPEED: 5
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      SILK_TOUCH: 1
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      LOOT_BONUS_BLOCKS: 3
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      DURABILITY: 3
+    lore: []
+    flags: []
+  - material: ENCHANTED_BOOK
+    amount: 1
+    enchantments:
+      MENDING: 1
+    lore: []
+    flags: []
+  - material: SPAWNER
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: SPAWNER
+    amount: 3
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: SPAWNER
+    amount: 6
+    lore: []
+    flags: []
+    enchantments: {}
+  - material: SPAWNER
+    amount: 12
+    lore: []
+    flags: []
+    enchantments: {}
+  element-shop-giver-items:
+  - potion_stacker:1
+  - potion_stacker:2
+  - potion_stacker:3
+  - exp_bottle:5
+  - exp_bottle:15
+  - exp_bottle:30
+  - element_dummy
+  - spawner_pickaxe
+  - KORRA
+  - AZULA
+  - ROKU
+  - APPA
+  - SUYUKI
+  - TAILI
+  - GAU
+  - SPIRIT_SOVOLIKI
+  - BUMI
+  - AANG
+  - CRYSTAL_PRISON
+  - BEND_ENCHANT
+  - BLIND_JUSTICE
+  - IDEAL_DUELIST
+  - totem_azulon
+  - totem_gippo
+  - totem_dzunho
+  - totem_aiai
+  - totem_dzindzhy
+  - totem_giaco
+  - totem_ganbat
+  - totem_kanyo
+  - totem_kai
+  - totem_airo
+  - patik
+  mob-eggs:
+  - CREEPER
+  - ZOMBIE
+  - ENDERMAN
+  - VILLAGER
+  - SPIDER
+  - ZOMBIFIED_PIGLIN
+  - WITCH
+  - PIG
+  - COW
+  - SLIME
+  - SKELETON
+  - BLAZE
+  - VINDICATOR
+  - WITHER_SKELETON
+messages:
+  do-not-have-permissions: <red>У вас нет прав!
+  only-player: <red>Эта команда только для игроков!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <red>Игрок не найден.
+  not-enough-space: <red>У вас недостаточно места в инвентаре! Выбросите ненужные
+    предметы.

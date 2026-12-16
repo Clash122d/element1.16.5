@@ -1,0 +1,22 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+you-have-reached-your-order-limit: "&cТы достиг лимита на заказ донатов."
+your-order-has-destroyed-you-got-$money: '<red>Твой заказ на донат удалён! Все монеты возвращены на твой счёт.'
+cant-create-order: "&cНе удалось создать заказ, попробуй позже."
+order-created-successfully: "&aВаш заказ на донат успешно размещён"
+not-enough-coins: "&b&l►<reset> &fУ тебя недостаточно &eБиржа-Коинов ◊ &fдля выполнения заказа. Пополни баланс на сайте – <gold><bold><click:open_url:'https://EcDonate.ru'><hover:show_text:'<green>Кликни!'>EcDonate.ru</hover></click>"
+not-enough-money: "&cУ тебя недостаточно монет!"
+order-succefully-completed-buyer: "&b&l►<reset> &fТы &aуспешно&f купил &e<donate-item>&f для &e<customer>&f за &e<coins-price>◊&f. Ты получил &6<money-offered> ⛀"
+order-succefully-completed-customer: "&b&l►<reset> &fПоздравляем! Игрок &6<buyer>&f выполнил твой заказ на донат &e<donate-item>&f"
+order-invalid: "&cЭтот заказ больше недействителен!"
+order-not-updated: "&cНе удалось обновить заказ!"
+order-updated-successfully: "&aЗаказ на донат успешно обновлён"

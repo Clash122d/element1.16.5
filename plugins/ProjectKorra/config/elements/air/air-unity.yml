@@ -1,0 +1,65 @@
+#"    .oooooo.   oooo                      oooo                                            oooo        
+#   d8P'  `Y8b  `888                      `888                                            `888        
+#  888           888   .ooooo.   .ooooo.   888  oooo  oooo oooo    ooo  .ooooo.  oooo d8b  888  oooo  
+#  888           888  d88' `88b d88' `"Y8  888 .8P'    `88. `88.  .8'  d88' `88b `888""8P  888 .8P'   
+#  888           888  888   888 888        888888.      `88..]88..8'   888   888  888      888888.    
+#  `88b    ooo   888  888   888 888   .o8  888 `88b.     `888'`888'    888   888  888      888 `88b.  
+#   `Y8bood8P'  o888o `Y8bod8P' `Y8bod8P' o888o o888o     `8'  `8'     `Y8bod8P' d888b    o888o o888o 
+#
+#  Minecraft plugin development studio Clockwork vk.com/cwcode t.me/tkachx t.me/soul_krt
+#"
+---
+item-data:
+  material: PAPER
+  name: <dark_purple>Единство с ветром</dark_purple>
+  description:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 1</gold> <level1>Вы навсегда получаете
+  - <level1>ускорение скорости вашего передвижения.
+  - ""
+  - <gold>Уровень 2</gold> <level2>Урон от падения с высоты
+  - <level2>больше вам не страшен.
+  - ""
+  - <gold>Уровень 3</gold> <level3>Вы навсегда получаете
+  - <level3>замедленное наступление чувства голода.
+  - ""
+  - <gold>Уровень 4</gold> <level4>Высота вашего прыжка
+  - <level4>навсегда становится выше.
+  - ""
+  - <gold>Уровень 5</gold> <level5>Вы создаете дополнительную
+  - <level5>стрелу при стрельбе каждый выстрел.
+  customModelData: 10092
+model-data-if-not-learned: 10129
+upgrade-item-descriptions:
+  1:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень <level></gold> <level1>Вы навсегда получаете
+  - <level1>ускорение скорости вашего передвижения.
+  2:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 2</gold> <level2>Урон от падения с высоты
+  - <level2>больше вам не страшен.
+  3:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 3</gold> <level3>Вы навсегда получаете
+  - <level3>замедленное наступление чувства голода.
+  4:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 4</gold> <level4>Высота вашего прыжка
+  - <level4>навсегда становится выше.
+  5:
+  - <green>Пассивка. </green>
+  - "<gold>Уровень: <level></gold>"
+  - ""
+  - <gold>Уровень 5</gold> <level5>Вы создаете дополнительную
+  - <level5>стрелу при стрельбе каждый выстрел.

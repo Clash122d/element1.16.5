@@ -1,0 +1,84 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.earth2me.essentials.commands;
+
+import java.util.Collections;
+import java.util.List;
+import com.earth2me.essentials.Trade;
+import net.ess3.api.IUser;
+import net.ess3.api.TranslatableException;
+import com.earth2me.essentials.CommandSource;
+import com.earth2me.essentials.User;
+import org.bukkit.Server;
+
+public class Commandback extends EssentialsCommand
+{
+    public Commandback() {
+        super("back");
+    }
+    
+    @Override
+    protected void run(final Server server, final User user, final String commandLabel, final String[] args) throws Exception {
+        final CommandSource sender = user.getSource();
+        if (args.length > 0 && user.isAuthorized("essentials.back.others")) {
+            this.parseOthers(server, sender, args, commandLabel);
+            return;
+        }
+        this.teleportBack(sender, user, commandLabel);
+    }
+    
+    @Override
+    protected void run(final Server server, final CommandSource sender, final String commandLabel, final String[] args) throws Exception {
+        if (args.length == 0) {
+            throw new NotEnoughArgumentsException();
+        }
+        this.parseOthers(server, sender, args, commandLabel);
+    }
+    
+    private void parseOthers(final Server server, final CommandSource sender, final String[] args, final String commandLabel) throws Exception {
+        final User player = this.getPlayer(server, args, 0, true, false);
+        sender.sendTl("backOther", player.getName());
+        this.teleportBack(sender, player, commandLabel);
+    }
+    
+    private void teleportBack(final CommandSource sender, final User user, final String commandLabel) throws Exception {
+        if (user.getLastLocation() == null) {
+            throw new TranslatableException("noLocationFound", new Object[0]);
+        }
+        final String lastWorldName = user.getLastLocation().getWorld().getName();
+        User requester = null;
+        if (sender.isPlayer()) {
+            requester = this.ess.getUser(sender.getPlayer());
+            if (user.getWorld() != user.getLastLocation().getWorld() && this.ess.getSettings().isWorldTeleportPermissions() && !user.isAuthorized("essentials.worlds." + lastWorldName)) {
+                throw new TranslatableException("noPerm", new Object[] { "essentials.worlds." + lastWorldName });
+            }
+            if (!requester.isAuthorized("essentials.back.into." + lastWorldName)) {
+                throw new TranslatableException("noPerm", new Object[] { "essentials.back.into." + lastWorldName });
+            }
+        }
+        if (requester == null) {
+            user.getAsyncTeleport().back(null, null, this.getNewExceptionFuture(sender, commandLabel));
+        }
+        else if (!requester.equals(user)) {
+            final Trade charge = new Trade(this.getName(), this.ess);
+            charge.isAffordableFor(requester);
+            user.getAsyncTeleport().back(requester, charge, this.getNewExceptionFuture(sender, commandLabel));
+        }
+        else {
+            final Trade charge = new Trade(this.getName(), this.ess);
+            charge.isAffordableFor(user);
+            user.getAsyncTeleport().back(charge, this.getNewExceptionFuture(sender, commandLabel));
+        }
+        throw new NoChargeException();
+    }
+    
+    @Override
+    protected List<String> getTabCompleteOptions(final Server server, final User user, final String commandLabel, final String[] args) {
+        if (user.isAuthorized("essentials.back.others") && args.length == 1) {
+            return this.getPlayers(server, user);
+        }
+        return Collections.emptyList();
+    }
+}

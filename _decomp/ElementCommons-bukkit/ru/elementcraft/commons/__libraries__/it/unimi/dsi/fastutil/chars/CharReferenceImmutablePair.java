@@ -1,0 +1,56 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.it.unimi.dsi.fastutil.chars;
+
+import java.util.Objects;
+import ru.elementcraft.commons.__libraries__.it.unimi.dsi.fastutil.Pair;
+import java.io.Serializable;
+
+public class CharReferenceImmutablePair<V> implements CharReferencePair<V>, Serializable
+{
+    private static final long serialVersionUID = 0L;
+    protected final char left;
+    protected final V right;
+    
+    public CharReferenceImmutablePair(final char left, final V right) {
+        this.left = left;
+        this.right = right;
+    }
+    
+    public static <V> CharReferenceImmutablePair<V> of(final char left, final V right) {
+        return new CharReferenceImmutablePair<V>(left, right);
+    }
+    
+    @Override
+    public char leftChar() {
+        return this.left;
+    }
+    
+    @Override
+    public V right() {
+        return this.right;
+    }
+    
+    @Override
+    public boolean equals(final Object other) {
+        if (other == null) {
+            return false;
+        }
+        if (other instanceof CharReferencePair) {
+            return this.left == ((CharReferencePair)other).leftChar() && this.right == ((CharReferencePair)other).right();
+        }
+        return other instanceof Pair && Objects.equals(this.left, ((Pair)other).left()) && this.right == ((Pair)other).right();
+    }
+    
+    @Override
+    public int hashCode() {
+        return this.left * '\u0013' + ((this.right == null) ? 0 : System.identityHashCode(this.right));
+    }
+    
+    @Override
+    public String toString() {
+        return "<" + this.leftChar() + "," + this.right() + ">";
+    }
+}

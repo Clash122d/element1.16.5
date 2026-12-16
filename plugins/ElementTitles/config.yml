@@ -1,0 +1,2829 @@
+# Плагин является собственностью MoonStudio
+# По поводу багов/ошибок писать сюда -> https://vk.com/moonstudio_mc
+
+# от РАБОТЫ ПЛАГИНА ТРЕБУЕТСЯ ПЛАГИН - PAPI
+
+# Команда от использования: /titles
+# Права: moontitles.use - использование команд плагина
+
+# Плэйсхолдер: %moontitles_title%
+
+# Данные от базы данных
+mysql-host: '185.207.214.148' # <== адрес базы
+mysql-port: '3306' # <== порт базы
+mysql-database: 'basa_titles' # <== название базы
+mysql-username: 'kmtArbYF' # <== имя пользователя базы
+mysql-password: 'gIYlR2p4JJ9w43RF' # <== пароль от базы
+
+# Выполнение команд по таймеру
+execution_commands:
+  enable: false
+  interval: 5 # в секундах
+  commands:
+    - '/nte reload'
+
+rarites: # <== номера редкостей от титулов
+  1: '&e✭'
+  2: '&a✭✭'
+  3: '&b✭✭✭'
+  4: '&6✭✭✭✭'
+  5: '&d&nБесценно&f'
+
+# Сообщения из чата
+message-buy: '&6ТИТУЛЫ &7» &fВы &aуспешно &fкупили титул %title%&f!'
+message-clear-title: '&6ТИТУЛЫ &7» &fВы &aуспешно &fсняли с себя титул %title%&f!'
+message-select-title: '&6ТИТУЛЫ &7» &fВы &aуспешно &fнадели титул %title%&f!'
+
+shopping-permissions: true
+shopping-enable: true
+shopping-permissions-global: true
+
+categories:
+  basic:
+    name: "&aБазовые"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThiMTQ2YzQwMmQ0NTdhNjE2Y2E0ZjkyYzJkMWJlNDA5MWJjOGYwN2FhYjdiMjM4OTFiYTI4MGU1ZTI5NjMyNiJ9fX0='
+    titles:
+      1:
+        title: '&7Щитоносец'
+        name: '&7Щитоносец'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.shield-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQxNzRmNTliY2FhNjE0OWFlNWVjNGY0MTQxYzRlNTczZTkzYTQzMjdjMjY0Mjc5YmUzZTg3ZWE3NTIxZjQ2NCJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Непробиваемый'
+        name: '&7Непробиваемый'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.impenet-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI1YzdhNjUyNjI3NjYzOWUyODgxMDJkNDUyMGY4MWRmYjZiNGZmMDZkMWRmM2M5MDg4YzVmMmI3NTlmYjU2In19fQ=='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Ливер'
+        name: '&7Ливер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.liver-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGI5MmQzMTQ5Y2Y2YjNjNDcwNDM1ZWJiZWZkMWFmNzRmMWVkZTRiZjYwZWY3OTExN2NiMWEyYjI3ZjQ5ZjI4NCJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Комбер'
+        name: '&7Комбер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.comber-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjEzM2EyNGVhZDQyYjY5ZWI0N2U0ZTYzYzRmMTJmNGUwZGE2Yjk0ZTNhMWM3NWQ2YzRmNjUzNWQzOGI0In19fQ=='
+        rarity: 1
+        shop: true
+      5:
+        title: '&cЧитер'
+        name: '&cЧитер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.cheat-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGNhZmJhYzUwNjgxOTdmZGExODYzNmRmYzRjZTdmOWRmNWFmOWIyYTA2ZTZmOTFlMzhhZTM1ZTRjNDM1YjJkZiJ9fX0='
+        rarity: 2
+        shop: true
+      6:
+        title: '&cСтрейфер'
+        name: '&cСтрейфер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.strafe-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZjYzZiODM3NjNhNjdmY2FkYTFlYTE4NGMyZDE3NTJhZDI0MDc0NmM2YmUyNThhNzM5ODNkOGI2NTdmNGJiNSJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&cНулёвый'
+        name: '&cНулёвый'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nulev-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEyODRkOTc4MDViZTUzMWNhZGYwNjI3YzVjMjllOTAzNWUxNzEyMTU4MWRjYWJjZjk1MTBmZmQ5ZDQ2MDdmZiJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cНезабываемый'
+        name: '&cНезабываемый'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nezabiv-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmYzZTc5ZDM5MjU3ZDBkNjFlYjc4NWMxYzBiM2YzYjgyZTFiMWJkZDQyYjZlOGE4YzE5YTZmZDNhNDM4YjU5OCJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&6Царь'
+        name: '&6Царь'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tsar-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODkwYTIyMjJmMWE3YWJmYzNlZjRmZDU3OGJiY2JlZWJhOTdjMWIwYjVmMDBjZjVlMjMzZDlhMDkwMzQxMWY0NyJ9fX0='
+        rarity: 3
+        shop: true
+      10:
+        title: '&eЛегенда'
+        name: '&eЛегенда'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.legend-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU3ZTA3ZmYwYTI3N2JkMzViMGY1MTc0OTA2YTkyMDQ1ZmEzNDg1M2Q3YzFmOTdjNzMxNjU5YTQyYTljMTcxIn19fQ=='
+        rarity: 3
+        shop: true
+      11:
+        title: '&eПовелитель'
+        name: '&eПовелитель'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.povel-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0MTM1ZmQwOTBmM2QzZDQ0OWRkOTNiZGY0MjYyMDdjN2YwZWEwZjM3ODQ4M2QxMWEyZjYyNWVmZDcxZTUxMiJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&cАГРО'
+        name: '&cАГРО'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.agro-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjljMTM0ZTc1N2E0NWIxYTMzOWY0OGZmNDJhZjNjZGNkMWYzOGFmMjM1MDMxMmFlYWIzMTU2YmVmNDJiMyJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&eФармила'
+        name: '&eФармила'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.farm-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWUyNWRiZTQ3NjY3ZDBjZTIzMWJhYTIyM2RlZTk1M2JiZmM5Njk2MDk3Mjc5ZDcyMzcwM2QyY2MzMzk3NjQ5ZSJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&aСтроитель'
+        name: '&aСтроитель'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.stroi-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzViZTQwNTRhYTJiMTc1MjFlMGFiMzFmOGE2MmYyZGU0MDQwMzE5NzZmMTUwOGI0YjE3MzM0N2EzNDhjOWU4OCJ9fX0='
+        rarity: 3
+        shop: true
+      21:
+        title: '&dРанкер'
+        name: '&dРанкер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ranker-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJkYzEzMzcwNjM3NGNiZjg0MTg3ZjUxZDk1NDYyMmY0NjNmNGZkODNhMzQ3ZjMyZWYwZTkzMDVlMDkwNWVhMSJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&c&lАнархист'
+        name: '&c&lАнархист'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.anarh-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2NTM0MTM1M2MwMjllOWI2NTVmNGY1NzkzMWFlNmFkYzJjN2E3M2M2NTc5NDVkOTQ1YTMwNzY0MWQzNzc4In19fQ=='
+        rarity: 4
+        shop: true
+      16:
+        title: '&6&lБогач'
+        name: '&6&lБогач'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bogach-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlkZGZiMDNjOGY3Zjc4MDA5YjgzNDRiNzgzMGY0YTg0MThmYTRiYzBlYjMzN2EzMzA1OGFiYjdhMDVlOTNlMSJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&5&lБессмертный'
+        name: '&5&lБессмертный'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bess-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDk4MDgxMTZjYWJiM2MwY2MwNjhkMWQ5OWRlNmM1YzE0ZDA5ZjA5NjhhOTUyNmQ1Mzc5ODJhNzM1NWU1MWNhNyJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&e&lЗАДРОТ'
+        name: '&e&lЗАДРОТ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zadrot-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiN2RlNDU1MjhhZDI2MWJkYjAxNDNkNDk0YzQ4ZGJkM2NlN2JjYzNiZjYxZjA1ZGM0MjRiZDViMzk2MzFmMiJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&e&lНубик'
+        name: '&e&lНубик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nubik-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmU5MzFmOWNkMjliZWI4NTIxMTVmMjEyMjAyNWQ0MzdiZDM4NDA0NjZmZGUyNWMyYzQ0MzUxMGVmNjc4ZTFiYSJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&a&l✔'
+        name: '&a&l✔ &fЭксклюзивно у Блюстителей'
+        permission: 'moontitles.moders'
+        global-permission: 'moontitles.moders-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNmZmZkNmY5NzdhN2JkZWM3ZTk2MDEzZWNiODg5Njg1OWE5MjUxMGU0YWIzNmVmN2YyOGNjNjM3ZDljOWNiYSJ9fX0='
+        rarity: 5
+        shop: false
+      21:
+        title: '&b&lЛИГА АВАТАРА'
+        name: '&b&lЛИГА АВАТАРА &fЗа достижение Лиги Аватара'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.rating-avatar-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0'
+        rarity: 5
+        shop: false
+      22:
+        title: '&6&lТЫКВА 2023'
+        name: '&6&lТЫКВА 2023 &fЗа помощь Тыквенному Чуду на Хэллоуин 2023'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.halloween23-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNjNDJiN2EyZjU5ZDA3NWQyZmY1NTE2NGVmZWE2N2JhMzM3NjViZGNmMzNjYWZmNWFlODI5MGU0NzYwYmRlMyJ9fX0='
+        rarity: 5
+        shop: false
+      23:
+        title: '&4&l⚔'
+        name: '&4&l⚔ &fЗа особые заслуги в персонале'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.swordpersonal-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ0NWE5NDBhMjk3YWU4OGQyZjUxNWI0OTg3OTZkZDc1ZjU3MTNhN2E1ZjgzNjUwZTEwMGU5ZTY0OGY2MzJmNiJ9fX0='
+        rarity: 5
+        shop: false
+      24:
+        title: '&bСтихийный'
+        name: '&bСтихийный'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.aangstih-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNjNDJiN2EyZjU5ZDA3NWQyZmY1NTE2NGVmZWE2N2JhMzM3NjViZGNmMzNjYWZmNWFlODI5MGU0NzYwYmRlMyJ9fX0='
+        rarity: 5
+        shop: false
+      25:
+        title: '&l&0Devil'
+        name: '&l&0Devil &fЗа особые заслуги в персонале'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.devilpersonal-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWYzYjY0NzQ5NTE4NjIxOTJiZWJjOTcyM2IyZDI5MTIxNzkwODNlZTMwOGQ2MTFkMjcxNGEzOWVhNDNjZGViYiJ9fX0='
+        rarity: 5
+        shop: false
+      26:
+        title: '&6&lЦИВИЛИЗАЦИЯ'
+        name: '&6&lЦИВИЛИЗАЦИЯ &fЗа участие в ивенте Цивилизации'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.civil-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTY4NWFjYWEwMjUyNjA3ZTBlMjkzYzkyOGI0OWMxNTgxYWFlZDJiMDNiZTkyZDg4MTQ3YTJjM2ZiYjcxNWVlMyJ9fX0='
+        rarity: 5
+        shop: false
+      27:
+        title: '&c&lSORRY'
+        name: '&c&lSORRY &fКомпенсация за баг команде Огня'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sorry-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWE1NmNhOWQzMjI4NWFiYzdmMmI0ODAxZTBhOWIyOTI0MTQxNzliMDkyYzlhMzNiMzgwMjZiZGNhYzMxMmEyMCJ9fX0='
+        rarity: 5
+        shop: false
+      28:
+        title: '&6ГОЛОДНЫЙ'
+        name: '&6ГОЛОДНЫЙ &fЗа участие в ивенте Голодных Игр'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hgivent-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTcxNDg1ZDc4YzQ0ZmE5Zjk3ZTYwM2MzNjdiZmMyNmVhMjhkMzk1MTkxYWViZjg0NTRmMzY2NjFlZmNkNTU3OCJ9fX0='
+        rarity: 5
+        shop: false
+      29:
+        title: '&6&lТЫКВА 2024'
+        name: '&6&lТЫКВА 2024 &fЗа помощь Малифисенте на Хэллоуин 2024'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.halloween24-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0NjM1ZDZiYjhmOWFhNDZkYjYwODc1YmI1ZGIzOTQwYWIwYzRmMGViNjg0YzZiODg4NjQ3YmIzMzkyN2UifX19'
+        rarity: 5
+        shop: false
+      30:
+        title: '&bСпидранер'
+        name: '&bСпидранер &fЗа участие в ивенте Спидрана Стихий'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.speedrun-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQyMGNkZjJhZjU3Y2M3NTc3NzNhY2UzZjE5MTVjYjcyYjU0MzJhMmZkYTMzNzNiMTY3OGY5OGJlYTdhYzcifX19'
+        rarity: 5
+        shop: false
+      31:
+        title: '&eВыживший'
+        name: '&eВыживший &fЗа участие в ивенте Голодных Игр'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.survivor-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTAwZDc1YThjYzAzZTU5YzQ3NWNhYzc2ODFiYjRlNmQwOGFjNTkyOTBkNWYyMzlkNjA1Njc2MmI0ZTU1ZjkxNSJ9fX0='
+        rarity: 5
+        shop: false
+      32:
+        title: '&eТЕСТЕР'
+        name: '&eТЕСТЕР &fЗа вход одним из первых на тестовый сервер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tester-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIwNzYwMDBiNzQxNGFlOWFjNjBjMWNlMjJhMDQyYmMzNWUzOTY4ZjNiZTY5NTkzMWM4OTcwYmJkNGZhMGE0MCJ9fX0='
+        rarity: 5
+        shop: false
+      33:
+        title: '&e&lМиллионер'
+        name: '&e&lМиллионер &fЗа достижения топа по балансу на ивенте'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.millioner-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA2YWM3NGQzMjcwZTQ4MTNlZmMzZDRiZDIzNWNlNGRhZWI3OTBkMDJiMWU2MWE3YzI5NzY4ZmNiOTY4OTBlYSJ9fX0='
+        rarity: 5
+        shop: false
+      34:
+        title: '&c&lСмерть'
+        name: '&c&lСмерть &fЗа достижения топа по убийствам на ивенте'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.smert-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM5NjFmNDYzYjk2ZGM0MTI3Zjk1NzEzYWQ0YzYwNzllMWJmMzI1MThkNWZhODU0NmNmZjhiYmQ3ODQyZTQ3OSJ9fX0='
+        rarity: 5
+        shop: false
+      35:
+        title: '&b&lНепобедимый'
+        name: '&b&lНепобедимый &fЗа достижения топа по дуэлям на ивенте'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nepobedimiy-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNmNmRmODBkNWFiZjc1NDlmYzBiZTlkODE3YjEwMzAwZTFjMzY3OTZkMzlmM2I1MDFhZmY4OTA4ZWQ3ODFjZCJ9fX0='
+        rarity: 5
+        shop: false
+  avatar:
+    name: "&bВселенная Аватара"
+    skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQ1YzI1NGRhMTQ4OTIxMDAxZGFkMGViYmQ4NDE4MDJlZDJlNmM2ZjlmYjA4ZGY5OWU4ZGEzZTRiMmE3NGU1NCJ9fX0='
+    titles:
+      1:
+        title: '&7Воздух'
+        name: '&7Воздух'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.airr-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY2ZDdiOTEyOTRiOWIxY2I5ZjQxMzJjMDJkZDUzMzIyMTMyMGZjZjA2OTZlMWExMTUxNTQzZDYxMmQyZGIifX19'
+        rarity: 1
+        shop: true
+      2:
+        title: '&aЗемля'
+        name: '&aЗемля'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.earthr-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliNWViM2RiNzJkMjdlZjc4YTg3ZjhkMjZiMjJkNGQxYWY4Yzg3MGJiYzFkZGViN2NkNGQxNDFiZDkxMGIyIn19fQ=='
+        rarity: 1
+        shop: true
+      3:
+        title: '&cОгонь'
+        name: '&cОгонь'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.firer-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzBhNDRkNTFlY2M3OWY2OTRjZmQ2MDIyOGM4ODQyODg0OGNhNjE4ZTM2YTY1OWE0MTZlOTI0NmQ4NDFhZWM4In19fQ=='
+        rarity: 1
+        shop: true
+      4:
+        title: '&9Вода'
+        name: '&9Вода'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.waterr-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQ4NGFhNWJlZTg5OGE2ZTg5NjBhM2Y5YTk5NzU5YjFmMzlmOWRjYjMyMTA1MGY3MTRjZDcyYjNkOGE4MDQxIn19fQ=='
+        rarity: 1
+        shop: true
+      5:
+        title: '&cСпамер'
+        name: '&cСпамер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.spamer-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQ2ODhmMTc0MzA1MWYwMGY5Yjc2ZmNmZWE0NDZhYWEzYTY2ZWE0MjNhOTA4ZjRiNmU1YjBiMDZiNDA2NDg5MCJ9fX0='
+        rarity: 2
+        shop: true
+      6:
+        title: '&aКристаллоюзер'
+        name: '&aКристаллоюзер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.crystall-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSJ9fX0='
+        rarity: 2
+        shop: true
+      27:
+        title: '&6Bender'
+        name: '&6Bender'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bender-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIwMDlhMzRiMDcwOTFkNDUxM2I0NTMzOTdmYTMxNTlhOWRiYzU4MDQ1OTU1NjcyYjRkMjA2OWZhNWJmOWZlOCJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&4&lКровосос'
+        name: '&4&lКровосос'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.krovos-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmUzMWNmNDI0NTg5MTEzOGQ1NmE2YTc4YmM0NzU0MmEwYzEyMmJjNDYxNWQwNDNjNjUzMWI2YWVlYmQ0NTgxMCJ9fX0='
+        rarity: 3
+        shop: true
+      8:
+        title: '&b&lСферщик'
+        name: '&b&lСферщик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sphere-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2U4NjRjOTc0YmFlYzhjMjU0YzI4NmM5YzdhYWRmMDdkYzdlM2FhNWE4N2Y5Y2U2NzIxZmMwNjM1OTlkMTIxZiJ9fX0='
+        rarity: 3
+        shop: true
+      28:
+        title: '&c&lМета-Юзер'
+        name: '&c&lМета-Юзер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.metauser-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0='
+        rarity: 3
+        shop: true
+      9:
+        title: '&9Пакку'
+        name: '&9Пакку &fДоступно от &9&n[Вождь Воды]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.water-global'
+        price: 0
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSJ9fX0='
+        rarity: 5
+        shop: true
+      10:
+        title: '&9Корра'
+        name: '&9Корра &fДоступно от &9&n[Вождь Воды]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.water-global'
+        price: 0
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ3NTc0Y2JhOTVlNjE5MWY1MTRhNjg3MzU4YzI5ODNiNDg0ODhmODFmODI3NzgwMjQ4OTVkYjM5YjUxODlmMiJ9fX0='
+        rarity: 5
+        shop: true
+      11:
+        title: '&bАмон'
+        name: '&bАмон &fДоступно от &b&n[Циблокер]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.chi-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzg2NmQ2OTNkZjVkM2IyYzQ0ZGZlNzAxMzNhZjgzZTUwYjg0MmUxZjM2MDM4NDY4NWViMmYwZTFkMmRiODk3MyJ9fX0='
+        rarity: 5
+        shop: true
+      12:
+        title: '&2Тоф'
+        name: '&2Тоф &fДоступно от &2&n[Царь Земли]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.earth-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTRhM2JhODgxYjYyYWMyZDM4ZTA4MmNkMjI1ZmNhZGZkYWQ0YzRlMjAwMDg4MWRjNGU4ZWIxMjEzYmVlZjVlMSJ9fX0='
+        rarity: 5
+        shop: true
+      13:
+        title: '&2Буми'
+        name: '&2Буми &fДоступно от &2&n[Царь Земли]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.earth-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FjMGY3MmJlMWMyODg2YWNkN2ViOTBjMzhkYjdiYjZmNzZlYTk0ZjU2MGU5NWJjZmI3OTM0ODUwMmRkOWMyNiJ9fX0='
+        rarity: 5
+        shop: true
+      14:
+        title: '&fАппа'
+        name: '&fАппа &fДоступно от &f&n[Сенсей Воздуха]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.air-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmVkZmZiZjljZTg5MWM2MjdmZDcyYzhkYjI3N2RlNmU1YjcyOWQ4MzA3OGNlN2JhYmJmNGQxMDJmNWMxNjI0MCJ9fX0='
+        rarity: 5
+        shop: true
+      15:
+        title: '&fТензин'
+        name: '&fТензин &fДоступно от &f&n[Сенсей Воздуха]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.air-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc4OGZkZTNkYjY4YTYwZDQ1MjBkMTIxMWNhYmNlODliOGIyODg3ZTA0ZTE1NjNhNDdlMDZjN2MzYTM4OWRlIn19fQ=='
+        rarity: 5
+        shop: true
+      16:
+        title: '&6Болин'
+        name: '&6Болин &fДоступно от &6&n[Маг Лавы]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.lava-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGViNjNhMTk0OTJjM2ZmNDU4ZjE3YjQ1Y2VlMGQ0ZDFhMGM3ZmI4ZGQ5OTA5MDM2NTJiZGNiYWFkMTJlOGNlZSJ9fX0='
+        rarity: 5
+        shop: true
+      17:
+        title: '&6Газан'
+        name: '&6Газан &fДоступно от &6&n[Маг Лавы]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.lava-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE1NzU5NjJlNmQ2NjlmN2VjZmRlMWI3MDliNjFhYzZkMWNjMDFkMGUzNjllN2ZiMTMxYTMzMGNjNTBjY2QwNCJ9fX0='
+        rarity: 5
+        shop: true
+      18:
+        title: '&cЗуко'
+        name: '&cЗуко &fДоступно от &c&n[Лорд Огня]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.lfire-global'
+        price: 0
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JhMDQ1YjlmMDc5ZDk4ZDZlNThhM2Y1OGVjMTAxODgwM2RkZGFlYTQxOGM5NTg0YjRhNmYyMzk2YzVhMTk5ZCJ9fX0='
+        rarity: 5
+        shop: true
+      19:
+        title: '&cОзай'
+        name: '&cОзай &fДоступно от &c&n[Лорд Огня]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.lfire-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2FjNTcxOTljMzhjNjU3Zjk1NTRmM2JmMWY3ZjZkMjQ2NmQ3ZWM0ZWRjNWEyZmIwZjJjNzk4ODg1MWM1ZGEyOCJ9fX0='
+        rarity: 5
+        shop: true
+      20:
+        title: '&4&lХама'
+        name: '&4&lХама &fДоступно от &4&n[Маг Крови]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.blood-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTcxM2Q0NWIxOWVhOGM2Yzg1MDhhYTZmNjIwMDkyOTA5Mzk2M2I5MDljMTg5MjE1ZTNiZmY3ODJkNDFiNzUzIn19fQ=='
+        rarity: 5
+        shop: true
+      21:
+        title: '&4&lЯкон'
+        name: '&4&lЯкон &fДоступно от &4&n[Маг Крови]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.blood-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGRjZGFlNjFlYTg2YjEyNjI0N2ZjNWM5MjY4NWI1NzU1ODA5YTVkYTBlMjRmYmEyYjJhMGM2NDdiMDkwOWRhMSJ9fX0='
+        rarity: 5
+        shop: true
+      22:
+        title: '&b&lАанг'
+        name: '&b&lАанг &fДоступно от &b&n[Аватар]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.avatar-global'
+        price: 0
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE1NTJjOTBmMjg1YzY1NTFlY2ZmNDBmNmMxZmQ1Mjk5ODk0YzNiNTBiNjBiODEwNzlkYWIwMGZhZmIyMTNiNyJ9fX0='
+        rarity: 5
+        shop: true
+      23:
+        title: '&b&lРоку'
+        name: '&b&lРоку &fДоступно от &b&n[Аватар]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.avatar-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhkNjE0ZmZiYjhlMmQ0NjlmYjAyNjEwZjdhMDdjNjJlY2Q0MWY5ZTFjODJlNDBjYmJmMzZkZTgxYmMwNTAwOSJ9fX0='
+        rarity: 5
+        shop: true
+      24:
+        title: '&a&lРава'
+        name: '&a&lРава &fДоступно от &a&n[Дух Света]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.ldux-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ODAyMTY1OGJmYzIxY2NjNDRjZjExZTQwNThmZDE3ZjMzNWMyNmE4MjY1ZGQ4NzBkMTkyNGExYThkNmQ2NSJ9fX0='
+        rarity: 5
+        shop: true
+      25:
+        title: '&0&lВату'
+        name: '&0&lВату &fДоступно от &0&n[Дух Тьмы]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.ddux-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NjYzhhNjkwYzg5ZWJmMDFhZGYwNDQwYzBhM2Q1NDBlMmRiODljZmM5N2FkM2I4ZTAxODEwYmYzMjg5ZjY3YSJ9fX0='
+        rarity: 5
+        shop: true
+      26:
+        title: '&d&lМОМО'
+        name: '&d&lМОМО &fДоступно от &c&n[Великий]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.great-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzk0Y2M4NWRkMGVkMzIxZTM1NzE0YzVkOWY3YzkwYWQ0ODVkY2RkOGRhODMxOWI0ZWQ2NjIzNmYzN2RjYzFjOCJ9fX0='
+        rarity: 5
+        shop: true
+      27:
+        title: '&4&lВЛАСТЬ'
+        name: '&4&lВЛАСТЬ &fДоступно от &4&n[Властитель]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.theruler-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2NhNmU5NGVkMTFjNmRjNDJiNGEwNGJkMWQ5NDFjYjE0NWQzYmVhZGU2MjZmYTkwZDlmODFiZjY4ZDE5ZWMwNyJ9fX0='
+        rarity: 5
+        shop: true
+      28:
+        title: '&e&lГОСПОДИН'
+        name: '&e&lГОСПОДИН &fДоступно от &4&n[Властитель]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.theruler-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDY5NTM5NDI0NTk5ZDk0ODdlZDEwMzFmYTZhYWNmY2YxOTczNThiOGYxODhkNjJmN2ExODU1ZWZhZmQyNGYxOSJ9fX0='
+        rarity: 5
+        shop: true
+      29:
+        title: '&d&lДЕСПОТ'
+        name: '&d&lДЕСПОТ &fДоступно от &4&n[Властитель]&f'
+        permission: 'moontitles.donate'
+        global-permission: 'moontitles.theruler-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc2NWQwOWUxMTFhNzE4NWEyNzQ1ODk5MDg5OGRjNTU3ZGRlMTIzMDhhNjNmZTQ2ZTE5OWUyYjg5NTUyZjVhIn19fQ=='
+        rarity: 5
+        shop: true
+  marvel:
+    name: "&cMARVEL"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTc1OTJiNGI5Mjg0YmFlMTE3Njg3MzY3ODAxNTMzMzAyMTNlN2FjYWM1Y2JlZGE3ZjU2YjgwYzJhYzczMTM5MSJ9fX0='
+    titles:
+      1:
+        title: '&8Чёрная Вдова'
+        name: '&8Чёрная Вдова'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.widow-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTkyYzI3MzljNjE5MGRiMzgzNTdmZWY2Yjk4N2JlYmQyZGJiOTEzZWIxM2Y1ZjQ0OTQ1NzE3ZWIxNmRkMiJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&8Ник Фьюри'
+        name: '&8Ник Фьюри'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.fury-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDlhNDg4NjMwMTdlNGZmZjJiYmNjZGYyYzA1M2FjYjdiZGM3Y2FiYzM4MmVjOGI2ZGI1ODI2NDgwZWM5YSJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Гамора'
+        name: '&7Гамора'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.gamora-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjgyZTE3ZmJiYTIxOWJhMjRlMWJjYzA2YTMxMTU3Njk1MWE3NWExYTc3OGRhNmNkM2EyMzRmNmZjNTcifX19'
+        rarity: 1
+        shop: true
+      4:
+        title: '&6Росомаха'
+        name: '&6Росомаха'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.roso-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM5ODFlOWZmMWFhNWUyNTQ5ZDc4ODE1ZWFiZDhiZDU1NWUyZTI1OTFiYmNjYmQwNWY0NjU2YjMzODJmNmUifX19'
+        rarity: 2
+        shop: true
+      5:
+        title: '&cСорвиголова'
+        name: '&cСорвиголова'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sorv-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ3MDZlNzlmOGQwNTY0ZjczZWRmODdhYTIyOGQ0MzgxNDI0ZTM4ZWY4ZjlkOTRjODBiMzMxNjU2NmYwODkifX19'
+        rarity: 2
+        shop: true
+      6:
+        title: '&8Кара&fтель'
+        name: '&8Кара&fтель'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.karat-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWFjOWI4NDYzNGIyNTFhZjQwZjhkMDQxYTE1OTgxNjI1ZmEwOTg0NDllZDg0NDJmMGFjOTVmMGM3NjZhZjk0NyJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&cДэдпул'
+        name: '&cДэдпул'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.depool-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjhmNzUyOGQ3Y2QwYmQ3NzlhNDFmNTYwMzk3ZTBkNmUwOTRlMDA5OTg2NTVhYjMzZTRiNGZjNmJlNDM3ZGE4YiJ9fX0='
+        rarity: 3
+        shop: true
+      8:
+        title: '&8&lХоукай'
+        name: '&8&lХоукай'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.howkai-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdiNzgyZDE2NDE2NTM4YmM2ODE0ZDZmN2ZmNzY0MmZjZGE3MWExNzMzMGRiZmI0ZTc2MzI1Mzk1MzZjMGIzIn19fQ=='
+        rarity: 3
+        shop: true
+      9:
+        title: '&2Стервятник'
+        name: '&2Стервятник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sterv-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIxMWQ0ZTkzNjBhMDZmZDk2NDQ4NDA5ZjU0M2E2ZTM5OTIzOTY2YzIyZDQ0ODNjZTNkM2Q3ZGZjMjdjNjQzIn19fQ=='
+        rarity: 3
+        shop: true
+      10:
+        title: '&eЛоки'
+        name: '&eЛоки'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.loki-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmM2NzNjODE5ODVlMTQ5MTU4ZjZiMDYzZTZiZTA5MGFlZjU0MTUxZjBmM2FmZDdhODMyMjMwM2FiOTkyODBlOSJ9fX0='
+        rarity: 3
+        shop: true
+      11:
+        title: '&4Карнаж'
+        name: '&4Карнаж'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.carnage-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YwNDIwMjNjNDQwN2UxNjI4ZmU5YTI4MjVmOTgyYmYzYTYwNmNlMmE4MDBmMjYyODA4MDM0YWM0ZDU3NDE3NCJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&0&lВЕНОМ'
+        name: '&0&lВЕНОМ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.venom-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzI1NWRmYzcwZTQxZDFhNzdiNGUxZDU5YjU1YTVhYjQ2NzE5NGJmOTRkMzIwYjg2ODI3YWMyNTNmNTdjNjUyYSJ9fX0='
+        rarity: 4
+        shop: true
+      13:
+        title: '&c&lЧеловек-паук'
+        name: '&c&lЧеловек-паук'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.pauk-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTA5MGNiOTg5OGU1YjQzOTEwYWFlYmIwNGEyMTkyMzc5YTRmZTNjZmJjMTg1ZTdmMWY0MjlkMDQ4ODliOWNkOCJ9fX0='
+        rarity: 4
+        shop: true
+      14:
+        title: '&c&lТ&eО&c&lР'
+        name: '&c&lТ&eО&c&lР'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tor-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzViMTg5NjhiOTkxOWI0ZmViNjk0MTMxODFlNzc4ZjY0ZjViNTFhM2VjZGM1M2E2NGZjNTFiMzg5YmFkNjllNCJ9fX0='
+        rarity: 4
+        shop: true
+      15:
+        title: '&2&lХАЛК'
+        name: '&2&lХАЛК'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hulk-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDJiOGNlY2VhZDk3NWVjNGUyNWE2MDliMzQwZGE5YzQzMGEwM2M3YjE5YzQ5NDBhMGQwY2M2ZTdhNTRhYzgyMyJ9fX0='
+        rarity: 4
+        shop: true
+      16:
+        title: '&9&lКЭП'
+        name: '&9&lКЭП'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.cap-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2EzOGMwMmI5NjcxMWM5MDkwODQ1NGE5N2M2NGYzZjMxMjdkZmU3N2MyZjExZDJlNmViMmI3NmQ2MWUwNjlhNyJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&6&lСтэн Ли'
+        name: '&6&lСтэн Ли'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.stan-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjAzNTYwMmIwMDdlOWFiMmRhZDRmZDM5MGI2N2VhNzFkMDMyN2RiMjI3ODkxM2E4YWE1NmRlYmZiZTk3NjA1ZSJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&d&lГалактус'
+        name: '&d&lГалактус'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.galak-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmRhYTUxN2JhYjhkNmZiMGU5NDI2MmFjNDc2YjZiNWQ1NDM4OWIzOWMyZTUxMjRkYWM0ZmRlMjUxZDBiZTkyMSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&5&lТАНОС'
+        name: '&5&lТАНОС'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tanos-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWI5ZTY4MTVkNzQxZmExZjg3Mzg5MDI3YzM1N2FiYWFlOWVlYWRhMTczZGY4OWJiYWM5NmRmYzhiOWQ2YTNjOSJ9fX0='
+        rarity: 4
+        shop: true
+  starwars:
+    name: "&fSTAR WARS"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZjN2VjZjU5YWViNWJlYjM5NGJiNWQ0YzRlMWVlM2FhMGMxOGU2MzU0NmIwY2RjMjBhNzZkMjE3ZjQwOTk3MiJ9fX0='
+    titles:
+      1:
+        title: '&7Бобба Фетт'
+        name: '&7Бобба Фетт'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.fett-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM0ZDU1OTBkNmRiZmQ3NTBiZGMwYzQ4NWE5YjI0OWYxMzllNGY4MmI2ODJkNjM3MGRiZGNlYTc1MWM1YjhhMiJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Лея Органа'
+        name: '&7Лея Органа'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.leya-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmZiYjA2ZmQxYTM1NmRiMDU2MTE4YTZjNDM3MTc0M2FiZDdhZGNkNGZmOTYxNTQ0YjBmNTMzNTdmOWI3NjIifX19'
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Штурмовик'
+        name: '&7Штурмовик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.shtoor-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMzOGZlNTIxYzRiYjcwMGNiMGU3ODUxNzRjNWVhN2FmM2U2OGI3MTA1ZTdhYTJmZjJhNTYwNjJjNjE3N2Y5OSJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&8Джабба'
+        name: '&8Джабба'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.djaba-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIyNTkzZjM4ODkyNTdmZDVhZjliMzlkMGFmOTg4YmJkMzBlZDk0ZGIxYWNiNDY2NDIyMjY0YjZjMzM0NCJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&cДарт Мол'
+        name: '&cДарт Мол'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dart-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTE3Njg5NmEyMDMxZmFhYWI4M2E0MTQyNmI0MGE1ZGE2NGU5MzEzNzk4ZDBmYmI4ZTMzYTZmYjBhYTQ0YzU5In19fQ=='
+        rarity: 2
+        shop: true
+      6:
+        title: '&2Квай-Гон'
+        name: '&2Квай-Гон'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kwaigon-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4ZDQ4MjZhMGQ5ZWE4Y2NmZGU1MmYzYWE5YWNjMTYwNzcyY2RjOGYzY2E1ODFhNWEzZGZjNzQ0M2YzODc0NCJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&8Мейс &7Винду'
+        name: '&8Мейс &7Винду'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.windw-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTcyYmVlODNmNDdiMmU3M2MyNDhkNWVjNjk0NGIwMjYyNTQ3MjQzMjk0NjA2YWJiZjkzMjVlNzdjNTBmNjk5ZiJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cГраф Дуку'
+        name: '&cГраф Дуку'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.graph-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc2OWQ0YjRlNDkzZjJmYTZhZDU5MjUxYmIyZWZkYzAzMmZjODlhYTc5NGUyM2ExYjUyMmQ1YmM5OGRlIn19fQ=='
+        rarity: 2
+        shop: true
+      9:
+        title: '&7Сноук'
+        name: '&7Сноук'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.snouk-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4MGIzNzRhZmNmYmQ2ZjU0ZDc0MTUxMDE0YTQ4N2VhYjc0N2RmZDU2ZTdjNTY0MTUzNzUyZjJjYzkyMTdkIn19fQ=='
+        rarity: 2
+        shop: true
+      10:
+        title: '&3РЕЙ'
+        name: '&3РЕЙ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ray-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQyNmQ4NzI2N2E0MmVlNmU0NzdiMjU4ZjdhOTMzMjEyNDAxZWQ3ZDYxMDJhZjZmYzY3Yjk4ZGU1OThlNWQyIn19fQ=='
+        rarity: 3
+        shop: true
+      11:
+        title: '&7&lМандалорец'
+        name: '&7&lМандалорец'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.manlor-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTA4M2VmMTFhY2JhMTUzN2NjYzBlMDk3ZDg3Zjk3ZjA0MDY0ZjcxNjY2ZmMwYzljMzUzNTNmYWYyNWVmYmRiYiJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&7Оби&f-&bВан'
+        name: '&7Оби&f-&bВан'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.obi-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODJmMWQ1NDNlOWEwOGJhZDVkMzYxMjYyMzdiMTllOGMxZWZiYjNiOGFiODU0YWI0MjIwNGE3YjBkZWQzMzA1MSJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&eЧубакка'
+        name: '&eЧубакка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.chub-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2E5ZGIwODY2N2FhMmM5Mzg3OTE4ZjgzNzA0YmY4YzQxM2VlZDZmNDcxMjRhMTU5YTM2NDhkMTQ3ZTQ2YmYxIn19fQ=='
+        rarity: 3
+        shop: true
+      14:
+        title: '&6C-3РО'
+        name: '&6C-3РО'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.cpo-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4MmY5YWFiNDQwMThhYzJjMTA4NTUyNDhhZmE1NzlhMTY3ZGM2OWJmMGMyZjJhYjRhZGIyYTkxNzFlY2JjNCJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&0&lДарт Вейдер'
+        name: '&0&lДарт Вейдер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dartv-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkwMDA1ZDdhNDIwMTZiMTc0MWYyZTk0YWE0OWZjOGQzZmVjMTcyYjAwNjgzZWMzOGZlNWJhMWE4MzgzZTg0MSJ9fX0='
+        rarity: 4
+        shop: true
+      16:
+        title: '&b&lСкайуокер'
+        name: '&b&lСкайуокер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.skyo-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjk4MTgxMGJlMDM3ZWQ2MGYxOTI2NzJlN2M0YzE0ZmJlNDFhMGIwMzI1NGE5NDJkNDUyYjc4YjVlNTVhNTI0OCJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&f&lR2&7-&9&lD2'
+        name: '&f&lR2&7-&9&lD2'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.rdd-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTdhMGU1YmZlMzJmMTYxOWM2ODkxNTk0ZmI5YzNiMjc0YzM4ZTQ3Y2QwMWI3YWFmYzVjNGVlYmUzZjI5ODJhNCJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&0Палпатин'
+        name: '&0Палпатин'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.palap-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzEzNGNmMGY0YzBmMmY5MzFmZGQwZjVlYjUyNjJjMDY4OGUyZWM5MTdiY2JlMmU4MTAwMDkwM2QxMTg2YWZhYSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&a&lХан-Соло'
+        name: '&a&lХан-Соло'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.xan-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQzMTQ0ZDlmZmFjMmIzYmQyZTRhMjViOTUwM2ZhMmRkMmM2NGZjNTc2MjFhODc1ZmNkNDk1ZGI1Zjk4N2U5YSJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&a&lЙОДА'
+        name: '&a&lЙОДА'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ioda-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTgxZWQ5ZjY4YWE4YTEwNWRkNTNmNGQ1ODg5ZTU4NjYyMTVhNWRlOWE5ZjY0NDFmODUyMTYyOTQ5NzUyZmYifX19'
+        rarity: 4
+        shop: true
+  middleages:
+    name: "&8Средневековье"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDljMTgzMmU0ZWY1YzRhZDljNTE5ZDE5NGIxOTg1MDMwZDI1NzkxNDMzNGFhZjI3NDVjOWRmZDYxMWQ2ZDYxZCJ9fX0='
+    titles:
+      1:
+        title: '&8Рыцарь'
+        name: '&8Рыцарь'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.knight-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg5ZTlkMjVlZmRmNWUzZWE1ZDg5ZDkzY2YyN2U3YThjZjU0YmNiNzYzMjFmNDA3YWYyZDQzZDUzYmMxZjNmOCJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Епископ'
+        name: '&7Епископ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.episkop-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDI1NTU3YmQ1YTgyYjBjMjEwNDVlMzIyMGMzMzgwYWM5ZTBlZDQ2ZGM4M2I1ZjAwYTlkZjJlM2QzZTUwNDVhMiJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Крестьянин'
+        name: '&7Крестьянин'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.krest-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNhOGVmMjQ1OGEyYjEwMjYwYjg3NTY1NThmNzY3OWJjYjdlZjY5MWQ0MWY1MzRlZmVhMmJhNzUxMDczMTVjYyJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Командор'
+        name: '&7Командор'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.komandor-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY1NjM0YTIyNDJhNTRiZjJmNDliMTYxZTg1OGIwNjQ4YTExMDQwYTMwYjU3ODg0Njg4MWViYzFiZDE4ZGU4MSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&7Магнат'
+        name: '&7Магнат'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.magnat-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2MmU4MGQ2NjY3ZTljOTBkOWNhZTNjZjkzYjQ2YzcxMmI0NmFhZmViYmFiNzFiMDM1ODJjZjJlNGQzODlkMCJ9fX0='
+        rarity: 1
+        shop: true
+      6:
+        title: '&8Тамплиер'
+        name: '&8Тамплиер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tamp-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTEzZDExNzU0ZGY2ZmE0NjBiNDliZjJkOWUxODdhMmM1OWUwMGNlYzU5YjRkYWJiYjE5ZDNmM2M1NGI2NmI3YSJ9fX0='
+        rarity: 1
+        shop: true
+      7:
+        title: '&2Герцог'
+        name: '&2Герцог'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.gercog-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIwMTIwM2FkNmMxMWJlYzU0ODUwNDZiZjkxMmRkMDhiZDE1NGNjNjZjOWY3MWRmODI2YmUzY2I5YzIwOWE0ZiJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&2Феодал'
+        name: '&2Феодал'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.feod-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQyM2JjNjFmNWUxYWY4YjIwOTI3MTJjMGMzOGEzODgxYjU2ZDQzZGE4ODE3NmFkN2E3MmFhYTg2NTlkNTU4NyJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&3Холоп'
+        name: '&3Холоп'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.holop-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDRiNTNhMjFkZWE2OGQwMDVjNDI4NjY5MTJlYTFiMjgzZjJiZGZmMTgyNDhhY2FiY2VjODZmMmY2Nzg0ODM1MiJ9fX0='
+        rarity: 2
+        shop: true
+      10:
+        title: '&5Маркиз'
+        name: '&5Маркиз'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.markiz-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY5ODQ3N2Q3ZDUzMjc0OGFmNGUwOTExNWVmMTZiYjk1OTk0ZjBlNThiMDkwZTZkMzA2NDQ1OGJiOWFlMTY4NyJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&6ЛОРД'
+        name: '&6ЛОРД'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.lord-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQxZWU3MzBlNGNkZDFiN2M1YzBhY2IwMmE4OGJkZmFhMWIwOWZmMzRhOTg2ZGZhYmM3ZDNiM2I2ODJjNjE1In19fQ=='
+        rarity: 3
+        shop: true
+      12:
+        title: '&cИмператор'
+        name: '&cИмператор'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.imper-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2ODJiZWIwYmEyZWIwMDkzZmM2YmM2OWI1N2U3YWJhNzU2NzM4NWNmNmRjNGZhNTE5Y2JkYTAyZmMzNzIzMyJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&eКрысолов'
+        name: '&eКрысолов'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.krisal-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDlkYjQ3OGJjNDQxNDMxMWQ1NmE1ZjQxODg4ODdjNTIxMDI3Nzg0MGNhMmU4Yjc4ZDY1OTlkOWMzZTI0ODY2OCJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&4Разбойник'
+        name: '&4Разбойник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.razb-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjI2NTY4MWYyZGNlM2E2MDQ2ZTFhY2UyNDRmYzY5NGUzNzI0Mjk4MTY4MTVlMWM2OWFjMDg1ZTdjOTlkMzQ2YSJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&e&LШУТ'
+        name: '&e&lШУТ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.shut-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU0NWExM2RjOGU2YWZlMTM0MWQyMzk2YzA4MjY4OWEzMGE1YjA0MTY1NzY5OTg0ZTNhZmNhYWQyMDJlZGU1ZiJ9fX0='
+        rarity: 4
+        shop: true
+      16:
+        title: '&4&lПАЛАЧ'
+        name: '&4&lПАЛАЧ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.palach-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVlODQ1ZDg2YjdiNDg0NzlmMTkzOGYyZDY0NzY0YjliNTBkMzNkMTkwMWU3NjMzMWY2ZTJhNDY4ZDk1ZGFkYyJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&a&lКуртизанка'
+        name: '&a&lКуртизанка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kurtiza-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVlMzAyMDRhYmEyMGVkZmE0Njg3MDY0ZGU2MDI5ZTc5OWY2NDE2OTIzZTUxMzRlMzFjMjcxZGQ3ZDk0YjJkZSJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&e&lКОРОЛЬ'
+        name: '&e&lКОРОЛЬ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.korolm-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU5NzdhOTk4NDFlMDIxNzEzZmFjNDhiOGJhZDJiMmRkMjQzZTkxY2QzYzM3OTQ1ZDlkNmYyMTNhYjRjMjI2NSJ9fX0='
+        rarity: 4
+        shop: true
+  anime:
+    name: "&dАниме"
+    skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2IzMTA5NDllODU1NDJiZjcwOWNlYTc5NjNhMzAxZGQzMTRhZjI5NGI3NmE1MmE4ZDRjMzk1ZDNhYzY5NGNiMyJ9fX0='
+    titles:
+      1:
+        title: '&7Шиноби'
+        name: '&7Шиноби'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.shinobi-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWIxZTc0NDkxYTY0OGY5ZTliNjAyMGU3YTM1ZDdmMWFkMzg0YzVlNDg3MzZiOTlhODRhNjI5NTM4OTc0YWRkZiJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Отаку'
+        name: '&7Отаку'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.otak-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQxMzhjNDRlYzZjNmM1ZjBmODUyZGQ2NmU5ZTFlMTQwNDhiMWJkMDRjMzEyNGIzOTMwNzg2ODBjODA0YWIwOSJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Хикка'
+        name: '&7Хикка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hikka-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZlZGU3ZmYzZDM2MmU5Zjk3NWRmODhjNDdjMjA1NGFjYTY4ZjYzY2JlMTM4MGVjNThiMDI0MTcxODgwNWE3YSJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Сэмпай'
+        name: '&7Сэмпай'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sempai-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGMxYTRhMjBjNjU3MDIxMDM0NGM1YTEyNWM1NGNlYzNlMGYwNzE4MTI3ODhhMDNhMzA4YWRmNTliZDdhMjE3MSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&7Квинси'
+        name: '&7Квинси'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kwinsi-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Q5MWNiYTQ5ODg5NmNhMGI2ZWVlYTg1NzVmYTJiYWRhMmRjOWQ4OWI5YjU5MmQ0ZDk1NTlhZmM0MjEyZjNlNSJ9fX0='
+        rarity: 1
+        shop: true
+      6:
+        title: '&4Хокаге'
+        name: '&4Хокаге'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hokage-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODllYzQ3YzdjZDMyNmMzMzYxNmQ5MjU0NDA2ZDliOTE2YzQ4OTVjMWI0YjI5ZTRjOTUwMzk2MzA0NDkwNmI0NyJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&5Э&fмилия'
+        name: '&5Э&fмилия'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.emilia-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmE0MDIwYzA5MjgxYzZlZTQzMzcyNTMyNjYwMzcyMjllMDU5ZmJiZTVkMTgxNWFlM2JiMTQ4YzEyOTY5Yzg1MiJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&5Нацу'
+        name: '&5Нацу'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.natsu-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg3MjJlMzM5MDhmZTBlMTQxNjRiZGI4MjMwNjI2MjE3YTNkZDc2N2UwODA5OTc4NmY2NDI3MTVhNTQyYjY3YiJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&8Ягами'
+        name: '&8Ягами'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.yagami-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNjYzIzYWM3ZTRiZTUxZDg4NGM2MjAwNzZkYTlhOTRiMGJiZTAxN2MzYTc1MzA0MDMzYzA2YmQ4ZjQwZjc0In19fQ=='
+        rarity: 2
+        shop: true
+      10:
+        title: '&4Эрза'
+        name: '&4Эрза'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.erza-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBjMjExNDhkMmM3YmMwOWEyYmYxN2NmZjFlNzQ0ZjRlNzNkOTk5MDQ5YTg5YjBiYzg5YzUwMGFiMDFmZmUyMCJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&6Асуна'
+        name: '&6Асуна'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.asuna-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGVjMmEyMzg0ZTg4N2IxYmIzNjc0OGI0NmU5OWZmMjFlZjI1MmI1NDI5YjNlZmY2YzUyMGE3ZjE0OWRlOGViOCJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&dСакура'
+        name: '&dСакура'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sakura-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFmNGQxMzg3MzcwYTgxNjMzOTdmMTM5Yzc4ZDE2YjZkZWY3ZTcxZTIxZDQxZWMyNzYyMDRlNzFlZWM3MzIifX19'
+        rarity: 3
+        shop: true
+      13:
+        title: '&fКанек&4и'
+        name: '&fКанек&4и'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kaneki-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VhMmNiYjlmZDNiNWZjMjBjYTVkMDIwMTAwZGM5MjE5NWQ0ODJmMGFiNjZlYmQ3YmViMGIwODBkMzRkZWJjZiJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&6Ичиго'
+        name: '&6Ичиго'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ichigo-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDUzYjRmZjMyZTRkOTEyYWQ1ODk1YjZjMzdhMzUyZjYxYWY5ZTQxZDI0N2E4NzliNWY0OWE2MzUyZmM4NiJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&cМегумин'
+        name: '&cМегумин'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.megum-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODVkMjkzODBmZDllNTE3NjNmZWI3ODc4MmMzZjkyMTMyODQyYmRkYTc3ZmIwYmYxZTc4NGViZGQwZjgzZGMyIn19fQ=='
+        rarity: 3
+        shop: true
+      16:
+        title: '&eНаруто'
+        name: '&eНаруто'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.naruto-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA2ZTM0YzFjOTRjN2I4MjljNTlkMDFjNzQ1M2Q1ZjNlODI1OWYzODljMmFjYTJmYTMxNGRjYTQwODY5M2NlIn19fQ=='
+        rarity: 3
+        shop: true
+      17:
+        title: '&5&lСАСКЕ'
+        name: '&5&lСАСКЕ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.saske-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiNjA4Zjk5OGQyNWU4ZmFjNDhlNjc4Y2YxZWMyOGJiZWE5ZjQ5Y2RkYTBjM2JlNmIwNDE0NjI2NmMzOTAwYyJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&7&lЛЕВИ'
+        name: '&7&lЛЕВИ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.levi-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmRhNWJlM2I3MDVmMzFiNDUxYTQ2MTExMGQ0YTkwMGVjN2MwZGZiMmZlMjI5NmFmYWY0YmMyNjNiNGRiNDI2NSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&c&lМикаса'
+        name: '&c&lМикаса'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.mikasa-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg4YzRlMjgxYTVmYjMxNTEzMWUyMzJmNjA0ODA4NWE2YWU0ODkxZWViNDZiNmZlYzMzNWM5YTIyNzMzN2UxMSJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&8&lL'
+        name: '&8&lL'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.lanim-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzU3NjYyNjQ1YTgxNjZmYTk1NzFmYzA5ODk0MzM2ZmM1NjM5YmQ2MzY3YjRkYjkxNWY4YTM4ZmU2Y2YyNjY2YiJ9fX0='
+        rarity: 4
+        shop: true
+      21:
+        title: '&b&lАянами Рей'
+        name: '&b&lАянами Рей'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.aynami-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDY0ODM4ZTZkMGI1NjMwYWQyYTQyZmMwNzExNzQxZTVkY2NhY2ZiNWYxNjEwMzZmMTk1YWU0YzNlMDk0ZThiYyJ9fX0='
+        rarity: 4
+        shop: true
+  newyear:
+    name: "&cНовый Год &f(Эксклюзивно на НГ)"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWIxYjZhNmMwNTQzMTg3NTc5YmU4N2E5ODRjZWE5OGU4ODhmOWU2MDdjZTA4Y2I5NjU2NjJhZWFlNzMyNGE2OSJ9fX0='
+    titles:
+      1:
+        title: '&c#НГ2024'
+        name: '&c#НГ2024 &fТолько на НГ2024! БЕСПЛАТНО!'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dvatri-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0YjVjNzQ4MzA2MDlmOWNlN2JmYjhjYTI2ZmFjMTcxZWRiYzZiMjdjNjM3ZWExMDFmYzFhZTFhMmZhYzQ0MSJ9fX0='
+        rarity: 5
+        shop: true
+      2:
+        title: '&7Хлопушка'
+        name: '&7Хлопушка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hlop-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmE2MzljNTU3NTFhNjdiNDZjYzlkYzJiZGY5Y2NiOTY1ZWI4NmRiYmQ2MTBiNjk0MTMxMTc5NzA3ZGFmOTVjNyJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Звёздочка'
+        name: '&7Звёздочка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zvezd-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI3NTU5ODlhMmQ0YzRlODhiM2I3ZTc1OGNiMzNmM2QxMzA5NTc5MmY1NmJmMmUzZTdhMGUyNmE3YjUwM2NkYyJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Варежка'
+        name: '&7Варежка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.varez-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMzNzdkNzc2N2ExN2U5OGQ2Yzk1MGIzMjFhZjdlZmQwOWJhZjFkYmU2ODIxNTMzYTAxMmU5YWMyZTFiMjY3MyJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&7Гирлянда'
+        name: '&7Гирлянда'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.girlan-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWU0ZWMyNjVhNWQwZWI4MzMxZTJjZDU0NzBhOTVmZjhmNWVlYjA2Y2M2MGVjOGNhNmUyODVmNmM3YTc2NTY2YyJ9fX0='
+        rarity: 1
+        shop: true
+      6:
+        title: '&7Шарфик'
+        name: '&7Шарфик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.scraf-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDAxZmQ4YjMwYWVmYmI2MTgzNGEwNTg1YWEwNzU0YWIyNjFjNTQ3ODliOGRkZjM4MjFjYjUzZWU0ZGZhIn19fQ==='
+        rarity: 1
+        shop: true
+      7:
+        title: '&eДжингл Беллз'
+        name: '&eДжингл Беллз'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.belz-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZiMGNlNjczYjNmMjhjNDYxMGNlYTdjZTA0MmM4NTBlMzRjYzk4OGNiMGQ3YzgwMzk3OWY1MGRkMGYxNTczMSJ9fX0='
+        rarity: 1
+        shop: true
+      8:
+        title: '&7Подарочек'
+        name: '&7Подарочек'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.podarok-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmEzMjlkYjRlZWU0NjU4N2QxOTQ4ZDIyZTUwNTQ4NGYxZWM4MjZiYWExOTM4ZGVkYzUzMjBmYTYzZGYxYTVlIn19fQ=='
+        rarity: 1
+        shop: true
+      9:
+        title: '&8Олень'
+        name: '&8Олень'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.olen-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjdlMmYwYWU1MzIxMDEzOWFkYmEwYmMzMWRjYTE3MzQ3NTM4NTQ0NDVhMjFhZTVlMjRkODFiYzFkYzYzMjM0ZCJ9fX0='
+        rarity: 1
+        shop: true
+      10:
+        title: '&fСнеговик'
+        name: '&fСнеговик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.snowman-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBkNmFmMTVhMGYzYzMwZDdlNzFjMTk0MWMzMzc0MzBmYzA5NTQzN2E2NjI0NTA5ZDk2NTY5N2FlYjI2ZmEwOCJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&2Крампус'
+        name: '&2Крампус'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.krampus-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWYxODk5OGE1MWEyZjI5MTJmMzlhMjk0MjEyYzdlOWQxOTQ3ODlmZTA1M2ZjZjg1MzgyYTllZjIxOWQ5MyJ9fX0='
+        rarity: 2
+        shop: true
+      13:
+        title: '&9Сосулька'
+        name: '&9Сосулька'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.icec-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTM4ZTBhNmEyNDZmNTUzZTdlOWM5OWI5N2IwMGJmZDk5Zjc0NzMyNTUxNjY3ZDgxMmNjMzAzMGQ5OGVlMDI3MyJ9fX0='
+        rarity: 2
+        shop: true
+      14:
+        title: '&9Снежинка'
+        name: '&9Снежинка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.snows-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjJlYTQ1YWNhNDUwMjRkNDczMGM3YTA0ZmQ0N2ZlNGUzMTlmNWQzYjdlOWNlODBiMzFmZGM2NzE1MzllMWEzIn19fQ=='
+        rarity: 2
+        shop: true
+      15:
+        title: '&cС новым годом'
+        name: '&cС новым годом'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.newyear-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTIzMmZmOGY0NDQxNjdlMmU4YmU2NjllZDU2Y2VhZjBmZTg3MmUyMzhlNGMxOWIxOGFkM2I4NzQyODZmMDQ5OSJ9fX0='
+        rarity: 2
+        shop: true
+      16:
+        title: '&2Ёлка'
+        name: '&2Ёлка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.elka-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjE1YmEzMWNkZTI2NzFiOGYxNzZkZTZhOWZmZDAwODAzNWYwNTkwZDYzZWUyNDBiZTZlODkyMWNkMjAzN2E0NSJ9fX0='
+        rarity: 2
+        shop: true
+      17:
+        title: '&cДед Мороз'
+        name: '&cДед Мороз'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.moroz-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTkyMWIzODkwNGY5OWQzODM2ZDNjMGY1NTljZDFiMDY2NWJiZWIyOGJiNmQ1NzA5YjgzYjEyZDcyYzUyY2Y4OSJ9fX0='
+        rarity: 2
+        shop: true
+      18:
+        title: '&6Печенька'
+        name: '&6Печенька'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.cookie-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQxMTQ4NTcwYWQ5ZTEyMDQ0MjA1ZDYzMmE0MzcxNjNlZDFjZDhkMjljN2RjNWIyOTJiNmY1NDc4MjZhZjE2In19fQ=='
+        rarity: 3
+        shop: true
+      19:
+        title: '&aЭльф'
+        name: '&aЭльф'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.elf-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ4MmY5YzM2ZTgyNGMxZTM3OTYzYTg0OWJmNWFiZDc2ZDNiMzQ5MTI1MDIzNTA0YWY1ODM2OTA4NjA4OWVlOSJ9fX0='
+        rarity: 3
+        shop: true
+      20:
+        title: '&2&lГринч'
+        name: '&2&lГринч'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.grinch-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGRiNWY3ZWNjNDA1NzYzOTcxNzVkYTA3YjJkYzAzYTY5N2I2MDIzMzZmNDJiMGFmZWQ5MTkzYjliYzYzNjdlNSJ9fX0='
+        rarity: 3
+        shop: true
+      21:
+        title: '&dКонфетка'
+        name: '&dКонфетка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.candy-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2VjZDVlODQ4MDIxNGJkNjMzNzU2ZTYxOTJlMTQ3M2NlMjZhYWJhN2E2ZmI4MmY1OTE4ODBhYjQ4Nzc1NjMifX19'
+        rarity: 3
+        shop: true
+      22:
+        title: '&3Шишка'
+        name: '&3Шишка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.schis-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRlMjg4OTBlODY1YzdkOTUwYjE1MTMxYTQzZDc2Yzk0ZGUzODk5NWQ2MDlmZWZiNGYyOTczNjJmZWQxMjE4In19fQ=='
+        rarity: 3
+        shop: true
+      23:
+        title: '&c&lКрасный нос'
+        name: '&c&lКрасный нос'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nosk-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFjOTA1ZDg3OTM1MzFhNDNkZDUzNDAyODEyYmMzYWQ2YmM5NWM1OWRjNWIzMTgxMWZiZGY5ZmEwIn19fQ=='
+        rarity: 3
+        shop: true
+      24:
+        title: '&bСнегурочка'
+        name: '&bСнегурочка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.snegur-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDg0ZWYyNzVlNmM1Nzk1YTcyMDkzZDExNjg5NDk2ZDlhMTUxMGYzZmI0NDJlZmFlZjhkMzJjMzIwNGRiOCJ9fX0='
+        rarity: 3
+        shop: true
+      25:
+        title: '&e&lШампусик'
+        name: '&e&lШампусик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.champs-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y4MDY3NTJkZTc2NDM5YzBjZmRlOTI2YjRiNzY5MmZiOTcxNWJlYWRhNjkzMmY1ZDQyY2ZkNGMzNDlhNiJ9fX0='
+        rarity: 4
+        shop: true
+      26:
+        title: '&a&lВаленок'
+        name: '&a&lВаленок'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.valenok-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY0NjUxYWVmOWI0MWY5YjJjMWI4MTg3YWNmNDdjM2YwZTU5NmZhYWFjMGM1YjhlYzNjYTliZjI3Nzc2YTgyZiJ9fX0='
+        rarity: 4
+        shop: true
+      27:
+        title: '&6&lМандаринка'
+        name: '&6&lМандаринка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.mandarin-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWNkYWQyMzQ5NDgzYzBkNDg5Y2M0NjRiZWVkNzI4YzZhMDQxOTkyYTIwMWQyM2FlNTU1MzFmMDMzNGZjMTQwOSJ9fX0='
+        rarity: 4
+        shop: true
+      28:
+        title: '&c&lСАНТА'
+        name: '&c&lСАНТА'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.santa-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTUzZGYxMWJiZjBhNzQ2MWFmMmU3MDJjNjg4NGUzZDliZjk5NzBlMDE3MmY5OTk4MTA0NDVmMzRhMGZlYWE0NyJ9fX0='
+        rarity: 4
+        shop: true
+      29:
+        title: '&d&lОливьешка'
+        name: '&d&lОливьешка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.olivie-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhjMDNlZWJmN2Q0Y2VmNzY0OGYzY2Q5NGIzYjkzMzQ4NWRkZDZkZjg0YjRhOTgyNzkyN2MxNWYzM2FkMjY0MSJ9fX0='
+        rarity: 4
+        shop: true
+      30:
+        title: '&c&lЭлементаль'
+        name: '&c&lЭлементаль'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.elemental-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2NlMmEyMWM0MTRkOGM5ZGMzMTZiNjQ4N2JjYmQxZTA5OGM4ZWM4MDhhYjYyNmUwZDUxMGM3NjMyM2U5YTEzYiJ9fX0='
+        rarity: 5
+        shop: false
+      31:
+        title: '&b&lГолубой Огонёк'
+        name: '&b&lГолубой Огонёк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.aquafire-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiZTQxYmYyM2MzY2RmZTNkZGVkNDIyZjQ4NDQ1MzExNDgxM2UxMmY3YjZmODU1OTM1NTJhNTVjMDgwM2MifX19'
+        rarity: 5
+        shop: false
+      32:
+        title: '&6&lЭлементик'
+        name: '&6&lЭлементик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.elementik-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjRiNTRmM2U2YTcwMTZhMTRlNzZlZWRjNTMwNDBmNDk2MDU4MWJhY2FjODE0ZmZiNTgxNmZhZTFhMTRiMDE4ZCJ9fX0='
+        rarity: 5
+        shop: false
+      33:
+        title: '&c&lБутерброд'
+        name: '&c&lБутерброд'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sandwich-global'
+        price: 0
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ5NjU4OWZiNWMxZjY5Mzg3YjdmYjE3ZDkyMzEyMDU4ZmY2ZThlYmViM2ViODllNGY3M2U3ODE5NjExM2IifX19'
+        rarity: 5
+        shop: false
+  vosemnadsot:
+    name: "&eПохотливые"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY3ZTZjMDc5ZWZhNjljYjNhMjNkZDNiMTQ3NjQzYzdjYjVlNWM5MTI5Yjc0YWYwY2FiNDdiMDRmMzU1YSJ9fX0='
+    titles:
+      1:
+        title: '&7Развратник'
+        name: '&7Развратник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.razvra-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg5MzM0MjQ0NjVlMDk2MWExNGE2MTExZTRmMTAyNTU1NmU2ODMwMTZkYWEwMWYxMTljZmNiMzdiMzcxMzcxIn19fQ=='
+        rarity: 1
+        shop: true
+      2:
+        title: '&8Доска'
+        name: '&8Доска'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.doska-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjAzYzc4YTUzYTBlYjRjMDE2MjFiYjJkMWI1MjIzZWM4YzAwMDI2ZWZjZTY0ZDUxZjVmMzdjOWExMzA5M2U3NSJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Блондинки <3'
+        name: '&7Блондинки <3'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.blond-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYwNTU0N2IwZTcyYzI1ZmE4ZTM2ODlkMzI2ZDllMmU4ZTQ3MDY2MTMwYjBkZTVkMzVhMjMwM2M3OWMyYTdlMyJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Игривая'
+        name: '&7Игривая'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.igriv-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJlOTgxNjVkZWVmNGVkNjIxOTUzOTIxYzFlZjgxN2RjNjM4YWY3MWMxOTM0YTQyODdiNjlkN2EzMWY2YjgifX19'
+        rarity: 1
+        shop: true
+      5:
+        title: '&7Аноним'
+        name: '&7Аноним'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.anon-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhkYTUwNTg1NGNmNzFjMTdhYmFiMmFhZjZiYTY0YzcyNmNlMGEwMmU4NjQwYmNjOTZiMmYzYjBiNmE4MzBkYSJ9fX0='
+        rarity: 1
+        shop: true
+      6:
+        title: '&8Брюнетки <3'
+        name: '&8Брюнетки <3'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.brunet-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMxNGU2OWU4M2U0ZjM2MjNkMTIxOGEyZGM1ODk4ZWMyNTBhNTdkNzY1YzIxNTVhZjY2ZDdiNzk2YTIyZDJjOCJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&cТрап'
+        name: '&cТрап'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.trap-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2YyNGE2YzVlNGIxMDZlMmQ3MmE3ZDA2MGQ4MmEwOWFmZmM4MDQ1N2ZiNjc3MWY2Yjg5MTYwZWQzN2FmN2Y1In19fQ=='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cДоминатор'
+        name: '&cДоминатор'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.domin-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIzOWExZThiMDZiMzQwMzllNDY0MDcxNjNkY2FlMTE0YmQwYjBjZDNhNGIxYjhhYzBhOGI1ZGJiZmRlYmQzYiJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&cНя'
+        name: '&cНя'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nya-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNiNGYzYjNjZWY2ODE3ZTcxZmViMGRhNDc5NDI1ZWI5ZDc5ZjFlZmQ1YWViNWFkN2M5ZTI2MTZiMTI0Y2U4NCJ9fX0='
+        rarity: 2
+        shop: true
+      10:
+        title: '&3Папик'
+        name: '&3Папик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.papik-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZhNjVlZmRhMzkxZjk0MTI5Yjk4MDM5MmE0MjQ0N2Q3YzljMjhlOWVmYTJlY2UyNmU2MzllY2RjZTBiYTRlYyJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&4Угнетатель'
+        name: '&4Угнетатель'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ygnetat-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMyMjhhZWFmOTZmNWUzNmFkMWY3NWI3NThlZDMwNDIxMTc1YmJmMGIwZDJhNjU1NWUzMDY5ZDE0MzQ0OWJkYSJ9fX0='
+        rarity: 2
+        shop: true
+      12:
+        title: '&9Школьница'
+        name: '&9Школьница'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.school-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdjZTExNGNiMWNmNTE1MjBmYjEzMmE2MmFjMjVkNjI2YmM0Y2QzNDc3NmIzZjllNmJhOGM3ZjVmYTczOGFkMiJ9fX0='
+        rarity: 2
+        shop: true
+      13:
+        title: '&cСтриптизёр'
+        name: '&cСтриптизёр'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.strip-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmMyYjliOWFlNjIyYmQ2OGFkZmY3MTgwZjgyMDZlYzQ0OTRhYmJmYTEzMGU5NGE1ODRlYzY5MmU4OTg0YWIyIn19fQ=='
+        rarity: 2
+        shop: true
+      14:
+        title: '&5Вебкамщица'
+        name: '&5Вебкамщица'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.web-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYzNmYyNzI0YWE2YWE0ZGU3YWM0NmMxOWYzYzg0NWZiMTQ4NDdhNTE4YzhmN2UwM2Q3OTJjODJlZmZiMSJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&c&lГачи мэн'
+        name: '&c&lГачи мэн'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.gachi-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjcyNmU1YmMzOGFjYWE2YTAyOWVlZWRmNTE3ZjcwNGJiODBlOTg0N2ViOTU0ZjNjMDY3YjU4YTA0YmM4MWRhOSJ9fX0='
+        rarity: 3
+        shop: true
+      16:
+        title: '&bБратик'
+        name: '&bБратик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.brat-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTA5OThlNDA2OWEzMjM0N2U1MTUwZmU5NGJhMGU3NWUwNzJkZTI1ZTQ1OTYxYjlmZDQyNTM0OTQ4NWIyMzYwNyJ9fX0='
+        rarity: 3
+        shop: true
+      17:
+        title: '&dСестрёнка'
+        name: '&dСестрёнка'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sestr-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzYzMmNmYzQwOGY4NzQ0YjEwMTMzZjJmMjg4YjVkOTFhNWZjYzQ3ZDE2YzBiZDg1OTc1NjZmZmQ2NmQ1MTkzYyJ9fX0='
+        rarity: 3
+        shop: true
+      18:
+        title: '&eЛюблю (.Y.)'
+        name: '&eЛюблю (.Y.)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.love-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI5ZmI5ZjU5M2I2YWU1MzNkZmE4Y2U3OTYxNWZjYzM1ODk0YTQyY2JiNDFkZTU5OGQ2OTQ3NjczNTJmZSJ9fX0='
+        rarity: 3
+        shop: true
+      19:
+        title: '&6&lРыжули <3'
+        name: '&6&lРыжули <3'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.risht-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzlkODExMDJiYzQ3Nzg5NjZlYzFjODFkZWZhZDFlNzFlZmJjMGJlMTU1ZmY2N2ViYzRjZTNlYmE4MTJmMGQzOSJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&c&lЗвезда 18+'
+        name: '&c&lЗвезда 18+'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zvezdp-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQzNzA1MGUwMzk1Y2Q5OTMzYzExY2U5YjM5ZTBjMTAxMWZjYWI2ODcwYzYzMzQzYjA2ODgwYWU2YTFjNzAyOCJ9fX0='
+        rarity: 4
+        shop: true
+      21:
+        title: '&a&lНАТУРАЛ'
+        name: '&a&lНАТУРАЛ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.natural-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTgyODU4ZWYxZjI0MTI4ZDk4MGJiMjBlMGQwYjIxNjVkN2NlM2FlNTM0M2U0NzgwNTJlNDg5OWVkZWIzN2Q1ZiJ9fX0='
+        rarity: 4
+        shop: true
+      22:
+        title: '&e&lФетишист'
+        name: '&e&lФетишист'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.fet-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNmZWVjMmE0YjVjNzBlNDI5NzUyZmU2ZDc5ZDIyZGY0ZTJkYzA2NDk1ZTlhNzQ3NmIwNjYzYTFjMzQ2ZDc5YiJ9fX0='
+        rarity: 4
+        shop: true
+      23:
+        title: '&d&lЛОЛИ'
+        name: '&d&lЛОЛИ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.lolka-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjg0MDMyOTE0NzZmOWJiN2E4ZTAxNDc5MTVlZThhYjZjZTA3NGQ1MDI1MDZkN2EwZGVmOTJkOTNhNTNjYmU4MiJ9fX0='
+        rarity: 4
+        shop: true
+  mems:
+    name: "&6Мемы"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWE5MTJlYjA2NGExZDg4MTcxMzI3YmNhNThlY2RkNTQ3ZWZiYzE4Mzk4Y2UxNWMyMDlhZTE5NTVhYjVlN2ZkOSJ9fX0='
+    titles:
+      1:
+        title: '&7Абобус'
+        name: '&7Абобус'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.abobus-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGUyODYzYTZiZjgyY2MxNDE3N2M2MzM5MmM0ZmRjZGZkZTI5MDA3Y2E5MzBiNzljMTY1ZDJmNjUzYWU1YjU3NyJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Бабник'
+        name: '&7Бабник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.babnik-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGUwZDViYmY3YzgyYmRlYzQ4YmE1MmE1NTE1MDRiMmZmNzkyOWQ5MTJjMmExNjZkNWJjZGMxNmI0N2NlZTdmYiJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Мирный'
+        name: '&7Мирный'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.mir-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZjYzY2YTc0NmI2NTYzZDE1MzcyNWE2YTcyYjlhOTk2OThkYTBkYThjMzQ3YjE4ZTJkOTVjOGQxMzRiMjFlOCJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&8Забивной'
+        name: '&8Забивной'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zabiv-global'
+        price: 25
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUzODViYmM5OTMyZDliMDg4NzcxZTFjOTdhYjg1MDZhMGM4N2U2NDg3ZjJlNDNlNmRjZGIxZDVmNTI3ZmQ5NSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&2Джастик Бобик'
+        name: '&2Джастик Бобик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bobik-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZkNjgzZTI0NDM4MzE0ZWM1MDhjYzcyY2NhMDQ4ZDE0YWM4ZmE5YmFmOWRkZjg0ZDA0YzY1NzgzN2UwZmFkMCJ9fX0='
+        rarity: 2
+        shop: true
+      6:
+        title: '&cДжуси'
+        name: '&cДжуси'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.juice-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWEzYzgzODdmN2M2YjlkMjUxZmNjODY4Y2NlOWJlN2M4YjVmYWNkODY2YmZkZTZkY2FiYTRiNTBkMThlODkifX19'
+        rarity: 2
+        shop: true
+      7:
+        title: '&3Позер'
+        name: '&3Позер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.pozer-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODgxNDFmNTI5NmJkZDNlYjBmMzU3NWUzMzJhYjNjZjExY2FkYjI1NjI5NzEwMTU2MDMwYzNjMWIxNmUxNzhmZiJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&fАнонимус'
+        name: '&fАнонимус'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.anonimus-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NjYjU4ZDJmOTVkMTNiYmU0ZWI5Y2FmNGIyMjQ5OWJjNDc0NmJlNzE0NDA3N2ZjNDMxMDY5MGI4OTM3Mjc2MiJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&cАраб'
+        name: '&cАраб'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.arab-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGZjMzg5MGI2ZTJjMGZmN2E5ZThiZmE0M2UzOWU4NzNkMzMwMzI2NDNmY2IwN2M2M2VjNTUzODg3NmQ4ODUwZCJ9fX0='
+        rarity: 2
+        shop: true
+      10:
+        title: '&cШлёпа'
+        name: '&cШлёпа'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.floppy-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTY3MTkxMTMyYzVjYTVjMTRjZDZhMjZhOTA3OGMzYzQ2Nzc5YjEzYzljMWJlZWZiMjUxNWQyNzVlOGM1YmRkZiJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&9Краш'
+        name: '&9Краш'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.crash-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYyY2E5ZmNhNjg4NjJkN2IxOWZhOTAxY2NlODg5MzQyMWRhMjI0NjU3MmFlYzE1MzQ4ODczNzJkZGU0NWZiYyJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&bКрашиха'
+        name: '&bКрашиха'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.crashia-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdjZTExNGNiMWNmNTE1MjBmYjEzMmE2MmFjMjVkNjI2YmM0Y2QzNDc3NmIzZjllNmJhOGM3ZjVmYTczOGFkMiJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&aМилфхантер'
+        name: '&aМилфхантер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.milfh-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzg4OTMwZDZjMTM5NGJlNWE3YjRmNmJmODI2OTU2NmMxMjA3ZTYwNTViNWVmMjdkMDRjMTQ1YzUwMGRhMDE3OSJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&eМилфа'
+        name: '&eМилфа'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.milf-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE5ZDZhYjFmNTQyMzc5YzcyYmU5MjIzOWI0NWEyYWUzNWVmNTAxOTAwYjU1ZDY2M2M0NGNhZjYyZmI2ZjhiZSJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&c&lКлоун'
+        name: '&c&lКлоун'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.clown-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBhYmY4NjJjMjdhNDkzODQ2MDFmYTFmMDNlOTJmNzI5ZWFiZWIwNzBkMDkyMDg3ZTQ2MjhmMWY3Nzc4ZDI2MSJ9fX0='
+        rarity: 3
+        shop: true
+      21:
+        title: '&3&lСпортик'
+        name: '&3&lСпортик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sportik-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjY2MGQ2NWYwOTdlYTE0MjNiNDgwMmE3Y2U5Y2VlZjgxODEzMGFhYzNiNmZkODc4YWVmNzE2ZTQwMjkxYmFjYiJ9fX0='
+        rarity: 3
+        shop: true
+      16:
+        title: '&0Дед инсайд'
+        name: '&0Дед инсайд'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dedins-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDZhOWNjZDUxOThkZGMzYjljYmI5MDZkOTUzM2EzYzRhYTc1MjlmN2ZiNjhiYWVjYTllNzhkMWI0OTc2ZDQxYSJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&a&lСКАМЕР'
+        name: '&a&lСКАМЕР'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.scamer-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBmMTBlODU0MThlMzM0ZjgyNjczZWI0OTQwYjIwOGVjYWVlMGM5NWMyODc2ODVlOWVhZjI0NzUxYTMxNWJmYSJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&6&lSTONKS'
+        name: '&6&lSTONKS'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.stonks-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI3MGQyZDg3MDE3YTFjM2JkYzk5ZDczNzA4MjJkYmE2MWM3YjUxZTk3M2M5N2RkNDdmMDZjMDc4YjBlNTBjYSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&c&lzxc'
+        name: '&c&lzxc'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zxc-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTYzYjM4NzZhY2M4OThhNmYwZTgxYmZjMmQ2NTlkYzk4ZmNlYzBlYzcxYjk5NmVmMjg2NGVhNDk0ZjhiNjQ0ZiJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&2&lПепе'
+        name: '&2&lПепе'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.pep-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIxYjJkMWFmZTQzMTBjNGQ5ZGRkZjk2N2FkZmIxZjYyNjJhN2E1OGIwMDdmNjg0NWE0OGI4NTIxMGRkZWU5NCJ9fX0='
+        rarity: 4
+        shop: true
+  subkult:
+    name: "&9Субкультуры"
+    skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDY1YmE0NWMzMTkwNzg4NzE5ZDlmZWFhZDk5YzAxOGMyOTZiNmQ2NDJiMzcyODZlMmIzNzRmZmM2NjMzNmRlNyJ9fX0='
+    titles:
+      1:
+        title: '&7Хипстер'
+        name: '&7Хипстер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hipster-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ3ZDgxZTZlOGI5MmM2Mjk3MTE3Y2ViMzExOGI1ZTVmZGMzNTI3YWFjMzk4YzRjZDE4YzI2ZWFjYjkzOTNkZiJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Паркурист'
+        name: '&7Паркурист'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.parkur-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmIzYWUxMjFkMmY2ZDRiM2YyOWFiY2MyODQzZTk1YjMzY2VmYWRmOTZkN2FkMmRmMmUzZjExZDhmMTc0MGRlNiJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Рэпер'
+        name: '&7Рэпер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.reper-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDNkOWExYWJhNmIwZjQ5Yjc1MjU1MjNhNjYxZTRiMWRjNTEwNjI0MjZjZjZmMjBkMTEyMWI3OGIyNjhmZDgxZiJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Растаман'
+        name: '&7Растаман'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.rastam-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVkNjJiOWIwZjQxY2Q1Mzk5MjFlNWE3ZTYwZTI1NjRjNTBjNGEyMWNiZGZmNzI3NThmMGNmMGE5NTZhMDc2OSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&7Ванилька'
+        name: '&7Ванилька'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.vanil-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzNlYzE4YmI4M2M3MmFlYmQyMTQxMTc1ZTJhNTRjM2IyMTc5MzJjZGI0MTZkOTEyNjQzNWIwNzc3MmI1YjhiMyJ9fX0='
+        rarity: 1
+        shop: true
+      6:
+        title: '&cГангстер'
+        name: '&cГангстер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.gangsta-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTgxYWE3MWVjMTZhNWE4ZWZjYTNhNWM5MmRkZGExMjg1N2Q4ZjlhY2UxNWM2NGVlMjI0NTlkODI4NDg3OSJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&8Гот'
+        name: '&8Гот'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.got-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JiNGI0YTFlYTA5YjZhYTNjNmM0NWUyY2MxOTZiNzI3M2QxZDNhYjc3NGI0MTgyZDVkNzE3NTNjZDBhODczMCJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cСтиляга'
+        name: '&cСтиляга'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.stilga-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRkZmUwOGIwNDE1YjhkNDdkOWEzMmVjNzg1ZTYxYWQ1ZmJlNTAzZDI3MjkxNTdkOTIzYWY2MWRjYjViZjM0NiJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&cХакер'
+        name: '&cХакер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hacks-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlhZWRmNzNmNTRiN2RjYTdiYmNhZDRmY2MyYTZjYmZiOGYzYjcyZTY5Y2M3Yzc0MjhhYTc0NjdhNGZjNWIifX19'
+        rarity: 2
+        shop: true
+      10:
+        title: '&8Гопник'
+        name: '&8Гопник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.gopnek-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU2MzhjZGI1Y2U4MGIzODgwN2Q1MTAwNTgxYzAwZTM4OGY1ZTQ1ZWY4OWI2MjI2NWQzNzhiZDI5MGEzZjllNiJ9fX0='
+        rarity: 2
+        shop: true
+      11:
+        title: '&cХикикомори'
+        name: '&cХикикомори'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hikiko-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWM2ZjMyNTBjYzA2ZTg5MzhkMWM0ODQ5ODI1Yzk0MmZkMzY2Zjk2YmNiY2JjNmU4N2FhZjBlNzRhOTQxODRhMCJ9fX0='
+        rarity: 2
+        shop: true
+      12:
+        title: '&dПанк'
+        name: '&dПанк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.punk-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjIyZTI2NDk4MWVlNTZkYThiNjBiODUxNDM1ZDdmM2YzYzI2ODRiYjQ2OTVhMmQ1NGU4ZTgzOWFkZmNhZGJkMCJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&5Эмо'
+        name: '&5Эмо'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.emo-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE4NDMxMDk4ZDFlNDUwYzIzOTI4YTk0YTY1YTBkMGRiZWE5ZmQ0NGRkNGQ3OTA2ZDI4ODI1MDE1NThiNjZiZiJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&eГламуррр'
+        name: '&eГламуррр'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.glamurr-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ2ODQxNmQ3MGRmMjcwMjBmYTcyZTgyM2UwN2M2YTFiNGQ0MmM5ZTk5MjZjMWUxYjg3N2ZiNWY1MjUxNTU3NyJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&4Хулиган'
+        name: '&4Хулиган'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.hulgan-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFiMWUyZDdmNjc4N2Q2YTQ0NDM5NTllODk3OGZlMDgxNTM0ZjMzNjRjODY1MzljZjM2Yjk3OGNiNzZhZDkyMSJ9fX0='
+        rarity: 3
+        shop: true
+      16:
+        title: '&aФонкер'
+        name: '&aФонкер'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.fonker-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODgwMDg1Y2NiYmFlODQ3NDk1Mjc0ODc5ZDllNzQxMzRlNWEzNGIzNTU4ODc3ZjNlM2YyMDcyYTk5Zjg3ZjcyYSJ9fX0='
+        rarity: 3
+        shop: true
+      17:
+        title: '&d&lКиберпанк'
+        name: '&d&lКиберпанк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.cyberpunk-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTRkZDA1YjJmYmFmZjc0ZWZjZDhjNmNkZDNhMWJhNzBlNmYzMGUxYWI5OTFjY2FkMzEyZTMyODc4NjMzNDhjYyJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&8&lБДСМ'
+        name: '&8&lБДСМ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bdsm-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODUzODA1ODkyODk1OTFkMWZmOWVkZjFkZTZlNTA3ODJlNWQwNDNkYzQ5OGRlNjUwOTFhMGU5ZTc3YmE5ZTExNSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&e&lАнимешник'
+        name: '&e&lАнимешник'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.animesb-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDNjOWFmNTFmZTRlOWEzNzNmOTlhMzVkOWIwM2UyZTk4Y2Q5MDU2ZmE2YmZhYTkyZTE1YzgxYTYxZmYzMmI5OCJ9fX0='
+        rarity: 4
+        shop: true
+      20:
+        title: '&a&lФрик'
+        name: '&a&lФрик'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.frik-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDMzNzUwMzUyNzYzOWNhMjhmY2Q4ZTliMmQwMWUwMDdjODQyOGFkMTcwZDQxNGY4YzQ4MTRjMjMwZjExNDc5ZiJ9fX0='
+        rarity: 4
+        shop: true
+  brawl:
+    name: "&eBrawl Stars"
+    skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWViZTgwNWJjZTRlZWE5ZjM4ZDRmMDFiYjU0MjU5YzA1ODMxMzVhZGVkMGQxMGE3NGRjMGU0ZjViNDYwOGE1OCJ9fX0='
+    titles:
+      1:
+        title: '&7Шелли'
+        name: '&7Шелли'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.shelly-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWNjZGRiZTRjZTYwOTFkNmY1NTU2MjRkZjQyMWI5NzM5ODJhZjY2MTQ5ZjllZGM2MDk4N2UwMTg1MWRmNTE4YyJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Кольт'
+        name: '&7Кольт'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kolt-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNkMDFmZTNjOGE2Nzc3OWZjZDI1MzhhMjRhZjVkNTMwNDMxMmU4OWQ3ODgwYWMzOTFkMTk0YzRiNzdhYWExOCJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Джесси'
+        name: '&7Джесси'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.jessy-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3ZDNmYzFkNDRkMGIyMmU4ODcwZDg1ZDFjY2FkYmZjYjZiZTM0MWUwNDc3OWFlNTA2Y2VkZjgyM2FkMjRkOCJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&8Булл'
+        name: '&8Булл'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bull-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODlkMjE3OGE3ZDZkOWI3ZDA5YWRhNzMwNTczNzkyZjY4ZGM3NjdiZjYzNDBkNWU4YzdhMjczNGI5MGY3YmU4NSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&9Барли'
+        name: '&9Барли'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.barley-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGMyOWI2MDIxZDlhYWVmOTRiMWE1NDU3ZWE3ZTRmMDI4YjdiZjBmOGNkZWRkZGEwMjgxZTU5YTc5OTA1NTNjZCJ9fX0='
+        rarity: 2
+        shop: true
+      6:
+        title: '&2Роза'
+        name: '&2Роза'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.rose-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ4ZmZlNmM5YTYxMDY4NWY5ZmVhM2M3OGY2MzllMDRhN2FkYTk0ODk3ZWI1M2MwOTIzOWVmNmJlNGFiYzViOSJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&9Рико'
+        name: '&9Рико'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.rico-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4MmJjZWEyYjFjOTRlNzRjM2RmNGU4NGY5NjQzZTlkYmJhNzgyZGQ1ZmQxZGNiZWU2ZjU2ZmVjZTNmYmQ0NSJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cНита'
+        name: '&cНита'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nita-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQxZjllMjBkOWU4YTVkMWNlYjU4NTI2MmJjMGFjNzZjMzY2MTk5ZTYzYWYwZGJkNTBjMWQ0ODE1YzJlN2IyZSJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&cДинамайк'
+        name: '&cДинамайк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dinama-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI2ZjcxMjkwMDhhMDhiYzIyYTNmMGQyNWFkYmE1N2I5MzkxMDBiYmI1NjU3NDk2ZDA1YjlhY2U4OTExZjUifX19'
+        rarity: 2
+        shop: true
+      10:
+        title: '&5Фрэнк'
+        name: '&5Фрэнк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.frank-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBiMzExNzhjYmQ1NGZiY2I2ZWJlYTRkMDhkNzE1NDM1ZDJhYThkZTk4ZjI2OTUyODNkMTQ3YmQ5NmMwYzZlIn19fQ=='
+        rarity: 3
+        shop: true
+      11:
+        title: '&bЭдгар'
+        name: '&bЭдгар'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.edgar-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQyY2MxN2YyZDczOGE1ZjdmMWRiZDhiY2Y4Zjc4YzAwZDI2MWM4NDNjMzU4MjE4YzA2MzNjZGFiNWYyMDkzNiJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&dМортис'
+        name: '&dМортис'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.mortis-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThkYTJhOTBlYTQ5ZjVlYzUzZWRiZDIzMzliMTUzN2YxNzI0NDI2ZmM3NTY3MTczOTAzOTk2NzY3YmRiYTI2MCJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&eДжин'
+        name: '&eДжин'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.jinn-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYjE1NjhmZGYxMDViMjcwODIwMWQzNGExZDNhYmI1ODNhOWNjZjhjNzMxNThlZjM2ZWU0OWFiMzdlZTAxYSJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&bЛУ'
+        name: '&bЛУ'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.lou-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmJlY2VlNzQxMGQ5ZTc5OTE3Yjg0Mjg4NjUwMDc3MmRkZjI2NjNkZjY5MmUzYjZjMjUwNzY4OWFhMWMzNWM2OSJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&9&lЭЛЬ ПРИМО'
+        name: '&9&lЭЛЬ ПРИМО'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.elprimo-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTliZjY1ZTczYmRlYjQyNDA3ZDIyOGI3MTg0MDM3Yzc0OGFmYzVmNjE4NTYyMzJlMmU1YTc4MTQ5OWNlZTg0NiJ9fX0='
+        rarity: 4
+        shop: true
+      16:
+        title: '&2&lСпайк'
+        name: '&2&lСпайк'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.spike-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmYzNGQ3M2JlNTdiMTYxNDUwMzJmMmE1MDFlMzE2ODY1OTVjMTc1MmNjMmQ1YTcyNmU1OTNhOWE2YzQxODJhYiJ9fX0='
+        rarity: 4
+        shop: true
+      17:
+        title: '&8&lВорон'
+        name: '&8&lВорон'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.voron-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQwODM4MGYwMjYzOWU4MzdlYzk1ZWE4YmQzOTFiZTU5NmQ4M2FhYmU2NTgwZGRjNDJhNTY1OTgyMDMzMDE0ZiJ9fX0='
+        rarity: 4
+        shop: true
+      18:
+        title: '&5&lСэнди'
+        name: '&5&lСэнди'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.sandy-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzVlOWU4OWQ0ZGIzMGU3ZjFhMTJlMThiYjdmMjcyZGRhZjBmMzRiNDVkMjVhMjU3YjA0MDk0Mzg3ZGJlYjk2MSJ9fX0='
+        rarity: 4
+        shop: true
+      19:
+        title: '&a&lЛЕОНЧИК'
+        name: '&a&lЛЕОНЧИК'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.leon-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAwZTVlODZhZGRlNzYwODMxNGY3MGJjMzdiOTQ1OTg5NzExMjM4MGViYjFiMmM2OWVjZTVkODY1ZmM1MDY5NiJ9fX0='
+        rarity: 4
+        shop: true
+  gachii:
+    name: "&fGachi"
+    skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzVlMjRkODk1ZTY3MDhjZDk0YWNhZmM0OThmZjcxYjI1NjMxYmYzM2Q2MTQxYjZhOTIyNmZmMDlmNzg0ZWE4YSJ9fX0='
+    titles:
+      1:
+        title: '&7Full master'
+        name: '&7Full master'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.fmaster-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRlMGFlZWNhZTZkNGVlZTZmYTQwYTFmZGQ2MzQ2MzM1MzNiMTZjZmYyMTZmNDA5ZTc0MGQ3NGZlZDg3MGEwZCJ9fX0='
+        rarity: 1
+        shop: true
+      2:
+        title: '&7Yes sir'
+        name: '&7Yes sir'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.yessir-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNlNWFjMGEyZTMwZDQxODhiMTAzYWE4ZWQyOGQ1OTNhYmU5ZDlhMWQ2MDUyY2NjZTM4Y2I5MmU4ZDQwZTI4OSJ9fX0='
+        rarity: 1
+        shop: true
+      3:
+        title: '&7Niko-Niko'
+        name: '&7Niko-Niko'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nikoni-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVkZDlkMjM1ZmYyYjM0YWE2OGE0NDRlZjM4MmMxYTQ5YmI2NGViMTYzMzY1MTY0YzYzYWM2MGZhOTM3YWJhMyJ9fX0='
+        rarity: 1
+        shop: true
+      4:
+        title: '&7Big guy'
+        name: '&7Big guy'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bigguy-global'
+        price: 25
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UyZWMzNjIxYTRiODk2Yzc5NGI2YTFhNDIxNzlkYjFkYTQyMDQ2YjdkMzZiMTE1ZGZkOGNiODgzYWMzYTVlNSJ9fX0='
+        rarity: 1
+        shop: true
+      5:
+        title: '&cWee Wee'
+        name: '&cWee Wee'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.weewee-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZGMyZWZjZjFjNDMwMjZiMWVlMTFjZmJjMTQ4ZTJmODkwNTUzNjY2YjFiMjA5ZjVjZWUzMDdiMzUyZTRjNiJ9fX0='
+        rarity: 2
+        shop: true
+      6:
+        title: '&5Ladies first'
+        name: '&5Ladies first'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.lfirstd-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDc1ZDUwZDM3YzkwYzAyMDE0OTFjNzBlOTY2MDA2N2Q2MGE2OTFhMTJhZThmNjM2Y2YyOTk1NGYzOGFkNTViMCJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&cWOO'
+        name: '&cWOO'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.woo-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjllNWZiMzEzNTEwYmJiMGIyMmMzNTAwYjQyNWUzMGZjZTM1YmQ5NzE3N2FiOGQyZmRkNjE5NDZjY2NkNGJmMCJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&3VAN'
+        name: '&3VAN'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.van-global'
+        price: 75
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIzYTg2OThjYzY4NzFhY2YxNzZiZmJkZjdjOTMwMzA5YmJkNjcxYmMwYjgwZTIxMzM2YjM0ZDIwZTY1NTg3MyJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&4Wrong door'
+        name: '&4Wrong door'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.wdoor-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQwMDU2NTdlZTAyYjM1YTM3OTdjZWQyMjM1OWM3ZDRiZWEwYjY1ZjdmZTk5ZTQ5YzFlNzRlMzU5Y2NmM2U3NCJ9fX0='
+        rarity: 3
+        shop: true
+      10:
+        title: '&a300$'
+        name: '&a300$'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.three-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4OWNmY2JhY2JlNTk4ZThhMWNkODYxMGI0OWZjYjYyNjQ0ZThjYmE5ZDQ5MTFkMTIxMTM0NTA2ZDhlYTFiNyJ9fX0='
+        rarity: 3
+        shop: true
+      11:
+        title: '&eAAAAAAAH'
+        name: '&eAAAAAAAH'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.aaah-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU4Njg1MjlmYmY0YmU2MjkzNzEyNzViMTEzOGRhYjkyOTU3NjAyMTcxNmVlNzM3ZGIxMjYzNGFhMTI1YWYzIn19fQ=='
+        rarity: 3
+        shop: true
+      12:
+        title: '&dLike men'
+        name: '&dLike men'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.likemen-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmEzZDNiM2Q2NTVkNGZlOGZiYTdjMWM0ZWE3OTlmYzZiZDJhZWFhMzA2MmJlNjRkZDk2OTcyMzdlNDllNWYxNCJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&6&lDungeonMaster'
+        name: '&6&lDungeonMaster'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.dmast-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE3OWFlNzlkMGNjZmE0MGNmMWQwMDczNjkwY2MzNjMwNjUzYjA3ZGUyYTA5ZDhlOTRlYjU4NTM4N2E2YjBkMiJ9fX0='
+        rarity: 4
+        shop: true
+      14:
+        title: '&c&lBoss of Gym'
+        name: '&c&lBoss of Gym'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bossgym-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjRjODUxOGY4NzYwMzM2MThjZGRkN2I4ZWZhOTlmMjk0YmUyNjA5Y2Y5OTU2ODczYjkxZGRlODc2ZTg1MzJjIn19fQ=='
+        rarity: 4
+        shop: true
+      15:
+        title: '&b&lBilly'
+        name: '&b&lBilly'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.billyg-global'
+        price: 400
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmQ5NWIzZjhkMWEyMTc4YTAyMDU0MTMyZDE5NmEwNTQxM2UyMDQwNjM1MDhiNWQxZGFhZjlhMmVlYTI2YjcwNyJ9fX0='
+        rarity: 4
+        shop: true
+      16:
+        title: '&9&lBoy next door'
+        name: '&9&lBoy next door'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bnd-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWMzNzBiYThlNDc1MjhiOTE5MTNjMjZhZDBkNWNlZjg0Y2FkMTZkMmQ5MTAxZmMxMGQ3MTIyYmYzNGEzMWZjZiJ9fX0='
+        rarity: 4
+        shop: true
+  users:
+    name: "&cПредложенные игроками &9(из VK)"
+    skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWI3NmI0ZWU5ODg1NzIyOTdjYmQ4NzQ2ODNiZWU5NmFlM2M1NWNlOTRjMDA0ZTUxYWRjODJjZWUxNmNkMGIwYyJ9fX0='
+    titles:
+      1:
+        title: '&5Зая'
+        name: '&5Зая &f(От игрока 4elyl)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zaya-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWIzYTdhYTY5Y2RiNDEyN2Q1NWExYjQ3NmRmNzQ1MGYwMzJiYWQ3YzE1OWNjOTdjYzllNjVlMDIzMjQ5NWU0ZCJ9fX0='
+        rarity: 2
+        shop: true
+      2:
+        title: '&cМисс Вселенная'
+        name: '&cМисс Вселенная &f(От игрока borshichok)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.msuniverse-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdkOWIyNzQyY2U3ODUxMDcyOWFhMmRhNDVjYzljZWQ1ZDg1ZTdhZmQxODRlYTcwNTE3NzFiN2YwZjkxYzU3ZSJ9fX0='
+        rarity: 2
+        shop: true
+      3:
+        title: '&3Вафелька'
+        name: '&3Вафелька &f(От игрока Akami_bl)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.waffle-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzU4NTQ5OTA2NDg0MWM5NzA5NWExYjA1N2YzYmViMzU5Zjk3ZGRmN2ZmYWYyYWZjMzE4MTVlODg4OTcxOTk5MyJ9fX0='
+        rarity: 2
+        shop: true
+      4:
+        title: '&2Плов'
+        name: '&2Плов &f(От игрока chugun32)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.plov-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNhZDQ5NjRmMDE3ZTQxMjA2ZmNlNjU4YmNhZmExMWEzYzhkMzgxMTkyZWJmNDQwMDdmNDA0MzE4ZTc5YzkwMyJ9fX0='
+        rarity: 2
+        shop: true
+      5:
+        title: '&5Дамский угодник'
+        name: '&5Дамский угодник &f(От игрока Leon_333ZsZ)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.womenugodnik-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg5MzM0MjQ0NjVlMDk2MWExNGE2MTExZTRmMTAyNTU1NmU2ODMwMTZkYWEwMWYxMTljZmNiMzdiMzcxMzcxIn19fQ=='
+        rarity: 2
+        shop: true
+      6:
+        title: '&cНагетс'
+        name: '&cНагетс &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.nagets-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFlYzQ1Y2VmNzBlODQ2ZmY0OGVhMTc0YjYwZGM2YWQyZTJhYjdhN2NjZjdlZmYzMmU5MTRjNTNkNWYzZmM4NyJ9fX0='
+        rarity: 2
+        shop: true
+      7:
+        title: '&aTo be continued'
+        name: '&aTo be continued &f(От игрока Zerti_123)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.tobecoun-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2JiYzA2YThkNmIxNDkyZTQwZjBlN2MzYjYzMmI2ZmQ4ZTY2ZGM0NWMxNTIzNDk5MGNhYTU0MTBhYzNhYzNmZCJ9fX0='
+        rarity: 2
+        shop: true
+      8:
+        title: '&cАуууу'
+        name: '&cАуууу &f(От игрока Zerti_123)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.auuuu-global'
+        price: 75
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODgxNDFmNTI5NmJkZDNlYjBmMzU3NWUzMzJhYjNjZjExY2FkYjI1NjI5NzEwMTU2MDMwYzNjMWIxNmUxNzhmZiJ9fX0='
+        rarity: 2
+        shop: true
+      9:
+        title: '&eМамин молодец'
+        name: '&eМамин молодец &f(От игрока D1K1U_1ta4I)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.momolodec-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjIxNWM3MDM0NDIxNmE1ZTJiYzBkOTI1NDA2MWU0NDI1MWRhMjMyYWM2ZTNmY2U0MDNlZmFkMDkzOTc5MDEzMCJ9fX0='
+        rarity: 3
+        shop: true
+      10:
+        title: '&5Сладкая Булочка'
+        name: '&5Сладкая Булочка &f(От игрока Akio_Morri)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bulka-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA3MmEzZTNjZWVkYjY4ZGQ3NDNjN2YwMjJlNTRjMzhmOGRiNGQ2MjY4N2NjZTA3YTI0Y2IyOTQ1OGE1ZjI4OSJ9fX0='
+        rarity: 3
+        shop: true
+      11:
+        title: '&cразбаньте нафиг'
+        name: '&cразбаньте нафиг &f(От игрока 7ronin7)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.unban-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTEyMjE0OGQ3OWZmODVkNDFjZmQyNTk1NjUxZWVkNjNkMTg1MGFlMmIwN2ZjNTRiYzBhYzY4ZjU5ZjQ3OWYxNiJ9fX0='
+        rarity: 3
+        shop: true
+      12:
+        title: '&6Кыскыскыс'
+        name: '&6Кыскыскыс &f(От игрока SunHack)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.ksksks-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUwMmRlMzU0OTExZGVjMmVmODJhYzgxYTg3ZjM3MDJhOTQ0MTI3ZGNjNGZiOTM5N2FlYWUxMjU4MTcxMDJlYSJ9fX0='
+        rarity: 3
+        shop: true
+      13:
+        title: '&8&lДепресняк'
+        name: '&8&lДепресняк &f(От игрока Rolaren)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.depres-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBkMGM3MzQ0YTVhNWU2MzgxNmIyNWUyYjdkMjgwNGU4MTY4Mzg5ZmE2NTJhMDRlOWMwMWRiZmEwMzdmNDBjZSJ9fX0='
+        rarity: 3
+        shop: true
+      14:
+        title: '&aПОН'
+        name: '&aПОН &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.pon-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjZmE3ZmJiYmU3ZjZhNzVkZThlZGY2YjQwYzFiY2UwZDE3OThkY2E5NzI2ZGE3ZjE4MTcyNDRjNDIwMzY0YyJ9fX0='
+        rarity: 3
+        shop: true
+      15:
+        title: '&3Акакиш'
+        name: '&3Акакиш &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.akakish-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmUzNTM0OWYzNjk1YWM4MGQxYjdmMzE1MDJiY2JlNTgwNjNkNTQzMDY1NWE3OGZjM2Q1MDNhYzg1NWIyZWM0NCJ9fX0='
+        rarity: 3
+        shop: true
+      16:
+        title: '&4HELP &cme...'
+        name: '&4HELP &cme... &f(От игрока 4elyl)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.helpme-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2MzOTU3OTBjYTMyY2NkNDgwNDY0YWVmOGIzYzgyNjczZWM3NWRlNjc5Y2M3N2IyMmYyZjFjMjIzN2EwMjVhNCJ9fX0='
+        rarity: 3
+        shop: true
+      17:
+        title: '&dВинкс'
+        name: '&dВинкс &f(От игрока D1K1U_1ta4I)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.winks-global'
+        price: 150
+        skull: 'e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWIyNjlhMDNhMjUzN2UyZWEzMTZkYzM2ZjI2OGQ1YmY4MmNlZWJkY2ZmNmZiMWM5YjA4NzAxMjQzY2FkNWViYiJ9fX0='
+        rarity: 3
+        shop: true
+      18:
+        title: '&dmommy'
+        name: '&dmommy &f(От игрока Tatzumi_)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.mommy-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDNiOGFmZTgyYTc2YmUwNTRjZDdjZDhhMDA2ZTE3NWFmYzk2ODNjOTBiMGM3MDA5Mjc2NTg3NmY1MmY1MzZhNyJ9fX0='
+        rarity: 3
+        shop: true
+      19:
+        title: '&aКто там?'
+        name: '&aКто там? &f(От игрока Zerti_123)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.whothere-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFmZDg3YThjZTU2MWM0ZGQ1YzZhMjUwMjM5N2RhNWEwYTc3MzIxYzdkYmI4M2JmODE5MTk0OTQ4OWViNjM0NCJ9fX0='
+        rarity: 3
+        shop: true
+      20:
+        title: '&8&lТёмный Маг'
+        name: '&8&lТёмный Маг &f(От игрока Marmadius)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.blackwiz-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5OGI4ZmZhNjIwZmFiYmUyZDI2MzlhNzNjZjA2NTdjODRlYjUxZmE0OTZlNGU2Mzk0OWI3YjNhOTJkMzllIn19fQ=='
+        rarity: 3
+        shop: true
+      21:
+        title: '&6UwU'
+        name: '&6UwU &f(От игрока alex20300)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.uwu-global'
+        price: 150
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY3ZTZjMDc5ZWZhNjljYjNhMjNkZDNiMTQ3NjQzYzdjYjVlNWM5MTI5Yjc0YWYwY2FiNDdiMDRmMzU1YSJ9fX0='
+        rarity: 3
+        shop: true
+      22:
+        title: '&b&lЕгор'
+        name: '&b&lЕгор &f(От создателя notikj)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.egor-global'
+        price: 777
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI5ZmI5ZjU5M2I2YWU1MzNkZmE4Y2U3OTYxNWZjYzM1ODk0YTQyY2JiNDFkZTU5OGQ2OTQ3NjczNTJmZSJ9fX0='
+        rarity: 4
+        shop: true
+      23:
+        title: '&6&lКапибара'
+        name: '&6&lКапибара &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.kapibara-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzAyZDkzZjkxNTUzN2UxYWM5NGI0ZDlmYTVmNWZiM2YyYzA0NzJjNDYyZmY1OTNjNDc2MGRiMWMyYWRiMGQyMiJ9fX0='
+        rarity: 4
+        shop: true
+      24:
+        title: '&f&lNice Ass'
+        name: '&f&lNice Ass &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.niceass-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjU0MWQxZTdhOTQxNzdlNDk1ZjdiZmNhZGY1NDEzMmZlZDYwODAyNjE1MWQwMDQ5ODczM2MwMjk1YjYxMzI4ZiJ9fX0='
+        rarity: 4
+        shop: true
+      25:
+        title: '&2&lВолосатый Бобр'
+        name: '&2&lВолосатый Бобр &f(От игрока SunHack)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.bobrvolos-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjdkMjg2MTFmMjg0ZTBjZDM5NjA4MGM3YzI0MDU1YmYwMDdlYjlkMGRlMDRmNzExNjNhOTU2ZDA2NTNiYzUzZSJ9fX0='
+        rarity: 4
+        shop: true
+      26:
+        title: '&a&lОлд'
+        name: '&a&lОлд &f(От игрока ShkilD)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.old-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWVjMDYwZGU1OGZhMjk1MGIwMGNkNTQ1N2U5Y2I0ZTI3OTYzMjFkOWIwNjdlNWIzMjI1MDA3NmNjNzFhZGIwOCJ9fX0='
+        rarity: 4
+        shop: true
+      27:
+        title: '&d&l>w<'
+        name: '&d&l>w< &f(От игрока dinufo0_)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.zwz-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFiNTQwNzE3YmRkZWRlYTU4YmNhZGI2M2QxOTUxYTMxMTJlNGViNWNiZWE1MTI4YWI1NmNlM2I5MjQ1YmI2ZiJ9fX0='
+        rarity: 4
+        shop: true
+      28:
+        title: '&e&lПельмешка'
+        name: '&e&lПельмешка &f(От игрока BobrPelmen)'
+        permission: 'moontitles.alls'
+        global-permission: 'moontitles.pelmeska-global'
+        price: 400
+        skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWFmMTVjZTMwODVhZmY3ZmNhYzI2MmM0MjI2MWIzYTU4NDEzZmI4ODFkYWY0ZjUwYTBiMmVhMTVmMGM0YjM2YiJ9fX0='
+        rarity: 4
+        shop: true

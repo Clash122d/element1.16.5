@@ -1,0 +1,179 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package de.Keyle.MyPet.compat.v1_19_R2.entity.types;
+
+import net.minecraft.network.syncher.DataWatcher;
+import net.minecraft.network.syncher.DataWatcherRegistry;
+import de.Keyle.MyPet.api.entity.types.MyLlama;
+import net.minecraft.world.level.block.BlockCarpet;
+import net.minecraft.world.level.block.Block;
+import de.Keyle.MyPet.api.Configuration;
+import java.lang.reflect.InvocationTargetException;
+import de.Keyle.MyPet.compat.v1_19_R2.CompatManager;
+import net.minecraft.world.entity.EntityLiving;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.item.EntityItem;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+import org.bukkit.craftbukkit.v1_19_R2.inventory.CraftItemStack;
+import net.minecraft.tags.TagsItem;
+import net.minecraft.world.EnumInteractionResult;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.EnumHand;
+import net.minecraft.world.entity.player.EntityHuman;
+import de.Keyle.MyPet.api.entity.MyPet;
+import net.minecraft.world.level.World;
+import java.util.UUID;
+import java.util.Optional;
+import net.minecraft.network.syncher.DataWatcherObject;
+import de.Keyle.MyPet.api.entity.EntitySize;
+import de.Keyle.MyPet.compat.v1_19_R2.entity.EntityMyPet;
+
+@EntitySize(width = 0.9f, height = 1.87f)
+public class EntityMyLlama extends EntityMyPet
+{
+    private static final DataWatcherObject<Boolean> AGE_WATCHER;
+    private static final DataWatcherObject<Byte> SADDLE_CHEST_WATCHER;
+    private static final DataWatcherObject<Optional<UUID>> OWNER_WATCHER;
+    private static final DataWatcherObject<Boolean> CHEST_WATCHER;
+    private static final DataWatcherObject<Integer> STRENGTH_WATCHER;
+    private static final DataWatcherObject<Integer> COLOR_WATCHER;
+    private static final DataWatcherObject<Integer> VARIANT_WATCHER;
+    
+    public EntityMyLlama(final World world, final MyPet myPet) {
+        super(world, myPet);
+    }
+    
+    @Override
+    protected String getMyPetDeathSound() {
+        return "entity.llama.death";
+    }
+    
+    @Override
+    protected String getHurtSound() {
+        return "entity.llama.hurt";
+    }
+    
+    @Override
+    protected String getLivingSound() {
+        return "entity.llama.ambient";
+    }
+    
+    @Override
+    public EnumInteractionResult handlePlayerInteraction(final EntityHuman entityhuman, final EnumHand enumhand, final ItemStack itemStack) {
+        if (super.handlePlayerInteraction(entityhuman, enumhand, itemStack).a()) {
+            return EnumInteractionResult.b;
+        }
+        if (itemStack != null && this.canUseItem()) {
+            if (itemStack.a(TagsItem.f) && !this.getMyPet().hasDecor() && this.getOwner().getPlayer().isSneaking() && this.canEquip()) {
+                this.getMyPet().setDecor(CraftItemStack.asBukkitCopy(itemStack));
+                if (itemStack != ItemStack.b && !entityhuman.fF().d) {
+                    itemStack.h(1);
+                    if (itemStack.K() <= 0) {
+                        entityhuman.fE().a(entityhuman.fE().k, ItemStack.b);
+                    }
+                }
+                return EnumInteractionResult.b;
+            }
+            if (itemStack.c() == Blocks.cl.l() && this.getOwner().getPlayer().isSneaking() && !this.getMyPet().hasChest() && !this.getMyPet().isBaby() && this.canEquip()) {
+                this.getMyPet().setChest(CraftItemStack.asBukkitCopy(itemStack));
+                if (itemStack != ItemStack.b && !entityhuman.fF().d) {
+                    itemStack.h(1);
+                    if (itemStack.K() <= 0) {
+                        entityhuman.fE().a(entityhuman.fE().k, ItemStack.b);
+                    }
+                }
+                return EnumInteractionResult.b;
+            }
+            if (itemStack.c() == Items.qF && this.getOwner().getPlayer().isSneaking() && this.canEquip()) {
+                if (this.getMyPet().hasChest()) {
+                    final EntityItem entityitem = new EntityItem(this.s, this.dk(), this.dm() + 1.0, this.dq(), CraftItemStack.asNMSCopy(this.getMyPet().getChest()));
+                    entityitem.ap = 10;
+                    entityitem.f(entityitem.di().b(0.0, (double)(this.R.i() * 0.05f), 0.0));
+                    this.s.b((Entity)entityitem);
+                }
+                if (this.getMyPet().hasDecor()) {
+                    final EntityItem entityitem = new EntityItem(this.s, this.dk(), this.dm() + 1.0, this.dq(), CraftItemStack.asNMSCopy(this.getMyPet().getDecor()));
+                    entityitem.ap = 10;
+                    entityitem.f(entityitem.di().b(0.0, (double)(this.R.i() * 0.05f), 0.0));
+                    this.s.b((Entity)entityitem);
+                }
+                this.makeSound("entity.sheep.shear", 1.0f, 1.0f);
+                this.getMyPet().setChest(null);
+                this.getMyPet().setDecor(null);
+                if (itemStack != ItemStack.b && !entityhuman.fF().d) {
+                    try {
+                        itemStack.a(1, (EntityLiving)entityhuman, entityhuman1 -> entityhuman1.d(enumhand));
+                    }
+                    catch (final Error e) {
+                        itemStack.a(1, (EntityLiving)entityhuman, entityhuman1 -> {
+                            try {
+                                CompatManager.ENTITY_LIVING_broadcastItemBreak.invoke(entityhuman1, enumhand);
+                            }
+                            catch (final IllegalAccessException | InvocationTargetException ex) {
+                                ex.printStackTrace();
+                            }
+                            return;
+                        });
+                    }
+                }
+                return EnumInteractionResult.b;
+            }
+            if (Configuration.MyPet.Llama.GROW_UP_ITEM.compare(itemStack) && this.getMyPet().isBaby() && this.getOwner().getPlayer().isSneaking()) {
+                if (itemStack != ItemStack.b && !entityhuman.fF().d) {
+                    itemStack.h(1);
+                    if (itemStack.K() <= 0) {
+                        entityhuman.fE().a(entityhuman.fE().k, ItemStack.b);
+                    }
+                }
+                this.getMyPet().setBaby(false);
+                return EnumInteractionResult.b;
+            }
+        }
+        return EnumInteractionResult.d;
+    }
+    
+    protected void a_() {
+        super.a_();
+        this.al().a((DataWatcherObject)EntityMyLlama.AGE_WATCHER, (Object)false);
+        this.al().a((DataWatcherObject)EntityMyLlama.SADDLE_CHEST_WATCHER, (Object)0);
+        this.al().a((DataWatcherObject)EntityMyLlama.OWNER_WATCHER, (Object)Optional.empty());
+        this.al().a((DataWatcherObject)EntityMyLlama.CHEST_WATCHER, (Object)false);
+        this.al().a((DataWatcherObject)EntityMyLlama.STRENGTH_WATCHER, (Object)0);
+        this.al().a((DataWatcherObject)EntityMyLlama.COLOR_WATCHER, (Object)0);
+        this.al().a((DataWatcherObject)EntityMyLlama.VARIANT_WATCHER, (Object)0);
+    }
+    
+    @Override
+    public void updateVisuals() {
+        this.al().b((DataWatcherObject)EntityMyLlama.CHEST_WATCHER, (Object)this.getMyPet().hasChest());
+        this.al().b((DataWatcherObject)EntityMyLlama.AGE_WATCHER, (Object)this.getMyPet().isBaby());
+        if (this.getMyPet().hasDecor()) {
+            final ItemStack is = CraftItemStack.asNMSCopy(this.getMyPet().getDecor());
+            final Block block = Block.a(is.c());
+            final int color = (block instanceof BlockCarpet) ? ((BlockCarpet)block).b().a() : 0;
+            this.al().b((DataWatcherObject)EntityMyLlama.COLOR_WATCHER, (Object)color);
+        }
+        else {
+            this.al().b((DataWatcherObject)EntityMyLlama.COLOR_WATCHER, (Object)(-1));
+        }
+        this.al().b((DataWatcherObject)EntityMyLlama.VARIANT_WATCHER, (Object)this.getMyPet().getVariant());
+    }
+    
+    @Override
+    public MyLlama getMyPet() {
+        return (MyLlama)this.myPet;
+    }
+    
+    static {
+        AGE_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.j);
+        SADDLE_CHEST_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.a);
+        OWNER_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.p);
+        CHEST_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.j);
+        STRENGTH_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.b);
+        COLOR_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.b);
+        VARIANT_WATCHER = DataWatcher.a((Class)EntityMyLlama.class, DataWatcherRegistry.b);
+    }
+}

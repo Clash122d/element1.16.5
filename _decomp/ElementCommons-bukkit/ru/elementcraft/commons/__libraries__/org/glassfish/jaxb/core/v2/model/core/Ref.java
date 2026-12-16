@@ -1,0 +1,46 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.glassfish.jaxb.core.v2.model.core;
+
+import ru.elementcraft.commons.__libraries__.org.glassfish.jaxb.core.v2.model.nav.Navigator;
+import ru.elementcraft.commons.__libraries__.org.glassfish.jaxb.core.v2.model.annotation.AnnotationReader;
+import ru.elementcraft.commons.__libraries__.jakarta.xml.bind.annotation.XmlList;
+import ru.elementcraft.commons.__libraries__.jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
+import ru.elementcraft.commons.__libraries__.org.glassfish.jaxb.core.v2.model.impl.ModelBuilderI;
+
+public final class Ref<T, C>
+{
+    public final T type;
+    public final Adapter<T, C> adapter;
+    public final boolean valueList;
+    
+    public Ref(final T type) {
+        this(type, null, false);
+    }
+    
+    public Ref(T type, final Adapter<T, C> adapter, final boolean valueList) {
+        this.adapter = adapter;
+        if (adapter != null) {
+            type = adapter.defaultType;
+        }
+        this.type = type;
+        this.valueList = valueList;
+    }
+    
+    public Ref(final ModelBuilderI<T, C, ?, ?> builder, final T type, final XmlJavaTypeAdapter xjta, final XmlList xl) {
+        this((AnnotationReader<Object, C, ?, ?>)builder.getReader(), (Navigator<Object, C, ?, ?>)builder.getNavigator(), type, xjta, xl);
+    }
+    
+    public Ref(final AnnotationReader<T, C, ?, ?> reader, final Navigator<T, C, ?, ?> nav, T type, final XmlJavaTypeAdapter xjta, final XmlList xl) {
+        Adapter<T, C> adapter = null;
+        if (xjta != null) {
+            adapter = new Adapter<T, C>(xjta, reader, nav);
+            type = adapter.defaultType;
+        }
+        this.type = type;
+        this.adapter = adapter;
+        this.valueList = (xl != null);
+    }
+}

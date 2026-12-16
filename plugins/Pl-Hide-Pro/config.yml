@@ -1,0 +1,145 @@
+# 
+# https://github.com/Nononitas/Plugin-Hide-Pro/wiki
+version: 11
+debug: false
+op-protection: true
+allowed-operators:
+- notikj
+op-message: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+unauthorized-operator-kick-message: '&cYou are not allowed to be an operator'
+/pl-message: 'Plugins (4): &aElementCraftMagic&f, &aElementCraftAddonsMagic&f, &aElementCraftGeneral&f, &aElementCraftAntiCheat'
+f3-server-brand: '&fElementCraft'
+replace-f3-server-brand: true
+update-notify: true
+bungee-mode: false
+ip: 127.0.0.1
+port: 1550
+groups:
+  default:
+    commands:
+    - spartan
+    - AdvancedBan
+    - antids
+    - btc
+    - ChatTime
+    - chatty
+    - Citizens
+    - CombatTagPlus
+    - CommandNPC
+    - npc
+    - CustomDeathMessages
+    - cdm
+    - CustomJoinItems
+    - cji
+    - deluxemenus
+    - deluxemenu
+    - DonatorJoinPlus
+    - djp
+    - HideStream
+    - hs
+    - Istack
+    - km
+    - killermoney
+    - lp
+    - luckperms
+    - MessageAnnouncer
+    - msa
+    - mfm
+    - mv
+    - mycmd
+    - emptycommand
+    - mycommand
+    - plhide
+    - PlugMan
+    - SAML
+    - TAB
+    - UltimateAutoRestart
+    - uar
+    - wgex
+    - projectkorra
+    - bending
+    - bend
+    - tla
+    - mtla
+    - korra
+    - pk
+    - b board
+    - b ch
+    - b jedcore
+    - b display
+    - b d
+    - b dis
+    - b invincible
+    - b i
+    - b inv
+    - b permaremove
+    - b permremove
+    - b pr
+    - b premove
+    - b r
+    - b reload
+    - b stats
+    - b statistics
+    - b v
+    - b version
+    - b add
+    - b a
+    - b check
+    - b chk
+    - b debug
+    - b de
+    - b p
+    - b preset
+    - b pre
+    - b set
+    - b presets
+    - b remove
+    - b rm
+    - b help
+    - b h
+    - addlore
+    - moonclan
+    - playtimetop
+    - timeplayedtop
+    - ptt
+    - points
+    - playerpoints
+    - p
+    - vulcan
+    - AntiNetherRoof
+    - ah about
+    - call
+    tabcomplete:
+    - buyer
+    - call
+    - b
+    - donate
+    - sethome
+    - home
+    - tpa
+    - tpaccept
+    - warp
+    - kits
+    - m
+    - rtp
+    - bal
+    - baltop
+    - ah
+    - menu
+    - duel
+    - skin
+    - ignore
+    - donate
+    - rules
+    - help
+    - ec
+    priority: 0
+    blocked-command-message: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+    inherited-groups:
+    - exampleGroup
+  Test:
+    commands: []
+    tabcomplete: []
+    priority: 1
+    blocked-command-message: '&b&l[⚠] &fНеизвестная команда. Напишите /help, чтобы узнать команды сервера!'
+    inherited-groups: []

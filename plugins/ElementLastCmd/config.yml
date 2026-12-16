@@ -1,0 +1,24 @@
+mariadb:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_lastcmd
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+groups:
+  thx_prch_gift:
+    commands:
+    - dm open thank_pruch_gift %player%
+  thx_prch_none:
+    commands:
+    - dm open thank_pruch_none %player%
+  thank_for_bug:
+    commands:
+    - dm open thank_for_bug %player%
+execute:
+  commands:
+  - sync console all elementlastcmd sync
+  delay: 3
+max-command-time: 604800000

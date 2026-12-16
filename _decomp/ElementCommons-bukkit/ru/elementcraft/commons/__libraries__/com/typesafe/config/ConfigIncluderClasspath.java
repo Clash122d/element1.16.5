@@ -1,0 +1,10 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.com.typesafe.config;
+
+public interface ConfigIncluderClasspath
+{
+    ConfigObject includeResources(final ConfigIncludeContext p0, final String p1);
+}

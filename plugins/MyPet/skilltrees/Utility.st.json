@@ -1,0 +1,96 @@
+{
+  "ID": "Utility",
+  "Order": 1,
+  "Name": "Утилитар",
+  "Icon": {
+    "Material": "trapped_chest"
+  },
+  "Description": [
+    "- <yellow><bold>Инвентарь",
+    "- <green><bold>Больше Здоровья",
+    "- <yellow><bold>Подбирание предметов",
+    "- <red><bold>Отравление"
+  ],
+  "MobTypes": [
+    "*"
+  ],
+  "Skills": {
+    "Backpack": {
+      "Upgrades": {
+        "1": {
+          "rows": "+1",
+          "drop": true
+        },
+        "10": {
+          "rows": "+1",
+          "drop": false
+        },
+        "20": {
+          "rows": "+1",
+          "drop": false
+        },
+        "30": {
+          "rows": "+1",
+          "drop": false
+        },
+        "40": {
+          "rows": "+2",
+          "drop": false
+        }
+      }
+    },
+    "Behavior": {
+      "Upgrades": {
+        "13": {
+          "Aggro": false,
+          "Duel": true,
+          "Farm": false,
+          "Friend": false,
+          "Raid": false
+        }
+      }
+    },
+    "Damage": {
+      "Upgrades": {
+        "%3>1": {
+          "Damage": "+0.125"
+        }
+      }
+    },
+    "Heal": {
+      "Upgrades": {
+        "10": {
+          "Health": "+4",
+          "Timer": "+35"
+        }
+      }
+    },
+    "Life": {
+      "Upgrades": {
+        "%1>1": {
+          "Health": "+0.25"
+        }
+      }
+    },
+    "Pickup": {
+      "Upgrades": {
+        "7": {
+          "Range": "+1",
+          "Exp": true
+        },
+        "22": {
+          "Range": "+1",
+          "Exp": true
+        }
+      }
+    },
+    "Poison": {
+      "Upgrades": {
+        "30": {
+          "Duration": "+3",
+          "Chance": "+15"
+        }
+      }
+    }
+  }
+}

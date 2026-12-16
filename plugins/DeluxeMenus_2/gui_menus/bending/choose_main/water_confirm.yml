@@ -1,0 +1,66 @@
+menu_title: '&f&l▸ &f&l&nВЫБОР СТИХИИ ВОДЫ'
+size: 44
+items:
+  "confirm2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTc5YTVjOTVlZTE3YWJmZWY0NWM4ZGMyMjQxODk5NjQ5NDRkNTYwZjE5YTQ0ZjE5ZjhhNDZhZWYzZmVlNDc1NiJ9fX0=
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&lПОДТВЕРДИТЬ"
+    lore:
+        - " "
+        - " &fПодтвердить выбор стихии &9Воды  "
+        - " "
+    left_click_commands:
+      - '[openguimenu] b'
+      - '[player] b choose water'
+  "cancel2":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0=
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&lОТМЕНИТЬ"
+    lore:
+        - " "
+        - " &fОтменить выбор стихии &9Воды  "
+        - " "
+    left_click_commands:
+      - '[openguimenu] choose_menu'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 44
+        - 43
+        - 35
+        - 27
+        - 37
+        - 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 2-6
+        - 38-42
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "

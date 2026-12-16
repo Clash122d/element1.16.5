@@ -1,0 +1,100 @@
+messages:
+  exchange:
+    no-exp: "§8[§bОбменник опыта§8] §fУ вас недостаточно опыта для обмена"
+    no-glass-bottle: "§8[§bОбменник опыта§8] §fНеобходима пустая бутылочка в инвентаре"
+
+sounds:
+  trade-one: entity.experience_orb.pickup
+  trade-all: entity.player.levelup
+
+menu:
+  size: 45
+  title: "§f§l▸ §f§l§nОБМЕННИК ОПЫТА"
+  content:
+    item-1:
+      menu-slot: 36
+      material: 'GRAY_STAINED_GLASS_PANE'
+      display-name: "§c⋘ Закрыть меню"
+      close-button: true
+
+    item-2:
+      menu-slot: 8
+      material: 'LIGHT_BLUE_STAINED_GLASS_PANE'
+      display-name: "§f"
+      lore:
+      - '§f'
+
+    back-ground-item-1:
+      menu-slots:
+        - '2-6'
+        - '18-18'
+        - '38-42'
+      material: 'LIGHT_BLUE_STAINED_GLASS_PANE'
+      display-name: "§f"
+
+    back-ground-item-2:
+      menu-slots:
+        - '0-1'
+        - '7-7'
+        - '9-9'
+        - '17-17'
+        - '44-44'
+        - '26-27'
+        - '35-35'
+        - '37-37'
+        - '43-43'
+      material: 'LIGHT_BLUE_STAINED_GLASS_PANE'
+      display-name: "§f"
+
+experience-bottles:
+  default:
+    menu-slot: 19
+    exp: 11
+    menu-lore: |
+      §fДля обмена требуется §e11 §fопыта
+      §fУ вас опыта: §e%your-exp%
+      §f
+      §e▶ ЛКМ: §fобменять опыт
+      §e▶ ШИФТ + ЛКМ: §fобменять весь опыт
+      §f
+      §fДля обмена, нужна пустая §eбутылочка опыта!
+
+
+  lvl15:
+    menu-slot: 21
+    display-name: "§x§0§0§D§7§7§5Б§x§0§0§D§7§7§5у§x§0§0§D§7§7§5т§x§0§0§D§7§7§5ы§x§0§0§D§7§7§5л§x§0§0§D§7§7§5е§x§0§0§D§7§7§5к §x§0§0§D§7§7§5с §x§0§0§D§7§7§51§x§0§0§D§7§7§55 §x§0§0§D§7§7§5у§x§0§0§D§7§7§5р§x§0§0§D§7§7§5. §x§0§0§D§7§7§5о§x§0§0§D§7§7§5п§x§0§0§D§7§7§5ы§x§0§0§D§7§7§5т§x§0§0§D§7§7§5а"
+    exp: 315
+    menu-lore: |
+      §fДля обмена требуется §x§0§0§D§7§7§5315 §fопыта
+      §fУ вас опыта: §x§0§0§D§7§7§5%your-exp%
+      §f
+      §x§0§0§D§7§7§5▶ ЛКМ: §fобменять опыт
+      §x§0§0§D§7§7§5▶ ШИФТ + ЛКМ: §fобменять весь опыт
+      §f
+      §fДля обмена, нужна пустая §x§0§0§D§7§7§5бутылочка опыта!
+
+  lvl30:
+    menu-slot: 23
+    display-name: "§x§E§9§B§7§2§2Б§x§E§9§B§7§2§2у§x§E§9§B§7§2§2т§x§E§9§B§7§2§2ы§x§E§9§B§7§2§2л§x§E§9§B§7§2§2е§x§E§9§B§7§2§2к §x§E§9§B§7§2§2с §x§E§9§B§7§2§23§x§E§9§B§7§2§20 §x§E§9§B§7§2§2у§x§E§9§B§7§2§2р§x§E§9§B§7§2§2. §x§E§9§B§7§2§2о§x§E§9§B§7§2§2п§x§E§9§B§7§2§2ы§x§E§9§B§7§2§2т§x§E§9§B§7§2§2а"
+    exp: 1395
+    menu-lore: |
+      §fДля обмена требуется §x§E§9§B§7§2§21395 §fопыта
+      §fУ вас опыта: §x§E§9§B§7§2§2%your-exp%
+      §f
+      §x§E§9§B§7§2§2▶ ЛКМ: §fобменять опыт
+      §x§E§9§B§7§2§2▶ ШИФТ + ЛКМ: §fобменять весь опыт
+      §f
+      §fДля обмена, нужна пустая §x§E§9§B§7§2§2бутылочка опыта!
+
+  lvl50:
+    menu-slot: 25
+    display-name: "§x§E§8§4§B§4§BБ§x§E§8§4§B§4§Bу§x§E§8§4§B§4§Bт§x§E§8§4§B§4§Bы§x§E§8§4§B§4§Bл§x§E§8§4§B§4§Bе§x§E§8§4§B§4§Bк §x§E§8§4§B§4§Bс §x§E§8§4§B§4§B5§x§E§8§4§B§4§B0 §x§E§8§4§B§4§Bу§x§E§8§4§B§4§Bр§x§E§8§4§B§4§B. §x§E§8§4§B§4§Bо§x§E§8§4§B§4§Bп§x§E§8§4§B§4§Bы§x§E§8§4§B§4§Bт§x§E§8§4§B§4§Bа"
+    exp: 5345
+    menu-lore: |
+      §fДля обмена требуется §x§E§8§4§B§4§B5345 §fопыта
+      §fУ вас опыта: §x§E§8§4§B§4§B%your-exp%
+      §f
+      §x§E§8§4§B§4§B▶ ЛКМ: §fобменять опыт
+      §x§E§8§4§B§4§B▶ ШИФТ + ЛКМ: §fобменять весь опыт
+      §f
+      §fДля обмена, нужна пустая §x§E§8§4§B§4§Bбутылочка опыта!

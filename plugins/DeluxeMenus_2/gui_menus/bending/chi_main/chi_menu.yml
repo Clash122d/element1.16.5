@@ -1,0 +1,511 @@
+menu_title: '&3&l&nСТИХИЯ ЦИ'
+size: 44
+items:
+  "HighJump":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lHighJump &7/ &3&lВысокий Прыжок"
+    lore:
+        - "&3Позволяет сделать высокий прыжок."
+        - " "
+        - " &3&l⌛ &fПерезарядка: &33 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] HighJump'
+  "WarriorStance":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lWarriorStance &7/ &3&lСтойка Война"
+    lore:
+        - "&3Увеличивает урон, но снижает защиту."
+        - " "
+        - " &3&l⌛ &fПерезарядка: &30 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] WarriorStance'
+  "Smokescreen":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lSmokescreen &7/ &3&lДымовая Завеса"
+    lore:
+        - "&3Кидает дымовую шашку, ослепляющую врага."
+        - " "
+        - " &3&l⌛ &fПерезарядка: &325 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Smokescreen'
+  "NinjaStance":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lNinjaStance &7/ &3&lНиндзя "
+    lore:
+        - "&3Очень сильно увеличивает скорость, "
+        - "&3прыжок и даёт невидимость. "
+        - " "
+        - " &3&l⌛ &fПерезарядка: &30 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - "&f&o   Для получения невидимости зажмите "
+        - "&f&o   Shift после активации способности. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] NinjaStance'
+  "AcrobatStance":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lAcrobatStance &7/ &3&lАкробат"
+    lore:
+        - "&3Увеличивает шанс блокировки атак"
+        - "&3Ци, скорость и прыжок."
+        - " "
+        - " &3&l⌛ &fПерезарядка: &30 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] AcrobatStance'
+  "DaggerThrow":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lDaggerThrow &7/ &3&lБросок Кинжала "
+    lore:
+        - "&3Используйте стрелы как кинжалы, нанося урон. "
+        - " "
+        - " &3&l☠ &fУрон: &31 &fед."
+        - " &3&l⌛ &fПерезарядка: &33 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Быстро нажмайте ЛКМ. "
+        - "&f&o   У Вас должны быть стрелы в инвентаре. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] DaggerThrow'
+  "Jab":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lJab &7/ &3&lДжеб "
+    lore:
+        - "&3Быстрые удары, наносящие урон. "
+        - " "
+        - " &3&l☠ &fУрон: &31 &fед."
+        - " &3&l⌛ &fПерезарядка: &33 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ или ПКМ на врага. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Jab'
+  "SideStep":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lSideStep &7/ &3&lУклонение "
+    lore:
+        - "&3Хитрая способность для уклонения от атак. "
+        - " "
+        - " &3&l⌛ &fПерезарядка: &325 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift при ударе по вам. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SideStep'
+  "RapidPunch":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lRapidPunch &7/ &3&lБыстрые Удары "
+    lore:
+        - "&3Моментально нанесите несколько ударов врагу. "
+        - " "
+        - " &3&l⌛ &fПерезарядка: &37 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Ударьте противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] RapidPunch'
+  "QuickStrike":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lQuickStrike &7/ &3&lБлокировка "
+    lore:
+        - "&3Позволит заблокировать атаку Ци от врага. "
+        - " "
+        - " &3&l☠ &fУрон: &32 &fед."
+        - " &3&l⌛ &fПерезарядка: &33 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Ударьте противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] QuickStrike'
+  "SwiftKick":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lSwiftKick &7/ &3&lУдар Ногой "
+    lore:
+        - "&3Вы быстро ударяете соперника ногой и с "
+        - "&3некоторым шансом блокируете его атаки Ци. "
+        - " "
+        - " &3&l☠ &fУрон: &32 &fед."
+        - " &3&l⌛ &fПерезарядка: &34 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Прыгните и ударьте противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] SwiftKick'
+  "Backstab":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lBackstab &7/ &3&lБэкстэб "
+    lore:
+        - "&3Ударяя противника в спину, вы наносите "
+        - "&3урон и временно блокируете его атаки Ци."
+        - " "
+        - " &3&l☠ &fУрон: &36 &fед."
+        - " &3&l⌛ &fПерезарядка: &38.5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Ударьте противника в спину. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Backstab'
+  "ChestPalm":
+    material: paper
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lChestPalm &7/ &3&lГрудной Удар "
+    lore:
+        - "&3Сильный удар ладонью откидывает "
+        - "&3противника и вызывает удушье. "
+        - " "
+        - " &3&l☠ &fУрон: &32 &fед."
+        - " &3&l☄ &fДлительность: &34 &fсек."
+        - " &3&l⌛ &fПерезарядка: &36 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ по груди противника. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] ChestPalm'
+  "PressurePoint":
+    material: paper
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lPressurePoint &7/ &3&lБолевая Точка "
+    lore:
+        - "&3Ударив врага в определенную точку, вы "
+        - "&3вызываете у него разные эффекты. "
+        - " "
+        - " &3&l☠ &fУрон: &32 &fед."
+        - " &3&l☄ &fДлительность: &36 &fсек."
+        - " &3&l⌛ &fПерезарядка: &36 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Ударьте врага в нужное место."
+        - "&f&o   Голова - слепота. "
+        - "&f&o   Грудь или руки - слабость. "
+        - "&f&o   Ноги - медлительность. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PressurePoint'
+  "Bola":
+    material: paper
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lBola &7/ &3&lБола "
+    lore:
+        - "&3Универсальное метательное оружие "
+        - "&3которое сковывает и парализует врага. "
+        - " "
+        - " &3&l☠ &fУрон: &32-6 &fед."
+        - " &3&l☄ &fДлительность: &35 &fсек."
+        - " &3&l⌛ &fПерезарядка: &34 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажимайте ЛКМ. "
+        - "&f&o   1 удар: лёгкая медлительность. "
+        - "&f&o   2 удара: медлительность и возможная парализация. "
+        - "&f&o   3 удара: сильная медлительность и парализация. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Bola'
+  "Paralyze":
+    material: paper
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lParalyze &7/ &3&lПарализация"
+    lore:
+        - "&3Ударяя врага вы парализуете его, "
+        - "&3делая его неспособным действовать."
+        - " "
+        - " &3&l☄ &fДлительность: &31.5 &fсек."
+        - " &3&l⌛ &fПерезарядка: &310 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Ударьте противника. "
+        - " "
+        - "&f2) Активируйте одну из атакующих способностей "
+        - "&f   затем быстро переключитесь на Paralyze. "
+        - "&f&o   Это создаст связку, нанося урон и парализуя врага. "
+        - "&f&o   "
+        - "&f&o   Примеры способностей для связки: "
+        - "&f&o   FireShots, FireSpray, FireBlast, "
+        - "&f&o   AirBlade, EnergyTP и другие. Ищите связки. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Paralyze'
+  "ColorScreen":
+    material: paper
+    slot: 16
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&3&lSECRET ABILITY"
+    lore:
+        - "&3&kdasdasdasd"
+        - " "
+        - " &3&l☄ &fДлительность: &38 &fсек."
+        - " &3&l⌛ &fПерезарядка: &312 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift до появления частиц. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] ColorScreen'
+  "FlyingKick":
+    material: map
+    slot: 17
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lFlyingKick &7/ &3&lЛетящий Удар &dCOMBO"
+    lore:
+        - "&3Мощная версия SwiftKick, наносит сильный удар ногой. "
+        - " "
+        - " &3&l☠ &fУрон: &32 &fед."
+        - " &3&l⌛ &fПерезарядка: &34 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fSwiftKick (Зажмите Shift) > SwiftKick (Нажмите ЛКМ) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "Immobilize":
+    material: map
+    slot: 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lImmobilize &7/ &3&lОбездвиживание &dCOMBO"
+    lore:
+        - "&3Временно обездвиживает врага, делая "
+        - "&3его неспособным действовать. "
+        - " "
+        - " &3&l☄ &fДлительность: &33.5 &fсек."
+        - " &3&l⌛ &fПерезарядка: &315 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fQuickStrike (Нажмите ЛКМ) > SwiftKick (Нажмите ЛКМ) > "
+        - "&fQuickStrike (Нажмите ЛКМ 2 раза)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "ChiSaturation":
+    material: map
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lChiSaturation &7/ &3&lНасыщение Ци &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fЦиблокеры благодаря этой способности медленее голодают. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_ChiSaturation%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive ChiSaturation'
+      - '[refresh]'
+  "Camouflage":
+    material: map
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lCamouflage &7/ &3&lКамуфляж &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fПри использовании Shift в высокой "
+        - "&fтраве вы можете замаскироваться. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_Camouflage%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive Camouflage'
+      - '[refresh]'
+  "Acrobatics":
+    material: map
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lAcrobatics &7/ &3&lАкробатика &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fАкробатические навыки Циблокеров снижают урон от падения. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_Acrobatics%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive Acrobatics'
+      - '[refresh]'
+  "Dodging":
+    material: map
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3&lDodging &7/ &3&lЛовкач &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fЦиблокеры c рождения наделены техникой уклонения, "
+        - "&fэто означает что вы будете уклоняться от атак врага "
+        - "&fи в вас будет труднее попасть. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_Dodging%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive Dodging'
+      - '[refresh]'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM0OTM5ZDI2NDQ0YTU3MzI3ZjA2NGMzOTI4ZGE2MWYzNmNhZjYyMmRlYmU3NGMzM2Y4ZjhhMzZkYTIyIn19fQ==
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzQ1ZDQzMTdiOWJkMzhmNjRkZGM4MzU0ZGQ3MzdhNmZmMTRlMzM2MmMxZDU0Mjk2ZDM2NzA5MjA3N2JlNzViOCJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_chi'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWJiZTg2ZjAwNDBjYjQ2ZGU1M2MwY2ZlMWZmZWNkNGZhMTFmODA0ZTI2ZjhjMmNlNmQ4NjRkMDAyMDAyNzAwOSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&3ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

@@ -1,0 +1,90 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package net.kyori.adventure.text;
+
+import net.kyori.examination.ExaminableProperty;
+import java.util.stream.Stream;
+import net.william278.husksync.libraries.annotations.Nullable;
+import java.util.List;
+import net.william278.husksync.libraries.annotations.Contract;
+import java.util.Objects;
+import net.kyori.adventure.translation.Translatable;
+import net.william278.husksync.libraries.annotations.NotNull;
+
+public interface TranslatableComponent extends BuildableComponent<TranslatableComponent, Builder>, ScopedComponent<TranslatableComponent>
+{
+    @NotNull
+    String key();
+    
+    @Contract(pure = true)
+    @NotNull
+    default TranslatableComponent key(@NotNull final Translatable translatable) {
+        return this.key(Objects.requireNonNull(translatable, "translatable").translationKey());
+    }
+    
+    @Contract(pure = true)
+    @NotNull
+    TranslatableComponent key(@NotNull final String key);
+    
+    @NotNull
+    List<Component> args();
+    
+    @Contract(pure = true)
+    @NotNull
+    TranslatableComponent args(@NotNull final ComponentLike... args);
+    
+    @Contract(pure = true)
+    @NotNull
+    TranslatableComponent args(@NotNull final List<? extends ComponentLike> args);
+    
+    @Nullable
+    String fallback();
+    
+    @Contract(pure = true)
+    @NotNull
+    TranslatableComponent fallback(@Nullable final String fallback);
+    
+    @NotNull
+    default Stream<? extends ExaminableProperty> examinableProperties() {
+        return Stream.concat((Stream<? extends ExaminableProperty>)Stream.of((T[])new ExaminableProperty[] { ExaminableProperty.of("key", this.key()), ExaminableProperty.of("args", this.args()), ExaminableProperty.of("fallback", this.fallback()) }), super.examinableProperties());
+    }
+    
+    public interface Builder extends ComponentBuilder<TranslatableComponent, Builder>
+    {
+        @Contract(pure = true)
+        @NotNull
+        default Builder key(@NotNull final Translatable translatable) {
+            return this.key(Objects.requireNonNull(translatable, "translatable").translationKey());
+        }
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder key(@NotNull final String key);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder args(@NotNull final ComponentBuilder<?, ?> arg);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder args(@NotNull final ComponentBuilder<?, ?>... args);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder args(@NotNull final Component arg);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder args(@NotNull final ComponentLike... args);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder args(@NotNull final List<? extends ComponentLike> args);
+        
+        @Contract("_ -> this")
+        @NotNull
+        Builder fallback(@Nullable final String fallback);
+    }
+}

@@ -1,0 +1,299 @@
+menu_title: '&7&lПРЕДПРОСМОТР НАБОРА &a&lДУХ СВЕТА'
+size: 53
+items:
+  "arm_helmet":
+    material: IRON_HELMET
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+  "arm_chestplase":
+    material: IRON_CHESTPLATE
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+  "arm_leggins":
+    material: IRON_LEGGINGS
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+  "arm_boots":
+    material: IRON_BOOTS
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+  "shield":
+    material: shield
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    lore:
+        - "&fВ каждом наборе находится уникальный "
+        - "&fщит с секретным рисунком на нём."
+  "money":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgwOWQyZTY5NjEwZjFlNmI3NWZlMGQ0NTk4ZTQ0MWU1NjAzMjVkMmQ1MmQ5N2NmNjY4NTljNDRmYTNkOGE3OSJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&6&l600⛀"
+    lore:
+        - "&fЭто монеты. Они выдаются "
+        - "&fавтоматически когда вы забираете набор. "
+  "STONE_SWORD":
+    material: IRON_SWORD
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+        - DAMAGE_ALL;1
+  "STONE_SHOVEL":
+    material: IRON_SHOVEL
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+        - DIG_SPEED;1
+  "STONE_PICKAXE":
+    material: IRON_PICKAXE
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+        - DIG_SPEED;1
+  "STONE_AXE":
+    material: IRON_AXE
+    slot: 14
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+        - DIG_SPEED;1
+  "STONE_HOE":
+    material: IRON_HOE
+    slot: 15
+    priority: 1
+    update: true
+    hide_attributes: false
+    display_name: "&7Набор &a&lДУХ СВЕТА &f%player_name%"
+    enchantments:
+        - DURABILITY;2
+        - DIG_SPEED;1
+  "diamond":
+    material: diamond
+    slot: 16
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 12
+  "gold":
+    material: gold_ingot
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 18
+  "iron":
+    material: iron_ingot
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 40
+  "COAL":
+    material: COAL
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 48
+  "COOKED_MUTTON":
+    material: COOKED_MUTTON
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  "GOLDEN_APPLE":
+    material: GOLDEN_APPLE
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 10
+  "CAKE":
+    material: CAKE
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: false
+  "obsidian":
+    material: obsidian
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 24
+  "OAK_LOG":
+    material: OAK_LOG
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  "LOG2":
+    material: OAK_LOG
+    slot: 29
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 8
+  "bucket":
+    material: WATER_BUCKET
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: false
+  "EXPERIENCE_BOTTLE":
+    material: EXPERIENCE_BOTTLE
+    slot: 31
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 64
+  "ENDER_PEARL":
+    material: ENDER_PEARL
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 12
+  "TOTEM_OF_UNDYING":
+    material: TOTEM_OF_UNDYING
+    slot: 33
+    priority: 1
+    update: true
+    hide_attributes: false
+  "default":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmZmYxYjNjNWQ4NWZlM2NkZDU2NTY4NjliYWEwZWFkZTVlNTNhY2E5ZDU2MTQyNzY0OGNjNzJmNWUyNWE5In19fQ==
+    slot: 48
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ НАБОР"
+    lore:
+        - "&7▪ &fДоступен только &a&n[Дух Света]&f. "
+        - "&7▪ &fЗадержка: &71 день 12 часов&f."
+        - " "
+        - "&7▶ &7Кликните, для получения кита. "
+    left_click_commands:
+      - '[player] kit light'
+      - '[close]'
+  "elements":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZjZTY2Nzg5Yjc3YjI2MWU2NjliMjM5ZmNkNGE2Mjk2OTY1NTg1YWQwMTkzM2Y4MzBkZTdhOTNkZTQzNzRjZSJ9fX0=
+    slot: 50
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&d&lКУПИТЬ ЗА ЭЛЕМЕНТЫ"
+    lore:
+        - " "
+        - "&fПосле покупки, Вы сразу же"
+        - "&fполучаете полный кит без задержки."
+        - " "
+        - "&d◈ &fЦена: &d599 ❖"
+        - "&6◉ &fДоступен к покупке: &6Всем"
+        - " "
+        - "&7▶ &7Кликните, для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 599'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: javascript
+          expression: '%player_empty_slots% >= 1'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре! Вам нужно &c25&f свободных слотов.'
+    left_click_commands:
+      - '[message] &b&l► &fКит &aуспешно&f куплен! '
+      - '[console] points take %player_name% 599'
+      - '[console] kit light %player_name%'
+      - '[console] ep add %player_name% Кит_ДухСвета'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 36
+        - 46
+        - 47
+        - 52
+        - 53
+        - 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 18
+        - 27
+        - 37
+        - 47
+        - 51
+        - 43
+        - 35
+        - 26
+        - 49
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'

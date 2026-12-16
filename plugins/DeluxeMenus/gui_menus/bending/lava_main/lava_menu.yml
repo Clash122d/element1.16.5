@@ -1,0 +1,328 @@
+menu_title: '&6&l&nСТИХИЯ ЛАВЫ'
+size: 44
+items:
+  "LavaFlux":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaFlux &7/ &6&lВолна Лавы"
+    lore:
+        - "&6Создайте быструю волну лавы, "
+        - "&6сжигающую всё на своём пути! "
+        - ""
+        - " &6&l☠ &fУрон: &61 &fед."
+        - " &6&l☄ &fДлительность: &64 &fсек."
+        - " &6&l⌛ &fПерезарядка: &68 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaFlux'
+  "MagmaSlap":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lMagmaSlap &7/ &6&lМагма Слэп"
+    lore:
+        - "&6Атакуйте врага и заставьте его "
+        - "&6подпрыгнуть, получив урон на магме. "
+        - ""
+        - " &6&l☄ &fДлительность: &67 &fсек."
+        - " &6&l⌛ &fПерезарядка: &64 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] MagmaSlap'
+  "IgneousShift":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lIgneousShift &7/ &6&lСоздание Лавы"
+    lore:
+        - "&6Создаёт небольшое количество лавы. "
+        - ""
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ по земле. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] IgneousShift'
+  "RockWrecker":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lRockWrecker &7/ &6&lМагмовый Плюх"
+    lore:
+        - "&6Возведите раскалённый плюх и "
+        - "&6проводите разрушительные атаки. "
+        - " "
+        - " &6&l★ &fПодготовка: &63-6.5 &fсек."
+        - " &6&l☠ &fУрон: &62-4 &fед."
+        - " &6&l⌛ &fПерезарядка: &66 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, смотря на землю. "
+        - "&f&o   Чем дольше держите Shift, "
+        - "&f&o   тем больше плюх и урон. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] RockWrecker'
+  "LavaThrow":
+    material: paper
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaThrow &7/ &6&lВыброс Лавы"
+    lore:
+        - "&6Возьмите лаву из источника "
+        - "&6и бросьте её во врага. "
+        - " "
+        - " &6&l☠ &fУрон: &61 &fед."
+        - " &6&l⌛ &fПерезарядка: &67 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Быстро нажимайте ЛКМ рядом с лавой. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaThrow'
+  "LavaDisc":
+    material: paper
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaDisc &7/ &6&lЛавовый Диск"
+    lore:
+        - "&6Диск из лавы, пробурит землю "
+        - "&6и нанесёт урон противнику. "
+        - " "
+        - " &6&l☠ &fУрон: &64 &fед."
+        - " &6&l⌛ &fПерезарядка: &67 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, смотря на землю, "
+        - "&f   затем отпустите. "
+        - "&f&o   Нажмите Shift во время полёта, чтобы вернуть диск. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaDisc'
+  "LavaLine":
+    material: paper
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaLine &7/ &6&lЛава Лайн"
+    lore:
+        - "&6Разорвите земную кору, нанося урон врагам."
+        - " "
+        - " &6&l☠ &fУрон: &62 &fед."
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift по земле, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaLine'
+  "Erupt":
+    material: paper
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lErupt &7/ &6&lСтояк Лавы"
+    lore:
+        - "&6Вызовите маленькое извержение лавы! "
+        - " "
+        - " &6&l☠ &fУрон: &60.5 &fед."
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift по земле, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Erupt'
+  "LavaStream":
+    material: paper
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaStream &7/ &6&lЛавовый Поток"
+    lore:
+        - "&6Она похожа на водный Torrent, но с лавой."
+        - " "
+        - " &6&l☠ &fУрон: &62 &fед."
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift по лаве, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaStream'
+  "Fissure":
+    material: paper
+    slot: 9
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lFissure &7/ &6&lРасщелина"
+    lore:
+        - "&6Создайте лавовую щель, поглощающую "
+        - "&6врагов и расширяйте её."
+        - " "
+        - " &6&l⌛ &fПерезарядка: &620 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите ЛКМ по земле, затем Shift. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Fissure'
+  "LavaTendril":
+    material: paper
+    slot: 10
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaTendril &7/ &6&lЛавовые Усики"
+    lore:
+        - "&6Стреляйте поджигающими усиками лавы! "
+        - " "
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift по лаве, затем ЛКМ. "
+        - "&f&o   Вы можете выбрать сразу 2 источника для "
+        - "&f&o   усиков, жмите Shift несколько раз. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaTendril'
+  "LavaFlow":
+    material: paper
+    slot: 11
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lLavaFlow &7/ &6&lЛава-Флоу"
+    lore:
+        - "&6Создайте озеро лавы или "
+        - "&6затвердите лаву вокруг себя. "
+        - " "
+        - " &6&l☄ &fДлительность: &610 &fсек."
+        - " &6&l⌛ &fПерезарядка: &620 &fсек."
+        - " "
+        - "&7Варианты использования:"
+        - "&f1) Зажмите Shift, чтобы создать лаву вокруг. "
+        - "&f&o   Нажмите Shift, чтобы затвердить лаву. "
+        - " "
+        - "&f2) Нажмите ЛКМ по блоку. "
+        - " "
+        - "&f3) Нажмите ЛКМ по лаве. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] LavaFlow'
+  "MagmaMelt":
+    material: map
+    slot: 12
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lMagmaMelt &7/ &6&lРасплав Стен &dCOMBO"
+    lore:
+        - "&6Плавьте стены с этим комбо. "
+        - " "
+        - " &6&l☄ &fДлительность: &65 &fсек."
+        - " &6&l⌛ &fПерезарядка: &63 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fВыстрелите LavaLine в стену >"
+        - "&fПерейдите на способность IgneousShift и"
+        - "&fзажмите Shift когда LavaLine будет рядом со стеной "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "MagmaBlast":
+    material: map
+    slot: 13
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6&lMagmaBlast &7/ &6&lВыстрел Магмой &dCOMBO"
+    lore:
+        - "&6Стреляйте шарами расплавленной лавы во врагов. "
+        - " "
+        - " &6&l☠ &fУрон: &62 &fед."
+        - " &6&l⌛ &fПерезарядка: &66 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fEarthBlast (Зажмите Shift) > LavaFlow (Отпустите Shift) > "
+        - "&fLavaFlow (Зажмите Shift и нажмите ПКМ по блоку) > "
+        - "&fLavaFlow (Нажимайте быстро ЛКМ) "
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGM5MzI1OWM5MTY0N2FkM2FmNWY1ZWJmNTExYjgxYTkxMzEyZThhMmJlNWU1NWZjNzg5N2NkZTdjNWVmYTEifX19
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA5ODJlNmVmMjk3N2VkMTljYTkyYjAxYzg2NzFhMmQ1NTg3YTU4OGJjYzk0Mjg2MjkxNGRlOGIwOThhYzA2In19fQ==
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_lava'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODllZjNlYmM0ZTlmNWRhYmI4NzYzOTM1MmI0ODViY2Y1M2RkYWI1NGFhMWM4YjA1MjlhMTYzNjNhOThkMTQxNyJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&6ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "

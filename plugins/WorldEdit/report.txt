@@ -1,0 +1,345 @@
+================================
+System Information
+================================
+
+Java: Eclipse Adoptium 17.0.9 (https://adoptium.net/)
+Operating System: Linux 5.15.0-125-generic (amd64)
+Available Processors: 32
+Free Memory: 434 MB
+Max Memory: 3072 MB
+Total Memory: 2168 MB
+System Load Average: 3.30810546875
+Java Uptime: 6 minutes
+Startup: 
+	Input Arguments: 
+		-Xms1G
+		-Xmx3G
+		-XX:+UseZGC
+		-XX:+AlwaysPreTouch
+		-XX:ReservedCodeCacheSize=256M
+		-XX:MaxTenuringThreshold=3
+		-XX:+UseNUMA
+		-XX:+UseTransparentHugePages
+		-Dfile.encoding=UTF-8
+		--add-opens=java.base/java.util=ALL-UNNAMED
+		-DPaper.IgnoreJavaVersion=true
+Virtual Machine: 
+	Name: OpenJDK 64-Bit Server VM
+	Vendor: Eclipse Adoptium
+	Version: Eclipse Adoptium
+Specification: 
+	Name: Java Virtual Machine Specification
+	Vendor: Oracle Corporation
+	Version: 17
+Class Loader: 
+	Loaded Class Count: 61529
+	Total Loaded Class Count: 62723
+	Unloaded Class Count: 1194
+Garbage Collectors: 
+	ZGC Cycles: 
+		Collection Count: 33
+		Collection Time: 7125ms
+	ZGC Pauses: 
+		Collection Count: 99
+		Collection Time: 1ms
+Threads: 
+	#2 Reference Handler: RUNNABLE
+	#3 Finalizer: WAITING
+	#4 Signal Dispatcher: RUNNABLE
+	#23 Common-Cleaner: TIMED_WAITING
+	#24 Notification Thread: RUNNABLE
+	#26 Log4j2-TF-1-AsyncLogger[AsyncContext@659e0bfd]-1: TIMED_WAITING
+	#30 Timer hack thread: TIMED_WAITING
+	#31 Worker-Main-1: WAITING
+	#32 Worker-Main-2: WAITING
+	#33 Worker-Main-3: WAITING
+	#34 Worker-Main-4: WAITING
+	#35 Worker-Main-5: WAITING
+	#36 Worker-Main-6: WAITING
+	#37 Worker-Main-7: WAITING
+	#38 Worker-Main-8: WAITING
+	#40 Snooper Timer: WAITING
+	#39 Server thread: RUNNABLE
+	#42 Server console handler: RUNNABLE
+	#47 DestroyJavaVM: RUNNABLE
+	#48 Paper Watchdog Thread: TIMED_WAITING
+	#49 Paper Async Chunk Task Thread #0: WAITING
+	#50 Paper Async Chunk Task Thread #1: WAITING
+	#51 Paper Async Chunk Task Thread #2: WAITING
+	#52 Paper Async Chunk Task Thread #3: WAITING
+	#53 Paper Async Chunk Task Thread #4: WAITING
+	#54 Paper Async Chunk Task Thread #5: WAITING
+	#55 Paper Async Chunk Task Thread #6: WAITING
+	#56 Paper Async Chunk Task Thread #7: WAITING
+	#57 Paper Async Chunk Urgent Task Thread: WAITING
+	#58 pool-4-thread-1: TIMED_WAITING
+	#62 Netty Epoll Server IO #0: RUNNABLE
+	#75 luckperms-worker-0: WAITING
+	#76 luckperms-worker-1: WAITING
+	#77 luckperms-worker-2: WAITING
+	#78 luckperms-worker-3: WAITING
+	#79 luckperms-worker-4: WAITING
+	#80 luckperms-worker-5: WAITING
+	#81 luckperms-worker-6: WAITING
+	#82 luckperms-worker-7: WAITING
+	#83 luckperms-worker-8: WAITING
+	#84 luckperms-worker-9: WAITING
+	#85 luckperms-scheduler: TIMED_WAITING
+	#86 WorldEdit Session Manager: TIMED_WAITING
+	#88 FileSystemWatchService: RUNNABLE
+	#89 luckperms-worker-10: TIMED_WAITING
+	#91 mysql-cj-abandoned-connection-cleanup: TIMED_WAITING
+	#92 luckperms-hikari housekeeper: TIMED_WAITING
+	#95 OkHttp ConnectionPool: TIMED_WAITING
+	#98 Timer-0: TIMED_WAITING
+	#99 bStats-Metrics: TIMED_WAITING
+	#100 bStats-Metrics: TIMED_WAITING
+	#101 HikariPool-1 housekeeper: TIMED_WAITING
+	#103 bStats-Metrics: TIMED_WAITING
+	#104 helper-scheduler-timer: TIMED_WAITING
+	#105 bStats-Metrics: TIMED_WAITING
+	#106 Paper RegionFile IO Thread: WAITING
+	#107 pvp - Light: WAITING
+	#108 world_the_end - Light: WAITING
+	#109 world - Light: WAITING
+	#110 spawn - Light: WAITING
+	#112 pool-9-thread-1: TIMED_WAITING
+	#116 bStats-Metrics: TIMED_WAITING
+	#117 FartherViewDistance View thread: TIMED_WAITING
+	#118 FartherViewDistance AsyncTick thread #0: TIMED_WAITING
+	#119 FartherViewDistance AsyncTick thread #1: TIMED_WAITING
+	#122 bStats-Metrics: TIMED_WAITING
+	#124 bStats-Metrics: TIMED_WAITING
+	#125 bStats-Metrics: TIMED_WAITING
+	#128 HttpClient-2-SelectorManager: RUNNABLE
+	#129 spark-monitoring-thread: TIMED_WAITING
+	#131 spark-async-sampler-worker-thread: TIMED_WAITING
+	#132 Craft Async Scheduler Management Thread: WAITING
+	#133 pool-41-thread-1: WAITING
+	#134 pool-42-thread-1: TIMED_WAITING
+	#135 pool-41-thread-2: WAITING
+	#136 bStats-Metrics: TIMED_WAITING
+	#137 AnnouncerPlus-Async-Task-Thread-1: WAITING
+	#138 AnnouncerPlus-Async-Task-Thread-2: TIMED_WAITING
+	#139 AnnouncerPlus-Async-Task-Thread-3: WAITING
+	#140 AnnouncerPlus-Async-Task-Thread-4: WAITING
+	#141 bStats-Metrics: TIMED_WAITING
+	#143 SnowScheduler-0: TIMED_WAITING
+	#144 bStats-Metrics: TIMED_WAITING
+	#148 MVStore background writer /home/test_server/1_16/plugins/ajLeaderboards/cache.mv.db: TIMED_WAITING
+	#150 bStats-Metrics: TIMED_WAITING
+	#152 H2-serialization: WAITING
+	#153 H2-save: WAITING
+	#155 HikariPool-1:housekeeper: TIMED_WAITING
+	#157 bStats-Metrics: TIMED_WAITING
+	#158 helper-scheduler-0: TIMED_WAITING
+	#160 HikariPool-2:housekeeper: TIMED_WAITING
+	#163 HikariPool-3:housekeeper: TIMED_WAITING
+	#164 HikariPool-4:housekeeper: TIMED_WAITING
+	#167 Log4j2-TF-4-AsyncLogger[DefaultAsyncContext@Server thread]-3: TIMED_WAITING
+	#168 HikariPool-5:housekeeper: TIMED_WAITING
+	#170 pool-61-thread-1: TIMED_WAITING
+	#171 pool-61-thread-2: TIMED_WAITING
+	#172 pool-61-thread-3: TIMED_WAITING
+	#173 pool-61-thread-4: TIMED_WAITING
+	#175 pool-61-thread-5: TIMED_WAITING
+	#176 pool-61-thread-6: TIMED_WAITING
+	#177 WorldGuard Region I/O: TIMED_WAITING
+	#183 bStats-Metrics: TIMED_WAITING
+	#184 HikariPool-6:housekeeper: TIMED_WAITING
+	#185 Thread-30: TIMED_WAITING
+	#186 Timer-1: TIMED_WAITING
+	#188 bStats-Metrics: TIMED_WAITING
+	#190 HikariPool-7:housekeeper: TIMED_WAITING
+	#193 HikariPool-8:housekeeper: TIMED_WAITING
+	#196 HikariPool-9:housekeeper: TIMED_WAITING
+	#198 comet-common-timer: TIMED_WAITING
+	#200 MVStore background writer /home/test_server/1_16/plugins/ElementDummy/database.mv.db: TIMED_WAITING
+	#202 HikariPool-10:housekeeper: TIMED_WAITING
+	#204 ElementStatsForTop-SQL: WAITING
+	#205 H2-serialization: WAITING
+	#206 H2-save: WAITING
+	#208 MVStore background writer /home/test_server/1_16/plugins/ElementWarps/data.mv.db: TIMED_WAITING
+	#209 HikariPool-11:housekeeper: TIMED_WAITING
+	#212 HikariPool-12:housekeeper: TIMED_WAITING
+	#214 HikariPool-13:housekeeper: TIMED_WAITING
+	#216 ElementQuests-scheduler-0: TIMED_WAITING
+	#218 HikariPool-14:housekeeper: TIMED_WAITING
+	#219 H2-serialization: WAITING
+	#220 H2-save: WAITING
+	#225 mysql-cj-abandoned-connection-cleanup: TIMED_WAITING
+	#227 HikariPool-15:housekeeper: TIMED_WAITING
+	#229 MVStore background writer /home/test_server/1_16/plugins/ElementEnderChest/storage.mv.db: TIMED_WAITING
+	#230 HikariPool-16:housekeeper: TIMED_WAITING
+	#232 HikariPool-17:housekeeper: TIMED_WAITING
+	#235 H2-serialization: WAITING
+	#236 H2-save: WAITING
+	#238 HikariPool-19:housekeeper: TIMED_WAITING
+	#239 DonateTestScheduler-0: TIMED_WAITING
+	#242 HikariPool-20:housekeeper: TIMED_WAITING
+	#245 MVStore background writer /home/test_server/1_16/plugins/ElementPluginStats/database.mv.db: TIMED_WAITING
+	#246 HikariPool-21:housekeeper: TIMED_WAITING
+	#249 MVStore background writer /home/test_server/1_16/plugins/ElementTasks/database.mv.db: TIMED_WAITING
+	#250 HikariPool-22:housekeeper: TIMED_WAITING
+	#252 H2-serialization: WAITING
+	#253 H2-save: WAITING
+	#254 H2-serialization: WAITING
+	#255 H2-save: WAITING
+	#257 MVStore background writer /home/test_server/1_16/plugins/ElementClans/h2/database.mv.db: TIMED_WAITING
+	#258 HikariPool-24:housekeeper: TIMED_WAITING
+	#261 redisson-netty-3-1: RUNNABLE
+	#262 redisson-netty-3-2: RUNNABLE
+	#263 redisson-netty-3-3: RUNNABLE
+	#260 redisson-timer-5-1: TIMED_WAITING
+	#264 redisson-netty-3-4: RUNNABLE
+	#265 redisson-netty-3-5: RUNNABLE
+	#266 redisson-netty-3-6: RUNNABLE
+	#267 redisson-4-1: WAITING
+	#268 redisson-netty-3-7: RUNNABLE
+	#269 redisson-netty-3-8: RUNNABLE
+	#270 redisson-4-2: WAITING
+	#271 redisson-netty-3-9: RUNNABLE
+	#272 redisson-netty-3-10: RUNNABLE
+	#273 redisson-4-3: WAITING
+	#274 redisson-netty-3-11: RUNNABLE
+	#275 redisson-netty-3-12: RUNNABLE
+	#276 redisson-4-4: WAITING
+	#277 redisson-netty-3-13: RUNNABLE
+	#278 redisson-netty-3-14: RUNNABLE
+	#279 redisson-4-5: WAITING
+	#280 redisson-netty-3-15: RUNNABLE
+	#281 redisson-netty-3-16: RUNNABLE
+	#282 redisson-4-6: WAITING
+	#283 redisson-netty-3-17: RUNNABLE
+	#284 redisson-netty-3-18: RUNNABLE
+	#285 redisson-4-7: WAITING
+	#286 redisson-netty-3-19: RUNNABLE
+	#287 redisson-netty-3-20: RUNNABLE
+	#288 redisson-4-8: WAITING
+	#289 redisson-netty-3-21: RUNNABLE
+	#290 redisson-netty-3-22: RUNNABLE
+	#291 redisson-4-9: WAITING
+	#292 redisson-netty-3-23: RUNNABLE
+	#293 redisson-netty-3-24: RUNNABLE
+	#294 redisson-4-10: WAITING
+	#295 redisson-netty-3-25: RUNNABLE
+	#296 redisson-netty-3-26: RUNNABLE
+	#297 redisson-4-11: WAITING
+	#298 redisson-netty-3-27: RUNNABLE
+	#299 redisson-netty-3-28: RUNNABLE
+	#300 redisson-4-12: WAITING
+	#301 redisson-netty-3-29: RUNNABLE
+	#302 redisson-netty-3-30: RUNNABLE
+	#303 redisson-4-13: WAITING
+	#304 redisson-netty-3-31: RUNNABLE
+	#305 redisson-4-14: WAITING
+	#306 redisson-netty-3-32: RUNNABLE
+	#307 redisson-4-15: WAITING
+	#308 redisson-4-16: WAITING
+	#309 H2-serialization: WAITING
+	#310 H2-save: WAITING
+	#312 HikariPool-25:housekeeper: TIMED_WAITING
+	#314 ElementMetrics-scheduler-0: TIMED_WAITING
+	#320 Craft Scheduler Thread - 6: TIMED_WAITING
+	#321 Craft Scheduler Thread - 7: TIMED_WAITING
+	#322 Craft Scheduler Thread - 8: TIMED_WAITING
+	#326 Craft Scheduler Thread - 12: TIMED_WAITING
+	#327 Craft Scheduler Thread - 13: TIMED_WAITING
+	#330 Craft Scheduler Thread - 16: TIMED_WAITING
+	#332 Craft Scheduler Thread - 18: TIMED_WAITING
+	#335 Craft Scheduler Thread - 21: TIMED_WAITING
+	#338 Craft Scheduler Thread - 24: TIMED_WAITING
+	#342 Craft Scheduler Thread - 27: TIMED_WAITING
+	#343 Craft Scheduler Thread - 28: TIMED_WAITING
+	#359 world_nether - Light: WAITING
+	#362 bStats-Metrics: TIMED_WAITING
+	#364 DecentHolograms Thread #1: WAITING
+	#365 DecentHolograms Thread #2: WAITING
+	#366 DecentHolograms Thread #3: WAITING
+	#380 Craft Scheduler Thread - 31: TIMED_WAITING
+	#385 Craft Scheduler Thread - 32: TIMED_WAITING
+	#386 Craft Scheduler Thread - 33: TIMED_WAITING
+	#400 Craft Scheduler Thread - 35: TIMED_WAITING
+	#406 Async-profiler Timer: RUNNABLE
+	#410 Craft Scheduler Thread - 36: TIMED_WAITING
+	#415 Netty Epoll Server IO #1: RUNNABLE
+	#416 Netty Epoll Server IO #2: RUNNABLE
+	#417 User Authenticator #1: TIMED_WAITING
+	#418 ForkJoinPool-2-worker-1: TIMED_WAITING
+	#420 Keep-Alive-Timer: TIMED_WAITING
+	#422 ForkJoinPool.commonPool-worker-6: WAITING
+	#423 Thread-58: WAITING
+	#425 pool-61-thread-7: TIMED_WAITING
+	#427 Board-SQL: WAITING
+	#428 WorldGuard Task Executor - 0: TIMED_WAITING
+	#429 ForkJoinPool.commonPool-worker-7: WAITING
+	#430 ForkJoinPool.commonPool-worker-8: WAITING
+	#431 ForkJoinPool.commonPool-worker-9: WAITING
+	#432 ForkJoinPool.commonPool-worker-10: WAITING
+	#433 ForkJoinPool.commonPool-worker-11: TIMED_WAITING
+	#434 ElementDailyRewards-executor-0: WAITING
+	#437 pool-40-thread-1: WAITING
+	#438 Board-BalancedThread-0-0: TIMED_WAITING
+	#440 pool-14-thread-1: WAITING
+	#442 ElementPKLogger-logger-0: WAITING
+	#443 ForkJoinPool-3-worker-1: TIMED_WAITING
+	#493 AJLBFETCH-2-53: TIMED_WAITING
+	#492 AJLBFETCH-2-52: TIMED_WAITING
+	#494 AJLBFETCH-2-54: TIMED_WAITING
+	#495 AJLBFETCH-2-56: TIMED_WAITING
+	#496 AJLBFETCH-2-57: TIMED_WAITING
+	#497 AJLBFETCH-2-55: TIMED_WAITING
+
+================================
+WorldEdit Configuration
+================================
+
+Configuration: 
+	noOpPermissions: false
+	unsupportedVersionEditing: false
+	profile: false
+	traceUnflushedSessions: false
+	disallowedBlocks: [46, 69, 26, 27, 28, 29, 210, 211, 255, 137, 50, 51, 73, 74, 31, 75, 32, 76, 33, 77, 34, 56, 14, 36, 15, 37, 59, 16, 38, 39, 6, 7, 81, 83, 40]
+	defaultChangeLimit: -1
+	maxChangeLimit: -1
+	defaultVerticalHeight: 256
+	defaultMaxPolygonalPoints: -1
+	maxPolygonalPoints: 20
+	defaultMaxPolyhedronPoints: -1
+	maxPolyhedronPoints: 20
+	shellSaveType: null
+	snapshotsConfigured: false
+	snapshotRepo: null
+	snapshotDatabase: null
+	maxRadius: -1
+	maxSuperPickaxeSize: 5
+	maxBrushRadius: 5
+	logCommands: false
+	logFile: worldedit.log
+	logFormat: [%1$tY-%1$tm-%1$td %1$tH:%1$tM:%1$tS %4$s]: %5$s%6$s%n
+	registerHelp: true
+	wandItem: minecraft:wooden_axe
+	superPickaxeDrop: true
+	superPickaxeManyDrop: false
+	useInventory: false
+	useInventoryOverride: true
+	useInventoryCreativeOverride: false
+	navigationUseGlass: true
+	navigationWand: minecraft:compass
+	navigationWandMaxDistance: 100
+	scriptTimeout: 3000
+	calculationTimeout: 100
+	maxCalculationTimeout: 300
+	allowedDataCycleBlocks: []
+	saveDir: schematics
+	scriptsDir: craftscripts
+	showHelpInfo: true
+	butcherDefaultRadius: -1
+	butcherMaxRadius: -1
+	allowSymlinks: false
+	serverSideCUI: true
+	extendedYLimit: false
+	commandBlockSupport: false
+	defaultLocaleName: default
+	defaultLocale: en_US
+

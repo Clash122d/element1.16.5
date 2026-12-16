@@ -1,0 +1,174 @@
+# Enable Update Messages: Toggles update messages on or off.
+enable-update-messages: true
+enable-pvp-messages: false
+killer-message: '&e[&cDeathMessages&e] &eYou killed &c%victim%'
+victim-message: '&e[&cDeathMessages&e] &eYou were killed by &c%killer%'
+worlds:
+  world: false
+  world_nether: false
+  world_the_end: false
+  pvp: true
+head-name: '&eГолова %victim%'
+do-lightning: false
+drop-head-percentage: 0
+enable-global-messages: true
+original-hover-message: false
+enable-item-hover: false
+global-pvp-death-messages:
+- '&c%victim% &eбыл убит игроком &c%killer%'
+melee-death-messages:
+- '&c%victim% &eбыл убит игроком &c%killer%'
+enable-custom-name-entity-messages: true
+custom-name-entity-messages:
+- '&c%victim% &eбыл убит мобом &c%entity-name%'
+fall-damage-messages:
+- '&c%victim% &eсделал из себя блин на земле'
+- '&c%victim% &eлетел недолго, но эффектно'
+- '&c%victim% &eзабыл надеть парашют'
+drowning-messages:
+- '&c%victim% &eвыяснил на своем опыте, что у него нет жабр'
+- '&c%victim% &eразучился дышать'
+- '&c%victim% &eтак и не научился плавать'
+suffocation-messages:
+- '&c%victim% &eтак и не научился ходить сквозь стены'
+- '&c%victim% &eне смог отдышаться, находясь в блоке'
+lava-messages:
+- '&c%victim% &eслишком любил горячие ванны'
+- '&c%victim% &eочень хорошо прожарился'
+magma-block-messages:
+- '&c%victim% &eвстал на горячий магма блок'
+elytra-messages:
+- '&c%victim% &eвлетел в стену и умер...?'
+wither-messages:
+- '&c%victim% &eумер'
+suicide-messages:
+- '&c%victim% &eне забыл про мыло и веревку'
+- '&c%victim% &eноминируется на премию Дарвина'
+fire-messages:
+- '&c%victim% &eиспытывал костюм пожарного'
+- '&c%victim% &eпоиграл с огнём'
+fire-tick-messages:
+- '&c%victim% &eне сбежал от огня'
+starvation-messages:
+- '&c%victim% &eзабыл покушать'
+cactus-messages:
+- '&c%victim% &eобнял кактус'
+- '&c%victim% &eрешил сэкономить на иглотерапии'
+potion-messages:
+- '&c%victim% &eумер'
+void-messages:
+- '&c%victim% &eпытался покорить космос'
+- '&c%victim% &eупал в пустоту'
+lightning-messages:
+- '&c%victim% &eбыл отличным проводником...'
+- '&c%victim% &eбыл сражён богами'
+falling-block-messages:
+- '&c%victim% &eумер'
+slime-messages:
+- '&c%victim% &eзастрял в желе'
+- '&c%victim% &eбыл съеден странным желейным тортиком'
+- '&c%victim% &eстал зеленым и склизким'
+zombie-messages:
+- '&c%victim% &eстал ужином для зомби'
+pigman-messages:
+- '&c%victim% &eумер'
+skeleton-messages:
+- '&c%victim% &eпогиб от неугомонных косте'
+magmacube-messages:
+- '&c%victim% &eслегка подгорел... и покрылся слизью'
+- '&c%victim% &eхотел получить кусочек магмы'
+husk-messages:
+- '&c%victim% &eстал ужином для жителя пустыни'
+spider-messages:
+- '&c%victim% &eтак и не избавился от арахнофобии'
+cavespider-messages:
+- '&c%victim% &eне запасся молоком'
+- '&c%victim% &eзапутался в паутине'
+witherskeleton-messages:
+- '&c%victim% &eиссох'
+witherboss-messages:
+- '&c%victim% &eумер от страха, увидев &CИссушителя!'
+dragon-messages:
+- '&c%victim% &eне смог приручить дракона'
+- '&c%victim% &eупоролся в Край'
+- '&c%victim% &eхотел прокатиться на &CДраконе Края!'
+elderguardian-messages:
+- '&c%victim% &eнапрочь обессилел'
+- '&c%victim% &eтравил несмешные анегдоты стражнику'
+tnt-messages:
+- '&c%victim% &eне научился играть в Сапёра'
+- '&c%victim% &eпереиграл в пиротехника'
+- '&c%victim% &eошибся при разминировании'
+creeper-messages:
+- '&c%victim% &eдразнил &Cкрипера!'
+ghast-messages:
+- '&c%victim% &eбыл убит странной летающей медузой'
+- '&c%victim% &eбыл оглушен душераздирающим мурлыканьем'
+enderman-messages:
+- '&c%victim% &eкосо взглянул на эндермена'
+- '&c%victim% &eсгинул в поисках тайн телепортации'
+silverfish-messages:
+- '&c%victim% &eтак и не увидел своего противника'
+- '&c%victim% &eнабрёл на шустрые камни'
+witch-messages:
+- '&c%victim% &eпогиб от женского коварства'
+shulker-messages:
+- '&c%victim% &eумер, пытаясь убежать от снарядов шалкера'
+guardian-messages:
+- '&c%victim% &eнапрочь обессилел'
+- '&c%victim% &eтравил несмешные анегдоты стражнику'
+golem-messages:
+- '&c%victim% &eобижал жителей'
+- '&c%victim% &eбыл расплющен'
+zombievillager-messages:
+- '&c%victim% &eстал обедом для Зомби-жителя'
+endermite-messages:
+- '&c%victim% &eбыл скушан Эндермитами'
+phantom-messages:
+- '&c%victim% &eпохитили Фантомы'
+drowned-messages:
+- '&c%victim% &eпошел купаться и был съеден Утопленником'
+pillager-messages:
+- '&c%victim% &eбыл застрелен Разбойник'
+ravager-messages:
+- '&c%victim% &eбыл убит'
+illusioner-messages:
+- '&c%victim% &eбыл отправлен в мир иллюзий Иллюзором'
+bee-messages:
+- '&c%victim% &eбыл ужален пчёлами'
+wolf-messages:
+- '&c%victim% &eумер при попытке отобрать кость у Волка'
+llama-messages:
+- '&c%victim% &eне смог выдержать плевков от Ламы'
+blaze-messages:
+- '&c%victim% &eстал стейком для Ифрита'
+- '&c%victim% &eзаполучил губительно пламенный привет'
+stray-messages:
+- '&c%victim% &eбыл убит Зимгором'
+vex-messages:
+- '&c%victim% &eбыл убит Досаждателем'
+vindicator-messages:
+- '&c%victim% &eбыл выслежен Поборником'
+pufferfish-messages:
+- '&c%victim% &eбыл до смерти заколен расширяющимся морским кактусом...'
+polar-bear-messages:
+- '&c%victim% &eумер от белоснежной лапы Белого Медведя'
+dolphin-messages:
+- '&c%victim% &eударил дельфина, и он ответил...'
+panda-messages:
+- '&c%victim% &eпопытался украсть бабмук панды'
+piglin-messages:
+- '&c%victim% &eбыл убит Пиглином'
+hoglin-messages:
+- '&c%victim% &eбыл убит Хоглином'
+zoglin-messages:
+- '&c%victim% &eбыл протаранен зоглином'
+zombified-piglin-messages:
+- '&c%victim% &eотговорка: "случайно тронул", не помогла'
+unknown-messages:
+- '&c%victim% &eумер'
+fireball-messages:
+- '&c%victim% &eумер'
+arrow-messages:
+- '&c%victim% &eпопал под раздачу'
+developer-mode: false

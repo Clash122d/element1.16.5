@@ -1,0 +1,865 @@
+quests:
+  npcs:
+    june:
+      name: '<white>☠ <bold>Джун: наёмница'
+      quests:
+        5:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 5
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y0NjI0ZWJmN2Q0MTlhMTFlNDNlZDBjMjAzOGQzMmNkMDlhZDFkN2E2YzZlMjBmNjMzOWNiY2ZlMzg2ZmQxYyJ9fX0=
+            amount: 1
+            display-name: <red>☠ <white>Слепое правосудие
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Всё оказалось хуже, чем я ожидала. '
+            - ' '
+            - '   <white>Деревенских жителей убивают игроки. '
+            - '   <white>И я знаю как нам решить эту проблему: '
+            - '   <white>мы объявим на них охоту! '
+            - ' <red>╰ <white><b>Надо только немного подготовиться… '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>5</red> ядовитых картофелин '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>Уникальный лук «Слепое Правосудие»;'
+            - '    <gray>— <white>50 элементов.'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Объявим на них охоту, и пусть они узнают вкус
+            страха.'
+          reward-commands:
+          - esg give uniqueitem blind_justice {PLAYER} 1
+          - p give {PLAYER} 50
+          bring:
+          - POISONOUS_POTATO
+          reward-free-space: 1
+        4:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 9
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTRiNTcxMTdjZWMxMTQ4MTY1MmY5MjA0YjMzZDQ4M2NiZWM2MTc4Mzg5MGEzMWUyNTM2Mjc3OTU1MTAzMmNlIn19fQ==
+            amount: 1
+            display-name: <red>☠ <white>След
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Разбойники оказались не при делах… '
+            - ' '
+            - '   <white>Ну, никто не станет по ним горевать. '
+            - '   <white>А ещё я нашла подозрительные следы и теперь '
+            - ' <red>╰ <white><b>мне придётся проверить сапоги в округе. '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>9</red> пар кожаных сапог '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>64 зелья опыта;'
+            - '    <gray>— <white>1500 монет;'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Следы ведут к разгадке, но для этого придётся
+            испачкать руки.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 64
+          - eco give {PLAYER} 1500
+          - ElementEnderChest first {PLAYER}
+          bring:
+          - LEATHER_BOOTS
+          reward-free-space: 1
+        3:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 5
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTEzZDgwNTQ3YTk1NzE3ZjM2ZmViYTc5NmNjOTYyMDhjYzg5YWQ4MzZlYTEzYTQ1NDJhNTNhNDA5ZGZiYiJ9fX0=
+            amount: 1
+            display-name: <red>☠ <white>Приманка
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Ещё одни подозреваемые! '
+            - ' '
+            - '   <white>Похоже я напала на след разбойников. '
+            - '   <white>Теперь мне нужно как-то привлечь их внимание. '
+            - ' <red>╰ <white><b>Я слышала они оооочень любят изумруд… '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>5</red> блоков изумруда '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>32 зелья опыта;'
+            - '    <gray>— <white>2500 монет;'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Слышала, что они не могут устоять перед блеском
+            изумруда…'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 32
+          - eco give {PLAYER} 2500
+          - ElementEnderChest first {PLAYER}
+          bring:
+          - EMERALD_BLOCK
+          reward-free-space: 1
+        2:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 20
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQ0N2EyOGZhNmRkODU1N2RkZGNhY2Y4NzVjMjI4M2E3NmJhMTZjNTkwMzNmNWY1YTJhNmE0Njg3Y2ZlYSJ9fX0=
+            amount: 1
+            display-name: <red>☠ <white>Смертельный яд
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Хм… похоже, в нападениях виновата не нежить. '
+            - ' '
+            - '   <white>Значит для устранения угрозы подойдёт сильный яд.'
+            - ' <red>╰ <white><b>Поможешь мне добыть ингредиенты? '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>20</red> паучих глаз '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>16 зелий опыта;'
+            - '    <gray>— <white>3 взрывных зелий урона II;'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Здесь не будет места милосердию. Только точный
+            удар и верный яд.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 16
+          - give {PLAYER} splashharmingleveliipotion 1
+          - give {PLAYER} splashharmingleveliipotion 1
+          - give {PLAYER} splashharmingleveliipotion 1
+          - ElementEnderChest first {PLAYER}
+          bring:
+          - SPIDER_EYE
+          reward-free-space: 4
+        1:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 10
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI2M2Q3YTQ2MDE3N2JkNjc2YjJlZmQyNTAwODU3OTdmMmI4Mzg5YTM3NmU4NzNjMDYyMjRhNjdkNzVlZjRmNiJ9fX0=
+            amount: 1
+            display-name: <red>☠ <white>Первые подозреваемые
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Эй, ты! '
+            - ' '
+            - '   <white>Я охочусь на убийцу деревенских жителей в этих краях.'
+            - '   <white>И подозреваю, что во всём виноваты зомби. '
+            - '   <white>Хочешь заработать легкие деньги?  '
+            - ' <red>╰ <white><b>Принеси мне несколько образцов для исследования. '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>10</red> кусков гнилой плоти '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>8 зелий опыта;'
+            - '    <gray>— <white>1000 монет.'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Что-то тёмное скрывается за этими убийствами.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 8
+          - eco give {PLAYER} 1000
+          bring:
+          - ROTTEN_FLESH
+          reward-free-space: 1
+      infinity-quest:
+        quest:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 5
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y0NjI0ZWJmN2Q0MTlhMTFlNDNlZDBjMjAzOGQzMmNkMDlhZDFkN2E2YzZlMjBmNjMzOWNiY2ZlMzg2ZmQxYyJ9fX0=
+            amount: 1
+            display-name: <red>☠ <white>Слепое правосудие
+            lore:
+            - ' '
+            - ' <red>╭ <white><b>Эй, хочешь обновить снаряжение? '
+            - ' '
+            - ' <red>╰ <white><b>Конечно, надо только раздобыть яд! '
+            - ' '
+            - '  <red>◉ <red><italic>Задача:'
+            - '     <white>Принести <red>5</red> ядовитых картофелин '
+            - ' '
+            - '  <red>☆ <red><italic>Награда:'
+            - '    <gray>— <white>Уникальный лук «Слепое Правосудие»;'
+            - '    <gray>— <white>32 стрелы.'
+            - ' '
+            - '  <red>➥ <white>Прогресс: <red><bold>{CURRENT}</bold> из <red><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<red>Джун<white>: Присмотрись внимательнее. Враг может скрываться
+            прямо у тебя под носом.'
+          reward-commands:
+          - esg give uniqueitem blind_justice {PLAYER} 1
+          - give {PLAYER} arrow 32
+          bring:
+          - POISONOUS_POTATO
+          reward-free-space: 2
+        cooldown-icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUwNWZjNWJiZWRmMWQ1NjUxODhjOWZlYzFhYjk2ZmY4YTA1YTJjMTQ3MzBkYTMwZWVhZWJkNWZkZTU3OTFlMCJ9fX0=
+          amount: 1
+          display-name: <red>☠ <white>Слепое правосудие
+          lore:
+          - ' <red>↺ <gray>{COOLDOWN}     '
+          - ' '
+          - '   <green>Что? Изготовить снаряжение? '
+          - ' '
+          - '   <green>Нет, я занята, приходи позже.'
+          flags: []
+          enchantments: {}
+          stored-enchantments: {}
+    gurupathik:
+      name: '<white>☯ <bold>Гуру Патик: духовный наставник'
+      quests:
+        5:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 3
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQxZDhjNTA0ODY3OTMzNzAzZGEzNmVjMTFmNTM4ZjYyNjVmOTg0NDFkODgxZWFjNDhlZjJjNDkzNGMxYiJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Усиление чакр
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Отлично! Мы готовы к последнему уроку. '
+            - ' '
+            - '   <white>Это будет особая техника медитации,   '
+            - '   <white>и чтобы всё прошло как надо, нам '
+            - '   <white>понадобится правильная мелодия…'
+            - ' '
+            - ' <gold>╰ <white><b>Принесите же мне славную музыку!'
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Принести <gold>3</gold> любые пластинки    '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>Свиток «Усиление чакр»;'
+            - '    <gray>— <white>бутылёк драконьего дыхания.'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<gold>Гуру Патик<white>: И пусть каждый аккорд пробуждает ваш
+            внутренний свет.'
+          reward-commands:
+          - esg give scroll bend_enchant {PLAYER} 1
+          - give {PLAYER} dragonbreath 1
+          bring:
+          - MUSIC_DISC_STAL
+          - MUSIC_DISC_CHIRP
+          - MUSIC_DISC_MALL
+          - MUSIC_DISC_WARD
+          - MUSIC_DISC_11
+          - MUSIC_DISC_11
+          - MUSIC_DISC_MELLOHI
+          - MUSIC_DISC_BLOCKS
+          - MUSIC_DISC_STRAD
+          - MUSIC_DISC_FAR
+          - MUSIC_DISC_CAT
+          reward-free-space: 2
+        4:
+          __class__: ru.elementcraft.elementquests.config.quests.BlockBreakQuestConfig
+          count: 300
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgwNTdhODcyNjFkYzY0OTE0ZmYwYTQ1ZThlYjRhZjFhOWVmMjI0NzNiZmEyZTkwYWE4MGM3YzA4MmYzZmMwNiJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Чакра света
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Вы довольно быстро учитесь, это радует. '
+            - ' '
+            - '   <white>Но чтобы достичь просветления нужно понять свет,   '
+            - '   <white>нужно потрогать свет, нужно стать светом… '
+            - ' '
+            - ' <gold>╰ <white><b>Ступайте и найдите свой свет!'
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Разрушьте <gold>300</gold> блоков светокамня    '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>64 зелий опыта;'
+            - '    <gray>— <white>зачарованное яблоко;'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<gold>Гуру Патик<white>: Пусть свет ведет твой путь к просветлению
+            и защите от мрака.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 64
+          - give {PLAYER} goldenapple:1 1
+          - ElementEnderChest first {PLAYER}
+          material: GLOWSTONE
+          reward-free-space: 2
+        3:
+          __class__: ru.elementcraft.elementquests.config.quests.WaterSittingQuestConfig
+          count: 3300
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmMxM2JlZmQ2MmZjMTc2OTJkNWQ1Y2MyNzAzMTA0ODMzZmRjZGQyYjdjOGMwN2UwYjZlMTE2YjBmN2RmMzcyNSJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Чакра звука
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Ну что же, я понял вашу проблему. '
+            - ' '
+            - '   <white>Чтоб обучение продвигалось быстрее,'
+            - '   <white>вам нужно научиться слушать. '
+            - ' '
+            - ' <gold>╰ <white><b>Закройте глаза и внимательно слушайте прилив…'
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Используйте <gold>/sit</gold> находясь у источника воды, '
+            - '     <white>подождите <gold>55</gold> минут. '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>32 зелий опыта;'
+            - '    <gray>— <white>3 тотема бессмертия;'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}
+              мин.'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<gold>Гуру Патик<white>: Как шумит внутренний океан вашего сознания?'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 32
+          - give {PLAYER} totem 1
+          - give {PLAYER} totem 1
+          - give {PLAYER} totem 1
+          - ElementEnderChest first {PLAYER}
+          position:
+            world: spawn
+            x: -77.3
+            y: 28.0
+            z: 0.6
+          radius: 7000.0
+          reward-free-space: 2
+          water-distance: 5.0
+        2:
+          __class__: ru.elementcraft.elementquests.config.quests.BringQuestConfig
+          count: 9
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Чакра мысли
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Поразительные успехи! '
+            - ' '
+            - '   <white>Продолжим наше обучение раскрытием чакры мысли. '
+            - '   <white>Мысль рождается в знании. '
+            - '   <white>А бесконечные знания содержатся в книгах. '
+            - ' <gold>╰ <white><b>Покажите же мне ваши знания!'
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Принесите <gold>9</gold> книг с зачарованием <gold>Бесконечность    '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>16 зелий опыта;'
+            - '    <gray>— <white>свиток Аппы;'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}'
+            - ' '
+            enchantments: {}
+            stored-enchantments: {}
+            flags: []
+          message: '<gold>Гуру Патик<white>: Знание — это свет, освещающий путь мысли.
+            Как течет твоя река мудрости?'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 16
+          - esg give scroll appa {PLAYER} 1
+          - ElementEnderChest first {PLAYER}
+          bring:
+            material: ENCHANTED_BOOK
+            amount: 1
+            lore: []
+            flags: []
+            enchantments: {}
+            stored-enchantments:
+              ARROW_INFINITE: 1
+          reward-free-space: 2
+        1:
+          __class__: ru.elementcraft.elementquests.config.quests.SittingQuestConfig
+          count: 30
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmMxM2JlZmQ2MmZjMTc2OTJkNWQ1Y2MyNzAzMTA0ODMzZmRjZGQyYjdjOGMwN2UwYjZlMTE2YjBmN2RmMzcyNSJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Медитация
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Приветствую вас! '
+            - ' '
+            - '   <white>Я вижу, что ваши чакры закрыты.'
+            - '   <white>Это очень плохо отражается на '
+            - '   <white>ваших магических способностях.  '
+            - '   <white>Хотите вступить ко мне в ученики? '
+            - ' <gold>╰ <white><b>Покажите, как вы умеете медитировать.    '
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Используйте <gold>/sit</gold> на <gold>30</gold> секунд
+              около персонажа    '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>8 зелий опыта;'
+            - '    <gray>— <white>зелье регенерации II.'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}
+              мин.'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<gold>Гуру Патик<white>: Открой свои чакры, и твоя энергия потечет,
+            как река.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 8
+          - give {PLAYER} splashregenerationleveliipotion 1
+          position:
+            world: spawn
+            x: 111.5
+            y: 32.0
+            z: 159.5
+          radius: 3.0
+          reward-free-space: 2
+      infinity-quest:
+        quest:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 3
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQxZDhjNTA0ODY3OTMzNzAzZGEzNmVjMTFmNTM4ZjYyNjVmOTg0NDFkODgxZWFjNDhlZjJjNDkzNGMxYiJ9fX0=
+            amount: 1
+            display-name: <gold>☯ <white>Усиление чакр
+            lore:
+            - ' '
+            - ' <gold>╭ <white><b>Вам нужен наставник для особой медитации? '
+            - ' '
+            - ' <gold>╰ <white><b>Без проблем, надо подобрать правильную мелодию!'
+            - ' '
+            - '  <gold>◉ <gold><italic>Задача:'
+            - '     <white>Принести <gold>3</gold> любые пластинки    '
+            - ' '
+            - '  <gold>☆ <gold><italic>Награда:'
+            - '    <gray>— <white>Свиток «Усиление чакр»;'
+            - '    <gray>— <white>бутылёк драконьего дыхания.'
+            - ' '
+            - '  <gold>➥ <white>Прогресс: <gold><bold>{CURRENT}</bold> из <gold><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<gold>Гуру Патик<white>: Внутренний покой...'
+          reward-commands:
+          - esg give scroll bend_enchant {PLAYER} 1
+          - give {PLAYER} dragonbreath 1
+          bring:
+          - MUSIC_DISC_STAL
+          - MUSIC_DISC_CHIRP
+          - MUSIC_DISC_MALL
+          - MUSIC_DISC_WARD
+          - MUSIC_DISC_11
+          - MUSIC_DISC_11
+          - MUSIC_DISC_MELLOHI
+          - MUSIC_DISC_BLOCKS
+          - MUSIC_DISC_STRAD
+          - MUSIC_DISC_FAR
+          - MUSIC_DISC_CAT
+          reward-free-space: 2
+        cooldown-icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUwNWZjNWJiZWRmMWQ1NjUxODhjOWZlYzFhYjk2ZmY4YTA1YTJjMTQ3MzBkYTMwZWVhZWJkNWZkZTU3OTFlMCJ9fX0=
+          amount: 1
+          display-name: <gold>☯ <white>Усиление чакр
+          lore:
+          - ' <gold>↺ <gray>{COOLDOWN}     '
+          - ' '
+          - '   <green>Вам нужен наставник для особой медитации? '
+          - ' '
+          - '   <green>К сожалению у меня совсем не '
+          - '   <green>осталось сил, приходите завтра… '
+          flags: []
+          enchantments: {}
+          stored-enchantments: {}
+    piandao:
+      name: '<white>⚔ <bold>Пяньдао: мастер мечей'
+      quests:
+        5:
+          __class__: ru.elementcraft.elementquests.config.quests.ScrollBringQuestConfig
+          count: 3
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDgzZGY4ZjVhNjg3NmIzNTJiYzU0NzU1MWJiY2JjOGZiNzU0NzMxZTc3MzI2MzY1Mjk5MTY5ZjI0MTJkZTYifX19
+            amount: 1
+            display-name: <aqua>⚔ <white>Идеальный дуэлянт
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Остались последние штрихи. '
+            - ' '
+            - '   <white>Нужно чтоб броня впитала магическую силу. '
+            - '   <white>Необходимы предметы, содержащие сильные заклинания. '
+            - ' <aqua>╰ <white><b>У тебя есть с собой свитки?'
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Принести <aqua>3</aqua> любых магических свитка'
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>Нагрудник «Идеальный дуэлянт»;'
+            - '    <gray>— <white>50 элементов;'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Магия должна стать частью этой брони. Свитки
+            будут как раз кстати.'
+          reward-commands:
+          - esg give uniqueitem ideal_duelist {PLAYER} 1
+          - p give {PLAYER} 50
+          reward-free-space: 1
+        4:
+          __class__: ru.elementcraft.elementquests.config.quests.KillQuestConfig
+          count: 1
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTAwNTYwZWU4ZDQyNGNmMDhjZTVlODMwNGJjNjk2Y2I3NzE3ZWY5Yjk5NDMzZTkyY2EwMmNmOTQ0ZjE4ZTAxMyJ9fX0=
+            amount: 50
+            display-name: <aqua>⚔ <white>Идеальный помощник
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Слушай, когда я доделаю броню, '
+            - ' '
+            - '   <white>мне нужен будет помощник-испытатель. '
+            - '   <white>А чтоб выдержать хотя бы один мой удар, '
+            - '   <white>помощник должен быть опытным бойцом! '
+            - ' <aqua>╰ <white><b>Ты умеешь драться?'
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Убить <aqua>50</aqua> разных игроков'
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>64 зелья опыта;'
+            - '    <gray>— <white>5000 монет;'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Настоящий воин не боится вызова. Если ты
+            умеешь драться, докажи это!'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 64
+          - eco give {PLAYER} 5000
+          - ElementEnderChest first {PLAYER}
+          kills:
+          - PLAYER
+          different: true
+          reward-free-space: 1
+        3:
+          __class__: ru.elementcraft.elementquests.config.quests.BringQuestConfig
+          count: 9
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWNkMjBiZDhjNDhlYTJhMjcwNTVlYWY5MGIxYTkyMGY0ZWFmOWE4MWVjOGMzMzI4YTRjOTc0YzllMTNjZTNjMiJ9fX0=
+            amount: 1
+            display-name: <aqua>⚔ <white>Идеальная наковальня
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Моя наковальная сломалась! '
+            - ' '
+            - '   <white>Она просто не выдержала таких нагрузок... '
+            - '   <white>У меня идея, мы её зачаруем! '
+            - '   <white>Мы зачаруем её так сильно, что это '
+            - ' <aqua>╰ <white><b>будет самая прочная наковальня в мире!'
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Принести <aqua>9</aqua> книг с зачарованием <aqua>Прочность
+              III</aqua> '
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>32 зелья опыта;'
+            - '    <gray>— <white>5 свитков Гау;'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Поможешь мне превратить наковальню в нечто
+            по-настоящему легендарное?'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 32
+          - esg give scroll gau {PLAYER} 5
+          - ElementEnderChest first {PLAYER}
+          bring:
+            material: ENCHANTED_BOOK
+            amount: 1
+            lore: []
+            flags: []
+            enchantments: {}
+            stored-enchantments:
+              DURABILITY: 3
+          reward-free-space: 2
+        2:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 20
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjkwMWYwNzg1ZDIyMmU5YWZhNTA1NmNkZGFmZGI3YTMzYTRhYTljODllOTEyZWU3MWYzM2I2ZDc2MzEwNTRkIn19fQ==
+            amount: 1
+            display-name: <aqua>⚔ <white>Идеальная температура
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Я не могу расплавить обсидиан... '
+            - ' '
+            - '   <white>он невероятно жаропрочный! '
+            - '   <white>Мне очень нужно достичь более высокой температуры. '
+            - '   <white>Знаешь что-нибудь, что будет '
+            - ' <aqua>╰ <white><b>горячее самого горячего огня?'
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Принести <aqua>20</aqua> стержней ифрита '
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>1 слот эндер-сундука;'
+            - '    <gray>— <white>16 зелий опыта;'
+            - '    <gray>— <white>16 сгустков магмы;'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Обсидиан оказался крепче, чем я ожидал.
+            Его жаропрочность поражает!'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 16
+          - give {PLAYER} magmacream 16
+          - ElementEnderChest first {PLAYER}
+          bring:
+          - BLAZE_ROD
+          reward-free-space: 2
+        1:
+          __class__: ru.elementcraft.elementquests.config.quests.SimpleBringQuestConfig
+          count: 10
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg0MGI4N2Q1MjI3MWQyYTc1NWRlZGM4Mjg3N2UwZWQzZGY2N2RjYzQyZWE0NzllYzE0NjE3NmIwMjc3OWE1In19fQ==
+            amount: 1
+            display-name: <aqua>⚔ <white>Идеальный материал
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Привет! Эй, ты же много путешествуешь? '
+            - ' '
+            - '   <white>Мне нужен материал для изготовления '
+            - '   <white>идеальной брони для дуэлей. '
+            - '   <white>Я слышал, что обсидиан из самых '
+            - '   <white>глубин земли очень крепок. '
+            - ' <aqua>╰ <white><b>Добудешь его для меня? '
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Принести <aqua>10</aqua> обсидиана '
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>8 зелий опыта;'
+            - '    <gray>— <white>Зачарованный железный меч.'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Истинный мастер знает, что победа начинается
+            с подготовки.'
+          reward-commands:
+          - give {PLAYER} EXPERIENCE_BOTTLE 8
+          - give {PLAYER} ironsword 1 DAMAGE_ALL;5 SWEEPING_EDGE;3 VANISHING_CURSE
+          bring:
+          - OBSIDIAN
+          reward-free-space: 2
+      infinity-quest:
+        quest:
+          __class__: ru.elementcraft.elementquests.config.quests.ScrollBringQuestConfig
+          count: 3
+          icon:
+            material: PLAYER_HEAD
+            head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMDgzZGY4ZjVhNjg3NmIzNTJiYzU0NzU1MWJiY2JjOGZiNzU0NzMxZTc3MzI2MzY1Mjk5MTY5ZjI0MTJkZTYifX19
+            amount: 1
+            display-name: <aqua>⚔ <white>Идеальный дуэлянт
+            lore:
+            - ' '
+            - ' <aqua>╭ <white><b>Опять нужна броня? '
+            - ' '
+            - ' <aqua>╰ <white><b>онечно я тебе помогу, но мне нужны свитки!'
+            - ' '
+            - '  <aqua>◉ <aqua><italic>Задача:'
+            - '     <white>Принести <aqua>3</aqua> любых магических свитка'
+            - ' '
+            - '  <aqua>☆ <aqua><italic>Награда:'
+            - '    <gray>— <white>Броня «Идеальный дуэлянт»;'
+            - '    <gray>— <white>Cлеза гаста.'
+            - ' '
+            - '  <aqua>➥ <white>Прогресс: <aqua><bold>{CURRENT}</bold> из <aqua><bold>{MAX}'
+            - ' '
+            flags: []
+            enchantments: {}
+            stored-enchantments: {}
+          message: '<aqua>Пяньдао<white>: Истинный мастер никогда не перестаёт учиться
+            и совершенствоваться.'
+          reward-commands:
+          - esg give uniqueitem ideal_duelist {PLAYER} 1
+          - give {PLAYER} ghasttear 1
+          reward-free-space: 2
+        cooldown-icon:
+          material: PLAYER_HEAD
+          head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUwNWZjNWJiZWRmMWQ1NjUxODhjOWZlYzFhYjk2ZmY4YTA1YTJjMTQ3MzBkYTMwZWVhZWJkNWZkZTU3OTFlMCJ9fX0=
+          amount: 1
+          display-name: <aqua>⚔ <white>Идеальный дуэлянт
+          lore:
+          - ' <aqua>↺ <gray>{COOLDOWN}     '
+          - ' '
+          - '   <green>Нет, извини, у меня кончились материалы. '
+          - ' '
+          - '   <green>Ближайшая доставка будет завтра. '
+          flags: []
+          enchantments: {}
+          stored-enchantments: {}
+  progress-text: []
+  progress-completed-text:
+  - <green>▶ Кликните, чтобы забрать награду!
+  infinity-quest-cooldown: 86400000
+menu:
+  template:
+    title: ''
+    structure:
+    - g g . . . . . g g
+    - g . . . . . . . g
+    - . . . . Q . . . .
+    - g . . . . . . . g
+    - g g . . . . . g g
+    custom-items:
+      g:
+        material: ORANGE_STAINED_GLASS_PANE
+        amount: 1
+        display-name: <green> <red>⚡ <green>
+        lore: []
+        flags: []
+        enchantments: {}
+        durability: 1
+        item-templates: {}
+    item-templates: {}
+    describing-item-templates: {}
+  templates:
+    june:
+      title: ''
+      structure:
+      - g g . . . . . g g
+      - g . . . . . . . g
+      - . . . . Q . . . .
+      - g . . . . . . . g
+      - g g . . . . . g g
+      custom-items:
+        g:
+          material: RED_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <green> <gold>✶ <green>
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 14
+          item-templates: {}
+      item-templates: {}
+      describing-item-templates: {}
+    gurupathik:
+      title: ''
+      structure:
+      - g g . . . . . g g
+      - g . . . . . . . g
+      - . . . . Q . . . .
+      - g . . . . . . . g
+      - g g . . . . . g g
+      custom-items:
+        g:
+          material: ORANGE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <green> <gold>⚡ <green>
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 1
+          item-templates: {}
+      item-templates: {}
+      describing-item-templates: {}
+    piandao:
+      title: ''
+      structure:
+      - g g . . . . . g g
+      - g . . . . . . . g
+      - . . . . Q . . . .
+      - g . . . . . . . g
+      - g g . . . . . g g
+      custom-items:
+        g:
+          material: LIGHT_BLUE_STAINED_GLASS_PANE
+          amount: 1
+          display-name: <green> <aqua>✶ <green>
+          lore: []
+          flags: []
+          enchantments: {}
+          durability: 3
+          item-templates: {}
+      item-templates: {}
+      describing-item-templates: {}
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  player-not-found: <green>Игрок не найден!
+  no-free-space: <red>У вас недостаточно места в инвентаре для выдачи награды!

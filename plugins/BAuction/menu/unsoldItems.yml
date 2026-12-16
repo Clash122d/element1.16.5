@@ -1,0 +1,92 @@
+menu_title: "     ▶ Истекшие предметы ◀"
+size: 54
+type: CHEST
+
+provider: unsoldItems
+id: unsoldItems
+
+items-slots:
+  - 0-44
+
+
+item:
+  lore:
+    - '&r '
+    - '&e▌&r &fУдаление: &e{delete_via}'
+    - '&e▌&r &fПросрочен: &e{expired}'
+    - '&r '
+    - '&e▌&r &fЧтобы забрать предмет нажмите &6ЛКМ'
+  left_click_commands:
+    - '[TAKE_UNSOLD_ITEM]'
+
+items:
+  back:
+    material: ARROW
+    slot: 45
+    display_name: "&c◀ &fНазад"
+    lore: []
+    click_commands:
+      - '[BACK_OR_CLOSE]'
+  previous-page:
+    material: tipped_arrow
+    hex: '#FF0000'
+    item_flags: 
+      - 'HIDE_POTION_EFFECTS'
+    slot: 48
+    amount: 1
+    display_name: "&c◀ &fПредыдущая страница"
+    lore: [ ]
+    click_commands:
+      - '[PREVIOUS_PAGE]'
+
+  next-page:
+    material: tipped_arrow
+    slot: 50
+    hex: '#1FFF00'
+    item_flags: 
+      - 'HIDE_POTION_EFFECTS'
+    amount: 1
+    display_name: "&fСледующая страница &a▶"
+    lore: [ ]
+    click_commands:
+      - '[NEXT_PAGE]'
+  help:
+    material: BOOK
+    slot: 49
+    display_name: "&e➥ &fИнформация"
+    lore:
+      - '&r'
+      - '&e▌ &fЗдесь Вы можете забрать все товары,'
+      - '&e▌ &fу которых истекло время продажи'
+      - '&r'
+
+  BLUE1:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 46
+    amount: 1
+    display_name: "&f"
+    lore: [ ]
+  BLUE2:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 47
+    amount: 1
+    display_name: "&f"
+    lore: [ ]
+  BLUE3:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 51
+    amount: 1
+    display_name: "&f"
+    lore: [ ]
+  BLUE4:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 52
+    amount: 1
+    display_name: "&f"
+    lore: [ ]
+  BLUE5:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 53
+    amount: 1
+    display_name: "&f"
+    lore: [ ]

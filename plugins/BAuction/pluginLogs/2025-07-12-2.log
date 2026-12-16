@@ -1,0 +1,32 @@
+[00:09:06] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[00:09:24] [Server thread/INFO]: Enabling BAuction v${project.version}
+[00:09:24] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[00:09:24] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[00:09:24] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load db cfg
+[00:09:24] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load cfg
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load lang
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load logger
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load event manager
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load time util
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load econ
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load black list
+[00:09:24] [Server thread/INFO]: [DEBUG] enable load db
+[00:09:24] [Server thread/INFO]: [DEBUG] enable check version
+[00:09:24] [Server thread/INFO]: [DEBUG] enable init commands
+[00:09:24] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 11 предметов за 63 мс.
+[00:33:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=novichok14} use command ah sell 4444
+[00:33:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=novichok14} use command ah sell 0
+[00:34:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=novichok14} use command ah sell 0
+[00:59:37] [Server thread/INFO]: Disabling BAuction v${project.version}
+[00:59:37] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[00:59:37] [Server thread/INFO]: [DEBUG] disable disable logger
+[00:59:37] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[00:59:37] [Server thread/INFO]: [DEBUG] disable disable db
+[00:59:37] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

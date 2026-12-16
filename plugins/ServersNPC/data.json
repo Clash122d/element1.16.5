@@ -1,0 +1,599 @@
+[
+  {
+    "id": 1,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTY0NTQwMzExNTA4MCwKICAicHJvZmlsZUlkIiA6ICIxNzU1N2FjNTEzMWE0YTUzODAwODg3Y2E4ZTQ4YWQyNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQZW50YXRpbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jODAyNmU1ZDBhZGRlOTQwODYzZDFkODc1MTk0MGFkNzRhZWRjZjM1MmI3NzUxZDIxZmY5NjQyZWQxNjI4MTA1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+    "signature": "nc5MqVnhCgYnjo7A/Qll5jc0nLs32liPWk/lOLofJ39Y/osFbPQ3SuKV64a7CEEW7p9u8M4SRp/h+ddy3FZEZFDE1xJZOF9OLjHX15sTWrNg6wZ27pqtfjNclqCLRaPbXLvHdNCrR7hGvuNKgd87htVp5AELpevLkgbPkRoygYaRFclzZYfDkgAsSMzcRFm92z4Z0+ObgUfS5RVqLFzLLOovDoxodf2+ckGMdAEXMpzfIxAp47w6s0S85HLLikWnyB4mqYtXnjKqnFLxqOApY4SHeLy6PoGxaaGVPU5b/wuqIK1+5Lgja6/R2qcTLOVc+/t5q7djaoaUI3Nhe1m9a6xekT3hOdFTs8+bIfr9HGaC6JRjafRCEP2PwHBCpwGj3QZmsv7/fASpgfQOS8gwUVqim0c3G++Nx4CZ+Cen5RZqf8igDq5DfVznH12GN+b6ARZx3WDtAgQyPDavyB3iiY+el9kHffIGh7urJSiPYWTS+EZNuYpX7hAD0zSN0DXUA5S+GUnMnpr7oge8FCHt6yHULk2oDOkIS1Xl7Mjmhv4wZUHTdVuJtWre42KVHwsHLgx0DfQv0KbUZS+FMHy+hnh6k5TcS2eqTzKOGKloTqTCKaYWozoRiRp9gNZ1Ku8GKq6zF1YhW19KOzuGCFL//hKsUKb+g1iYhd2GkQCAPD8=",
+    "skinName": "https://s.namemc.com/i/3f685349f5fb6da1.png",
+    "glowName": "YELLOW",
+    "location": {
+      "world": "spawn",
+      "x": 225.5,
+      "y": 48.0,
+      "z": 211.5,
+      "yaw": -48.06665,
+      "pitch": 82.35086
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eПокажу-важные-места",
+      "&f◂-&b&lПУТЕВОДИТЕЛЬ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "dm open portals %player_name%",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true,
+      "glow": false
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 2,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTU5MzA3NTE4ODYzNCwKICAicHJvZmlsZUlkIiA6ICIwNjEzY2I1Y2QxYjg0M2JjYjI4OTk1NWU4N2QzMGEyYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJicmVhZGxvYWZzcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZDQwZTBlY2M0NmY1OWM5Y2Y4ZmE0MTY5Mjg1MTcwZWU3Yjg5NDRkNTZlMjlmYTQ4NjMwYWY5NzJmZTRmZDZkIgogICAgfQogIH0KfQ==",
+    "signature": "kGEB1Xqd4guVd/K/AIx9t6Ih+QWYG5SK7jtm6lv5ijt8eVcoEiGWzuWwfBc+26h7u+ZHrXQ/61CzVpz7Dl0HWxhDrOAWgxRLmefwuZyREkZJ45/PSBLCuwdOOvlPwANS2Bpl+0xqtNvPnnE+FW2ijSKB9EpQVmP6U7YuiAdA4thZkm8dWYHdSHZFB3JKtECm0MRJ1fVrisvFseFnVbt396AVT6bPV5hACEFdqrzkTPjOBx+PRKX8V4MCT2yWlGc+CLmzUUOItmT4W69jTyx1d1nTGhHYUedY/1F/yZUpjgwHUZHxxf/LM/GKbkphK5osAsJSinoab4xRfdcwccrG/OJJl4bUc0wULHrClH6X873K0jA7RGJg+VFO+tteE2nO11oKv8tN5SfOO5qX+MyQ+AedIS+M0jz+qbX3Vt0Fx8xDXtqLm434JUul4W+kXFGTTLSWXaU+qy+uekvdfYKayrcuDi7tUi6WJ6eIUQ1ULNEfk6JTlEJWZAEpTKXFJbu6AtJpQczOl7t2MSGcVtz9xCpAKtD8xDzHhdwGoSfyTQphpKVWSPk2ZvcIaxLKCEem/bT+iWc8f+h2BAXPjx/FjrARR3ZTAuUUYQ2Y6bo8DFStdUYZAiSdUxebngo+LSylmuMuNvazk+8Gq7IBcGdq1+gkZeXCCkmFvY8u1TU4oF8=",
+    "skinName": "https://s.namemc.com/i/a0675f22cf3de81f.png",
+    "glowName": "YELLOW",
+    "location": {
+      "world": "spawn",
+      "x": 225.5,
+      "y": 48.0,
+      "z": 217.5,
+      "yaw": -138.25024,
+      "pitch": 83.700485
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eСтань-элитным-игроком",
+      "&f◂-&c&lДОНАТ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "dm open donate %player_name%",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true,
+      "glow": false
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 4,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTY5NjE4MjgwMTkwNCwKICAicHJvZmlsZUlkIiA6ICJlMzcxMWU2Y2E0ZmY0NzA4YjY5ZjhiNGZlYzNhZjdhMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNckJ1cnN0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFhMjcwNDU2MWI0NmE3MzliYjIxYzExNmMwN2Q3N2M0ZjI0Y2UwYTdjZTdhNjkyMTc2NjI0ODk3MzM0NGZlYWIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "qXmLOwiKcG7azeoey46ckuevOJW4YxXy/9SNjhe3ZbdpIoWgYTbK/TJYngMNSJ3ujFmtueFdGByYU3ns6vtzZQV4HmemIs9J8qnjGmFN6hoEvD84eqBzAkTQjCUmue3pfUNGctrRkuRioXjPUYd5UJgOBkujcmUD4WYvPXc3MLjvEqkeFFgUEXcGaHl2yVdUrdnX9+cV1SV4bEIyfnAuxaRy45Pe+oqPCOUVGdoOSowMxZUeK77+9fubsSLDYHJqXRGqd9B027gOKeMMzw4P1TAtS49/6vuug/m88hEmK857I8zwuK3fHmzmEEtj/6OTuOLeGCInYt8Sp/QBvF4rWGXWqJi+SJtx5EuQgxhUIDOWUreuMcIJ9xqYmREtWm/DrLlEd99R00VggXPwJ99lLhpdzMsvjRUR0lJ0DZ4+vBmUJgnd193ESK8iCRLOT8xm9Rn77tNGkaetSGPHlibr0I6UE0YPHG8TkNdAjkPvdsjm4QswC/TQhyQUsravtch7c7/JI8h6U2CriHNiodonYwNJ/vMhj/gG3TPM5i6rt/450WbHkRKVmFXSTXakhWqeV3qG1PEvwzpuyp26T6R6/wRD+0CPblFn8Wao4rm/2NoloS+aSp/lvCziRBi3eirMue/gnaJWCDi83c94uBPFPGf04I7efDi27llTXUq/2Zs=",
+    "skinName": "https://s.namemc.com/i/de821ddcfa9d5d0b.png",
+    "location": {
+      "world": "spawn",
+      "x": 107.5,
+      "y": 26.0,
+      "z": 192.5,
+      "yaw": 252.62866,
+      "pitch": -8.89993
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "Бомж-Валерий"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "MESSAGE",
+        "clickType": "DEFAULT",
+        "action": "ААЭАА! Здорова %player_name%!! Ты ЧО тут забыл???",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 5,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTU4ODY0OTM2NDg2OSwKICAicHJvZmlsZUlkIiA6ICJiMGQ0YjI4YmMxZDc0ODg5YWYwZTg2NjFjZWU5NmFhYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl9vcmciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSIKICAgIH0KICB9Cn0=",
+    "signature": "Gp1P9JAjBw1PUaVLTwFxH/F0/9V+ovMb5YEMwJ8lAUVynU1Thgas6H58M6QFQDyLlt3wborwv3AgQpvEWGg7UfLA1rBJSTsEWMQsxaGdR0BnfgIsv5F48DxNG4fD5zcrlZBGAxh+DKrtQmhwn+Scv6PUjPA0jhxcFsuxgjKq7lNOaaav7EOQj+mYZYfj9xXWxh0LSSWyUZzbfVhJkQY55Rui9R7kGyggEnuvqmeIYg8+lD36f1jcuAoSL+l+pS/vkzRlPCxlw9TkNks1LUzUo2DVwAfGqXz7+mP2a76rOcuZJxGPhB4WcZ9JqO1xpyWtaveiEks22gScf8eleAHiFkWU+eO9a2eQnBN8V72VF6E4ZTVMl/eApwBY4l8OZZOfVAE8s4mRm3Xga8+nJgygUlaNvSBujmkTU/qkOljxLh7U/04xZb+W9f3eaWZZs9gXMCXzG049P+lmyRN+jo9N0pEHrJlpuAz6Ns7zU3DSFnqGsYKhR2zBW68z/oKVZuBJh0Mj/kjRhdQbrUPl85JcNpeiXpXAvi6rkgH72q+QJlxvMF1lWugDCqMo9d3TTi1pwiZe0yj8nGUdtlin2xvNBBXe2b8v+9CfL0tU+XSr8R7IqqwJ3ni4Tl9CHgZSlL3T/nFeuf6cft5X1tBtSwRXd6lcWDHL9FzARnVbnX7Wnx4=",
+    "skinName": "https://s.namemc.com/i/385f40744715e0b1.png",
+    "location": {
+      "world": "spawn",
+      "x": 198.5,
+      "y": 33.0,
+      "z": 197.5,
+      "yaw": -359.9664,
+      "pitch": -0.053414017
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eБыстрый-доступ-/buyer",
+      "&f◂-&a&lСКУПЩИК-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "buyer",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 7,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYwODMzMjM4MTY3OCwKICAicHJvZmlsZUlkIiA6ICIzM2ViZDMyYmIzMzk0YWQ5YWM2NzBjOTZjNTQ5YmE3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5ub0JhbmFubm9YRCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMDhhZTUxZjQxNmUwMzc4YjA3ZmEwMGM1NzIyNDg4ZmMzMDliZWYzMDgwZGY0ZjU5ZWViMGJlMTY4YmI5YTFhIgogICAgfQogIH0KfQ==",
+    "signature": "WAVCWWJQQDx7QidCHscGjWQlBiHtIbRAoqUyeO2tn+jtAWuW1IX6r9UdZAupwGNIzqDyAsBPSppt2TwRlgGFlv6AgdwchkFNPqLTARdScHVmoY+Iwg0POhddRSzmOBE38iSX41nje6p56c83whIuO/unEvv1cY//PxbBgRJj7tgrm+aHBzi5/nObMRUejU789sIWM6E19tT4LFbPWnjtWeXU0bEdhOQhbwdQ/38NQj2iBV6DV0LOzPyfGwPrmQdbRLpOrbr1KXDEA0vWd8hK/K0c8XOf5PnibZ9bqSy+KIk0rjlJxO2spTkhEgFy833wwucX2mDb9VJe6Ipajo3EIFanKAgVlUp630DGlXv+itphUdZMx2ffi5LgDZSPlL6xDKgGOtE0ekIJMJZE4L46Znec/W7yF1QFgHttKA3vIvOJjJqB8EO4YblfEM4yLfg56NbkECNLI8FAMkDxwjgryhmq5r5s1HxwRegWsqdS7jmg0ZbtrOkk+ptPvcEj5+VfPhbsoKEbh0pVh13OXIF7egNSGtJY3cNy+ykJINTz+g6VHcCez6ttqRvZUIhW9ERUWNoQ9AFpsYGTJwh8vCcMqgJklD+O0IXEeMjBcrKrxxC9IeDh8GoO0zh0O+r7Ums8UoW4iC+h6l8xUfGyxm4D7fviS4u/41Lc1T0lkDJl/ko=",
+    "skinName": "https://s.namemc.com/i/ea67be1632a986f9.png",
+    "location": {
+      "world": "spawn",
+      "x": 105.5,
+      "y": 33.0,
+      "z": 214.5,
+      "yaw": 268.91187,
+      "pitch": 0.72821665
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&6&lПВП-АРЕНА-&7(Вход)"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "warp pvp",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 8,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYwODMzMjM4MTY3OCwKICAicHJvZmlsZUlkIiA6ICIzM2ViZDMyYmIzMzk0YWQ5YWM2NzBjOTZjNTQ5YmE3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5ub0JhbmFubm9YRCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMDhhZTUxZjQxNmUwMzc4YjA3ZmEwMGM1NzIyNDg4ZmMzMDliZWYzMDgwZGY0ZjU5ZWViMGJlMTY4YmI5YTFhIgogICAgfQogIH0KfQ==",
+    "signature": "WAVCWWJQQDx7QidCHscGjWQlBiHtIbRAoqUyeO2tn+jtAWuW1IX6r9UdZAupwGNIzqDyAsBPSppt2TwRlgGFlv6AgdwchkFNPqLTARdScHVmoY+Iwg0POhddRSzmOBE38iSX41nje6p56c83whIuO/unEvv1cY//PxbBgRJj7tgrm+aHBzi5/nObMRUejU789sIWM6E19tT4LFbPWnjtWeXU0bEdhOQhbwdQ/38NQj2iBV6DV0LOzPyfGwPrmQdbRLpOrbr1KXDEA0vWd8hK/K0c8XOf5PnibZ9bqSy+KIk0rjlJxO2spTkhEgFy833wwucX2mDb9VJe6Ipajo3EIFanKAgVlUp630DGlXv+itphUdZMx2ffi5LgDZSPlL6xDKgGOtE0ekIJMJZE4L46Znec/W7yF1QFgHttKA3vIvOJjJqB8EO4YblfEM4yLfg56NbkECNLI8FAMkDxwjgryhmq5r5s1HxwRegWsqdS7jmg0ZbtrOkk+ptPvcEj5+VfPhbsoKEbh0pVh13OXIF7egNSGtJY3cNy+ykJINTz+g6VHcCez6ttqRvZUIhW9ERUWNoQ9AFpsYGTJwh8vCcMqgJklD+O0IXEeMjBcrKrxxC9IeDh8GoO0zh0O+r7Ums8UoW4iC+h6l8xUfGyxm4D7fviS4u/41Lc1T0lkDJl/ko=",
+    "skinName": "https://s.namemc.com/i/ea67be1632a986f9.png",
+    "location": {
+      "world": "pvp",
+      "x": -249.5,
+      "y": 69.0,
+      "z": -609.5,
+      "yaw": -177.59785,
+      "pitch": -22.049938
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&6&lПВП-АРЕНА-&7(Выход)"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "warp entry_arena",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 9,
+    "hologramHeight": 0.0,
+    "skin": "eyJ0aW1lc3RhbXAiOjE1ODYzODM5MTM1NjcsInByb2ZpbGVJZCI6IjkxZmUxOTY4N2M5MDQ2NTZhYTFmYzA1OTg2ZGQzZmU3IiwicHJvZmlsZU5hbWUiOiJoaGphYnJpcyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjJkZmYxMzU5OGM0YTZjZjFmYWRkYTMzM2IwMzE0YjUwZGVhYjdjNmJmYzA0NzYyMDFmYmIwMmU1Y2Y5ZTc5ZCJ9fX0=",
+    "signature": "pI8TvqM0hLHCmv50FL2dOEbL7S2LkzsT9i6rg0HnFhlEy3hVwzHYxCTEHHR1bPlJJ8fizheDPvlQdTUGQ/t+C2AHy+CwoXiEQwYa5kJSIZIDB/KN9Gr3seXInmzBLvEZKAmERC6lYxjQ1Hx1CxyC+2Y32e7G29nk/zfYb8DHx30GLMnHf/7rus7Pt+Xy32k3MB8MNzPrAZlLfdtsqchJUqho0m3Z/fKtlO+xOTLtkzOW9p7AP7eGPEQDvHKGChT1RXIiPr8zkev5StGBzbeoMva+6koWzts1j0bir6VWxkSwkNx9QRCk6yPDCf9hD+USM90DXYcS8yuBmlAX74bFXXxQPjlqAqiPnfz+EsZIDXMhLtKkmE9okozldgsaeEmVQ9Dcew57pwshNf4M1YDvbQZew5061UDqsDSX94QSWDc9g4PhdWJlDRP68VH7JhTXJJJ19deG/X18Kzzk6g/wlxkQsY2vFy4qK6ouKgD0rr0M4AP/4tNXIKoEHOaAroCgb+0UoNla+0EF+cv2s5VEgCY+4puC9jH+vg4vRlcwPiHgmc9YQGvSJR4IQrt8jVTYt9UQLOk1SCI9WKZ3J7aAK4xZZOSPn9pkTqITn3tN/6/e756fXloeMJnidwFvcipgQ7VXrVO1ixAe7JENbTCuFTuBZ5xKQPIosrON2wXO9ho=",
+    "skinName": "https://s.namemc.com/i/a095fa1db5637d59.png",
+    "location": {
+      "world": "spawn",
+      "x": 160.5,
+      "y": 32.0,
+      "z": 234.5,
+      "yaw": 180.31848,
+      "pitch": -2.6997275
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eТовары-для-элитных-игроков",
+      "&f◂-&b&lЛАВКА-АВАТАРА-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "dm open donshop %player_name%",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 64,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcyNDgwODMxNTIyNCwKICAicHJvZmlsZUlkIiA6ICI1OWJlOTUyY2EyNjc0OWE4OTM1YmQ5MGQxNmMyN2M4OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVQZW5zcGlubmV1ciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xMzBhNmIyMGJmNzg1ODFmZTZkODM4ZmY3M2RmYjZiMWMwYjEzNWY1NTJkYWEyYmI4ZGIyZjNhNWQ4ODY1OGIyIgogICAgfQogIH0KfQ==",
+    "signature": "qHwNJNUiwlBRdp76iLpufCqw3ezwsuu5L2cShPN1HlDPn2VCGdF2ZC3piq/z92ljXF6i+Gsl65SfPJG3E7qhe59x24A20CUsmNSXB55n+6PKGRzE+EcjfwMUWddSAVSuTi4mazDL0kKmEsqgY2xDb+i5bNwwNY9xkmXF+ecn85Fu175blPOUbmN39sUh2ao6LC9GaeIFlzRJdtaCtjZEVN3c3bJEowO+cM3AJTtqtBmELOtuUJVn1ZJdxZTXcNRDX47I7Ug3zhjqNNPjEZyE3vBtgk4B+MgyK/Ko838/HRTI20fHXUZNkp2Nk5lNlLyOaLesrBxnze1ppLlCArxyiD5Z0XYT2gQD/q0fcpUorUq5YiRJGbGfpBCK3ni3CAiwg5X1vVzKrU9zFozt1qxwvrOYQHLeM1LbgOQwpnpwkbvsbE6qHbyxNfXfsHfgBN74U6AFR39Dogy8lYB86Stt9h6nmaxCbtjouhuXfFvQ3KqR4fbNc2FFDwER6jv5STBoPmfOcQ3+bPG142gdbUfienFV6M1jG5mq5q32RBLVUrX87xv1a6qaKiu1ZwiM+dUPGSaeHUyt6LjPKTCU4eO70/XvDUZYuWoJHn3qG4+Lgus6hu/KXQ1pIvLQYoDjiT/PMLm4sonbOGvQ52mfcxv+P/nKGfclwuAsg/Pi0GHE6HE=",
+    "skinName": "https://i.imgur.com/3bII9C3.png",
+    "location": {
+      "world": "spawn",
+      "x": 111.5,
+      "y": 32.0,
+      "z": 159.5,
+      "yaw": 266.82178,
+      "pitch": 0.2303691
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&6Гуру-Патик:-духовный-наставник",
+      "&f◂-&e&lКВЕСТОВЫЙ-ПЕРСОНАЖ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "elementquests open %player_name% gurupathik",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 65,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYyMzM0OTEwOTI3MiwKICAicHJvZmlsZUlkIiA6ICJmZDYwZjM2ZjU4NjE0ZjEyYjNjZDQ3YzJkODU1Mjk5YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWFkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVjNGVhNzY4NzI4ODNmMWIwYTgxNzllMjM5M2QxMzI0ZGMzZjQ5OGQxNzI4OTlhOTIxMGM2YWJkOGUyZmI5ZTEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "e6TQAHTiE2GZxSAHwPbNRVXO7aTd424ZDx82mYUM3U2xbIPSSgTPYIfqWoJkkhZz/IYyhraifO09po1mPeK6a4eOfyEu51nixDnY4uxJQs/UjJo5t7W3XHoovddXQ8o/RdMI9AuOnpJe3aHfVtPgZOvAiAmXLBz82yWE/EC+DvvrD1dh4VUKrKu47px6Z/Foq6X87zdDRSeJMyim4nF5lX2hsaoRxfHLr57HffOxe10GbJKSEnZg6rDQsJHQyIKd1okPGEzletG+y7db1aI2WPAgL9iwI0q07JbEOBNQ7uxdqpZuDU5/HrEY629dTGmyCduftYX+q12cBUYL4WJ4w3X4ZmAtyqRkCbTQJoDoLJJ8Ng+e1ui/jB7keCeGU2HVplyXo2mXB4GRDiuK9KNGCZxEGAesUVhMk/6cVsqe4XUPyMDdYZWSB9KvgCk9/Cv/zyZXrk7AJNw+MvACCpeFTopImg930PdjzNbY5m8Vzjt8W5qIaeOYuNkDenStEhlLgkclxBP6xm4BC2uOLEFT8bG5MS//PvcoTPvaJaK1sm1GSFbrL1FbyB/oanVHRoOj8NKeAFXudgeaKH/4820sQawfd4T1S/V6UtSEy2/7py1CMGM/rUaZ2Q8BZITi+10YZK38AaHkgYi7xMdcrkvcO4Xpczn71outs5txnRG0b5U=",
+    "skinName": "https://i.imgur.com/kNILf0N.png",
+    "location": {
+      "world": "spawn",
+      "x": 112.5,
+      "y": 32.0,
+      "z": 284.5,
+      "yaw": 270.17065,
+      "pitch": -2.5716
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&cДжун:-наёмница",
+      "&f◂-&e&lКВЕСТОВЫЙ-ПЕРСОНАЖ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "elementquests open %player_name% june",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 66,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTU5OTg0NTUxODU5NywKICAicHJvZmlsZUlkIiA6ICI4MmM2MDZjNWM2NTI0Yjc5OGI5MWExMmQzYTYxNjk3NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3ROb3RvcmlvdXNOZW1vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJkNDljNWZkMjI4ZTg1ZDQ4MzVlZmJmOTlhZDhiYmU5MzU2ZmEzMWI0ZWFiYzNiNjU0OWMwMzRiNTdlNmFiZWYiCiAgICB9CiAgfQp9",
+    "signature": "Ahz5Q+Qnz12jUe5K6vxOXLq06QrlRlAgaz5MpvQdtUMbR9dhflMO4DgVi8Di/LOIbr2xNSj6VV0vTcBDHzUz/FZ6vP6QB9Ku67iFEaAt8xCcDmZQvk6OxekISr/2qHQLTidDlX1JFEdZT1B8rV9bM/lpGmWexHvznXVh3MFdfcPHJEj/xw2+dzkK7Ysm58LVy+2dVpzWyB2BczSZpa/VdMTjpLTN/IsjMD4mi7I7QmcuZsQrvfbFu4ScHwyf0AGCek91gN6tRcsCTCueay81bLTKgKtQFPJtQjAJQnUJQLn4csTMYNdtrcDAzoo5Z+p/NEcfCM3/GN+nCb5HRWnjuLedU2urzfnbGz30rrKyoz2A3H94WOK3SisnEJmBvjC/nl3uYFeI2NSB2rrJiFzWc8YRzNpqyE+GOF3mNziTrOnzpmLdISokYOBzSq1N1FCf07/pyyPzagifsVkhA73tDeP1yItdsC8JFfoCc8238kPBFr2PJektHGgdPWDXuIQL90znNfykOg1cGHA1kwv2A/Y3eYZogvTw3OqsjydXs/JFb3TbAZDZwg3dVRyWnySQbOcia+wTFU0EvYEJasG1qg1To2droh5/3ixCbaoGWhHM+CseCl7W8G306cOUmsSGyYydberaz1E1BVeRc7hRH2fnF8dueI3nhGSSTEbkT1U=",
+    "skinName": "https://i.imgur.com/SCppw9w.png",
+    "location": {
+      "world": "spawn",
+      "x": 180.5,
+      "y": 32.0,
+      "z": 100.5,
+      "yaw": 356.88965,
+      "pitch": 7.8693566
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&bПяньдао:-мастер-мечей",
+      "&f◂-&e&lКВЕСТОВЫЙ-ПЕРСОНАЖ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "elementquests open %player_name% piandao",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 68,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYzNDU3MTIyODg3MSwKICAicHJvZmlsZUlkIiA6ICJiN2ZkYmU2N2NkMDA0NjgzYjlmYTllM2UxNzczODI1NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2MyY2Y2ZWJjZGJhNTdmZjJjMGVjZmFhYWRlZTIxYTA5ZGRhMmE5NzczYjFlNjRiNDEyY2I5ZjE5N2E1ZDBhMGEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "iZ2Mj/1oxu7tnrdQo/Kh4Ugt6jOlGouklSjLzC4hbcgJU+kSfAPh1I28ebWQphXsc3UdwOT95vXiYXYp4rbl17d+GOjIGN0g/EgW11vZRSQPRC39YFFSweuypD8ZccTAJXwpyY/7Wd7cMdjasKmIHKU0lIgRNc1xi+fHB27ynT6wnFjT1w+U+JyMBxLevtkcDfFyvwWDxV636SW1xn79ih5udaWBXK5RklVJzO9xfvqaDftYiESPKz3SNondGvVMXHvHsHcevwhzUSibXmo/6fSsW+BPfShx+KHNzL2XESHu1QPAAl4IHLduL1ZyLRUEvcjgaxnpAlP+8jww9QHERYgjtuyfIZviyuwNHNNCdg2u44/VBF1EUgb9b7cLhQaQyPWZRiSaz3god04II/rkawR0IboIgWjAYmefsxu7BEs9NP3UKmPZomx+8l4DcHDsUHpj4fGjr8fNgW6P8aIJr1SJuS788YE3qqGo0Dos2ltHgiOLGz/nDlgl/JDLWuhI7MM3Do2xvOLUln0uhf/by1UiOUVZ0wCWnp5Wds0k5G7d1q3qs2SWmzU0KVbcjFKzfP73HnPr1arnJa2wXm2zV3MUf2AxJg914yprks5Dr2kTrEsc0BFeA13as1jQap9N+/K0nuEQZSEJLrJP5Ol5l2uCqeIqVJHZFKhodjHIgEU=",
+    "skinName": "https://s.namemc.com/i/69c517c0a57df026.png",
+    "location": {
+      "world": "tutorial2",
+      "x": -31.5,
+      "y": 35.0,
+      "z": -8.5,
+      "yaw": 180.48218,
+      "pitch": 3.8261948
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eВашу-первую-стихию",
+      "&eЯ-помогу-вам-выбрать",
+      "&f◂-&b&lВЫБОР-СТИХИИ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "sudo %player_name% choose",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 69,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYzNDU3MTIyODg3MSwKICAicHJvZmlsZUlkIiA6ICJiN2ZkYmU2N2NkMDA0NjgzYjlmYTllM2UxNzczODI1NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2MyY2Y2ZWJjZGJhNTdmZjJjMGVjZmFhYWRlZTIxYTA5ZGRhMmE5NzczYjFlNjRiNDEyY2I5ZjE5N2E1ZDBhMGEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "iZ2Mj/1oxu7tnrdQo/Kh4Ugt6jOlGouklSjLzC4hbcgJU+kSfAPh1I28ebWQphXsc3UdwOT95vXiYXYp4rbl17d+GOjIGN0g/EgW11vZRSQPRC39YFFSweuypD8ZccTAJXwpyY/7Wd7cMdjasKmIHKU0lIgRNc1xi+fHB27ynT6wnFjT1w+U+JyMBxLevtkcDfFyvwWDxV636SW1xn79ih5udaWBXK5RklVJzO9xfvqaDftYiESPKz3SNondGvVMXHvHsHcevwhzUSibXmo/6fSsW+BPfShx+KHNzL2XESHu1QPAAl4IHLduL1ZyLRUEvcjgaxnpAlP+8jww9QHERYgjtuyfIZviyuwNHNNCdg2u44/VBF1EUgb9b7cLhQaQyPWZRiSaz3god04II/rkawR0IboIgWjAYmefsxu7BEs9NP3UKmPZomx+8l4DcHDsUHpj4fGjr8fNgW6P8aIJr1SJuS788YE3qqGo0Dos2ltHgiOLGz/nDlgl/JDLWuhI7MM3Do2xvOLUln0uhf/by1UiOUVZ0wCWnp5Wds0k5G7d1q3qs2SWmzU0KVbcjFKzfP73HnPr1arnJa2wXm2zV3MUf2AxJg914yprks5Dr2kTrEsc0BFeA13as1jQap9N+/K0nuEQZSEJLrJP5Ol5l2uCqeIqVJHZFKhodjHIgEU=",
+    "skinName": "https://s.namemc.com/i/69c517c0a57df026.png",
+    "location": {
+      "world": "tutorial2",
+      "x": -47.5,
+      "y": 35.0,
+      "z": -23.5,
+      "yaw": 270.79315,
+      "pitch": 1.5312607
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eспособности-к-слотам",
+      "&eЯ-помогу-вам-привязать",
+      "&f◂-&b&lВЫБОР-СПОСОБНОСТИ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "dm open b %player_name%",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 1337,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc0NzY3MzMwODg5NywKICAicHJvZmlsZUlkIiA6ICI1N2I3OWE2NTllZTM0ODhmODBhM2ExOGQwNDYxMTg3YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaW1hdGlrX1giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzdiZDc4NDdmMDBmZTliMzFjOTY0OGRkZGVkMzZhOTNmMGZiMDYyZjFhODEzMTcwYmNiMGU5YjBhZmE3YmFkNiIKICAgIH0KICB9Cn0=",
+    "signature": "btV2AX0fBKqxkbDDgCylf9rl/fSnO/s9QOfxka9xPd5ZLhOfm/MNSGn3x/BNl0fedNArkGckzu9Pgj3lR7LE1nJfIfJdJz+qTfX05K6V2mwP82ygCqrGLj+0l2T5vgmJKgXdYTBl3x1tdCfXq5rWWP0ZVT/1I1VbVDw6TF5gwlhMucBKjJFSAkzAgCKSFVqfoYmpYy+iFbKwCMeTYV/TT6kPmCi7+ukkHnzjkr9rYxUAsj2clfWz2KyvCmP1W01VxoiAEiBKb6KQUK9pwlsoky4glG7iQDSrvxsisn+6O0dRZKtyfSjIoEmc3QfMOiUtlqGizYHUKrzBepS9HKWcG6zoLlwg1UDUA+rZ0nOX5ESSaKQLztP0EzH4ckycE0vAnwcURo2/D8sWEsF53iFznmP7uVLdJ+OU5+CJIHJXsnY6IAHoglGBx4tsG2/ipeG3z05SIuO39Dogrnc3PAL+iv1ZYWKDCxJNv5fUocZaaGNhphsCx5EG3+SBsYFeWdUK77gH/lAH8bnnVZkps3j7V5127N7IePDB3ztufeSm03y5xUi1Etm8S1wunP0sKSadsVmc5fsRwMuBpa6Ak998gFVbfK7pN7/Fj8oUXwM9gqwZfmIMRU5HajM0kmAQP0eStn3ILCdixevJZls1DID6jIdv7d0pyIC6cycywDovhVk=",
+    "skinName": "https://imgur.com/YJFUvL6",
+    "location": {
+      "world": "spawn",
+      "x": 147.5,
+      "y": 32.0,
+      "z": 227.5,
+      "yaw": 197.55719,
+      "pitch": -2.8500085
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eСкупает-и-продает-ресурсы!",
+      "&eХозяин-шахты",
+      "&f◂-&b&lХАРУ-ШАХТЕР-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "dm open mine",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {
+      "HAND": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAAA3QAAj09dAABdnQABHR5cGV1cQB+AAYAAAADdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAChp0ABFORVRIRVJJVEVfUElDS0FYRQ==",
+      "HELMET": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAAA3QAAj09dAABdnQABHR5cGV1cQB+AAYAAAADdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAChp0AA1HT0xERU5fSEVMTUVU"
+    },
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 1338,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDI5NjgyMDcxNSwKICAicHJvZmlsZUlkIiA6ICIyM2YxYTU5ZjQ2OWI0M2RkYmRiNTM3YmZlYzEwNDcxZiIsCiAgInByb2ZpbGVOYW1lIiA6ICIyODA3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NhYzBmNzJiZTFjMjg4NmFjZDdlYjkwYzM4ZGI3YmI2Zjc2ZWE5NGY1NjBlOTViY2ZiNzkzNDg1MDJkZDljMjYiCiAgICB9CiAgfQp9",
+    "signature": "SuDILrTOnm0Lq7zLA4jPr93d6UkGMyOYMbfJ1koa+DTYJQ8vR+k2iUa6DOkq/GklBk0SGgWKNMz55tH03nrlj5+CiwR+VObOQ66h+NEMA3R6RXX2CGYFfvE7RvwZnKdOkXfRYIPeX19Q200AE2OliqOcYftSgIiEaJxFTtAP99Ss13xy9h0aAFE2Kq5C8pS9UQ0BnSGAIxmqHkNVk7BAu/OjKkgh7nm1+dtvmWv8ubKVDu6q0B+v7/WfrngH+jYbeOei9L2X4ibcA2nzTpmSGmfI/TWsmZlZus1nyr4WocF3mhHltbmqApdIATweUosjcE4eznUaemq5vdSEyiFsdkiWuDMgr3sefc4hyjWbrsqfsUnay0jUo//y10vxEMYK+DoyZ2z7d57RHuoJFqAOaOCSnPzwJF61RFO/qktVejSwcba4NpJItvk4WfU564OTt2LAeBLfOp5BBXUo9cG+yOjr+PyLMoE/Qo5+mJxDJtJ2YLphYpBB48c13zorwc9rqqWc31nqNRO4/A1A9JGWH8GwrmEQCM3t3am/YDR8o7/gvzcPQgQM2wDrsLlPvJd/GysIpMMRxczXEoW7aPNMUpoFxT4JBrxbtTvUiIeP3F7fgsESTl0prUXg23wBx8rOJGMgVNa4I7QE8nbPcf95O/Ms+NPSN7E64I/0IutlPGA=",
+    "skinName": "https://s.namemc.com/i/529222f51f231501.png",
+    "location": {
+      "world": "spawn",
+      "x": 193.5,
+      "y": 32.0,
+      "z": 226.5,
+      "yaw": 175.94995,
+      "pitch": 90.0
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eбутылочек-опыта",
+      "&eПревращу-твой-опыт-в-кучу",
+      "&f◂-&b&lОБМЕН-БУТЫЛОЧЕК-ОПЫТА&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "experiencebottle",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 1340,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYyMzM1NDI1NDk1MywKICAicHJvZmlsZUlkIiA6ICJkZTU3MWExMDJjYjg0ODgwOGZlN2M5ZjQ0OTZlY2RhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTWluZXNraW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDg2NGUwNTAwYWI0NTk2MDZhMGE2OGFjM2FkMjhjYzM2OWRhNDkyZDIxY2YwMmVhNzJkMTI4YzU1YWQ5NTliYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+    "signature": "aJ2wOZ15yvDoKBkhfN3e2hmDcfQ15k2XFouHDt5MyXACeTdHas2tIRlOdx9c5vOY6hOHG2Gz8IxbuM5V54e0KKPktOnRuCeJP0MkEgzLNtiVgs2h4k/R5ax3jdZNrfywgRJNTG34Yw4k9St3onEBN5NowDCFVYlHfHJmbEerlTiKPZlRDfx6YTJX0SCF6EBnuVhR5oj3mMMBMOGqJQi1Jk0Q5W1zouvKyUGYKqrmWFtUE47ybbbM0dPN8qjWi9/GYmKzxiXEUiSkUW4jMnnqzSEa7WMG7cXtXiKPaGmHkxURQsTTcTENpOLsdC30sTlzVi8TJbSk64CUoR3L8ynnnX1+rcPXPzqivZt3mNpZ612hcDqr3/x2Os5HuFak6p4Z+i8o5cf+AMtPqq1SzgtqaYaSk9GfJCLGZ17yvrDG7p1jwznuCTY5ev1cGAY3iTAGbtg4aTkjjf/B0lDAikHtCEyzR8/4zfvxYs6veV/dk/bwvD5UrKhdSk3DszdQEpaR1qAyCHfo9g9RzwlnwbCZEhr9VFBIsJuGIvQXWlDhGkfuqnGQeZXPEV+aDlpYvXYO4SOVGZfMqkba/hFH807ImUg8V/V5WJ9t4wNg1i4nh2QsuCgOmPj4x9zCNZgvWyek0yhDThNQ4bR4I2YOkEkfNxJtST03E5aXaHt0QIWTdGE=",
+    "skinName": "https://s.namemc.com/i/3bb12f69c333dcbb.png",
+    "location": {
+      "world": "spawn",
+      "x": 201.5,
+      "y": 33.0,
+      "z": 197.5,
+      "yaw": -359.3655,
+      "pitch": -0.7500831
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eБыстрый-доступ-/tof",
+      "&f◂-&b&lОПЫТНАЯ-ТОФ-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "dm open tof",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 1341,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc0NDA5OTkwOTE0NCwKICAicHJvZmlsZUlkIiA6ICI5ZjJiY2M1M2U4YzM0OTY4YTc5Yzc0NTExYWQ2NmQyYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJLYWJveWlvIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFhMGVjMGMyNTY2YmM5YmJiNmJmOTNmNTA2NjU5OThmNTJlY2FjMGI1NmJiMDM4ZDI5NmVlN2RkOTM3YmQyOTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "RKP0H1MH/SCcDTr+L91m5wGsIu3FEgdlSjWEhAwK8AOCdx6K1JjNMRKvMBWIux15ZNMkBhYYtdeMzTMNiTNK4f+wodEtf4bOMsxbqcRMqzAJGrDuKdA4DjoU4s2a7KRmG717pZABmKy8lfgz8ZOIRDKaKt08cQFBhnS1NFI1yYfO7mJiIzUO/L8qlzEUZL9pt3ycczf1G+ENWx5K06A8ej/f1zxPbJGCAf+PoZ0/h5h0us9DNj5Q6bXeiTGm4lH9QaLT6YJEbV63jTnHChJmCtxwUK8vMJ2KAunpoXkJR5cX/POPReh6PFWxsUrvonzAGTDMM0xPbwe08clPgVOiLMa7c0aXq+BllNo/MiaZNogXuGxpfPWowfZM/PkVgbFxiCsI3SIGX+iUephGxdRFg1A2oDY6c+YvWzxwO8ra+FrZIbMv0SSzIxcMRIH0MKyJ8MMKza3MwAS1kj+6gJgWv2zUffHKTv/PYrWnmdo4j8bPb+IkgyBc3HgfBz80Ea8jSDpYskuM4L54YFvcHPB0gbL4Y3EJF75OG7sGu1ItODP13j5gpV8O6b/vfX/eJo2XkwEGthqrujWFUFPrGeqV2ftZb2CrEAibQDrHgDRSxrsSoojv7UQtosuclv52yiqeJr4PcHV04cDVF3a1jeWpUbBlle5y8HxXpCYrP4f2pOY=",
+    "skinName": "https://s.namemc.com/i/649a4cc96578d68d.png",
+    "location": {
+      "world": "spawn",
+      "x": 190.5,
+      "y": 32.0,
+      "z": 201.5,
+      "yaw": -50.714478,
+      "pitch": 3.8037128
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eБыстрый-доступ-/dex",
+      "&f◂-&c&lДОНАТ-БИРЖА-&f▸"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "dex",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true,
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 170805936,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTY0NTQwMzExNTA4MCwKICAicHJvZmlsZUlkIiA6ICIxNzU1N2FjNTEzMWE0YTUzODAwODg3Y2E4ZTQ4YWQyNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQZW50YXRpbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jODAyNmU1ZDBhZGRlOTQwODYzZDFkODc1MTk0MGFkNzRhZWRjZjM1MmI3NzUxZDIxZmY5NjQyZWQxNjI4MTA1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+    "signature": "nc5MqVnhCgYnjo7A/Qll5jc0nLs32liPWk/lOLofJ39Y/osFbPQ3SuKV64a7CEEW7p9u8M4SRp/h+ddy3FZEZFDE1xJZOF9OLjHX15sTWrNg6wZ27pqtfjNclqCLRaPbXLvHdNCrR7hGvuNKgd87htVp5AELpevLkgbPkRoygYaRFclzZYfDkgAsSMzcRFm92z4Z0+ObgUfS5RVqLFzLLOovDoxodf2+ckGMdAEXMpzfIxAp47w6s0S85HLLikWnyB4mqYtXnjKqnFLxqOApY4SHeLy6PoGxaaGVPU5b/wuqIK1+5Lgja6/R2qcTLOVc+/t5q7djaoaUI3Nhe1m9a6xekT3hOdFTs8+bIfr9HGaC6JRjafRCEP2PwHBCpwGj3QZmsv7/fASpgfQOS8gwUVqim0c3G++Nx4CZ+Cen5RZqf8igDq5DfVznH12GN+b6ARZx3WDtAgQyPDavyB3iiY+el9kHffIGh7urJSiPYWTS+EZNuYpX7hAD0zSN0DXUA5S+GUnMnpr7oge8FCHt6yHULk2oDOkIS1Xl7Mjmhv4wZUHTdVuJtWre42KVHwsHLgx0DfQv0KbUZS+FMHy+hnh6k5TcS2eqTzKOGKloTqTCKaYWozoRiRp9gNZ1Ku8GKq6zF1YhW19KOzuGCFL//hKsUKb+g1iYhd2GkQCAPD8=",
+    "skinName": "https://s.namemc.com/i/3f685349f5fb6da1.png",
+    "location": {
+      "world": "level1",
+      "x": 2084.5,
+      "y": 127.0,
+      "z": 65.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "Аватар Аанг"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CONSOLE",
+        "clickType": "DEFAULT",
+        "action": "deluxemenu open choose_menu STEVETIK618",
+        "delay": 0
+      }
+    ],
+    "npcEquip": {},
+    "npcFunctions": {
+      "holo": true
+    },
+    "customizationMap": {}
+  }
+]

@@ -1,0 +1,121 @@
+menu_title: '&f&lНАБОР ОБЫЧНОГО МАГА'
+size: 53
+items:
+  "arm_helmet":
+    material: LEATHER_HELMET
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: false
+    rgb: 0, 197, 205
+  
+  "arm_chestplate":
+    material: LEATHER_CHESTPLATE
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: false
+    rgb: 0, 197, 205
+  
+  "arm_leggings":
+    material: LEATHER_LEGGINGS
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: false
+    rgb: 0, 197, 205
+  
+  "arm_boots":
+    material: LEATHER_BOOTS
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: false
+    rgb: 0, 197, 205
+  
+  "sword":
+    material: IRON_SWORD
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: false
+  
+  "pickaxe":
+    material: IRON_PICKAXE
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: false
+  
+  "food":
+    material: COOKED_PORKCHOP
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  
+  "logs":
+    material: OAK_LOG
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  
+  "torches":
+    material: TORCH
+    slot: 8
+    priority: 1
+    update: true
+    hide_attributes: false
+    amount: 16
+  "default":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmZmYxYjNjNWQ4NWZlM2NkZDU2NTY4NjliYWEwZWFkZTVlNTNhY2E5ZDU2MTQyNzY0OGNjNzJmNWUyNWE5In19fQ==
+    slot: 49
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ НАБОР"
+    lore:
+        - "&7▪ &fДоступен &7&nвсем&f."
+        - "&7▪ &fЗадержка: &73 часа&f."
+        - " "
+        - "&7▶ &7Кликните, для получения кита. "
+    left_click_commands:
+      - '[player] kit start'
+      - '[close]'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 36
+        - 46
+        - 52
+        - 53
+        - 44
+        - 47
+        - 51
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 37-43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в выбор наборов"
+    left_click_commands:
+      - '[openguimenu] kits'

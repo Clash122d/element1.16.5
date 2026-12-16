@@ -1,0 +1,85 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package me.filoghost.holographicdisplays.nms.v1_19_R1;
+
+import java.util.UUID;
+import io.netty.buffer.Unpooled;
+import net.minecraft.network.PacketDataSerializer;
+
+class PacketByteBuffer
+{
+    private static final PacketByteBuffer INSTANCE;
+    private final PacketDataSerializer serializer;
+    
+    static PacketByteBuffer get() {
+        PacketByteBuffer.INSTANCE.clear();
+        return PacketByteBuffer.INSTANCE;
+    }
+    
+    private PacketByteBuffer() {
+        this.serializer = new PacketDataSerializer(Unpooled.buffer());
+    }
+    
+    void writeBoolean(final boolean flag) {
+        this.serializer.writeBoolean(flag);
+    }
+    
+    void writeByte(final int i) {
+        this.serializer.writeByte(i);
+    }
+    
+    void writeShort(final int i) {
+        this.serializer.writeShort(i);
+    }
+    
+    void writeInt(final int i) {
+        this.serializer.writeInt(i);
+    }
+    
+    void writeDouble(final double d) {
+        this.serializer.writeDouble(d);
+    }
+    
+    void writeVarInt(final int i) {
+        this.serializer.d(i);
+    }
+    
+    void writeVarIntArray(final int i1) {
+        this.writeVarInt(1);
+        this.writeVarInt(i1);
+    }
+    
+    void writeVarIntArray(final int i1, final int i2) {
+        this.writeVarInt(2);
+        this.writeVarInt(i1);
+        this.writeVarInt(i2);
+    }
+    
+    void writeUUID(final UUID uuid) {
+        this.serializer.a(uuid);
+    }
+    
+     <T> void writeDataWatcherEntry(final DataWatcherKey<T> key, final T value) {
+        this.serializer.writeByte(key.getIndex());
+        this.writeVarInt(key.getSerializerTypeID());
+        key.getSerializer().a(this.serializer, (Object)value);
+    }
+    
+    void writeDataWatcherEntriesEnd() {
+        this.serializer.writeByte(255);
+    }
+    
+    public PacketDataSerializer getInternalSerializer() {
+        return this.serializer;
+    }
+    
+    void clear() {
+        this.serializer.clear();
+    }
+    
+    static {
+        INSTANCE = new PacketByteBuffer();
+    }
+}

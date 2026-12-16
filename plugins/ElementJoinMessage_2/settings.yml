@@ -1,0 +1,14 @@
+message:
+  enabled: false
+  text:
+  - <red>Строка 1
+  - <obfuscated>Строка 2
+title:
+  enabled: true
+  title: <white><bold>ＥｌｅｍｅｎｔＣｒａｆｔ
+  subtitle: <underlined><yellow>Гриферский 1<reset> <aqua>⚡<reset> <white>Добро пожаловать!
+  fade-in: 500 мсек
+  stay: 3 сек 500 мсек
+  fade-out: 1 сек
+first-join-commands:
+- kit start

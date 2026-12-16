@@ -1,0 +1,56 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.viaversion.viaversion.api.type.types;
+
+import com.viaversion.viaversion.api.type.Types;
+import com.viaversion.viaversion.api.type.OptionalType;
+import io.netty.buffer.ByteBuf;
+import com.viaversion.viaversion.api.type.TypeConverter;
+import com.viaversion.viaversion.api.type.Type;
+
+public class FloatType extends Type<Float> implements TypeConverter<Float>
+{
+    public FloatType() {
+        super(Float.class);
+    }
+    
+    public float readPrimitive(final ByteBuf buffer) {
+        return buffer.readFloat();
+    }
+    
+    public void writePrimitive(final ByteBuf buffer, final float object) {
+        buffer.writeFloat(object);
+    }
+    
+    @Deprecated
+    @Override
+    public Float read(final ByteBuf buffer) {
+        return buffer.readFloat();
+    }
+    
+    @Deprecated
+    @Override
+    public void write(final ByteBuf buffer, final Float object) {
+        buffer.writeFloat((float)object);
+    }
+    
+    @Override
+    public Float from(final Object o) {
+        if (o instanceof final Number number) {
+            return number.floatValue();
+        }
+        if (o instanceof final Boolean boo) {
+            return boo ? 1.0f : 0.0f;
+        }
+        throw new UnsupportedOperationException();
+    }
+    
+    public static final class OptionalFloatType extends OptionalType<Float>
+    {
+        public OptionalFloatType() {
+            super(Types.FLOAT);
+        }
+    }
+}

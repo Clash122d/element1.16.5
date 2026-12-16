@@ -1,0 +1,894 @@
+default-template:
+  title: <white><b>⚔ КЛАНОВОЕ МЕНЮ
+  structure:
+  - K T ? Y H X N W S
+  - . . . . . . . . .
+  - . C P B L E R F .
+  - . b l . . . . . .
+  - '# c h [ w e s ; #'
+  - '# # . M . q . # #'
+  custom-items:
+    K:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMGRhOTQ5NGI5NzRiZGJjYjc4ODYxZGY5NmFhNWFhYTVkYTM1YzY1ODcyMTcxOGFiMjZkYzJmZjY3ZDg3In19fQ==
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ФУНКЦИИ
+      lore:
+      - ''
+      - <white> У всех кланов есть полезные функции,
+      - <white> которые будут <dark_green>помогать<white> в игре.
+      - ''
+      - '<gold> Основные функции кланов:'
+      - <dark_gray> – <white>Клановый чат
+      - <dark_gray> – <white>Клановый дом
+      - <dark_gray> – <white>Банк клана
+      - <dark_gray> – <white>Сундук клана
+      - <dark_gray> – <white>Баффы клана
+      - '<dark_gray> – <white>PVP в клане (разрешить/запретить бить друг друга) '
+      - ''
+      flags: []
+      enchantments: {}
+    T:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRhMDI3NDc3MTk3YzZmZDdhZDMzMDE0NTQ2ZGUzOTJiNGE1MWM2MzRlYTY4YzhiN2JjYzAxMzFjODNlM2YifX19
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ УРОВНИ
+      lore:
+      - ''
+      - <white> Каждый клан имеет <dark_green>уровни<white>, которые
+      - <white> можно повышать получая ☍ опыт.
+      - <white> Чем больше <dark_green>опыта<white> у клана, тем <dark_green>выше<white>
+        его уровень!
+      - ''
+      - <white> Новые функции и возможности открываются
+      - <white> на <dark_green>каждом<white> новом уровне.
+      - ''
+      - <white> Для <dark_green>ускорения<white> прокачки клана можно купить
+      - <white> специальные Бусты Прокачки или Клановые Уровни.
+      - ''
+      flags: []
+      enchantments: {}
+    Y:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ3ODk5ZDUxMWJhM2EzYmZlMTQ1NDFhNmE0Yjc3YjAzM2U0NGFjZDk1Njg5NmU3YjY1Njc0MjliZjE4ZDgzYyJ9fX0=
+      amount: 1
+      display-name: <green><b>БАФФЫ ФРАКЦИЙ
+      lore:
+      - ''
+      - '<white> Баффы выдаются автоматически всем участникам клана! '
+      - ''
+      - ' <gray><blue>Фракция Воды:'
+      - '<dark_gray> – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray> – <white>Подводное дыхание
+      - ''
+      - ' <gray><green>Фракция Земли:'
+      - <dark_gray> – <white>Спешка I
+      - ''
+      - ' <gray><gray>Фракция Воздуха:'
+      - <dark_gray> – <white>Скорость I
+      - <dark_gray> – <white>Невесомость
+      - ''
+      - ' <gray><red>Фракция Огня:'
+      - <dark_gray> – <white>Регенерация I
+      - ''
+      flags: []
+      enchantments: {}
+    X:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTE4NjQxMDE2ZDFkN2NiNDA2YTg2M2RkZTgxZjZiYmQzMDM3MWNmNDZkOGYxNDIwY2Q1ZWM2Y2RiNjRlZjcifX19
+      amount: 1
+      display-name: <green><b>РЕЙТИНГ КЛАНОВ ПО ОПЫТУ
+      lore:
+      - ''
+      - <white> Чем <dark_green>больше<white> опыта у клана, тем выше
+      - <white> его место в <dark_green>рейтинге<white> по опыту.
+      - ''
+      - <white> У каждой фракции есть свой лидер с префиксом
+      - <white> <dark_green>Хозяин Фракции<white> и <dark_green><b><u>★<reset><white>
+        возле названия клана.
+      - ''
+      - <white> Чтобы <dark_green>стать<white> лидером, нужно иметь больше
+      - <white> всех опыта среди кланов <dark_green>Вашей<white> фракции.
+      flags: []
+      enchantments: {}
+    N:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2M0YzM5OWI1ZTc1MjJhMTdkMzVlYjUzZmU1ZWI3NjdhM2IzOGVhNmU1Y2QzM2I0NDM4MDIwZmM1YTg0OGEifX19
+      amount: 1
+      display-name: <green><b>БОЕВОЙ РЕЙТИНГ КЛАНОВ
+      lore:
+      - ''
+      - <white> У клана есть <dark_green>общий<white> боевой рейтинг, в который
+      - <white> входят <dark_green>только<white> личные боевые рейтинги игроков
+      - <white> с клановой ролью <dark_green>от<white> "Бойца" и выше.
+      - ''
+      - '<white> Повышайте свой рейтинг, <dark_green>убивая<white> больше игроков '
+      - <white> из других кланов и <dark_green>умирая<white> меньше.
+      - ''
+      - <white> Чем <dark_green>больше<white> боевого рейтинга у клана,
+      - <white> тем выше его <dark_green>место<white> в боевом рейтинге.
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjczNmFmMzRmNjUwM2NiMzZiOTY0MDIwNzU0NzYyNTZiZjZlMWNlZmRhZGI3MDFkOTI2OTE3MGQ4ZTc3YTYzZCJ9fX0=
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ВОЙНЫ
+      lore:
+      - ''
+      - <white> Каждый клан может вызвать другой клан на войну.
+      - ''
+      - <white> Участвуют игроки <dark_green>с ранга<white> "Боец" и выше.
+      - '<white> В войне участвуют от 3 игроков <dark_green>с каждой<white> стороны. '
+      - ''
+      - <white> Победители получают <dark_green>инвентарь<white> противников,
+      - <white> принимавших участие в войне.
+      flags: []
+      enchantments: {}
+    S:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTVhYjFmNTZkZGYxNmMxMTIwNWJjYmFkZDcyZTBhZjhkODczZWFjYzhmZGI1NWM4ZjE1ZTZhODFmNzFiOGEifX19
+      amount: 1
+      display-name: <green><b>СПИСОК КОМАНД
+      lore:
+      - ''
+      - '<yellow>Доступны сразу:'
+      - <gold>/clan<white> - клановое меню.
+      - <gold>/clan help<white> - помощь по кланам.
+      - <gold>/clan info (клан)<white> - информация о другом клане.
+      - <gold>/clan player (клан)<white> - клановая информация о игроке.
+      - <gold>/clan top exp<white> - ТОП кланов по опыту.
+      - <gold>/clan top rating<white> - ТОП кланов по рейтингу.
+      - <gold>/clanwar (клан)<white> - вызвать клан на войну.
+      - <gold>/clan ff<white> - вкл|выкл пвп в клане.
+      - <gold>/clan buff<white> - вкл|выкл клановые баффы для себя.
+      - <gold>/clan upgrade<white> - меню клановой прокачки.
+      - <gold>/clan mute (ник)<white> - замутить игрока в клане.
+      - <gold>/clan unmute (ник)<white> - разамутить игрока в клане.
+      - <gold>/clan invite (ник)<white> - пригласить игрока в клан.
+      - <gold>/clan kick (ник)<white> - кикнуть игрока из клана.
+      - ''
+      - '<yellow>Уровневые:'
+      - <gold>/cc (сообщение)<white> - клановый чат.
+      - <gold>/clan bc<white> - клановое объявление.
+      - <gold>/clan sethome<white> - поставить кланхом.
+      - <gold>/clan home<white> - телепортация в кланхом.
+      - <gold>/clan chest<white> - клановый сундук.
+      - <gold>/clan bank<white> - клановый банк.
+      - <gold>/clan deposit (сумма)<white> - положить монеты в клан.
+      - <gold>/clan withdraw (сумма)<white> - снять монеты с клана.
+      - <gold>/clan manage (ник)<white> - выдать роли игроку.
+      - <gold>/clan exchange<white> - клановый обменник.
+      - <gold>/clan recall<white> - тп всех соклановцев сразу.
+      flags: []
+      enchantments: {}
+  '#':
+    material: ORANGE_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 1
+  item-templates: {}
+  describing-item-templates: {}
+deputy-template:
+  title: <white><b>⚔ КЛАНОВОЕ МЕНЮ
+  structure:
+  - K T ? Y H X N W S
+  - . . . . . . . . .
+  - . C P B L E R F .
+  - . b l . . . . . .
+  - '# c h [ w e s ; #'
+  - '# # r ( M p q # #'
+  custom-items:
+    K:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMGRhOTQ5NGI5NzRiZGJjYjc4ODYxZGY5NmFhNWFhYTVkYTM1YzY1ODcyMTcxOGFiMjZkYzJmZjY3ZDg3In19fQ==
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ФУНКЦИИ
+      lore:
+      - ''
+      - <white> У всех кланов есть полезные функции,
+      - <white> которые будут <dark_green>помогать<white> в игре.
+      - ''
+      - '<gold> Основные функции кланов:'
+      - <dark_gray> – <white>Клановый чат
+      - <dark_gray> – <white>Клановый дом
+      - <dark_gray> – <white>Банк клана
+      - <dark_gray> – <white>Сундук клана
+      - <dark_gray> – <white>Баффы клана
+      - '<dark_gray> – <white>PVP в клане (разрешить/запретить бить друг друга) '
+      - ''
+      flags: []
+      enchantments: {}
+    T:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRhMDI3NDc3MTk3YzZmZDdhZDMzMDE0NTQ2ZGUzOTJiNGE1MWM2MzRlYTY4YzhiN2JjYzAxMzFjODNlM2YifX19
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ УРОВНИ
+      lore:
+      - ''
+      - <white> Каждый клан имеет <dark_green>уровни<white>, которые
+      - <white> можно повышать получая ☍ опыт.
+      - <white> Чем больше <dark_green>опыта<white> у клана, тем <dark_green>выше<white>
+        его уровень!
+      - ''
+      - <white> Новые функции и возможности открываются
+      - <white> на <dark_green>каждом<white> новом уровне.
+      - ''
+      - <white> Для <dark_green>ускорения<white> прокачки клана можно купить
+      - <white> специальные Бусты Прокачки или Клановые Уровни.
+      - ''
+      flags: []
+      enchantments: {}
+    Y:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ3ODk5ZDUxMWJhM2EzYmZlMTQ1NDFhNmE0Yjc3YjAzM2U0NGFjZDk1Njg5NmU3YjY1Njc0MjliZjE4ZDgzYyJ9fX0=
+      amount: 1
+      display-name: <green><b>БАФФЫ ФРАКЦИЙ
+      lore:
+      - ''
+      - '<white> Баффы выдаются автоматически всем участникам клана! '
+      - ''
+      - ' <gray><blue>Фракция Воды:'
+      - '<dark_gray> – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray> – <white>Подводное дыхание
+      - ''
+      - ' <gray><green>Фракция Земли:'
+      - <dark_gray> – <white>Спешка I
+      - ''
+      - ' <gray><gray>Фракция Воздуха:'
+      - <dark_gray> – <white>Скорость I
+      - <dark_gray> – <white>Невесомость
+      - ''
+      - ' <gray><red>Фракция Огня:'
+      - <dark_gray> – <white>Регенерация I
+      - ''
+      flags: []
+      enchantments: {}
+    X:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTE4NjQxMDE2ZDFkN2NiNDA2YTg2M2RkZTgxZjZiYmQzMDM3MWNmNDZkOGYxNDIwY2Q1ZWM2Y2RiNjRlZjcifX19
+      amount: 1
+      display-name: <green><b>РЕЙТИНГ КЛАНОВ ПО ОПЫТУ
+      lore:
+      - ''
+      - <white> Чем <dark_green>больше<white> опыта у клана, тем выше
+      - <white> его место в <dark_green>рейтинге<white> по опыту.
+      - ''
+      - <white> У каждой фракции есть свой лидер с префиксом
+      - <white> <dark_green>Хозяин Фракции<white> и <dark_green><b><u>★<reset><white>
+        возле названия клана.
+      - ''
+      - <white> Чтобы <dark_green>стать<white> лидером, нужно иметь больше
+      - <white> всех опыта среди кланов <dark_green>Вашей<white> фракции.
+      flags: []
+      enchantments: {}
+    N:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2M0YzM5OWI1ZTc1MjJhMTdkMzVlYjUzZmU1ZWI3NjdhM2IzOGVhNmU1Y2QzM2I0NDM4MDIwZmM1YTg0OGEifX19
+      amount: 1
+      display-name: <green><b>БОЕВОЙ РЕЙТИНГ КЛАНОВ
+      lore:
+      - ''
+      - <white> У клана есть <dark_green>общий<white> боевой рейтинг, в который
+      - <white> входят <dark_green>только<white> личные боевые рейтинги игроков
+      - <white> с клановой ролью <dark_green>от<white> "Бойца" и выше.
+      - ''
+      - '<white> Повышайте свой рейтинг, <dark_green>убивая<white> больше игроков '
+      - <white> из других кланов и <dark_green>умирая<white> меньше.
+      - ''
+      - <white> Чем <dark_green>больше<white> боевого рейтинга у клана,
+      - <white> тем выше его <dark_green>место<white> в боевом рейтинге.
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjczNmFmMzRmNjUwM2NiMzZiOTY0MDIwNzU0NzYyNTZiZjZlMWNlZmRhZGI3MDFkOTI2OTE3MGQ4ZTc3YTYzZCJ9fX0=
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ВОЙНЫ
+      lore:
+      - ''
+      - <white> Каждый клан может вызвать другой клан на войну.
+      - ''
+      - <white> Участвуют игроки <dark_green>с ранга<white> "Боец" и выше.
+      - '<white> В войне участвуют от 3 игроков <dark_green>с каждой<white> стороны. '
+      - ''
+      - <white> Победители получают <dark_green>инвентарь<white> противников,
+      - <white> принимавших участие в войне.
+      flags: []
+      enchantments: {}
+    S:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTVhYjFmNTZkZGYxNmMxMTIwNWJjYmFkZDcyZTBhZjhkODczZWFjYzhmZGI1NWM4ZjE1ZTZhODFmNzFiOGEifX19
+      amount: 1
+      display-name: <green><b>СПИСОК КОМАНД
+      lore:
+      - ''
+      - '<yellow>Доступны сразу:'
+      - <gold>/clan<white> - клановое меню.
+      - <gold>/clan help<white> - помощь по кланам.
+      - <gold>/clan info (клан)<white> - информация о другом клане.
+      - <gold>/clan player (клан)<white> - клановая информация о игроке.
+      - <gold>/clan top exp<white> - ТОП кланов по опыту.
+      - <gold>/clan top rating<white> - ТОП кланов по рейтингу.
+      - <gold>/clanwar (клан)<white> - вызвать клан на войну.
+      - <gold>/clan ff<white> - вкл|выкл пвп в клане.
+      - <gold>/clan buff<white> - вкл|выкл клановые баффы для себя.
+      - <gold>/clan upgrade<white> - меню клановой прокачки.
+      - <gold>/clan mute (ник)<white> - замутить игрока в клане.
+      - <gold>/clan unmute (ник)<white> - разамутить игрока в клане.
+      - <gold>/clan invite (ник)<white> - пригласить игрока в клан.
+      - <gold>/clan kick (ник)<white> - кикнуть игрока из клана.
+      - ''
+      - '<yellow>Уровневые:'
+      - <gold>/cc (сообщение)<white> - клановый чат.
+      - <gold>/clan bc<white> - клановое объявление.
+      - <gold>/clan sethome<white> - поставить кланхом.
+      - <gold>/clan home<white> - телепортация в кланхом.
+      - <gold>/clan chest<white> - клановый сундук.
+      - <gold>/clan bank<white> - клановый банк.
+      - <gold>/clan deposit (сумма)<white> - положить монеты в клан.
+      - <gold>/clan withdraw (сумма)<white> - снять монеты с клана.
+      - <gold>/clan manage (ник)<white> - выдать роли игроку.
+      - <gold>/clan exchange<white> - клановый обменник.
+      - <gold>/clan recall<white> - тп всех соклановцев сразу.
+      flags: []
+      enchantments: {}
+  '#':
+    material: ORANGE_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 1
+  item-templates: {}
+  describing-item-templates: {}
+leader-template:
+  title: <white><b>⚔ КЛАНОВОЕ МЕНЮ
+  structure:
+  - K T ? Y H X N W S
+  - . . . . . . . . .
+  - . C P B L E R F .
+  - . b l . . . . . .
+  - '# c h [ w e s ; #'
+  - '# # r ( M p * # #'
+  item-templates: {}
+  custom-items:
+    K:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMGRhOTQ5NGI5NzRiZGJjYjc4ODYxZGY5NmFhNWFhYTVkYTM1YzY1ODcyMTcxOGFiMjZkYzJmZjY3ZDg3In19fQ==
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ФУНКЦИИ
+      lore:
+      - ''
+      - <white> У всех кланов есть полезные функции,
+      - <white> которые будут <dark_green>помогать<white> в игре.
+      - ''
+      - '<gold> Основные функции кланов:'
+      - <dark_gray> – <white>Клановый чат
+      - <dark_gray> – <white>Клановый дом
+      - <dark_gray> – <white>Банк клана
+      - <dark_gray> – <white>Сундук клана
+      - <dark_gray> – <white>Баффы клана
+      - '<dark_gray> – <white>PVP в клане (разрешить/запретить бить друг друга) '
+      - ''
+      flags: []
+      enchantments: {}
+    T:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRhMDI3NDc3MTk3YzZmZDdhZDMzMDE0NTQ2ZGUzOTJiNGE1MWM2MzRlYTY4YzhiN2JjYzAxMzFjODNlM2YifX19
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ УРОВНИ
+      lore:
+      - ''
+      - <white> Каждый клан имеет <dark_green>уровни<white>, которые
+      - <white> можно повышать получая ☍ опыт.
+      - <white> Чем больше <dark_green>опыта<white> у клана, тем <dark_green>выше<white>
+        его уровень!
+      - ''
+      - <white> Новые функции и возможности открываются
+      - <white> на <dark_green>каждом<white> новом уровне.
+      - ''
+      - <white> Для <dark_green>ускорения<white> прокачки клана можно купить
+      - <white> специальные Бусты Прокачки или Клановые Уровни.
+      - ''
+      flags: []
+      enchantments: {}
+    Y:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ3ODk5ZDUxMWJhM2EzYmZlMTQ1NDFhNmE0Yjc3YjAzM2U0NGFjZDk1Njg5NmU3YjY1Njc0MjliZjE4ZDgzYyJ9fX0=
+      amount: 1
+      display-name: <green><b>БАФФЫ ФРАКЦИЙ
+      lore:
+      - ''
+      - '<white> Баффы выдаются автоматически всем участникам клана! '
+      - ''
+      - ' <gray><blue>Фракция Воды:'
+      - '<dark_gray> – <white>Быстрое плавание (Зажмите Shift в воде) '
+      - <dark_gray> – <white>Подводное дыхание
+      - ''
+      - ' <gray><green>Фракция Земли:'
+      - <dark_gray> – <white>Спешка I
+      - ''
+      - ' <gray><gray>Фракция Воздуха:'
+      - <dark_gray> – <white>Скорость I
+      - <dark_gray> – <white>Невесомость
+      - ''
+      - ' <gray><red>Фракция Огня:'
+      - <dark_gray> – <white>Огнестойкость на 50%
+      - ''
+      flags: []
+      enchantments: {}
+    X:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTE4NjQxMDE2ZDFkN2NiNDA2YTg2M2RkZTgxZjZiYmQzMDM3MWNmNDZkOGYxNDIwY2Q1ZWM2Y2RiNjRlZjcifX19
+      amount: 1
+      display-name: <green><b>РЕЙТИНГ КЛАНОВ ПО ОПЫТУ
+      lore:
+      - ''
+      - <white> Чем <dark_green>больше<white> опыта у клана, тем выше
+      - <white> его место в <dark_green>рейтинге<white> по опыту.
+      - ''
+      - <white> У каждой фракции есть свой лидер с префиксом
+      - <white> <dark_green>Хозяин Фракции<white> и <dark_green><b><u>★<reset><white>
+        возле названия клана.
+      - ''
+      - <white> Чтобы <dark_green>стать<white> лидером, нужно иметь больше
+      - <white> всех опыта среди кланов <dark_green>Вашей<white> фракции.
+      flags: []
+      enchantments: {}
+    N:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2M0YzM5OWI1ZTc1MjJhMTdkMzVlYjUzZmU1ZWI3NjdhM2IzOGVhNmU1Y2QzM2I0NDM4MDIwZmM1YTg0OGEifX19
+      amount: 1
+      display-name: <green><b>БОЕВОЙ РЕЙТИНГ КЛАНОВ
+      lore:
+      - ''
+      - <white> У клана есть <dark_green>общий<white> боевой рейтинг, в который
+      - <white> входят <dark_green>только<white> личные боевые рейтинги игроков
+      - <white> с клановой ролью <dark_green>от<white> "Бойца" и выше.
+      - ''
+      - '<white> Повышайте свой рейтинг, <dark_green>убивая<white> больше игроков '
+      - <white> из других кланов и <dark_green>умирая<white> меньше.
+      - ''
+      - <white> Чем <dark_green>больше<white> боевого рейтинга у клана,
+      - <white> тем выше его <dark_green>место<white> в боевом рейтинге.
+      flags: []
+      enchantments: {}
+    W:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjczNmFmMzRmNjUwM2NiMzZiOTY0MDIwNzU0NzYyNTZiZjZlMWNlZmRhZGI3MDFkOTI2OTE3MGQ4ZTc3YTYzZCJ9fX0=
+      amount: 1
+      display-name: <green><b>КЛАНОВЫЕ ВОЙНЫ
+      lore:
+      - ''
+      - <white> Каждый клан может вызвать другой клан на войну.
+      - ''
+      - <white> Участвуют игроки <dark_green>с ранга<white> "Боец" и выше.
+      - '<white> В войне участвуют от 3 игроков <dark_green>с каждой<white> стороны. '
+      - ''
+      - <white> Победители получают <dark_green>инвентарь<white> противников,
+      - <white> принимавших участие в войне.
+      flags: []
+      enchantments: {}
+    S:
+      material: PLAYER_HEAD
+      head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTVhYjFmNTZkZGYxNmMxMTIwNWJjYmFkZDcyZTBhZjhkODczZWFjYzhmZGI1NWM4ZjE1ZTZhODFmNzFiOGEifX19
+      amount: 1
+      display-name: <green><b>СПИСОК КОМАНД
+      lore:
+      - ''
+      - '<yellow>Доступны сразу:'
+      - <gold>/clan<white> - клановое меню.
+      - <gold>/clan help<white> - помощь по кланам.
+      - <gold>/clan info (клан)<white> - информация о другом клане.
+      - <gold>/clan player (клан)<white> - клановая информация о игроке.
+      - <gold>/clan top exp<white> - ТОП кланов по опыту.
+      - <gold>/clan top rating<white> - ТОП кланов по рейтингу.
+      - <gold>/clanwar (клан)<white> - вызвать клан на войну.
+      - <gold>/clan ff<white> - вкл|выкл пвп в клане.
+      - <gold>/clan buff<white> - вкл|выкл клановые баффы для себя.
+      - <gold>/clan upgrade<white> - меню клановой прокачки.
+      - <gold>/clan mute (ник)<white> - замутить игрока в клане.
+      - <gold>/clan unmute (ник)<white> - разамутить игрока в клане.
+      - <gold>/clan invite (ник)<white> - пригласить игрока в клан.
+      - <gold>/clan kick (ник)<white> - кикнуть игрока из клана.
+      - ''
+      - '<yellow>Уровневые:'
+      - <gold>/cc (сообщение)<white> - клановый чат.
+      - <gold>/clan bc<white> - клановое объявление.
+      - <gold>/clan sethome<white> - поставить кланхом.
+      - <gold>/clan home<white> - телепортация в кланхом.
+      - <gold>/clan chest<white> - клановый сундук.
+      - <gold>/clan bank<white> - клановый банк.
+      - <gold>/clan deposit (сумма)<white> - положить монеты в клан.
+      - <gold>/clan withdraw (сумма)<white> - снять монеты с клана.
+      - <gold>/clan manage (ник)<white> - выдать роли игроку.
+      - <gold>/clan exchange<white> - клановый обменник.
+      - <gold>/clan recall<white> - тп всех соклановцев сразу.
+      flags: []
+      enchantments: {}
+  '#':
+    material: ORANGE_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 1
+  describing-item-templates: {}
+item-templates:
+  C:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODllZjNlYmM0ZTlmNWRhYmI4NzYzOTM1MmI0ODViY2Y1M2RkYWI1NGFhMWM4YjA1MjlhMTYzNjNhOThkMTQxNyJ9fX0=
+    amount: 1
+    display-name: <gold><b>О КЛАНЕ
+    lore:
+    - <white><i> Название:<reset> %name%
+    - <white><i> Фракция:<reset> %faction%
+    - <white><i> Основатель:<reset> <gold>%leader%
+    - <white><i> Участников:<reset> <yellow>%member_count%
+    - ''
+    - <white><i> Уровень клана:<reset><green> %level%<white>
+    - '<white><i> Опыт:<reset> <yellow>%experience% ☍ <gray><i>(место в рейтинге %top_exp%) '
+    - <white><i> Бусты Прокачки клана:<reset><light_purple> %boost_count% ☉
+    - <white><i> Скорость накопления опыта:<reset><dark_green> %boost_value% ☍
+    - ''
+    - '<white><i> Боевой рейтинг:<reset><red> %rating% ⚔<white>,<gray><i> (место в
+      рейтинге %top_rating%) '
+    - ''
+    - <white><i> Банк:<reset><gold> %balance% ⛃
+    - <white><i> PVP в клане:<reset> %ff%
+    - ''
+    - <white><i> Дата создания:<reset><gray> %creation_date%
+    flags: []
+    enchantments: {}
+  P:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2ODJiZWIwYmEyZWIwMDkzZmM2YmM2OWI1N2U3YWJhNzU2NzM4NWNmNmRjNGZhNTE5Y2JkYTAyZmMzNzIzMyJ9fX0=
+    amount: 1
+    display-name: <gold><b>ОБ ИГРОКЕ
+    lore:
+    - <white><i> Ваш ник:<reset><gold> %name%
+    - <white><i> Роль в клане:<reset> %role%
+    - ''
+    - <white><i> Сколько принёс опыта клану:<reset><yellow> %exp_gained% ☍
+    - <white><i> Купленных Бустов Прокачки:<reset><light_purple> %bought_boosts% ☉
+    - <white><i> Купленных Клановых Уровней:<reset><light_purple> %bought_levels%
+      ◈
+    - ''
+    - <white><i> Личный боевой рейтинг:<reset><red> %rating% ⚔
+    - ''
+    - <white><i> Замучен:<reset> %muted%
+    - ''
+    - <white><i> Дата вступления в клан:<reset><gray> %clan_join_date%
+    flags: []
+    enchantments: {}
+  B:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E0OTJmZmY1M2M0N2I1ZWMzODhhYWVlNTZhZGE3ZjRjNjBiNjU1NzZiNDE2MWQ2NmY1M2I1ZTYzMDE3YmQifX19
+    amount: 1
+    display-name: <gold><b>ОБЪЯВЛЕНИЕ КЛАНА
+    lore:
+    - '<white>Текущее объявление клана:'
+    - ''
+    - <red> %content%
+    - ''
+    flags: []
+    enchantments: {}
+  L:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQxMDQ2NDc5N2JkZmMxYWIzMTI1NTAyMTQzZjE2MGE4ZGRlZDRhOTYxMzNkMTEyYjU1YmQxMTVhYzc0NmU0In19fQ==
+    amount: 1
+    display-name: <gold><b>УРОВЕНЬ КЛАНА
+    lore:
+    - <white><i> Текущий уровень клана:<reset><green> %current_level%
+    - <white><i> Текущий опыт клана:<reset><yellow> %exp% ☍
+    - ''
+    - <white><i> Следующий уровень клана:<reset><aqua> %next_level%
+    - <white><i> Опыта до следующего уровня:<reset><dark_aqua> %exp_left% ☍
+    flags: []
+    enchantments: {}
+  E:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhhYzYzMmU3YjJkMjBjOWNjZTVjYzllNjQ4NmE3ZGZkOTMzYWVlYjM1MTNmZWJkMjMyMDMxZTBlNzU4YjAwZSJ9fX0=
+    amount: 1
+    display-name: <gold><b>КЛАНЫ ПО РЕЙТИНГУ ОПЫТА ☍
+    lore:
+    - <reset><yellow><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    - '%place_1%'
+    - '%place_2%'
+    - '%place_3%'
+    - '%place_4%'
+    - '%place_5%'
+    - <reset><gray><u>Ваш клан:<reset>
+    - '<yellow>%clan_place% '
+    - <reset><yellow><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    - ''
+    - '<gray>▶ Кликните, чтобы посмотреть подробнее. '
+    flags: []
+    enchantments: {}
+  R:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBjMDAyM2JmOGQ4NzIxZTAyMjlkYWZkZmI5ZDgzZWVlYTRkNGI2ZTFmMmRkMTQ5MDEyMGMxY2MxMTdjYmM3OCJ9fX0=
+    amount: 1
+    display-name: <gold><b>КЛАНЫ ПО БОЕВОМУ РЕЙТИНГУ ⚔
+    lore:
+    - <reset><red><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    - '%place_1%'
+    - '%place_2%'
+    - '%place_3%'
+    - '%place_4%'
+    - '%place_5%'
+    - <reset><gray><u>Ваш клан:<reset>
+    - '<yellow>%clan_place% '
+    - <reset><red><b><st>┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    - ''
+    - '<gray>▶ Кликните, чтобы посмотреть подробнее. '
+    flags: []
+    enchantments: {}
+  F:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQ0NTM0NjY3ZDQyMTMwODU5MzdkOGQ0ZGM1YzRhM2JlMjljZDhiZTk0MDdlYTNlNDVkZGY0NGYwMjAwMTRmIn19fQ==
+    amount: 1
+    display-name: <gold><b>ЛИДЕР ВАШЕЙ ФРАКЦИИ
+    lore:
+    - <white><i>Ваша фракция:<reset> %faction%
+    - '<white><i>Лидер вашей фракции:<reset> %leader_clan_name%<reset>, <yellow>%leader_clan_exp%
+      ☍<white> опыта. '
+    - ''
+    - <white> Опыт вашего клана:<reset><yellow> %exp% ☍
+    - <white> Чтобы стать лидером Вам нужно ещё:<reset><aqua> %required_exp% ☍<white>
+      опыта.
+    - ''
+    - '<light_purple>Для ускорения пассивной прокачки, купите Бусты Прокачки. '
+    - '<light_purple>А для моментального эффекта можно купить Клановые Уровни! '
+    flags: []
+    enchantments: {}
+  b:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MTZmODIyYjgxMDFlNDQzZjk2OTk4Njc1NmVhMjFhYTVjYWFjMWM3YzcxNjY3MDNkOTkxYzgyOGZhYjQ5MiJ9fX0=
+    amount: 1
+    display-name: <light_purple><b>КУПИТЬ БУСТ ПРОКАЧКИ ☉
+    lore:
+    - <white><i> Текущая скорость накопления:<reset><yellow> %boost_value% ☍ опыта.
+    - <white><i> Бустов Прокачки куплено:<reset><light_purple> %boost_count% ☉ штук
+    - ''
+    - '<dark_purple>Бусты Прокачки позволяют быстрее пассивно прокачивать клан. '
+    - '<dark_purple>Каждый один буст даёт вам +0,1 к пассивной скорости! '
+    - ''
+    - <gray>▶ Кликните, чтобы выбрать количество.
+    flags: []
+    enchantments: {}
+  l:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDMxZDkwMWNlZWIzOGQwZjljNjNhZTY2Y2Q1YTQ2ZTMzYTA5YzAzNDlkMzgzZjVhNWM3YzM3MjZlMGUwZTM3MSJ9fX0=
+    amount: 1
+    display-name: <light_purple><b>КУПИТЬ УРОВЕНЬ КЛАНА<reset> <light_purple>◈
+    lore:
+    - <white><i> Текущий уровень клана:<reset><green> %lvl%
+    - '<white><i> Текущий опыт клана:<reset><yellow> %exp% ☍ '
+    - ''
+    - <dark_purple>Покупка уровня клана моментально повысит
+    - <dark_purple>уровень клана и опыт клана до следующего уровня!
+    - ''
+    - <white><i> Цена:<reset><light_purple> 2500 ❖
+    - <white><i> После покупки будет:<reset> <aqua>%next_lvl%<white> уровень и <dark_aqua>%next_exp%
+      ☍
+    - ''
+    - <gray>▶ Кликните, чтобы купить уровень клана.
+    flags: []
+    enchantments: {}
+  h:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmEyODI5OTg5NmY0MTNmZTVkYjg0YTM4NTQ2MjQ1OGY3YmQxNjQ2ZTg2MjVjMjViMjY2M2UxMmE2YiJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЙ ДОМ
+    lore:
+    - ''
+    - '<yellow>▪ <white>Телепортируйся в клановый дом! '
+    - <yellow>▪ <white>Быстрая команда — <yellow><b>/clan home
+    - ''
+    - '<gray>▶ Кликните, чтобы вывести команду в чат. '
+    flags: []
+    enchantments: {}
+  '[':
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDE3N2E5NGUyYmQwOGJiZDgzOTQ0NjU4YjM0MjAyYjY5YWMzNmMyOGE4NmQyOThjZmNjMDQ0ZWYyOGIzMDlkYiJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЙ БАНК
+    lore:
+    - ''
+    - <yellow>▪ <white>Здесь хранятся клановые
+    - <yellow>▪ <white>монетные накопления!
+    - <yellow>▪ <white>Быстрая команда — <yellow><b>/clan bank
+    - ''
+    - '<gray>▶ Кликните, чтобы открыть. '
+    flags: []
+    enchantments: {}
+  w:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZjYzZiODM3NjNhNjdmY2FkYTFlYTE4NGMyZDE3NTJhZDI0MDc0NmM2YmUyNThhNzM5ODNkOGI2NTdmNGJiNSJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВАЯ ВОЙНА
+    lore:
+    - ''
+    - <yellow>▪ <white>Вызови на битву вражеский клан!
+    - <yellow>▪ <white>Войну могут начинать и учавствовать
+    - <yellow>▪ <white>в ней только игроки от роли «Боец».
+    - ''
+    - <yellow>▪ <white>Быстрая команда — <yellow><b>/clanwar (клан)
+    - ''
+    - '<gray>▶ Кликните, чтобы выбрать клан. '
+    flags: []
+    enchantments: {}
+  e:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2NhOTNjN2JjOGUzOGRkZGZhNDRjZDY4Y2I2ZTQ0Yjc1NWM1ZThhY2FlMmI5YzYzZjgzMjQ1NGIyYWUzYmI2In19fQ==
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЙ ОБМЕННИК
+    lore:
+    - ''
+    - '<yellow>▪ <white>Обменивайте ресурсы на клановый опыт! '
+    - '<yellow>▪ <white>Быстрая команда — <yellow><b>/clan exchange '
+    - ''
+    - '<gray>▶ Кликните, чтобы открыть. '
+    flags: []
+    enchantments: {}
+  s:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZkN2ZkYjUwZjE0YzczMWM3MjdiMGUwZDE4OWI2YTg3NDMxOWZjMGQ3OWM4YTA5OWFjZmM3N2M3YjJkOTE5NiJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЙ СУНДУК
+    lore:
+    - ''
+    - <yellow>▪ <white>Тут можно хранить любые предметы!
+    - <yellow>▪ <white>Брать и класть вещи могут только
+    - <yellow>▪ <white>Основатель, Заместитель и Смотрящий.
+    - ''
+    - <yellow>▪ <white>Быстрая команда — <yellow><b>/clan chest
+    - ''
+    - '<gray>▶ Кликните, чтобы открыть. '
+    flags: []
+    enchantments: {}
+  ;:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzU4MmEwNDllN2E5OTdmMGFhMWI5OTFjNTMyYzNiOTgzMmM2NzkyYWI0ZWIyMzc3NTBlZjc1ZDQ2NjRkNzg3YyJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЕ БАФФЫ
+    lore:
+    - ''
+    - <yellow>▪ <white>Текущее состояние баффов:<reset> %status%
+    - ''
+    - '<gray>▶ Кликните, для регулировки баффов. '
+    flags: []
+    enchantments: {}
+  M:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ1OTdhYTQ0ODY1MWFhZTYwMjAxYWUxM2Y3ZTAzMGQxM2RhMzk3ZmJiZTc1YzM1ZDY3MTQ2MTJiMGM3NmE1YiJ9fX0=
+    amount: 1
+    display-name: <gray><b>УПРАВЛЕНИЕ УЧАСТНИКАМИ
+    lore:
+    - ''
+    - <gray>▪ <white>Просматривайте и управляйте участниками клана!
+    - ''
+    - '<gray>▶ Кликните, чтобы открыть. '
+    flags: []
+    enchantments: {}
+  c:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzYyMjI1ZjNkMjJkYzgzYTUyOTdkNTljOWVmMmYyNTg1MzcwYWZkNjk1YjEyZWViYjZjZThkZjIxZTliMjlhOCJ9fX0=
+    amount: 1
+    display-name: <yellow><b>КЛАНОВЫЙ ЧАТ
+    lore:
+    - ''
+    - '<yellow>▪ <white>Общайся в клановом чате! '
+    - <yellow>▪ <white>Быстрая команда — <yellow><b>/cc (сообщение)
+    - ''
+    - '<gray>▶ Кликните, чтобы вывести команду в чат. '
+    flags: []
+    enchantments: {}
+  q:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQ5YzkzZjhiOWYyZjhmOTFhYTQzNzc1NTFjMjczODAwMmE3ODgxNmQ2MTJmMzlmMTQyZmM5MWEzZDcxM2FkIn19fQ==
+    amount: 1
+    display-name: <red><b>ВЫЙТИ ИЗ КЛАНА
+    lore:
+    - ''
+    - '<red>▪ <white>Тщательно обдумайте это решение! '
+    - ''
+    - '<gray>▶ Кликните, чтобы выйти из клана. '
+    flags: []
+    enchantments: {}
+  r:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmYzYjgxNThlNGMzZDcxN2MwZjEwNjFiYzVhNGJhMzQ5ODZiYjE4NTFjMDIxZTViNTA3MGM2MmQzMTJlMjI1NCJ9fX0=
+    amount: 1
+    display-name: <gray><b>ИЗМЕНИТЬ НАЗВАНИЕ КЛАНА
+    lore:
+    - ''
+    - '<gray>▪ <white>Измените название Вашего клана! '
+    - ''
+    - '<gray>▶ Кликните, чтобы изменить название. '
+    flags: []
+    enchantments: {}
+  (:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWY2NDAyMjY1ZGFjYWNhM2FiNjMxNDNhOWM5NTA4YzcxOTFkYTgzMDEwZTk3NzA3YjQ3ZmIxMDkyY2ZhOTg3YSJ9fX0=
+    amount: 1
+    display-name: <gray><b>УСТАНОВИТЬ ОБЪЯВЛЕНИЕ КЛАНУ
+    lore:
+    - ''
+    - '<gray>▪ <white>Сделайте объявление всему клану! '
+    - '<gray>▪ <white>Оно показывается в меню и при входе на сервер.. '
+    - <gray>▪ <white>Быстрая команда — <gray><b>/clan bc (сообщение)
+    - ''
+    - '<gray>▶ Кликните, чтобы вывести команду в чат. '
+    flags: []
+    enchantments: {}
+  '*':
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRkNDliYWU5NWM3OTBjM2IxZmY1YjJmMDEwNTJhNzE0ZDYxODU0ODFkNWIxYzg1OTMwYjNmOTlkMjMyMTY3NCJ9fX0=
+    amount: 1
+    display-name: <gray><b>УПРАВЛЕНИЕ КЛАНОМ
+    lore:
+    - ''
+    - '<gray>▪ <white>Здесь Вы можете удалить или передать клан. '
+    - '<gray>▪ <white>Не заходите сюда без лишней необходимости! '
+    - ''
+    - '<gray>▶ Кликните, чтобы открыть. '
+    flags: []
+    enchantments: {}
+  p:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2NTM0MTM1M2MwMjllOWI2NTVmNGY1NzkzMWFlNmFkYzJjN2E3M2M2NTc5NDVkOTQ1YTMwNzY0MWQzNzc4In19fQ==
+    amount: 1
+    display-name: <gray><b>ИЗМЕНИТЬ PVP В КЛАНЕ
+    lore:
+    - ''
+    - '<gray>▪ <white>Регулируйте PVP в клане между соклановцами! '
+    - <gray>▪ <white>Быстрая команда — <gray><b>/clan ff
+    - ''
+    - <dark_gray>Текущее состояние:<white> %status%
+    - ''
+    - '<gray>▶ Кликните, чтобы отрегулировать PVP. '
+    flags: []
+    enchantments: {}
+  '?':
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdkODg1YjMyYjBkZDJkNmI3ZjFiNTgyYTM0MTg2ZjhhNTM3M2M0NjU4OWEyNzM0MjMxMzJiNDQ4YjgwMzQ2MiJ9fX0=
+    amount: 1
+    display-name: <green><b>КАК ПРОКАЧИВАТЬ КЛАН?
+    lore:
+    - ''
+    - '<white> В зависимости от фракции способы '
+    - '<white> получения ☍ опыта меняются: '
+    - ''
+    - '<dark_gray> – <blue>Фракция Воды:<white> Нахождение в биоме Океан. '
+    - '<dark_gray> – <green>Фракция Земли:<white> Нахождение ниже 64 высоты. '
+    - '<dark_gray> – <gray>Фракция Воздуха:<white> Нахождение выше 96 высоты. '
+    - '<dark_gray> – <red>Фракция Огня:<white> Нахождение в Незере (аду). '
+    - ''
+    - '<yellow>▶ Кликните, чтобы подробнее узнать о способах прокачки '
+    flags: []
+    enchantments: {}
+  H:
+    material: PLAYER_HEAD
+    head-texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWViYzk4MTg3NGUzMmMwNGQ1ODMwMjk1NTQxMTMxNmUwMzUwNDU1YTQ3MmE3ZmE5MDA1NTc4YTJlNDkyZWRjMiJ9fX0=
+    amount: 1
+    display-name: <green><b>СПИСОК КЛАНОВЫХ УРОВНЕЙ
+    lore:
+    - ''
+    - '<yellow>▶ Кликните сюда, чтобы посмотреть  '
+    - '<yellow>  список клановых уровней и что они дают. '
+    - ''
+    flags: []
+    enchantments: {}
+custom-items:
+  '#':
+    material: ORANGE_STAINED_GLASS_PANE
+    amount: 1
+    lore: []
+    flags: []
+    enchantments: {}
+    durability: 1

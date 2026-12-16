@@ -1,0 +1,22 @@
+location: tutorial2:-18.4:38:-8,2
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fДобро пожаловать в &a&lкраткое обучение&f!'
+    height: 0.25
+  - content: '  '
+    height: 0.25
+  - content: '&fЧтобы &aначать&f, пожалуйста, пройдите далее направо &c⇒'
+    height: 0.25
+  - content: '&fЧтобы &cпокинуть &fобучение, зайдите в портал слева '
+    height: 0.25
+  - content: '  '
+    height: 0.25
+  - content: '&fИли наберите команду &d/spawn &fв чате.'
+    height: 0.25
+  actions: {}

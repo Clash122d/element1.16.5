@@ -1,0 +1,26 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.bouncycastle.cms;
+
+import ru.elementcraft.commons.__libraries__.org.bouncycastle.util.Selector;
+
+public abstract class RecipientId implements Selector
+{
+    public static final int keyTrans = 0;
+    public static final int kek = 1;
+    public static final int keyAgree = 2;
+    public static final int password = 3;
+    private final int type;
+    
+    protected RecipientId(final int type) {
+        this.type = type;
+    }
+    
+    public int getType() {
+        return this.type;
+    }
+    
+    public abstract Object clone();
+}

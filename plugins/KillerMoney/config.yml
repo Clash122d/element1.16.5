@@ -1,0 +1,50 @@
+# Please check documentation at https://github.com/diecode/KillerMoney/blob/master/docs/Config.md
+# Do not modify this
+Config-version: 6
+Check-update: true
+Global-settings:
+  Money:
+    Decimal-places: 0
+    Item-drop:
+      Enabled: true
+      Item-name: '&6{amount} ⛀'
+      Item-material: GOLD_INGOT
+      Anyone-can-pick-it-up: true
+  Farming:
+    Disable-spawner-farming: false
+    Disable-spawner-egg-farming: false
+  General:
+    Message-method: CHAT
+    Allowed-gamemodes: SURVIVAL, CREATIVE
+  Limit:
+    Reset-time: 24
+    Reached-limit-message: true
+Configurable-permissions:
+  Money-multipliers:
+    chi: 1.1
+    earth: 1.2
+    air: 1.3
+    lava: 1.4
+    lord: 1.5
+    blood: 1.6
+    avatar: 1.7
+    sdux: 1.8
+    ddux: 1.9
+    great: 2.0
+    theruler: 2.5
+  Limit-multipliers:
+    chi: 1.1
+    earth: 1.2
+    air: 1.3
+    lava: 1.4
+    lord: 1.5
+    blood: 1.6
+    avatar: 1.7
+    sdux: 1.8
+    ddux: 1.9
+    great: 2.0
+    theruler: 2.5
+Hook:
+  MobArena:
+    Enabled: false
+    Disable-rewards-in-arena: true

@@ -1,0 +1,38 @@
+settings:
+  blocksPerTick: 100
+  time: 1800
+  playerSuffocationMaxDamageCount: 4
+  playerSuffocationMaxTime: 3000
+  removeItems:
+    - "TALL_GRASS"
+    - "SUNFLOWER"
+    - "LILAC"
+    - "ROSE_BUSH"
+    - "PEONY"
+    - "STONE_PRESSURE_PLATE"
+    - "SUGAR_CANE"
+    - "STONE_BUTTON"
+    - "POPPY"
+    - "LILY_PAD"
+    - "WHEAT_SEEDS"
+    - "CARROT"
+    - "COAL_ORE"
+    - "DIAMOND_ORE"
+    - "EMERALD_ORE"
+    - "GOLD_ORE"
+    - "IRON_ORE"
+    - "LAPIS_ORE"
+    - "REDSTONE_ORE"
+
+messages:
+  command_main: "&a/elementarenaregen &7- &fthis command"
+  command_reload: "&a/elementarenaregen reload &7- &freload configuration"
+  command_create: "&a/elementarenaregen create &7- &fcreate a new arena"
+  command_regen: "&a/elementarenaregen regen &7- &fregenerate current arena"
+  do_not_have_permissions: "&cYou don't have enough permissions!"
+  only_player: "&cOnly player can do this!"
+  configuration_reloaded: "&aConfiguration successfully reloaded!"
+  arena_successfully_created: "&aArena successfully created!"
+  arena_create_failed: "&cFailed create an arena"
+  regen_successfully: "&aSuccessfully started regen!"
+  regen_already_started: "&cRegen already started!"

@@ -1,0 +1,22 @@
+location: tutorial2:-47.4:37:-15,8
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&bЧтобы привязать способность, нужно:'
+    height: 0.25
+  - content: '  '
+    height: 0.25
+  - content: '&a1. &fПерейти в &eменю &fвсех стихий'
+    height: 0.25
+  - content: '&a2. &dНажать &fна иконку вашей стихии'
+    height: 0.25
+  - content: '&a3. &2Выбрать &fпонравившуюся способность'
+    height: 0.25
+  - content: '&a4. &fУказать &cслот &fдля привязки'
+    height: 0.25
+  actions: {}

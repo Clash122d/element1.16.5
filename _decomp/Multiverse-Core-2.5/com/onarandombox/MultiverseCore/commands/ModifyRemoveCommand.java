@@ -1,0 +1,82 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.onarandombox.MultiverseCore.commands;
+
+import com.onarandombox.MultiverseCore.api.MultiverseWorld;
+import com.onarandombox.MultiverseCore.enums.Action;
+import org.bukkit.entity.Player;
+import java.util.List;
+import org.bukkit.command.CommandSender;
+import org.bukkit.permissions.PermissionDefault;
+import org.bukkit.ChatColor;
+import com.onarandombox.MultiverseCore.MultiverseCore;
+import com.onarandombox.MultiverseCore.api.MVWorldManager;
+
+public class ModifyRemoveCommand extends MultiverseCommand
+{
+    private MVWorldManager worldManager;
+    
+    public ModifyRemoveCommand(final MultiverseCore plugin) {
+        super(plugin);
+        this.setName("Modify a World (Remove a value)");
+        this.setCommandUsage("/mv modify" + ChatColor.GREEN + " remove {PROPERTY} {VALUE}" + ChatColor.GOLD + " [WORLD]");
+        this.setArgRange(2, 3);
+        this.addKey("mvm remove");
+        this.addKey("mvmremove");
+        this.addKey("mv modify remove");
+        this.addKey("mvmodify remove");
+        this.addKey("mvm delete");
+        this.addKey("mvmdelete");
+        this.addKey("mv modify delete");
+        this.addKey("mvmodify delete");
+        this.addCommandExample("/mvm " + ChatColor.GOLD + "remove " + ChatColor.GREEN + "sheep " + ChatColor.RED + "animals");
+        this.addCommandExample("/mvm " + ChatColor.GOLD + "remove " + ChatColor.GREEN + "creeper " + ChatColor.RED + "monsters");
+        this.addCommandExample("/mvm " + ChatColor.GOLD + "remove " + ChatColor.GREEN + "MyWorld " + ChatColor.RED + "worldblacklist");
+        this.setPermission("multiverse.core.modify.remove", "Modify various aspects of worlds. See the help wiki for how to use this command properly. If you do not include a world, the current world will be used.", PermissionDefault.OP);
+        this.worldManager = this.plugin.getMVWorldManager();
+    }
+    
+    @Override
+    public void runCommand(final CommandSender sender, final List<String> args) {
+        Player p = null;
+        if (sender instanceof Player) {
+            p = (Player)sender;
+        }
+        if (args.size() == 2 && p == null) {
+            sender.sendMessage(ChatColor.RED + "From the console, WORLD is required.");
+            sender.sendMessage(this.getCommandDesc());
+            sender.sendMessage(this.getCommandUsage());
+            sender.sendMessage("Nothing changed.");
+            return;
+        }
+        final String value = args.get(0);
+        final String property = args.get(1);
+        MultiverseWorld world;
+        if (args.size() == 2) {
+            world = this.worldManager.getMVWorld(p.getWorld().getName());
+        }
+        else {
+            world = this.worldManager.getMVWorld(args.get(2));
+        }
+        if (world == null) {
+            sender.sendMessage("That world does not exist!");
+            return;
+        }
+        if (!ModifyCommand.validateAction(Action.Remove, property)) {
+            sender.sendMessage("Sorry, you can't REMOVE anything from" + property);
+            sender.sendMessage("Please visit our Github Wiki for more information: https://goo.gl/OMGwzx");
+            return;
+        }
+        if (world.removeFromVariable(property, value)) {
+            sender.sendMessage(ChatColor.GREEN + "Success! " + ChatColor.AQUA + value + ChatColor.WHITE + " was " + ChatColor.RED + "removed from " + ChatColor.GREEN + property);
+            if (!this.plugin.saveWorldConfig()) {
+                sender.sendMessage(ChatColor.RED + "There was an issue saving worlds.yml!  Your changes will only be temporary!");
+            }
+        }
+        else {
+            sender.sendMessage(ChatColor.RED + "There was an error removing " + ChatColor.GRAY + value + ChatColor.WHITE + " from " + ChatColor.GOLD + property);
+        }
+    }
+}

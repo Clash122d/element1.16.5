@@ -1,0 +1,219 @@
+menu_title: '&a&l&nСТИХИЯ ЗЕМЛИ. Страница 2'
+open_command: be2
+size: 44
+items:
+  "Stalagmites":
+    material: map
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lStalagmites &7/ &a&lСталагмиты &dCOMBO"
+    lore:
+        - "&aЭта способность позволит Вам выстреливать сталагмитами, "
+        - "&aсовершенно неожиданно и непредсказуемо для врага. "
+        - " "
+        - " &a&l☠ &fУрон: &a1 &fед."
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fEarthSmash (Нажмите Shift) > EarthBlast (Нажмите ЛКМ 2 раза) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "Crevice":
+    material: map
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lCrevice &7/ &a&lРасщелина &dCOMBO"
+    lore:
+        - "&aВы создаёте большую расщелину в земле! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a10 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fCollapse (Нажмите ПКМ по земле) > Shockwave (Нажмите Shift 2 раза) "
+        - "&f&oДля закрытия расщелины используйте Shockwave, просто зажав Shift."
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "EarthRift":
+    material: map
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthRift &7/ &a&lЗемляной Черкаш &dCOMBO"
+    lore:
+        - "&aВы возводите и строите произвольную стену. "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fShockwave (Нажмите Shift) > Shockwave (Зажмите Shift) > "
+        - "&fRaiseEarth (Нажмите ЛКМ) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "RockSlide":
+    material: map
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lRockSlide &7/ &a&lКаменный Сёрф &dCOMBO"
+    lore:
+        - "&aКаменный сёрф. Это как земляной, только быстрее :)."
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a7 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fShockwave (Зажмите Shift) > Shockwave (Нажмите ПКМ по блоку) > "
+        - "&fEarthSmash (Отпустите Shift) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "EarthPillars":
+    material: map
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lEarthPillars &7/ &a&lЗемляные Столбы &dCOMBO"
+    lore:
+        - "&aПосле активации, способность подкинет и "
+        - "&aоглушит существ, которые стоят рядом с вами, "
+        - "&aсоздав под ними столбы земли.  "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a8 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fShockwave (Нажмите Shift) > Shockwave (Зажмите Shift) > "
+        - "&fCatapult (Отпустите Shift)"
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "Toss":
+    material: map
+    slot: 5
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lToss &7/ &a&lБросок &dCOMBO"
+    lore:
+        - "&aПросто бросает вашего врага "
+        - "&aтуда, куда Вы смотрите! "
+        - " "
+        - " &a&l⌛ &fПерезарядка: &a5 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fРядом с противниками EarthBlast (Нажмите ЛКМ) > "
+        - "&fEarthBlast (Зажмите Shift) > Catapult (Отпустите Shift) "
+        - " "
+        - "&8Это Комбо, его привязывать нельзя."
+        - "&8Для активации Комбо, Вам нужно поэтапно использовать"
+        - "&8те способности, и выполнять с ними те действия,"
+        - "&8которые в нём написаны."
+  "LandLaunch":
+    material: map
+    slot: 6
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lLandLaunch &7/ &a&lПопрыгунчик &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fЭта способность даёт Вам возможность "
+        - "&fпрыгать выше, находясь на земле. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_LandLaunch%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive LandLaunch'
+      - '[refresh]'
+  "DensityShift":
+    material: map
+    slot: 7
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lDensityShift &7/ &a&lАмортизация &ePASSIVE"
+    lore:
+        - "&7Описание:"
+        - "&fБлагодаря этой способности, Вы не будете получать "
+        - "&fурон при падении с большой высоты на землю. "
+        - " "
+        - "&8Это пассивная способность, её нельзя привязывать."
+        - "&8Пассивная способность означает что она активна всегда."
+        - " "
+        - "&f Состояние пассивки: %projectkorra_toggledPassive_DensityShift%"
+        - " "
+        - "&7▶ Кликните, чтобы включить или отключить пассивку."
+    left_click_commands:
+      - '[player] b togglepassive DensityShift'
+      - '[refresh]'
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0=
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Меню Стихий"
+    left_click_commands:
+      - '[openguimenu] b'
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmEzNjU0YzlkNmQ3ZGYxZmU2ZDRlNjRjNmI0M2RiY2U4NjQyMTNhOGFkM2JlZWNmZTI0MTkxOTI3MGE2M2ZlOCJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&aОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_earth'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFmYWY2YWM2YzNkZTA5Njk2MTRmZGRhN2ZiNDdiYjgxZGI3NzU0Y2ZiNmY0ZDFjN2VjZDE0M2U1NTViMzlkYSJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&aВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&aГотово, теперь всё будет показываться. "
+  "str1":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTVkYTQ4NDcyNzI1ODIyNjViZGFjYTM2NzIzN2M5NjEyMmIxMzlmNGU1OTdmYmM2NjY3ZDNmYjc1ZmVhN2NmNiJ9fX0=
+    slot: 38
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a‹‹ ПЕРЕХОД НА СТРАНИЦУ 1 "
+    left_click_commands:
+       - '[openguimenu] earth_menu'

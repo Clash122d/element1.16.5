@@ -1,0 +1,217 @@
+menu_title: "        ▶ Аукцион ({current_page}/{max_page}) ◀"
+size: 54
+type: CHEST
+provider: home
+id: home
+
+items-slots:
+  - 0-44
+
+
+if-shulker:
+  shift_right_click_commands:
+    - ''
+
+if-admin:
+  lore:
+    - ''
+    - '&e▌&r &fЧтобы удалить нажмите &cСКМ'
+  middle_click_commands:
+    - '[REMOVE_SELL_ITEM]'
+# Когда продаваемый предмет один
+
+selling-item-one:
+  lore:
+    - '&r '
+    - '&e▌&r &fКатегория: &e{categories}'
+    - '&e▌&r &fПродавец: &e{seller_name}'
+    - '&e▌&r &fЦена: &a{price} ⛀'
+    - '&e▌&r &fИстекает: &e{expires}'
+  left_click_commands:
+    - '[OPEN_MENU] confirmBuyItem'
+  shift_left_click_commands:
+    - '[BUY_ITEM_FULL]'
+
+
+# Когда игрок owner предмета
+take-item:
+  lore:
+    - '&r '
+    - '&e▌&r &fКатегория: &e{categories}'
+    - '&e▌&r &fПродавец: &e{seller_name}'
+    - '&e▌&r &fЦена: &a{price} ⛀'
+    - '&e▌&r &fЦена за штуку: &a{price_for_one} ⛀'
+    - '&e▌&r &fИстекает: &e{expires}'
+    - '&r '
+    - '&e▌&r &fЧтобы снять с продажи нажмите &aЛКМ'
+  left_click_commands:
+    - '[TAKE_ITEM]'
+  shift_left_click_commands:
+    - '[TAKE_ITEM]'
+
+# Когда продаваемый предмет не один и его можно купить поштучно
+selling-item:
+  lore:
+    - '&r '
+    - '&e▌&r &fКатегория: &e{categories}'
+    - '&e▌&r &fПродавец: &e{seller_name}'
+    - '&e▌&r &fЦена: &a{price} ⛀'
+    - '&e▌&r &fЦена за штуку: &a{price_for_one} ⛀'
+    - '&e▌&r &fИстекает: &e{expires}'
+    - '&r '
+    - '&e▌&r &fЧтобы купить всё нажмите &aЛКМ'
+    - '&e▌&r &fЧтобы купить поштучно нажмите &aПКМ'
+  left_click_commands:
+    - '[OPEN_MENU] confirmBuyItem'
+  shift_left_click_commands:
+    - '[BUY_ITEM_FULL]'
+  right_click_commands:
+    - '[OPEN_MENU] buyCount'
+
+# Когда продаваемый предмет не один и его нельзя купить поштучно
+selling-item-only-full:
+  lore:
+    - '&r '
+    - '&e▌&r &fКатегория: &e{categories}'
+    - '&e▌&r &fПродавец: &e{seller_name}'
+    - '&e▌&r &fЦена: &a{price} ⛀'
+    - '&e▌&r &fЦена за штуку: &cнет'
+    - '&e▌&r &fИстекает: &e{expires}'
+  left_click_commands:
+    - '[OPEN_MENU] confirmBuyItem'
+  right_click_commands:
+    - '[OPEN_MENU] confirmBuyItem'
+  shift_left_click_commands:
+    - '[BUY_ITEM_FULL]'
+  shift_right_click_commands:
+    - '[BUY_ITEM_FULL]'
+
+items:
+  expire-items:
+    material: CHEST
+    slot: 46
+    amount: 1
+    display_name: "&e➥ Истекшие предметы"
+    lore:
+      - '&r'
+      - '&e▌ &fВ этом разделе можно узнать,'
+      - '&e▌ &fкакие предметы больше не продаются.'
+      - '&r'
+      - '&a• &fИстекших предметов: &a{not_sold_item_count}'
+    click_commands:
+    left_click_commands:
+      - '[OPEN_MENU] unsoldItems'
+    right_click_commands:
+      - '[OPEN_MENU] unsoldItems'
+
+  selling-item:
+    material: ENDER_CHEST
+    slot: 45
+    amount: 1
+    display_name: "&e➥ Склад"
+    lore:
+      - '&r'
+      - '&e▌ &fВ этом разделе можно узнать,'
+      - '&e▌ &fкакие предметы сейчас на продаже.'
+      - '&r'
+      - '&a• &fПредметов на продаже: &a{selling_item_count}'
+    click_commands:
+    left_click_commands:
+      - '[OPEN_MENU] itemsForSale'
+    right_click_commands:
+      - '[OPEN_MENU] itemsForSale'
+
+
+  update-menu:
+    material: MAGMA_CREAM
+    slot: 49
+    amount: 1
+    display_name: "&e⇳ &fОбновить аукцион"
+    lore: [ ]
+    click_commands:
+      - '[REFRESH]'
+
+  previous-page:
+    material: tipped_arrow
+    hex: '#FF0000'
+    item_flags: 
+      - 'HIDE_POTION_EFFECTS'
+    slot: 48
+    amount: 1
+    display_name: "&c◀ &fПредыдущая страница"
+    lore: [ ]
+    click_commands:
+      - '[PREVIOUS_PAGE]'
+
+  next-page:
+    material: tipped_arrow
+    slot: 50
+    hex: '#1FFF00'
+    item_flags: 
+      - 'HIDE_POTION_EFFECTS'
+    amount: 1
+    display_name: "&fСледующая страница &a▶"
+    lore: [ ]
+    click_commands:
+      - '[NEXT_PAGE]'
+
+  #magenta1:
+  #  material: MAGENTA_STAINED_GLASS_PANE
+  #  slot: 46
+  #  amount: 1
+  #  display_name: "&e"
+  #  lore: [ ]
+
+  magenta2:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 51
+    amount: 1
+    display_name: "&f"
+    lore: [ ]
+
+  info:
+    material: BOOK
+    slot: 47
+    amount: 1
+    display_name: "&e➥ &fИнформация"
+    lore:
+      - '&r'
+      - '&e▌ &fЧтобы выставлять предметы на продажу,'
+      - '&e▌ &fнужно написать команду:'
+      - '&e▌ /ah sell <цена>'
+      - '&r'
+      - '&e▌ &fЕсли ты хочешь выставить предметы'
+      - '&e▌ &fбез поштучной возможности покупки:'
+      - '&e▌ /ah sell <цена> full'
+      - '&r'
+      - '&e▌ &fЧтобы найти нужный товар,'
+      - '&e▌ &fпропиши команду:'
+      - '&e▌ /ah search <предмет>'
+      - '&r'
+      - '&e▌ &fЧтобы найти все товары игрока,'
+      - '&e▌ &fпропиши команду:'
+      - '&e▌ /ah player <ник>'
+
+  sorting:
+    material: HOPPER
+    slot: 52
+    amount: 1
+    display_name: "&e➥ Сортировка"
+    lore:
+      - '{sorting}'
+    left_click_commands:
+      - '[SORTING_NEXT]'
+    right_click_commands:
+      - '[SORTING_PREVIOUS]'
+
+  categories:
+    material: LECTERN
+    slot: 53
+    amount: 1
+    display_name: "&e➥ Категории предметов"
+    lore:
+      - '{categories}'
+    left_click_commands:
+      - '[CATEGORIES_NEXT]'
+    right_click_commands:
+      - '[CATEGORIES_PREVIOUS]'

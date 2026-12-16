@@ -1,0 +1,123 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ia.m;
+
+import net.minecraft.resources.MinecraftKey;
+import org.bukkit.Particle;
+
+public enum mH
+{
+    EXPLOSION_NORMAL("poof"), 
+    EXPLOSION_LARGE("explosion"), 
+    EXPLOSION_HUGE("explosion_emitter"), 
+    FIREWORKS_SPARK("firework"), 
+    WATER_BUBBLE("bubble"), 
+    WATER_SPLASH("splash"), 
+    WATER_WAKE("fishing"), 
+    SUSPENDED("underwater"), 
+    SUSPENDED_DEPTH("underwater"), 
+    CRIT("crit"), 
+    CRIT_MAGIC("enchanted_hit"), 
+    SMOKE_NORMAL("smoke"), 
+    SMOKE_LARGE("large_smoke"), 
+    SPELL("effect"), 
+    SPELL_INSTANT("instant_effect"), 
+    SPELL_MOB("entity_effect"), 
+    SPELL_MOB_AMBIENT("ambient_entity_effect"), 
+    SPELL_WITCH("witch"), 
+    DRIP_WATER("dripping_water"), 
+    DRIP_LAVA("dripping_lava"), 
+    VILLAGER_ANGRY("angry_villager"), 
+    VILLAGER_HAPPY("happy_villager"), 
+    TOWN_AURA("mycelium"), 
+    NOTE("note"), 
+    PORTAL("portal"), 
+    ENCHANTMENT_TABLE("enchant"), 
+    FLAME("flame"), 
+    LAVA("lava"), 
+    CLOUD("cloud"), 
+    REDSTONE("dust"), 
+    SNOWBALL("item_snowball"), 
+    SNOW_SHOVEL("item_snowball"), 
+    SLIME("item_slime"), 
+    HEART("heart"), 
+    ITEM_CRACK("item"), 
+    BLOCK_CRACK("block"), 
+    BLOCK_DUST("block"), 
+    WATER_DROP("rain"), 
+    MOB_APPEARANCE("elder_guardian"), 
+    DRAGON_BREATH("dragon_breath"), 
+    END_ROD("end_rod"), 
+    DAMAGE_INDICATOR("damage_indicator"), 
+    SWEEP_ATTACK("sweep_attack"), 
+    FALLING_DUST("falling_dust"), 
+    TOTEM("totem_of_undying"), 
+    SPIT("spit"), 
+    SQUID_INK("squid_ink"), 
+    BUBBLE_POP("bubble_pop"), 
+    CURRENT_DOWN("current_down"), 
+    BUBBLE_COLUMN_UP("bubble_column_up"), 
+    NAUTILUS("nautilus"), 
+    DOLPHIN("dolphin"), 
+    SNEEZE("sneeze"), 
+    CAMPFIRE_COSY_SMOKE("campfire_cosy_smoke"), 
+    CAMPFIRE_SIGNAL_SMOKE("campfire_signal_smoke"), 
+    COMPOSTER("composter"), 
+    FLASH("flash"), 
+    FALLING_LAVA("falling_lava"), 
+    LANDING_LAVA("landing_lava"), 
+    FALLING_WATER("falling_water"), 
+    DRIPPING_HONEY("dripping_honey"), 
+    FALLING_HONEY("falling_honey"), 
+    LANDING_HONEY("landing_honey"), 
+    FALLING_NECTAR("falling_nectar"), 
+    SOUL_FIRE_FLAME("soul_fire_flame"), 
+    ASH("ash"), 
+    CRIMSON_SPORE("crimson_spore"), 
+    WARPED_SPORE("warped_spore"), 
+    SOUL("soul"), 
+    DRIPPING_OBSIDIAN_TEAR("dripping_obsidian_tear"), 
+    FALLING_OBSIDIAN_TEAR("falling_obsidian_tear"), 
+    LANDING_OBSIDIAN_TEAR("landing_obsidian_tear"), 
+    REVERSE_PORTAL("reverse_portal"), 
+    WHITE_ASH("white_ash"), 
+    DUST_COLOR_TRANSITION("dust_color_transition"), 
+    VIBRATION("vibration"), 
+    FALLING_SPORE_BLOSSOM("falling_spore_blossom"), 
+    SPORE_BLOSSOM_AIR("spore_blossom_air"), 
+    SMALL_FLAME("small_flame"), 
+    SNOWFLAKE("snowflake"), 
+    DRIPPING_DRIPSTONE_LAVA("dripping_dripstone_lava"), 
+    FALLING_DRIPSTONE_LAVA("falling_dripstone_lava"), 
+    DRIPPING_DRIPSTONE_WATER("dripping_dripstone_water"), 
+    FALLING_DRIPSTONE_WATER("falling_dripstone_water"), 
+    GLOW_SQUID_INK("glow_squid_ink"), 
+    GLOW("glow"), 
+    WAX_ON("wax_on"), 
+    WAX_OFF("wax_off"), 
+    ELECTRIC_SPARK("electric_spark"), 
+    SCRAPE("scrape"), 
+    BLOCK_MARKER("block_marker"), 
+    SONIC_BOOM("sonic_boom"), 
+    SCULK_SOUL("sculk_soul"), 
+    SCULK_CHARGE("sculk_charge"), 
+    SCULK_CHARGE_POP("sculk_charge_pop"), 
+    SHRIEK("shriek"), 
+    CHERRY_LEAVES("cherry_leaves"), 
+    EGG_CRACK("egg_crack"), 
+    LEGACY_BLOCK_CRACK("block"), 
+    LEGACY_BLOCK_DUST("block"), 
+    LEGACY_FALLING_DUST("falling_dust");
+    
+    public final String name;
+    public final String minecraftKey;
+    public final Particle bukkit;
+    
+    private mH(final String name2) {
+        this.minecraftKey = new MinecraftKey(name2).toString();
+        this.name = name2;
+        this.bukkit = Particle.valueOf(this.name());
+    }
+}

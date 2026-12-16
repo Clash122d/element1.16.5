@@ -1,0 +1,73 @@
+menu_title: '&f&l▸ &f&l&nЧТО ВЫ ХОТИТЕ?'
+open_command: 
+- exp
+- xp
+size: 44
+items:
+  "case":
+    material: DRAGON_BREATH
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lЗАПОЛНИТЬ БУТЫЛОЧКУ ОПЫТОМ"
+    lore:
+        - " "
+        - "&b▪ &fОбменяй свой опыт"
+        - "&b▪ &fна пузырьки опыта!"
+        - "&b▪ &fБыстрая команда – &b/experiencebottle"
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть. "
+    left_click_commands:
+      - '[player] experiencebottle'
+  "exp":
+    material: EXPERIENCE_BOTTLE
+    slot: 21
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lПОЛУЧИТЬ ОПЫТ"
+    lore:
+        - " "
+        - "&b▪ &fЗабирай каждый час"
+        - "&b▪ &fсвои уровни опыта!"
+        - " "
+        - "&7▶ &7Кликните, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] free_exp'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 35
+        - 44
+        - 43
+        - 27
+        - 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное меню"
+    left_click_commands:
+      - '[openguimenu] menu'

@@ -1,0 +1,20 @@
+donate:
+  allowed-groups:
+    theruler: '&4&n[Властитель]&r'
+    great: '&c&n[Великий]&r'
+    ddux: '&0&n[Дух Тьмы]&r'
+    sdux: '&a&n[Дух Света]&r'
+    avatar: '&b&n[Аватар]&r'
+    blood: '&4&n[Маг Крови]&r'
+    lfire: '&c&n[Лорд Огня]&r'
+    lava: '&6&n[Маг Лавы]&r'
+    air: '&f&n[Сенсей Воздуха]&r'
+    earth: '&2&n[Царь Земли]&r'
+    chi: '&b&n[Циблокер]&r'
+    water: '&9&n[Вождь Воды]&r'
+messages:
+  do-not-have-permissions: <red>У вас нет прав
+  only-player: <green>Эта команда не для консоли
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  donate-expire: <br><br> &e▪ &fВаш &eвременный &fдонат {DONATE}<br> &e▪ &fзакончится
+    через &e{TIME}&f.<br><br>

@@ -1,0 +1,711 @@
+menu_title: '&f&l▸ &f&l&nСПАВНЕРА И ЯЙЦА'
+size: 54
+items:
+  "spawner1":
+    material: spawner
+    slot: 10
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСпавнер (пустой)"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d499 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - '[console] give %player_name% spawner 1 name:&e&lСпавнер_(пустой)'
+      - '[console] ep add %player_name% Спавнер_1шт'
+  "spawner2":
+    material: spawner
+    slot: 12
+    priority: 1
+    amount: 3
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСпавнер (пустой)"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d1299 ❖"
+        - "&6◉ &fКол-во: &63 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 1299'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 1299'
+      - '[console] give %player_name% spawner 3 name:&e&lСпавнер_(пустой)'
+      - '[console] ep add %player_name% Спавнер_3шт'
+  "spawner3":
+    material: spawner
+    slot: 14
+    priority: 1
+    amount: 8
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&e&lСпавнер (пустой)"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d2990 ❖"
+        - "&6◉ &fКол-во: &68 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 2990'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 2990'
+      - '[console] give %player_name% spawner 8 name:&e&lСпавнер_(пустой)'
+      - '[console] ep add %player_name% Спавнер_8шт'
+  "gold_pickaxe1":
+    material: golden_pickaxe
+    slot: 16
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&cОстрая Кирка"
+    lore:
+        - " "
+        - "&6*&f Кирка для переноса спавнера."
+        - "  &fЛомается после добычи спавнера. "
+        - " "
+        - "&d◈ &fЦена: &d199 ❖"
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 199'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 199'
+      - '[console] esg give spawner_pickaxe %player_name%'
+      - '[console] ep add %player_name% Кирка_для_Спавнера'
+  "egg15":
+    material: magma_cube_spawn_egg
+    slot: 39
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lМагмового куба"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d899 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] give %player_name% magma_cube_spawn_egg 1 name:&f&lЯйцо_&e&lМагмового_куба'
+      - '[console] ep add %player_name% Яйцо_Магмовый_куб'
+  "egg16":
+    material: slime_spawn_egg
+    slot: 41
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lСлизня"
+    lore:
+        - " "
+        - "&6*&f Нужно спавнить с &f&l1&f по &f&l20&f высоту. "
+        - " "
+        - "&d◈ &fЦена: &d649 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 649'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 649'
+      - '[console] give %player_name% slime_spawn_egg 1 name:&f&lЯйцо_&e&lСлизня lore:&6*_&fНужно_спавнить_с_&f&l1&f_по_&f&l20&f_высоту.'
+      - '[console] ep add %player_name% Яйцо_Слизень'
+  "egg1":
+    material: blaze_spawn_egg
+    slot: 19
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lИфрита"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d899 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] give %player_name% blaze_spawn_egg 1 name:&f&lЯйцо_&e&lИфрита'
+      - '[console] ep add %player_name% Яйцо_Ифрит'
+  "egg2":
+    material: ghast_spawn_egg
+    slot: 20
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lГаста"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d899 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 899'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 899'
+      - '[console] give %player_name% ghast_spawn_egg 1 name:&f&lЯйцо_&e&lГаста'
+      - '[console] ep add %player_name% Яйцо_Гаст'
+  "egg3":
+    material: vindicator_spawn_egg
+    slot: 21
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lПоборника"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d499 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - '[console] give %player_name% vindicator_spawn_egg 1 name:&f&lЯйцо_&e&lПоборника'
+      - '[console] ep add %player_name% Яйцо_Поборник'
+  "egg4":
+    material: wither_skeleton_spawn_egg
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lВизер скелета"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d499 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 499'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 499'
+      - '[console] give %player_name% wither_skeleton_spawn_egg 1 name:&f&lЯйцо_&e&lВизер_скелета'
+      - '[console] ep add %player_name% Яйцо_Визер_скелет'
+  "egg5":
+    material: enderman_spawn_egg
+    slot: 23
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lЭндермена"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d649 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 649'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 649'
+      - '[console] give %player_name% enderman_spawn_egg 1 name:&f&lЯйцо_&e&lЭндермена'
+      - '[console] ep add %player_name% Яйцо_Эндермен'
+  "egg6":
+    material: piglin_spawn_egg
+    slot: 24
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lПиглина"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d349 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] give %player_name% piglin_spawn_egg 1 name:&f&lЯйцо_&e&lПиглина'
+      - '[console] ep add %player_name% Яйцо_Пиглин'
+  "egg7":
+    material: zombie_spawn_egg
+    slot: 25
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lЗомби"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d349 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] give %player_name% zombie_spawn_egg 1 name:&f&lЯйцо_&e&lЗомби'
+      - '[console] ep add %player_name% Яйцо_Зомби'
+  "egg8":
+    material: skeleton_spawn_egg
+    slot: 28
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lСкелета"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d649 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 649'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 649'
+      - '[console] give %player_name% skeleton_spawn_egg 1 name:&f&lЯйцо_&e&lСкелета'
+      - '[console] ep add %player_name% Яйцо_Скелет'
+  "egg9":
+    material: creeper_spawn_egg
+    slot: 29
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lКрипера"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d3990 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 3990'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 3990'
+      - '[console] give %player_name% creeper_spawn_egg 1 name:&f&lЯйцо_&e&lКрипера'
+      - '[console] ep add %player_name% Яйцо_Крипер'
+  "egg10":
+    material: guardian_spawn_egg
+    slot: 30
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lСтража"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d349 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] give %player_name% guardian_spawn_egg 1 name:&f&lЯйцо_&e&lСтража'
+      - '[console] ep add %player_name% Яйцо_Страж'
+  "egg11":
+    material: cow_spawn_egg
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lКоровы"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d649 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 649'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 649'
+      - '[console] give %player_name% cow_spawn_egg 1 name:&f&lЯйцо_&e&lКоровы'
+      - '[console] ep add %player_name% Яйцо_Корова'
+  "egg12":
+    material: pig_spawn_egg
+    slot: 32
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lСвиньи"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d349 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] give %player_name% pig_spawn_egg 1 name:&f&lЯйцо_&e&lСвиньи'
+      - '[console] ep add %player_name% Яйцо_Свинья'
+  "egg13":
+    material: sheep_spawn_egg
+    slot: 33
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lОвцы"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d349 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 349'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 349'
+      - '[console] give %player_name% sheep_spawn_egg 1 name:&f&lЯйцо_&e&lОвцы'
+      - '[console] ep add %player_name% Яйцо_Овца'
+  "egg14":
+    material: wandering_trader_spawn_egg
+    slot: 34
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&f&lЯйцо &e&lСтранника"
+    lore:
+        - " "
+        - "&d◈ &fЦена: &d649 ❖ "
+        - "&6◉ &fКол-во: &61 шт."
+        - " "
+        - "&7▶ &7Кликните для покупки. "
+    left_click_requirement:
+      requirements:
+        balance:
+          type: javascript
+          expression: '%playerpoints_points% >= 649'
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &dЭлементов ❖&f для покупки. Пополните баланс на сайте – &6&lEcDonate.ru'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+           - '[message]&b&l► &fУ вас недостаточно &cместа&f в инвентаре!'
+    left_click_commands:
+      - '[message] &b&l► &fПредмет &aуспешно&f куплен! '
+      - '[console] points take %player_name% 649'
+      - '[console] give %player_name% wandering_trader_spawn_egg 1 name:&f&lЯйцо_&e&lСтранника'
+      - '[console] ep add %player_name% Яйцо_Овца'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Лавку Аватара"
+    left_click_commands:
+      - '[openguimenu] donshop'

@@ -1,0 +1,12 @@
+#List of words that you wish to whitelist
+bypassWords:
+  - манда
+  - хлееб
+  - Хлееб
+  - Глееб
+  - глееб
+#List of ip/websites you wish to whitelist
+bypassIP:
+  - youtube.com
+  - google.com
+  - mc.server.net

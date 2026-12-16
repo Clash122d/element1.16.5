@@ -1,0 +1,146 @@
+menu_title: '&4&lYouTube Статус'
+open_command:
+  - youtube
+  - yt
+  - ютуб
+  - ют
+size: 44
+items:
+  "what":
+    material: lime_dye
+    data: 10
+    slot: 20
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lЧто такое YouTube статус?"
+    lore:
+        - " "
+        - "&aYouTube статус - это статус который "
+        - "&aможно получить абсолютно бесплатно, "
+        - "&aно для этого нужно выкладывать видео "
+        - "&aо нашем сервере на свой Ютуб канал. "
+        - "&aДальше будет подробно об этом рассказано. "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "kakie":
+    material: purple_dye
+    data: 5
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lКто может стать ютубером сервера?"
+    lore:
+        - " "
+        - "&aЮтубером нашего сервера может стать любой игрок, "
+        - "&aимеющий канал на &cYouTube&a, и подходящий "
+        - "&aпод определенные критерии. "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "obaz":
+    material: magenta_dye
+    data: 13
+    slot: 22
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lКаковы критерии для получения YouTube статуса?"
+    lore:
+        - " "
+        - "&a- 100+ подписчиков "
+        - "&a- Минимум 50 просмотров на каждом ролике "
+        - "&a- Иметь хотя бы 3 видео о нашем сервере "
+        - "&a- Частые выпуски (минимум 2 видео в неделю) "
+        - "&a- Не снимать видео на других серверах "
+        - "&a- Тематика должна быть посвящена только игре Minecraft "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "chto":
+    material: pink_dye
+    data: 9
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lЧто вы получаете?"
+    lore:
+        - " "
+        - "&aЮтубер нашего сервера получает огромное "
+        - "&aколичество прав и возможностей  "
+        - "&a(приравнивается к привилегии Великий). "
+        - " "
+        - "&eСпециальный префикс в чате и табе, "
+        - "&eа также уникальная роль в Дискорд сервере. "
+        - " "
+        - "&6В будущем: "
+        - "&6Возможность пиара своего канала на сервере. "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "kuda":
+    material: gray_dye
+    data: 8
+    slot: 24
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&b&lКуда писать, чтобы получить YouTube статус?"
+    lore:
+        - " " 
+        - "&aПисать нужно в специальное обсуждение в группе ВК: "
+        - "&aСсылка: &bvk.cc/c2W1XA "
+        - " "
+        - "&eОбязательно прочитайте критерии и форму заявки! "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "loza1":
+    material: vine
+    slots:
+    - 0-8
+    - 9-10
+    - 16-17
+    - 18
+    - 27
+    - 26
+    - 35
+    - 37
+    - 43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "lime3":
+    material: lime_stained_glass_pane
+    data: 5
+    slots:
+    - 11-15
+    - 28-34
+    - 38-42
+    - 19
+    - 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " "
+    left_click_commands:
+      - '[message] &aОбсуждение: &b&lhttps://vk.cc/c2W1XA    &d<-- &eКликни!'
+      - '[close]'
+  "exit":
+    material: redstone_torch
+    slots:
+    - 36
+    - 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&e&l⇐ Вернуться в меню"
+    left_click_commands:
+      - '[openguimenu] menu'

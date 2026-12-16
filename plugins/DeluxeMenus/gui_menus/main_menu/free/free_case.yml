@@ -1,0 +1,354 @@
+menu_title: '&f&l▸ &f&l&nБЕСПЛАТНЫЕ КЕЙСЫ'
+open_command: free_case
+size: 53
+items:
+  vkcase_claimed:
+    material: HEART_OF_THE_SEA
+    slot: 22
+    priority: 3
+    amount: 1
+    update: true
+    enchantments:
+      - "fire_aspect;1"
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lКЕЙС ЗА ПРИВЯЗКУ"
+    lore:
+      - " "
+      - "&a▪ &fВаш аккаунт привязан: &2Да"
+      - ""
+      - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freecase.vk%"
+      - " "
+      - "&e▶ &eНаграда сейчас недоступна!"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: "freecase.vk"
+    left_click_commands:
+      - "[close]"
+      - "[message] &fВы сможете получить награду опять через &b%luckperms_expiry_time_freecase.vk%"
+
+  vkcase_preclaimed:
+    material: HEART_OF_THE_SEA
+    slot: 22
+    priority: 1
+    amount: 1
+    update: true
+    enchantments:
+      - "fire_aspect;1"
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&a&lКЕЙС ЗА ПРИВЯЗКУ"
+    lore:
+      - " "
+      - "&a▪ &fВаш аккаунт привязан: &2Да"
+      - "&a▪ &fВы можете забрать бесплатный кейс"
+      - " "
+      - "&a▶ &aНажмите, чтобы получить награду!"
+    left_click_commands:
+      - "[console] cases give %player_name% defaultcase 1"
+      - "[close]"
+      - "[message] &f"
+      - "[message] &e╔"
+      - "[message] &e║ &fТы получил &61 кейс&f, открывай на &6/warp case!"
+      - "[message] &e╚"
+      - "[message] &f"
+      - "[console] lp user %player_name% permission settemp freecase.vk true 7d"
+
+
+  # ПРЕДМЕТ ДЛЯ ИГРОКОВ БЕЗ ПРИВЯЗКИ (когда %messenger_vk% = "нет")
+  vkcase_unclaimed:
+    material: HEART_OF_THE_SEA
+    slot: 22
+    priority: 2
+    amount: 1
+    update: true
+    enchantments:
+      - "fire_aspect;1"
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lКЕЙС ЗА ПРИВЯЗКУ 1234"
+    lore:
+      - " "
+      - "&b▪ &fПривяжи аккаунт к &9ВК &fили &bТелеграм"
+      - "&b▪ &fКоманды: &9/link vk &fили &b/link tg"
+      - "&b▪ &fИ забери кейс в подарок!"
+      - " "
+      - "&b▪ &fСтатус: &cне привязано"
+      - " "
+      - "&e▶ &eПривяжите аккаунт, для получения!"
+    view_requirement:
+      requirements:
+        no_vk:
+          type: string equals ignorecase
+          input: "%messenger_vk%"
+          output: "нет"
+        no_tg:
+          type: string equals ignorecase
+          input: "%messenger_telegram%"
+          output: "нет"
+    left_click_commands:
+      - "[message] &cПривяжите аккаунт, для получения награды. Команда: &9/link vk &cили &b/link tg"
+      - "[close]"
+
+
+  "default_case":
+    material: YELLOW_SHULKER_BOX
+    slot: 30
+    priority: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freecase.default
+    display_name: "&b&lБЕСПЛАТНЫЙ КЕЙС"
+    lore:
+        - " "
+        - "&b▪ &fТы получишь бесплатный &bкейс со всем&f!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - " "
+        - "&b▪ &fМожно получать один кейс раз в 7 дней."
+        - " "
+        - "&e▶ &eКликни, чтобы забрать кейс."
+    left_click_commands:
+      - '[console] cases give %player_name% defaultcase 1'
+      - '[close]'
+      - '[message]  &f   '
+      - '[message] &e╔'
+      - '[message] &e║ &fТы получил &e1 кейс&f, открывай на &e/warp case!'
+      - '[message] &e║ &fКупон на скидку &c15% &fот Аватара - &aAANG'
+      - '[message] &e║ &fИспользуй его на сайте &a&lEcDonate.ru'
+      - '[message] &e╚' 
+      - '[message]  &f   '
+      - '[console] lp user %player_name% permission settemp freecase.default false 7d'
+  "lord_fire_case":
+    material: ORANGE_SHULKER_BOX
+    slot: 31
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freecase.lfire
+    display_name: "&fКЕЙС ДЛЯ &c&n[Лорд Огня]"
+    lore:
+        - "&7(Только от Лорда Огня и до Духа Тьмы)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 5 дней."
+        - " "
+        - "&e▶ &eКликни, чтобы забрать кейс."
+    left_click_commands:
+      - '[console] cases give %player_name% lfirecase 1'
+      - '[close]'
+      - '[message]  &f   '
+      - '[message] &e╔'
+      - '[message] &e║ &fТы получил &61 кейс&f, открывай на &6/warp case!'
+      - '[message] &e╚' 
+      - '[message]  &f   '
+      - '[console] lp user %player_name% permission settemp freecase.lfire false 5d'
+      - '[console] lp user %player_name% permission settemp freecase.lfirecooldown true 5d'
+  "ruler_case":
+    material: RED_SHULKER_BOX
+    slot: 32
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freecase.great
+    display_name: "&fКЕЙС ДЛЯ &c&n[Великий]"
+    lore:
+        - "&7(Только от Великий и выше)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами и шансами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 3 дня."
+        - " "
+        - "&e▶ &eКликни, чтобы забрать кейс."
+    left_click_commands:
+      - '[console] cases give %player_name% greatcase 1'
+      - '[close]'
+      - '[message]  &f   '
+      - '[message] &e╔'
+      - '[message] &e║ &fТы получил &61 кейс&f, открывай на &6/warp case!'
+      - '[message] &e╚' 
+      - '[message]  &f   '
+      - '[console] lp user %player_name% permission settemp freecase.great false 3d'
+      - '[console] lp user %player_name% permission settemp freecase.greatcooldown true 3d'
+################################################################################
+  "default_case_no":
+    material: YELLOW_SHULKER_BOX
+    slot: 30
+    priority: 2
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lБЕСПЛАТНЫЙ КЕЙС"
+    lore:
+        - " "
+        - "&b▪ &fТы получишь бесплатный &bкейс со всем&f!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - " "
+        - "&b▪ &fМожно получать один кейс раз в 7 дней."
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freecase.default%"
+        - " "
+        - "&c▶ &cКейс недоступен. Подождите окончания задержки!"
+  "lord_fire_case_no_no":
+    material: ORANGE_SHULKER_BOX
+    slot: 31
+    priority: 2
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freecase.lfirecooldown
+    display_name: "&fКЕЙС ДЛЯ &c&n[Лорд Огня]"
+    lore:
+        - "&7(Только от Лорда Огня и до Духа Тьмы)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 5 дней."
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freecase.lfire%"
+        - " "
+        - "&c▶ &cКейс недоступен. Подождите окончания задержки!"
+  "lord_fire_case_no":
+    material: ORANGE_SHULKER_BOX
+    slot: 31
+    priority: 3
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fКЕЙС ДЛЯ &c&n[Лорд Огня]"
+    lore:
+        - "&7(Только от Лорда Огня и до Духа Тьмы)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 5 дней."
+        - " "
+        - "&c▶ &cКейс недоступен. Улучшите вашу привилегию чтобы забрать!"
+  "ruler_case_no_no":
+    material: RED_SHULKER_BOX
+    slot: 32
+    priority: 2
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: freecase.greatcooldown
+    display_name: "&fКЕЙС ДЛЯ &c&n[Великий]"
+    lore:
+        - "&7(Только от Великий и выше)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами и шансами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 3 дня."
+        - " "
+        - "&b▪ &fДоступно через: &b%luckperms_expiry_time_freecase.great%"
+        - " "
+        - "&c▶ &cКейс недоступен. Подождите окончания задержки!"
+  "ruler_case_no":
+    material: RED_SHULKER_BOX
+    slot: 32
+    priority: 3
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&fКЕЙС ДЛЯ &c&n[Великий]"
+    lore:
+        - "&7(Только от Великий и выше)"
+        - " "
+        - "&b▪ &fТы получишь кейс с ценными предметами и шансами!"
+        - "&b▪ &fОткрытие на &b/warp case"
+        - "&b▪ &fМожно получать один кейс раз в 3 дня."
+        - " "
+        - "&c▶ &cКейс недоступен. Улучшите вашу привилегию чтобы забрать!"
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 2
+        - 18
+        - 6
+        - 4
+        - 27
+        - 35
+        - 26
+        - 44
+        - 52
+        - 36
+        - 46
+        - 36
+        - 46
+        - 44
+        - 47
+        - 48
+        - 49
+        - 50
+        - 51
+        - 53
+        - 52
+        - 5
+        - 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "white":
+    material: white_stained_glass_pane
+    data: 0
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Бесплатные подарки"
+    left_click_commands:
+      - '[openguimenu] free_menu'

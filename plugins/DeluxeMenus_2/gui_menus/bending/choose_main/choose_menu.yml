@@ -1,0 +1,246 @@
+menu_title: '&f%img_offset_-46%%img_choose_gui%%img_offset_-190%&0&l⋄ ВЫБЕРИ СВОЮ СТИХИЮ'
+open_command: choose
+register_command: true
+size: 53
+items:
+  "earth":
+    material: itemsadder-korra_abilities:element__earth
+    slot: 21
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&a&lЗЕМЛЯ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &aЗемли&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[openguimenu] choose_earth_confirm'
+  "water":
+    material: itemsadder-korra_abilities:element__water
+    slot: 19
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&9&lВОДА"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &9Воды&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[openguimenu] choose_water_confirm'
+  "air":
+    material: itemsadder-korra_abilities:element__air
+    slot: 23
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&f&lВОЗДУХ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &7Воздуха&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[openguimenu] choose_air_confirm'
+  "fire":
+    material: itemsadder-korra_abilities:element__fire
+    slot: 25
+    priority: 1
+    update: true
+    hide_attributes: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    display_name: "&c&lОГОНЬ"
+    lore:
+        - "&fКликай, чтобы овладеть стихией &cОгня&f!  "
+        - " "
+        - " "
+        - "&7— &fСтихию можно выбрать всего &e1&f раз."
+        - "&7— &fСпособности на спавне &eне работают&f."
+        - " "
+        - "   &fВаша основная выбранная стихия: "
+        - "   %projectkorra_activeElement% "
+    left_click_commands:
+      - '[openguimenu] choose_fire_confirm'
+  "waterhelp":
+    material: itemsadder-korra_abilities:info_button
+    slot: 28
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lПодробнее о стихии Воды"
+    lore:
+        - "&fВода - универсальня стихия."
+        - "&f "
+        - "&fОна предлагает высокий урон, уклонение "
+        - "&fи перенаправление атак, но требует &9серьёзных&f  "
+        - "&fусилий на освоение, новичкам будет нелегко! "
+        - "&f "
+        - "&fЭта стихия для тех, &9кто готов&f учиться и развиваться. "
+        - " "
+        - "&e▶ &eКликните, для предпросмотра способностей Воды. "
+    left_click_commands:
+      - '[openguimenu] water_prev_menu'
+  "earthhelp":
+    material: itemsadder-korra_abilities:info_button
+    slot: 30
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&a&lПодробнее о стихии Земли"
+    lore:
+        - "&fЗемля - стихия вещества."
+        - "&f "
+        - "&fПроста в освоении, имеет средний урон "
+        - "&fи позволяет &aбогатеть&f на глазах за счет "
+        - "&fбыстрого поиска ресурсов под землей! "
+        - "&f "
+        - "&fЭта стихия для тех, &aкому важна&f простота и лёгкость. "
+        - " "
+        - "&e▶ &eКликните, для предпросмотра способностей Земли. "
+    left_click_commands:
+      - '[openguimenu] earth_prev_menu'
+  "airhelp":
+    material: itemsadder-korra_abilities:info_button
+    slot: 32
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&f&lПодробнее о стихии Воздуха"
+    lore:
+        - "&fВоздух - стихия свободы."
+        - "&f"
+        - "&fТребует некоторого времени на освоение, "
+        - "&fобладает средне-высоким уроном, позволяет "
+        - "&fлегко уклоняться от атак и практически летать! "
+        - "&f"
+        - "&fЭта стихия для тех, &7кто любит&f скорость и динамику. "
+        - " "
+        - "&e▶ &eКликните, для предпросмотра способностей Воздуха. "
+    left_click_commands:
+      - '[openguimenu] air_prev_menu'
+  "firehelp":
+    material: itemsadder-korra_abilities:info_button
+    slot: 34
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c&lПодробнее о стихии Огня"
+    lore:
+        - "&fОгонь - стихия силы."
+        - "&f"
+        - "&fБыстрое освоение и высокий поджигающий урон. "
+        - "&fВашим врагам точно не поздоровится! "
+        - "&f"
+        - "&fЭта стихия для тех, &cкто ценит&f настоящую мощь и урон. "
+        - " "
+        - "&e▶ &eКликните, для предпросмотра способностей Огня. "
+    left_click_commands:
+      - '[openguimenu] fire_prev_menu'
+  # "blue":
+    # material: light_blue_stained_glass_pane
+    # data: 3
+    # slots:
+        # - 0
+        # - 1
+        # - 9
+        # - 7
+        # - 8
+        # - 17
+        # - 44
+        # - 53
+        # - 52
+        # - 46
+        # - 45
+        # - 36
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &b&l⚡ "
+  # "white":
+    # material: white_stained_glass_pane
+    # data: 0
+    # slots:
+        # - 2-6
+        # - 47-51
+    # priority: 1
+    # update: true
+    # hide_attributes: true
+    # display_name: " &f&l⚡ "
+  "choosehelp":
+    material: head-%player_name%
+    slot: 49
+    priority: 1
+    display_name: "&b&lВАША СТИХИЯ"
+    lore:
+        - " "
+        - " &fВаша основная выбранная стихия: "
+        - " &r%projectkorra_activeElement% "
+        - " "
+    view_requirement:
+      minimum_requirements: 1
+      stop_at_success: true
+      requirements:
+        default:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'default'
+          optional: true
+        water:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'water'
+          optional: true
+        chi:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'chi'
+          optional: true
+        earth:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'earth'
+          optional: true
+        air:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'air'
+          optional: true
+        lava:
+          type: string equals
+          input: '%luckperms_primary_group_name%'
+          output: 'lava'
+          optional: true
+  "whiteoverlap":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWI3YWY5ZTQ0MTEyMTdjN2RlOWM2MGFjYmQzYzNmZDY1MTk3ODMzMzJhMWIzYmM1NmZiZmNlOTA3MjFlZjM1In19fQ
+    data: 0
+    slot: 49
+    priority: 10
+    update: true
+    hide_attributes: true
+    display_name: " &f&l⚡ "

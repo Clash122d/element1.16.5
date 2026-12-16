@@ -1,0 +1,44 @@
+disabled: true
+maria-d-b-configuration:
+  address: 185.207.214.148
+  port: 3306
+  database: basa_tutorial
+  user: kmtArbYF
+  password: gIYlR2p4JJ9w43RF
+  parameters:
+  - useServerPrepStmts=true
+  simultaneous-connections-count: 3
+tutorial-start-location:
+  world: tutorial_world
+  x: -69
+  y: 60
+  z: 18
+portal-location:
+  world: tutorial_world
+  x: -73.4
+  y: 51.7
+  z: -31.4
+menu-element: choose_tutorial
+menu-bind: bending_tutorial
+after-choose-element-title: <red>Теперь перетащи
+after-choose-element-subtitle: <red>магию на панель.
+after-use-ability: <aqua>Теперь можно уйти через портал
+tutorial-start-yaw: 179.2
+tutorial-start-pitch: 18.776
+scan-abilities:
+- IceClaws
+- WaterManipulation
+- IceSpit
+- EarthSurf
+- EarthShard
+- EarthKick
+- FireShots
+- FireBreath
+- FireDisc
+- FireVortex
+- DragonsScales
+- AirBlade
+- AirSpout
+- AirPunch
+- Flatulate
+- AirSwipe

@@ -1,0 +1,95 @@
+{
+  "ID": "Farm",
+  "Order": 4,
+  "Name": "Фермер",
+  "Icon": {
+    "Material": "writable_book"
+  },
+  "Description": [
+    "- <red><bold>Ближняя Атака<r>",
+    "- <red><bold>Дальняя Атака",
+    "- <yellow><bold>Инвентарь",
+    "- <red><bold>Шипы",
+    "- <red><bold>Отравление",
+    "- <blue><bold>Контроль"
+  ],
+  "MobTypes": [
+    "*"
+  ],
+  "Skills": {
+    "Backpack": {
+      "Upgrades": {
+        "5": {
+          "rows": "+1",
+          "drop": false
+        },
+        "20": {
+          "rows": "+1",
+          "drop": false
+        }
+      }
+    },
+    "Behavior": {
+      "Upgrades": {
+        "23": {
+          "Aggro": true,
+          "Duel": true,
+          "Farm": true,
+          "Friend": true,
+          "Raid": true
+        }
+      }
+    },
+    "Control": {
+      "Upgrades": {
+        "25": {
+          "Active": true
+        }
+      }
+    },
+    "Damage": {
+      "Upgrades": {
+        "%3>1": {
+          "Damage": "+0.06"
+        }
+      }
+    },
+    "Pickup": {
+      "Upgrades": {
+        "15": {
+          "Range": "+1",
+          "Exp": true
+        },
+        "50": {
+          "Range": "+5",
+          "Exp": true
+        }
+      }
+    },
+    "Poison": {
+      "Upgrades": {
+        "33": {
+          "Duration": "+2",
+          "Chance": "+15"
+        }
+      }
+    },
+    "Ranged": {
+      "Upgrades": {
+        "30": {
+          "Damage": "+1.85",
+          "Rate": "+30",
+          "Projectile": "Arrow"
+        }
+      }
+    },
+    "Thorns": {
+      "Upgrades": {
+        "6": {
+          "Reflection": "+10",
+          "Chance": "+17"
+        }
+      }
+    }
+  }
+}

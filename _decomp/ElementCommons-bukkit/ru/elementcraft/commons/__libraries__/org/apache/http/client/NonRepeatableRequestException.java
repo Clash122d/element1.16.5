@@ -1,0 +1,23 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package ru.elementcraft.commons.__libraries__.org.apache.http.client;
+
+import ru.elementcraft.commons.__libraries__.org.apache.http.ProtocolException;
+
+public class NonRepeatableRequestException extends ProtocolException
+{
+    private static final long serialVersionUID = 82685265288806048L;
+    
+    public NonRepeatableRequestException() {
+    }
+    
+    public NonRepeatableRequestException(final String message) {
+        super(message);
+    }
+    
+    public NonRepeatableRequestException(final String message, final Throwable cause) {
+        super(message, cause);
+    }
+}

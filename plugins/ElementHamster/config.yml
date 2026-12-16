@@ -1,0 +1,53 @@
+menu:
+  main-page:
+    title: Hamster
+    structure:
+    - . . . . . . . . .
+    - . . . . H . . . .
+    - . . . . . . . . .
+    custom-items: {}
+    item-templates: {}
+    describing-item-templates: {}
+  items:
+  - material: DIAMOND
+    amount: 1
+    display-name: <red>Монета
+    lore:
+    - <red>Кликните чтобы получить монеты
+    flags:
+    - HIDE_POTION_EFFECTS
+    - HIDE_DESTROYS
+    - HIDE_DYE
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+    - HIDE_PLACED_ON
+    enchantments: {}
+    stored-enchantments: {}
+  - material: GOLD_INGOT
+    amount: 1
+    display-name: <red>Монета
+    lore:
+    - <red>Кликните чтобы получить монеты
+    flags:
+    - HIDE_POTION_EFFECTS
+    - HIDE_DESTROYS
+    - HIDE_DYE
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+    - HIDE_PLACED_ON
+    enchantments: {}
+    stored-enchantments: {}
+messages:
+  do-not-have-permissions: <green>You don't have enough permissions!
+  only-player: <green>Only player can do this!
+  configuration-reloaded: <green>Configuration successfully reloaded!
+  click-money: <green>Вы получили {MONEY}!
+  show-money-on-close: <green>Вы всего смогли заработать {MONEY}!
+  menu-timeout: <red>Время собирания монет вышло!
+  hamster-command-cooldown: <red>Вы можете использовать команду только через {TIME}!
+per-click-money: 1.0
+icon-change-max-count: 10
+max-play-time: 10000
+command-cooldown: 3600000

@@ -1,0 +1,7 @@
+scoreboard:
+  disabled: '&cDisabled'
+  names:
+    world: world
+    spawn: spawn
+  enabled: '&aEnabled'
+  none-active: '&7None'

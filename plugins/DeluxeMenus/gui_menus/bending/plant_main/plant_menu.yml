@@ -1,0 +1,152 @@
+menu_title: '&9&l&nСТИХИЯ РАСТЕНИЙ'
+size: 44
+items:
+  "PlantArmor":
+    material: paper
+    slot: 0
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lPlantArmor &7/ &9&lБроня из Растений"
+    lore:
+        - "&9Создайте и наденьте броню из растений, "
+        - "&9открывая новые возможности. "
+        - " "
+        - " &9&l⌛ &fПерезарядка: &910 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift. "
+        - "&f&o  Рядом с вами должна быть трава. "
+        - "&7 "
+        - "&7Описание способностей:"
+        - "&fVineWhip – лиственный кнут. &8Нажмите ЛКМ."
+        - "&fRazorLeaf – бритвенный лист. &8Зажмите Shift. "
+        - "&fLeafShield – щит из листвы. &8Зажмите Shift."
+        - "&fTangle – ловушка из листьев. &8Нажать ЛКМ."
+        - "&fLeap – высокий прыжок. &8Нажмите ЛКМ."
+        - "&fGrapple – притягивание к поверхности. &8Нажмите ЛКМ."
+        - "&fLeafDome – дом из листьев. &8Нажмите ЛКМ."
+        - "&fRegenerate – регенерация выносливости. &8Зажмите Shift. " 
+        - "&fDisperse – рассеивание способностей. &8Нажмите ЛКМ."
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PlantArmor'
+  "PlantBlast":
+    material: paper
+    slot: 1
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lPlantBlast &7/ &9&lУдар Растений "
+    lore:
+        - "&9Стреляйте растением в противника! "
+        - " "
+        - " &9&l☠ &fУрон: &94 &fед."
+        - " &9&l⌛ &fПерезарядка: &92 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Нажмите Shift на растение, затем ЛКМ. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] PlantBlast'
+  "Lumberjack":
+    material: paper
+    slot: 2
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lLumberjack &7/ &9&lЛесоруб "
+    lore:
+        - "&9Эта способность очень помогает в лесозаготовке. "
+        - " "
+        - " &9&l⌛ &fПерезарядка: &98 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift, затем нажмите ЛКМ на дерево. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] Lumberjack'
+  "RapidGrowth":
+    material: paper
+    slot: 3
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lRapidGrowth &7/ &9&lБурный рост"
+    lore:
+        - "&9С помощью этой способности вы можете договориться  "
+        - "&9с вашими растениями и быстро получить вкусный урожай.  "
+        - " "
+        - " &9&l⚡ &fРадиус: &94 &fблок."
+        - " &9&l⌛ &fПерезарядка: &98 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&f1) Зажмите Shift.  "
+        - " "
+        - "&f2) Нажмите ЛКМ на блок земли. "
+        - " "
+        - "&7▶ Кликните, чтобы привязать способность."
+    left_click_commands:
+      - '[openguimenu] RapidGrowth'
+  "LeafStorm":
+    material: map
+    slot: 4
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9&lLeafStorm &7/ &9&lЛиственный Шторм &dCOMBO"
+    lore:
+        - "&9Вызывает шторм из листьев, наносящий урон. "
+        - " "
+        - " &9&l☠ &fУрон: &90.5 &fед."
+        - " &9&l⚡ &fРадиус: &96 &fблок."
+        - " &9&l⌛ &fПерезарядка: &97 &fсек."
+        - " "
+        - "&7Использование:"
+        - "&fRazorLeaf (Нажмите ЛКМ 2 раза) > VineWhip (Зажмите Shift)"
+        - " "
+        - "&8Это Комбо, его нельзя привязывать."
+        - "&8Для активации выполните указанные действия со способками. "
+  "exit":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFkMDgwN2FjNzk1MmM0MjUwYWI1OWZiYTgyNjQ2MjIyYTFhMmNiNmQ2NDNlNGE1NjZhZTc1ZDg2MzI1NGRiIn19fQ==
+    slot: 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] b'
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA3MmU3NjcwOTVjMDY5ZWI2NGIyMzQwMzFkZGU4YzViYmJhZTk0YzJkMDUxOGM5OTBlNTU2ZWJmZTc2ZTM0MCJ9fX0=
+    slot: 44
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9ВЫЛЕЗАЕТ ТЕКСТ ЗА ЭКРАН"
+    lore:
+        - "&fЕсли у Вас вылезает текст способностей "
+        - "&fза экран, Вам нужно зайти в настройки "
+        - "&fмайнкрафта, и далее нажать на пункт: "
+        - "&f&lНастройки графики... "
+        - "&fПосле чего, нажать на пункт: "
+        - "&f&lИнтерфейс "
+        - "&fИ сделать его маленьким. "
+        - "&f "
+        - "&9Готово, теперь всё будет показываться. "
+  "fslot":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg1Mzc1OGM4M2JmODJlZmY5NzdlMGFhOGM0ZDAwODk3ODk0Y2JiNmI4Mjk5MGNmNTZkYjdiMjEyODFkZTlkYyJ9fX0=
+    slot: 37
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&9ОЧИСТКА СЛОТОВ"
+    lore:
+        - "&fПозволит Вам очистить Ваши слоты, на "
+        - "&fкоторые привязаны способности стихий. "
+        - " "
+        - "&7▶ Кликните, чтобы открыть меню очистки."
+    left_click_commands:
+       - '[openguimenu] fslot_plants'

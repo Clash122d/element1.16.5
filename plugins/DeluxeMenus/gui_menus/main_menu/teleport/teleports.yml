@@ -1,0 +1,195 @@
+menu_title: '&f&l▸ &f&l&nТЕЛЕПОРТАЦИЯ'
+open_command: gps
+size: 53
+items:
+  "rtp":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjliMjg4OTAyMDU4MzU2NWY4OGQ1MDUzNzg3MGM1OWFhZDgwMjU5NGZhYmQ4MzdlMWQxNGY1YTA2YWUzNDUwOSJ9fX0=
+    slot: 13
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lРАНДОМНАЯ ТЕЛЕПОРТАЦИЯ"
+    lore:
+        - " "
+        - "&b▪ &fТут находятся все виды телепортов по миру. "
+        - " "
+        - "&e▶ &eКликни, чтобы открыть. "
+    left_click_commands:
+      - '[openguimenu] rtp'
+  "automine":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTRlNDM1OGQ3MzRhNmUwNjhlYjA3Y2I4ZmM1ZmZkZThiOTQ4MDBlYjM5Njc3NzQyOGE0ZjU1OTMxNWExZmY0ZCJ9fX0=
+    slot: 20
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lАВТОШАХТА"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp mine'
+      - '[close]'
+  "pvp":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFlYWM4NDIwMzllYWYxZmQ5NzUwNTFlYWIxMTNiNjNhYzcxMDc4NDE5OWIyNThhNzI0NGNjYjkzYTc2MzhjYyJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lPVP АРЕНА"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp pvp'
+      - '[close]'
+  "top":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM3ZTExZTFkZTMzNzIxZjU0OTc4YzdiZTUzYmYxMGQxYTQzMGY1YjQ0YjRlM2QwMTJhMzNiNjFjYThmMDI2NyJ9fX0=
+    slot: 24
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lТОПЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp top'
+      - '[close]'
+  "case":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViZjZiZTgyZTgyM2U1ODJmZjhmNDVlMDFjZjUxNzUxNzM0ZDlhNzc2Y2ZmNTE0ZTg4ZWEyNmQ0OTczYmJmMCJ9fX0=
+    slot: 28
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lКЕЙСЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp case'
+      - '[close]'
+  "skup":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNhYTkwZmI1ODAyMTMzNTRhYjUwZThhMmU0OTljMDg1ZDdjZTZhNGMzNTcxYjFjNDI5N2YzYzdjOGUxNzI2YSJ9fX0=
+    slot: 30
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lСКУПЩИК"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp skup'
+      - '[close]'
+  "ench":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdhZTkzZWY1MjA1ZGFiNGVmNTNmZjQ0ZjVlZGU3MzRmZjIyMDlmMmZiYjc5MjE3NmFjNzAyNjFlMTM3M2Y0YiJ9fX0=
+    slot: 32
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lЧАРОВАЛЬНЯ"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp ench'
+      - '[close]'
+  "exp":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdkODg1YjMyYjBkZDJkNmI3ZjFiNTgyYTM0MTg2ZjhhNTM3M2M0NjU4OWEyNzM0MjMxMzJiNDQ4YjgwMzQ2MiJ9fX0=
+    slot: 34
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lОБМЕННИК ОПЫТА"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp exp'
+      - '[close]'
+  "tof":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzJiZTRhNzBiMDdkOWUzNDlkZDBkNjRhM2RkMmFhNTFlMTc2N2NkYWQ3NmIyYWRhMDE1N2RkOGM5MGY2NjVkZCJ9fX0=
+    slot: 40
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: "&b&lОПЫТНАЯ ТОФ"
+    lore:
+        - " "
+        - "&e▶ &eКликни для телепортации. "
+    left_click_commands:
+      - '[player] warp tof'
+      - '[close]'
+  #"rghelp":
+  #  material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTViMzE3MjM2MDNjYjA3YzE1MGUzNGQ2NWJlODhlNWE2MWFhNDY0NGFhNjI2Y2RlNTI0ZjNiZDg2MTRmY2QyOSJ9fX0=
+  #  slot: 42
+  #  priority: 1
+  #  update: true
+  #  enchantments:
+  #      - fire_aspect;1
+  #  hide_attributes: true
+  #  hide_enchantments: true
+  #  display_name: "&b&lПОМОЩЬ ПО ПРИВАТАМ"
+  #  lore:
+  #      - " "
+  #      - "&e▶ &eКликни для телепортации. "
+  #  left_click_commands:
+  #    - '[player] warp rghelp'
+  #    - '[close]'
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 7
+    slots:
+        - 0
+        - 1
+        - 7
+        - 8
+        - 9
+        - 17
+        - 44
+        - 53
+        - 52
+        - 46
+        - 45
+        - 36
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] menu'

@@ -1,0 +1,44 @@
+{
+    "dayOfYear": 230,
+    "tasksClaimed": {
+        "135c8682-82c5-3067-b565-a31c34fdcdf8": [
+            0
+        ],
+        "57b229fd-947c-3a49-b85a-0cc94554217f": [
+            0
+        ],
+        "c8c3a471-d2f1-370b-aae6-94c449014179": [
+            0
+        ]
+    },
+    "tasks": [
+        {
+            "type": "ENCHANT_ITEM",
+            "progress": {
+                "47118582-4d18-3541-a3a3-2e141cdb057e": 6,
+                "135c8682-82c5-3067-b565-a31c34fdcdf8": 3,
+                "41fc1494-4dd9-3fb1-9de1-897f185950a6": 3,
+                "5e503e6b-9259-3e39-8d35-1dd90ead3b75": 1,
+                "98263ba2-a523-3f9d-988c-c5030ce83278": 34,
+                "48659c21-aee1-3099-9910-13801905a70a": 1,
+                "050ab9a0-b39d-3ee8-8ce8-62df8dc1e36b": 5,
+                "6330fa47-7812-3d7c-b0f8-8394a92d8196": 1,
+                "8d5f9d39-e7ae-3b03-b11a-198d4db56220": 1,
+                "c8c3a471-d2f1-370b-aae6-94c449014179": 21,
+                "57b229fd-947c-3a49-b85a-0cc94554217f": 13,
+                "1873a536-f2ff-34f5-a183-1e85da12c677": 5
+            },
+            "internalData": "\"\""
+        },
+        {
+            "type": "HARVEST_CROP",
+            "progress": {},
+            "internalData": "\"WHEAT\""
+        },
+        {
+            "type": "KILL_SPECIFIC_MOB_IN_SPECIFIC_BIOME",
+            "progress": {},
+            "internalData": "{\n    \"entityType\": \"LLAMA\",\n    \"biome\": \"PLAINS\"\n}"
+        }
+    ]
+}

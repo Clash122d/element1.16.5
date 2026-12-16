@@ -1,0 +1,117 @@
+menu_title: '&f&l▸ &f&l&nПОМОЩЬ ПО ЗАЧАРОВАНИЯМ'
+size: 53
+items:
+  "sword":
+    material: iron_sword
+    slot: 2
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lОРУЖИЕ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_wep'
+  "chestplate":
+    material: iron_chestplate
+    slot: 3
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lБРОНЯ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_arm'
+  "pickaxe":
+    material: iron_pickaxe
+    slot: 5
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&5&lИНСТРУМЕНТЫ"
+    lore:
+        - " "
+        - "&e▶ &eКликните, чтобы открыть эту категорию. "
+    left_click_commands:
+      - '[openguimenu] help_tools'
+  "book":
+    material: ENCHANTED_BOOK
+    slot: 6
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lОБЪЕДИНЕНИЕ ЗАЧАРОВАНИЙ"
+    lore:
+        - " "
+        - "&b▪ &fУзнай как повышать максимальный уровень чар."
+        - " "
+        - "&7▶ &7Вы на этой категории. "
+    left_click_commands:
+      - '[openguimenu] help_unification'
+  "1":
+    material: ENCHANTED_BOOK
+    slot: 31
+    priority: 1
+    amount: 1
+    update: true
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&b&lОБЪЕДИНЕНИЕ ЗАЧАРОВАНИЙ"
+    lore:
+        - ""
+        - "&fКак объединять?"
+        - "&b- Вы можете соединять в наковальне"
+        - "  &bодинаковые зачарования, для получения"
+        - "  &bмакс. уровня между собой."
+        - ""
+        - "&fЗачарования, поддерживающие доп. объединение:"
+        - "&b▪ Эффективность до X ур."
+        - "&b▪ Острота до VII ур."
+        - "&b▪ Усиление магии до VII ур."
+        - "&b▪ Защита до V ур."
+        - "&b▪ Небесная кара до VII ур."
+        - "&b▪ Бич Членистоногих VII ур."
+        - "&b▪ Прочность до V ур."
+        - "&b▪ Добыча до V ур."
+        - "&b▪ Удача до V ур."
+        - "&b▪ Починка до II ур."
+  "blue":
+    material: light_blue_stained_glass_pane
+    data: 3
+    slots:
+        - 0
+        - 1
+        - 9
+        - 7
+        - 8
+        - 17
+        - 36
+        - 46
+        - 52
+        - 44
+        - 53
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &b&l⚡ "
+  "exit":
+    material: gray_stained_glass_pane
+    data: 7
+    slot: 45
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: "&c⋘ Вернуться в Главное Меню"
+    left_click_commands:
+      - '[openguimenu] menu'

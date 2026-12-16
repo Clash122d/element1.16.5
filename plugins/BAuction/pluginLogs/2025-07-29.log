@@ -1,0 +1,222 @@
+[05:01:37] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[05:02:07] [Server thread/INFO]: Enabling BAuction v${project.version}
+[05:02:07] [Server thread/INFO]: [DEBUG] enable checkUpdate
+[05:02:07] [Server thread/INFO]: [DEBUG] enable enable BMenuApi
+[05:02:07] [Server thread/WARNING]: Loaded class ru.elementcraft.commons.__libraries__.com.google.common.util.concurrent.ThreadFactoryBuilder from ElementCommons-bukkit v-DEV which is not a depend, softdepend or loadbefore of this plugin.
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load MenuLoader
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load db cfg
+[05:02:07] [Server thread/INFO]: [DEBUG] enable registerAdapters
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load UniqueNameGenerator
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load cfg
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load assetsManager
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load lang
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load logger
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load event manager
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load time util
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load TrieManager
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load econ
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load PAPI hook
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load black list
+[05:02:07] [Server thread/INFO]: [DEBUG] enable load db
+[05:02:07] [Server thread/INFO]: [DEBUG] enable check version
+[05:02:07] [Server thread/INFO]: [DEBUG] enable init commands
+[05:02:08] [bauc Mysql Db loader/INFO]: &e▶ &fУспешно загружено 154 предметов за 690 мс.
+[06:25:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=NAMEiz} use command ah 
+[06:59:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah 
+[07:00:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 100000
+[07:04:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_2} use command ah 
+[08:44:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ART2258} use command ah 
+[09:18:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah 
+[09:24:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Mik_MineYT} use command ah 
+[09:24:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Mik_MineYT} use command ah 
+[09:27:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Romcagams} use command ah 
+[09:28:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Romcagams} use command ah sell 20000
+[09:30:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Romcagams} use command ah sell 5000
+[10:02:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[10:03:25] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[10:03:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[10:04:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[10:05:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[10:09:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[10:10:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Mik_MineYT} use command ah 
+[10:13:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[10:19:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=twink_boi} use command ah 
+[10:19:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=twink_boi} use command ah 
+[10:20:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah 
+[10:20:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah sell
+[10:21:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah sell 700
+[10:22:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah sell 500
+[10:22:45] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah 
+[10:28:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=seker45630} use command ah 
+[10:32:35] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah 
+[10:43:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Romcagams} use command ah 
+[10:46:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=seker45630} use command ah 
+[10:54:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[11:13:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah sell 100
+[11:13:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=trian} use command ah sell 100
+[11:14:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=5555m} use command ah 
+[11:15:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=5555m} use command ah 
+[11:15:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=5555m} use command ah 
+[11:15:22] [Server thread/INFO]: [DEBUG] CraftPlayer{name=5555m} use command ah sell 120000
+[11:17:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mixa234567} use command ah sell 2000000
+[11:24:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:25:15] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Romcagams} use command ah 
+[11:26:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:26:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:27:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:29:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah sell 299000
+[11:29:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:29:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[11:33:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Rexoci_ra} use command ah 
+[11:37:21] [Server thread/INFO]: [DEBUG] CraftPlayer{name=x_pix} use command ah sell 2222222
+[11:51:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zufu} use command ah sell 9999999
+[12:06:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[12:07:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[12:07:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=LOLEKZ_BOY} use command ah 
+[12:16:21] [Server thread/INFO]: [DEBUG] CraftPlayer{name=__GEN1OUS__} use command ah 
+[12:17:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=sushcka} use command ah sell 1000000
+[12:18:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Finict0317} use command ah sell 500000
+[12:19:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[12:46:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[12:55:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[13:11:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah 
+[13:12:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 100000000
+[13:18:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[13:29:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[13:29:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=__GEN1OUS__} use command ah 
+[13:37:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=VIRE_TUMA} use command ah 
+[13:44:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[13:46:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[13:48:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[13:49:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Rexoci_ra} use command ah 
+[13:49:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[14:24:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[14:28:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIRGIB} use command ah 
+[14:32:39] [Server thread/INFO]: [DEBUG] CraftPlayer{name=xbox52} use command ah 
+[14:35:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Blah_Lemon} use command ah 
+[14:48:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Blah_Lemon} use command ah 
+[14:56:13] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[15:05:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[15:07:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[15:08:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[15:09:31] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[15:28:22] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[15:30:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[15:31:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[15:38:38] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[15:39:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=RREE67} use command ah 
+[15:39:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=__GEN1OUS__} use command ah sell 1200000
+[15:39:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=__GEN1OUS__} use command ah 
+[15:41:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[15:41:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[15:55:35] [Server thread/INFO]: [DEBUG] CraftPlayer{name=VIRE_TUMA} use command ah 
+[15:56:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ertertretert} use command ah 
+[16:10:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=vvvvggggzzzzwwww} use command ah 
+[16:23:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mazry} use command ah 
+[16:25:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mazry} use command ah 
+[16:41:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[16:48:50] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Blah_Lemon} use command ah 
+[16:51:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=mazry} use command ah sell 200000 full
+[16:51:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Blah_Lemon} use command ah sell 5000
+[16:52:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Blah_Lemon} use command ah sell 10000
+[16:54:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[16:55:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=rammm} use command ah 
+[16:59:55] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[17:00:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaka3090} use command ah 
+[17:01:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[17:11:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ADIP2} use command ah 
+[17:14:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaka3090} use command ah sell 10000
+[17:14:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaka3090} use command ah sell 10000
+[17:14:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=kaka3090} use command ah sell 10000
+[17:30:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[17:30:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Foxy147_Z} use command ah 
+[17:34:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=KLauncher_vcdrar} use command ah 
+[17:44:59] [Server thread/INFO]: [DEBUG] CraftPlayer{name=securty123} use command ah 
+[18:03:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=tyhocheshkill} use command ah search
+[18:04:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=tyhocheshkill} use command ah search череп визер-скелета
+[18:10:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMKA1603} use command ah 
+[18:32:47] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[18:33:46] [Server thread/INFO]: [DEBUG] CraftPlayer{name=WEY333} use command ah 
+[18:34:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[18:34:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Russia2025} use command ah 
+[19:03:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=seker45630} use command ah 
+[19:03:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=seker45630} use command ah 
+[19:26:26] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Mik_MineYT} use command ah 
+[19:56:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah sell 10000
+[19:56:33] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah 
+[20:19:17] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[20:42:09] [Server thread/INFO]: [DEBUG] CraftPlayer{name=shshsjjs} use command ah 
+[20:43:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=shshsjjs} use command ah 
+[20:44:23] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah 
+[20:55:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=krytoi_bro228} use command ah 
+[20:57:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah sell 1000000
+[21:00:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=_MAXCRAFTER_} use command ah 
+[21:06:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=shshsjjs} use command ah 
+[21:08:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=bombarduro} use command ah 
+[21:09:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=bombarduro} use command ah 
+[21:24:56] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah 
+[21:27:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[21:33:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah sell 1000000
+[21:37:07] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Wherees} use command ah 
+[21:56:52] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[22:45:20] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah sell 43
+[22:48:43] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[22:49:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:28] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:49:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:01] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:18] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:30] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:37] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:50:44] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:51:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:51:11] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:51:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:51:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:51:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[22:51:24] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Matvey131313} use command ah sell 1
+[22:54:02] [Server thread/INFO]: [DEBUG] CraftPlayer{name=zxc389} use command ah 
+[23:05:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 100000000
+[23:05:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 100000000
+[23:05:14] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 1
+[23:05:19] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 1
+[23:05:34] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 100000000
+[23:05:40] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 10000000
+[23:05:48] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 100000000
+[23:05:54] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 100000000
+[23:06:00] [Server thread/INFO]: [DEBUG] CraftPlayer{name=Jlob__} use command ah sell 10000000
+[23:11:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=denis13415} use command ah 
+[23:18:36] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 100000000
+[23:18:42] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 100000000
+[23:18:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 111111111
+[23:19:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 100000000
+[23:19:58] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 10000000
+[23:20:05] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 100000000
+[23:20:12] [Server thread/INFO]: [DEBUG] CraftPlayer{name=ThEcOLDestFOX} use command ah sell 100000000
+[23:27:51] [Server thread/INFO]: [DEBUG] CraftPlayer{name=denis13415} use command ah 
+[00:06:49] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[00:10:03] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[00:11:53] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah sell 1000
+[00:14:41] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah 
+[00:15:27] [Server thread/INFO]: [DEBUG] CraftPlayer{name=DIMA1677} use command ah sell 999999999
+[02:55:32] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[02:56:57] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[02:58:06] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[03:01:04] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[03:14:29] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[04:28:10] [Server thread/INFO]: [DEBUG] CraftPlayer{name=AIR0109} use command ah 
+[05:01:16] [Server thread/INFO]: Disabling BAuction v${project.version}
+[05:01:16] [Server thread/INFO]: [DEBUG] disable disable PAPI hook
+[05:01:16] [Server thread/INFO]: [DEBUG] disable disable logger
+[05:01:16] [Server thread/INFO]: [DEBUG] disable disable BMenuApi
+[05:01:16] [Server thread/INFO]: [DEBUG] disable disable db
+[05:01:16] [Server thread/INFO]: [DEBUG] disable unregisterAdapters

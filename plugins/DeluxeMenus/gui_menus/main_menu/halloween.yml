@@ -1,0 +1,457 @@
+menu_title: '&6&l☠ ТЫКВЕННОЕ ЧУДО'
+size: 44
+items:
+  "info":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA0OGYzZWVlZjk1NDg0NWU5OTM5YzA4MThiYmZkNjgzYzY0OTVmMjgzNWQ4NDFhYjVlZDhmZDBhMjUwM2Y0ZCJ9fX0=
+    slot: 4
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lКТО Я?"
+    lore:
+        - " "
+        - "&fЯ – &6Тыквенное Чудо&f. "
+        - "&fИ мне нужна твоя помощь в этот Хэллоуин! "
+        - "&f"
+        - "&fКаждый год, &eчтобы жить&f, я создаю для себя &eКонфету Молодости&f"
+        - "&fи этот год - не исключение. Мне нужно &eнесколько&f ингридентов."
+        - "&f"
+        - "&fЯ дам тебе &e3 задания&f по поиску этих &eингридентов&f, за выполнение"
+        - "&fкаждго из заданий я буду тебя очень щедро &eвознаграждать&f! "
+        - "&f"
+  "first_task":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBjNDg3M2U0YTIxOTE0NWViNGUzZjY2YzA5ZTJjZThiMjdkZTJmZDgxZGViNDhlM2M3ZTA0ZTk3NGU1ZWFhIn19fQ==
+    slot: 20
+    priority: 0
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lПЕРВОЕ ЗАДАНИЕ &f- &e&lВЫПОЛНЯЕТСЯ"
+    lore:
+        - "&fДля первого ингридента мне понадобятся магические "
+        - "&fтыквенные головы, я слышал что они разбросаны по всему "
+        - "&fспавну, они выглядят как обычные головы в виде тыкв. "
+        - "&f"
+        - "&e&lПрогресс задания:"
+        - "&f Найденые тыквы: &e%holidayhunt_found%&f из &e%holidayhunt_total%"
+        - "&f"
+        - "&a&oНаграда за выполнение: "
+        - " &f- &6[&e&l☠&6] &6&lТалисман Хэллоуин &6[&e&l☠&6] "
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &61000 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d50 элементов ❖ &f(от &a&n[Дух Света]&f) "
+        - " "
+        - "&c▶ Кликните, как найдёте все тыквы! "
+    view_requirement:
+      requirements:
+        permission:
+          type: "!has permission"
+          permission: halloween2023.1
+    left_click_requirement:
+      requirements:
+        item_check1:
+          type: string equals
+          input: "%holidayhunt_found%"
+          output: "7"
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fК сожалению, ты ещё не нашёл все тыквы!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fУ тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        reward_for_task_for_all:
+          type: "has permission"
+          permission: halloween2023.rewardforall
+          success_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fТы успешно выполнил моё задание, награда уже у тебя! '
+          - '[message]'
+          - '[sound] ENTITY_PLAYER_LEVELUP'
+          - '[console] lp user %player_name% permission set halloween2023.1'
+          - "[console] esg give TOTEM_OF_UNDYING halloween %player_name% 1"
+          - '[refresh]'
+        reward_for_task_for_earth:
+          type: "has permission"
+          permission: halloween2023.rewardforearth
+          success_commands:
+          - "[console] eco give %player_name% 1000"
+        reward_for_task_for_spirit:
+          type: "has permission"
+          permission: halloween2023.rewardforspirit
+          success_commands:
+          - "[console] p give %player_name% 50"
+    left_click_commands:
+      - '[refresh]'
+  "first_task_completed":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBjNDg3M2U0YTIxOTE0NWViNGUzZjY2YzA5ZTJjZThiMjdkZTJmZDgxZGViNDhlM2M3ZTA0ZTk3NGU1ZWFhIn19fQ==
+    slot: 20
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lПЕРВОЕ ЗАДАНИЕ &f- &a&lВЫПОЛНЕНО"
+    lore:
+        - "&fДля первого ингридента мне понадобятся магические "
+        - "&fтыквенные головы, я слышал что они разбросаны по всему "
+        - "&fспавну, они выглядят как обычные головы в виде тыкв. "
+        - "&f"
+        - "&e&lПрогресс задания:"
+        - "&f &aЗадание успешно выполнено!"
+        - "&f"
+        - "&2&oНаграды: "
+        - " &f- &6[&e&l☠&6] &6&lТалисман Хэллоуин &6[&e&l☠&6] "
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &61000 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d50 элементов ❖ &f(от &a&n[Дух Света]&f) "
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: halloween2023.1
+    left_click_commands:
+      - '[message]'
+      - '[message] &6Тыквенное Чудо&f: &fТы уже выполнил это задание!'
+      - '[message]'
+  "two_task_unv":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM1ZjhmNTZlMWEyMzNmY2Q5Nzc3Mjg1ZTRiNWFiMTNmYWEwYzZkODJmYTYzNTQyNWMxNzQ1ZDQxMWU4NTcxZCJ9fX0=
+    slot: 22
+    priority: 0
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lВТОРОЕ ЗАДАНИЕ &f- &c&lНЕДОСТУПНО"
+    lore:
+        - "&f"
+        - "&c Это задание недоступно!"
+        - "&f Выполните первое задание для открытия этого!"
+        - "&f"
+    view_requirement:
+      requirements:
+        permission:
+          type: "!has permission"
+          permission: halloween2023.1
+  "two_task":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM1ZjhmNTZlMWEyMzNmY2Q5Nzc3Mjg1ZTRiNWFiMTNmYWEwYzZkODJmYTYzNTQyNWMxNzQ1ZDQxMWU4NTcxZCJ9fX0=
+    slot: 22
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lВТОРОЕ ЗАДАНИЕ &f- &e&lВЫПОЛНЯЕТСЯ"
+    lore:
+        - "&fВторой важный ингридиент - ценные ресурсы вашего мира."
+        - "&fПринеси мне их, а в награду я тебе дам свой мощный меч. "
+        - "&f"
+        - "&e&lКакие ресурсы нужны:"
+        - "&f Подзол x64, Мёртвый куст x8, Блок слизи x6,"
+        - "&f Цветок хоруса x4, Слеза Гаста x8, Тыква x24, "
+        - "&f Золото x24, Алмаз x12, Изумруд x4. "
+        - "&f"
+        - "&a&oНаграда за выполнение: "
+        - " &f- &6&lМеч Тыквенного Чуда "
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &61500 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d100 элементов ❖ &f(от &a&n[Дух Света]&f) "
+        - " "
+        - "&c▶ Вам нужно принести нужные ресурсы для получения награды!"
+        - '&7  (Положите нужные предметы в свой инвентарь) '
+    view_requirement:
+      requirements:
+        permission:
+          type: "!has permission"
+          permission: halloween2023.2
+    left_click_requirement:
+      requirements:
+        item_check1:
+          type: has item
+          material: dirt
+          data: 2
+          amount: 64
+        item_check2:
+          type: has item
+          material: DEAD_BUSH
+          amount: 8
+        item_check3:
+          type: has item
+          material: SLIME_BLOCK
+          amount: 6
+        item_check4:
+          type: has item
+          material: CHORUS_FLOWER
+          amount: 4
+        item_check5:
+          type: has item
+          material: GHAST_TEAR
+          amount: 8
+        item_check6:
+          type: has item
+          material: PUMPKIN
+          amount: 24
+        item_check7:
+          type: has item
+          material: gold_ingot
+          amount: 24
+        item_check8:
+          type: has item
+          material: emerald
+          amount: 4
+        item_check9:
+          type: has item
+          material: diamond
+          amount: 12
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fК сожалению, у тебя нету некоторых предметов!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fУ тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        reward_for_task_for_all:
+          type: "has permission"
+          permission: halloween2023.rewardforall
+          success_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fТы успешно выполнил моё задание, награда уже у тебя! '
+          - '[message]'
+          - '[sound] ENTITY_PLAYER_LEVELUP'
+          - '[console] lp user %player_name% permission set halloween2023.2'
+          - '[console] bclear %player_name% dirt:2 64'
+          - '[console] bclear %player_name% DEAD_BUSH 8'
+          - '[console] bclear %player_name% SLIME_BLOCK 6'
+          - '[console] bclear %player_name% CHORUS_FLOWER 4'
+          - '[console] bclear %player_name% GHAST_TEAR 8'
+          - '[console] bclear %player_name% PUMPKIN 24'
+          - '[console] bclear %player_name% gold_ingot 24'
+          - '[console] bclear %player_name% emerald 4'
+          - '[console] bclear %player_name% diamond 12'
+          - '[console] give %player_name% diamond_sword 1 name:&6&lМеч_Тыквенного_Чуда DAMAGE_ALL:5 LOOT_BONUS_MOBS:2 DURABILITY:3'
+          - '[refresh]'
+        reward_for_task_for_earth:
+          type: "has permission"
+          permission: halloween2023.rewardforearth
+          success_commands:
+          - "[console] eco give %player_name% 1500"
+        reward_for_task_for_spirit:
+          type: "has permission"
+          permission: halloween2023.rewardforspirit
+          success_commands:
+          - "[console] p give %player_name% 100"
+    left_click_commands:
+      - '[refresh]'
+  "two_task_completed":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM1ZjhmNTZlMWEyMzNmY2Q5Nzc3Mjg1ZTRiNWFiMTNmYWEwYzZkODJmYTYzNTQyNWMxNzQ1ZDQxMWU4NTcxZCJ9fX0=
+    slot: 22
+    priority: 3
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lВТОРОЕ ЗАДАНИЕ &f- &a&lВЫПОЛНЕНО"
+    lore:
+        - "&fВторой важный ингридиент - ценные ресурсы вашего мира."
+        - "&fПринеси мне их, а в награду я тебе дам свой мощный меч. "
+        - "&f"
+        - "&e&lКакие ресурсы нужны:"
+        - "&f &aЗадание успешно выполнено!"
+        - "&f"
+        - "&2&oНаграды: "
+        - " &f- &6&lМеч Тыквенного Чуда "
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &61500 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d100 элементов ❖ &f(от &a&n[Дух Света]&f) "
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: halloween2023.2
+    left_click_commands:
+      - '[message]'
+      - '[message] &6Тыквенное Чудо&f: &fТы уже выполнил это задание!'
+      - '[message]'
+  "three_task_unv":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0NjM1ZDZiYjhmOWFhNDZkYjYwODc1YmI1ZGIzOTQwYWIwYzRmMGViNjg0YzZiODg4NjQ3YmIzMzkyN2UifX19
+    slot: 24
+    priority: 0
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lТРЕТЬЕ ЗАДАНИЕ &f- &c&lНЕДОСТУПНО"
+    lore:
+        - "&f"
+        - "&c Это задание недоступно!"
+        - "&f Выполните второе задание для открытия этого!"
+        - "&f"
+    view_requirement:
+      requirements:
+        permission:
+          type: "!has permission"
+          permission: halloween2023.2
+  "three_task":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0NjM1ZDZiYjhmOWFhNDZkYjYwODc1YmI1ZGIzOTQwYWIwYzRmMGViNjg0YzZiODg4NjQ3YmIzMzkyN2UifX19
+    slot: 24
+    priority: 1
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lТРЕТЬЕ ЗАДАНИЕ &f- &e&lВЫПОЛНЯЕТСЯ"
+    lore:
+        - "&fТретий ингридиент - это частичка твоей стихии."
+        - "&fТебе нужно ликвидировать ровно 100"
+        - "&fвраждебных мобов именно с помощью магии."
+        - "&f"
+        - "&e&lПрогресс задания:"
+        - "&f Убито враждебных мобов магией: &e%elementtaskhalloween_count%&f из &e100"
+        - "&f"
+        - "&a&oНаграда за выполнение: "
+        - " &f- &6&lТЫКВА 2023 &e(Эксклюзивный титул /titles) "
+        - " &f- &d70 Элементов ❖"
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &62000 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d150 элементов ❖ &f(от &a&n[Дух Света]&f) "
+        - " "
+        - "&c▶ Для выполнения задания вам нужно убить ровно 100 мобов!"
+    view_requirement:
+      requirements:
+        permission:
+          type: "!has permission"
+          permission: halloween2023.3
+    left_click_requirement:
+      requirements:
+        item_check1:
+          type: string equals
+          input: "%elementtaskhalloween_count%"
+          output: "100"
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fК сожалению, ты ещё не убил нужное количество мобов!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        empty_slot:
+          type: string equals
+          input: "%player_has_empty_slot%"
+          output: "yes"
+          deny_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fУ тебя заполнен инвентарь! Я не могу выдать награду!'
+          - '[message]'
+          - '[sound] BLOCK_LEVER_CLICK'
+        reward_for_task_for_all:
+          type: "has permission"
+          permission: halloween2023.rewardforall
+          success_commands:
+          - '[message]'
+          - '[message] &6Тыквенное Чудо&f: &fСпасибо за помощь! Теперь я могу создать Конфету Молодости! '
+          - '[message] Титул ты можешь найти в &6/titles&f!'
+          - '[message]'
+          - '[sound] ENTITY_PLAYER_LEVELUP'
+          - '[console] lp user %player_name% permission set halloween2023.3'
+          - '[console] lp user %player_name% permission set moontitles.halloween23-global'
+          - "[console] p give %player_name% 70"
+        reward_for_task_for_earth:
+          type: "has permission"
+          permission: halloween2023.rewardforearth
+          success_commands:
+          - "[console] eco give %player_name% 2000"
+        reward_for_task_for_spirit:
+          type: "has permission"
+          permission: halloween2023.rewardforspirit
+          success_commands:
+          - "[console] p give %player_name% 150"
+    left_click_commands:
+      - '[refresh]'
+  "three_task_completed":
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0NjM1ZDZiYjhmOWFhNDZkYjYwODc1YmI1ZGIzOTQwYWIwYzRmMGViNjg0YzZiODg4NjQ3YmIzMzkyN2UifX19
+    slot: 24
+    priority: 2
+    update: true
+    enchantments:
+        - fire_aspect;1
+    hide_enchantments: true
+    hide_attributes: true
+    display_name: "&6&lТРЕТЬЕ ЗАДАНИЕ &f- &a&lВЫПОЛНЕНО"
+    lore:
+        - "&fТретий ингридиент - это частичка твоей стихии."
+        - "&fТебе нужно ликвидировать ровно 100"
+        - "&fвраждебных мобов именно с помощью магии."
+        - "&f"
+        - "&2&oНаграды: "
+        - " &f- &6&lТЫКВА 2023 &e(Эксклюзивный титул /titles) "
+        - " &f- &d70 Элементов ❖"
+        - "&f"
+        - "&2&oДополнительные награды: "
+        - " &f- &62000 монет ⛀ &f(от &2&n[Царь Земли]&f) "
+        - " &f- &d150 элементов ❖ &f(от &a&n[Дух Света]&f) "
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: halloween2023.3
+    left_click_commands:
+      - '[message]'
+      - '[message] &6Тыквенное Чудо&f: &fПоследнее задание уже выполнено! Спасибо за помощь!'
+      - '[message]'
+  "blue":
+    material: blue_stained_glass_pane
+    data: 1
+    slots:
+        - 0-1
+        - 9
+        - 7-8
+        - 17
+        - 27
+        - 36-37
+        - 35
+        - 44
+        - 43
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &6&l☠ "
+  "white":
+    material: white_stained_glass_pane
+    data: 4
+    slots:
+        - 2
+        - 6
+        - 26
+        - 18
+    priority: 1
+    update: true
+    hide_attributes: true
+    display_name: " &e&l☠ "
