@@ -1,17 +1,8 @@
-# Decompiled / build artifacts
-_decomp/
-
 # IDE
 .idea/
 *.iml
 
-# Server jars / binaries
-*.jar
-
-# Plugins (large, contains binaries and runtime data)
-/plugins/
-
-# Server runtime / worlds / caches
+# Server runtime / caches
 logs/
 cache/
 libraries/
